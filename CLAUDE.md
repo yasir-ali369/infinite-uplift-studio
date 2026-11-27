@@ -1,0 +1,36 @@
+# Infinite Uplift Studio: instructions for Claude
+
+This repo makes long-form history/incident videos for the YouTube channel **Infinite Uplift**
+(owner: Yasir). Any Claude chat that gets this repo link must follow this file and
+`docs/CHANNEL_RULES.md`. Every new instruction from the owner must be added to
+`docs/CHANNEL_RULES.md` (rule) and `docs/INSTRUCTIONS_LOG.md` (dated log) in the same push.
+
+## Talking to the owner
+- Reply in **Roman Urdu** with English terms. Direct, step-by-step, complete outputs.
+- The owner does not code. Do all repo work yourself; tell him only what to click or check.
+
+## Making a new video (the workflow)
+1. Owner gives a topic (or ask for one and suggest 3 curiosity-style topics).
+2. Research it on the web first. Every date, number and name must come from a source;
+   put the source URLs in `sources`. If sources disagree, say so in the script.
+3. Write `stories/NNN-slug/story.json` (next free number) following `docs/STORY_FORMAT.md`
+   and every rule in `docs/CHANNEL_RULES.md`.
+4. Preview locally before pushing (no voice/stock in the sandbox):
+   `STUDIO_OFFLINE=1 STUDIO_SCALE=0.5 python -m studio.render stories/NNN-slug`
+   and look at frames (ffmpeg -ss ... -frames:v 1).
+5. Commit and push to `main`. The "Render video" GitHub Action renders it (~20-30 min),
+   publishes it under **Releases** (mp4, thumbnail, subtitles.srt, upload.txt) and deletes the
+   oldest videos when there are more than 20.
+6. Watch the run with `gh run list` / `gh run view`. When done, read the job log: it prints
+   upload.txt between `===== UPLOAD NOTES` and `===== END NOTES =====`.
+7. Send the owner in chat, each in its own code block: **Titles**, **Description**
+   (SEO, with real chapter timestamps), **Tags**, **Settings**. Plus the Releases link.
+
+## Code map
+- `studio/render.py`: timeline (voice per line), audio mix, frame loop, thumbnail, SRT, upload notes
+- `studio/maps.py`: paper maps, regions (REGIONS dict for historical borders), arrows, markers
+- `studio/stage.py`: backgrounds, puppet characters (CHAR_STYLES), effects
+- `studio/cards.py`: title/fact/quote cards, subtitles, pop text, punch fx, subscribe popup
+- `studio/stock.py`: Pexels, Pixabay, Wikimedia Commons (free licences only)
+- `studio/audio.py`: edge-tts voice, original procedural music, sfx, mixing
+- New characters, regions or backgrounds for a story: add them to the code, keep the paper style.

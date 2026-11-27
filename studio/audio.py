@@ -226,3 +226,10 @@ def write_wav(path, x):
     pcm = (np.clip(x, -1, 1) * 32767).astype(np.int16)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1",
                     "-i", "-", path], input=pcm.tobytes(), check=True)
+
+
+def click():
+    L = int(0.12 * SR)
+    tb = np.arange(L) / SR
+    y = np.sin(2 * np.pi * 1800 * tb) * np.exp(-tb * 60) + np.sin(2 * np.pi * 900 * tb) * np.exp(-tb * 40)
+    return (y / np.abs(y).max() * 0.5).astype(np.float32)

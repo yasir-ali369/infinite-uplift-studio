@@ -1,10 +1,9 @@
-"""Render a story folder into a finished video + thumbnail + upload notes.
+"""Render a story folder into a finished video + thumbnail + subtitles + upload notes.
 
-Usage:  python -m studio.render stories/<slug>
+Usage:  python -m studio.render stories/<folder>
 Env:    STUDIO_SCALE=0.5 (preview), STUDIO_OFFLINE=1 (no TTS/stock), STUDIO_LIMIT=5 (first N scenes)
 """
 import json
-import math
 import os
 import subprocess
 import sys
@@ -14,14 +13,18 @@ import cv2
 import numpy as np
 
 from . import audio, stock
-from .cards import (chunk_subs, overlay_sub, overlay_tag, overlay_watermark,
-                    render_fact, render_quote, render_title)
+from .cards import (apply_punch, chunk_subs, overlay_pop_text, overlay_sub,
+                    overlay_subscribe, overlay_tag, overlay_watermark, render_fact,
+                    render_quote, render_title)
 from .common import FPS, H, W, finish
 from .maps import render_map
 from .stage import render_stage
 
-LINE_GAP = 0.28
-SCENE_PAD = 0.45
+LINE_GAP = 0.22
+SCENE_PAD = 0.35
+DEFAULT_RATE = "+25%"          # house rule: narration at 1.25x
+MIN_LEN, MAX_LEN = 240, 600    # house rule: 4-10 minutes
+SUBSCRIBE_DUR = 4.6
 
 
 def load_story(folder):
@@ -31,7 +34,7 @@ def load_story(folder):
 
 def build_timeline(story):
     voice = story.get("voice", "hi-IN-MadhurNeural")
-    rate = story.get("rate", "+0%")
+    rate = story.get("rate", DEFAULT_RATE)
     pitch = story.get("pitch", "+0Hz")
     scenes = story["scenes"]
     limit = int(os.environ.get("STUDIO_LIMIT", "0") or 0)
@@ -42,7 +45,8 @@ def build_timeline(story):
     for si, sc in enumerate(scenes):
         sc["start"] = t
         sc["subs"] = []
-        lt = 0.15
+        sc["windows"] = []
+        lt = 0.12
         for li, line in enumerate(sc.get("lines", [])):
             print(f"  voice {si + 1}/{len(scenes)} line {li + 1}", flush=True)
             a = audio.speak(line["say"], line.get("voice", voice), line.get("rate", rate), pitch)
@@ -50,8 +54,11 @@ def build_timeline(story):
             voice_parts.append((t + lt, a))
             for c0, c1, txt in chunk_subs(line.get("sub", ""), d):
                 sc["subs"].append((lt + c0, lt + c1, txt))
+            sc["windows"].append([0.0 if li == 0 else lt, None, line])
             lt += d + line.get("pause", LINE_GAP)
-        sc["dur"] = max(lt + SCENE_PAD - LINE_GAP, sc.get("min_dur", 2.5))
+        sc["dur"] = max(lt + SCENE_PAD - LINE_GAP, sc.get("min_dur", 2.0))
+        for i, w in enumerate(sc["windows"]):
+            w[1] = sc["windows"][i + 1][0] if i + 1 < len(sc["windows"]) else sc["dur"]
         t += sc["dur"]
     total = t
     v = np.zeros(int(total * audio.SR) + audio.SR, np.float32)
@@ -61,20 +68,32 @@ def build_timeline(story):
     return scenes, total, v
 
 
+def subscribe_time(story, total):
+    return total * story.get("subscribe_at", 0.45)
+
+
 def build_audio(story, scenes, total, voice):
     n = len(voice)
     sfx = np.zeros(n, np.float32)
+
+    def add(sec, w):
+        k = max(0, int(sec * audio.SR))
+        sfx[k:k + len(w)] += w[:max(0, n - k)]
+
     for i, sc in enumerate(scenes):
-        k = int(sc["start"] * audio.SR)
         s = sc.get("sfx", "whoosh" if i > 0 else None)
         if s == "whoosh":
-            w = audio.whoosh(i)
+            add(sc["start"] - 0.25, audio.whoosh(i))
         elif s == "boom":
-            w = audio.boom(i)
-        else:
-            continue
-        k = max(0, k - int(0.25 * audio.SR))
-        sfx[k:k + len(w)] += w[:max(0, n - k)]
+            add(sc["start"] - 0.1, audio.boom(i))
+        for wi, (w0, _, line) in enumerate(sc["windows"]):
+            fx = line.get("punch", [])
+            if "boom" in fx:
+                add(sc["start"] + w0, audio.boom(i + 50) * 0.8)
+            elif wi > 0 and (fx or line.get("visual")):
+                add(sc["start"] + w0 - 0.2, audio.whoosh(i + 100) * 0.6)
+    if not os.environ.get("STUDIO_LIMIT"):
+        add(subscribe_time(story, total) + 2.0, audio.click())
     intensity = np.zeros(int(total) + 2)
     for sc in scenes:
         lvl = sc.get("tension", 0.0)
@@ -85,57 +104,80 @@ def build_audio(story, scenes, total, voice):
     return audio.mix(voice, music, sfx, story.get("music_db", -21))
 
 
-def scene_renderer(sc):
-    kind = sc.get("type", "stage")
+def make_renderer(spec, dur):
+    """Returns a function t -> frame for any visual spec (scene or per-line visual)."""
+    spec = dict(spec)
+    spec["dur"] = dur
+    kind = spec.get("type", "stage")
     if kind == "map":
-        return lambda t: render_map(sc, t, sc["dur"])
+        return lambda t: render_map(spec, t, dur)
     if kind == "title":
-        return lambda t: render_title(sc, t, sc["dur"])
+        return lambda t: render_title(spec, t, dur)
     if kind == "fact":
-        return lambda t: render_fact(sc, t, sc["dur"])
+        return lambda t: render_fact(spec, t, dur)
     if kind == "quote":
-        return lambda t: render_quote(sc, t, sc["dur"])
+        return lambda t: render_quote(spec, t, dur)
     if kind == "stock":
-        path, k = stock.fetch(sc["query"], sc.get("kind", "video"), sc.get("pick", 0))
-        clip = stock.StockClip(path, k, sc.get("look", "sepia")) if path else None
+        path, k = stock.fetch(spec["query"], spec.get("kind", "video"), spec.get("pick", 0),
+                              spec.get("source"))
+        clip = stock.StockClip(path, k, spec.get("look", "sepia"), spec.get("from", 0)) if path else None
+        fb = spec.get("fallback", {"bg": "mountains", "mood": "dusk"})
         if clip and clip.ok:
-            sc["_clip"] = clip
-
             def f(t):
-                fr = clip.frame(t, t / sc["dur"])
-                return fr if fr is not None else render_stage(sc.get("fallback", {}), t, sc["dur"])
+                fr = clip.frame(t, t / dur)
+                return fr if fr is not None else render_stage(fb, t, dur)
+            f.clip = clip
             return f
-        print(f"  stock '{sc['query']}' not available -> paper fallback")
-        fb = sc.get("fallback", {"bg": "mountains", "mood": "day"})
-        return lambda t: render_stage(fb, t, sc["dur"])
-    return lambda t: render_stage(sc, t, sc["dur"])
+        print(f"  stock '{spec['query']}' not available -> paper fallback", flush=True)
+        return lambda t: render_stage(fb, t, dur)
+    return lambda t: render_stage(spec, t, dur)
 
 
-def render_video(scenes, total, wav_path, out_path):
+def render_video(story, scenes, total, wav_path, out_path):
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24",
            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", wav_path,
            "-c:v", "libx264", "-preset", os.environ.get("STUDIO_PRESET", "veryfast"),
-           "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
-           "-movflags", "+faststart", "-shortest", out_path]
+           "-crf", os.environ.get("STUDIO_CRF", "19"), "-pix_fmt", "yuv420p",
+           "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", out_path]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     prev_last = None
     t0 = time.time()
     total_frames = int(round(total * FPS))
+    sub_t = subscribe_time(story, total) if not os.environ.get("STUDIO_LIMIT") else -99
     done = 0
     for si, sc in enumerate(scenes):
         f0 = int(round(sc["start"] * FPS))
         f1 = int(round((sc["start"] + sc["dur"]) * FPS))
-        fn = scene_renderer(sc)
-        xf = int(0.35 * FPS) if prev_last is not None else 0
+        base = make_renderer(sc, sc["dur"])
+        subs = []  # per-line visuals
+        for w0, w1, line in sc["windows"]:
+            r = make_renderer(line["visual"], w1 - w0) if line.get("visual") else None
+            subs.append((w0, w1, line, r))
+        xf = int(0.3 * FPS) if prev_last is not None else 0
         last = None
         for fi in range(f0, f1):
             t = (fi - f0) / FPS
-            img = fn(t)
+            win = None
+            for w in subs:
+                if w[0] <= t < w[1]:
+                    win = w
+                    break
+            if win and win[3]:
+                img = win[3](t - win[0])
+            else:
+                img = base(t)
             if img.dtype != np.uint8:
                 img = np.clip(img, 0, 255).astype(np.uint8)
-            if sc.get("tag"):
+            if sc.get("tag") and not (win and win[3] and win[2]["visual"].get("type") == "stock"):
                 overlay_tag(img, sc["tag"], t)
             img = finish(img)
+            if win:
+                lt = t - win[0]
+                line = win[2]
+                if line.get("text"):
+                    overlay_pop_text(img, line["text"], lt, line.get("text_color", "red"))
+                if line.get("punch"):
+                    img = apply_punch(img, lt, line["punch"])
             if fi - f0 < xf:
                 a = (fi - f0) / xf
                 img = cv2.addWeighted(img, a, prev_last, 1 - a, 0)
@@ -144,11 +186,13 @@ def render_video(scenes, total, wav_path, out_path):
                 if s0 <= t < s1:
                     overlay_sub(img, txt)
                     break
+            overlay_subscribe(img, fi / FPS - sub_t, SUBSCRIBE_DUR)
             proc.stdin.write(img.tobytes())
             last = img
             done += 1
-        if "_clip" in sc:
-            sc["_clip"].close()
+        for f in [base] + [w[3] for w in subs if w[3]]:
+            if hasattr(f, "clip"):
+                f.clip.close()
         prev_last = last
         el = time.time() - t0
         print(f"  scene {si + 1}/{len(scenes)} done | {done}/{total_frames} frames | "
@@ -159,16 +203,18 @@ def render_video(scenes, total, wav_path, out_path):
 
 
 def render_thumbnail(story, scenes, out_path):
+    from .common import alpha_blit, paper_label, px, text_sprite
     th = story.get("thumbnail", {})
-    idx = th.get("scene", 0)
-    sc = scenes[min(idx, len(scenes) - 1)]
-    fn = scene_renderer(sc)
-    img = fn(sc["dur"] * th.get("at", 0.7))
+    if th.get("visual"):
+        fn = make_renderer(th["visual"], 10.0)
+        img = fn(10.0 * th.get("at", 0.7))
+    else:
+        sc = scenes[min(th.get("scene", 0), len(scenes) - 1)]
+        fn = make_renderer(sc, sc.get("dur", 10.0))
+        img = fn(sc.get("dur", 10.0) * th.get("at", 0.7))
     if img.dtype != np.uint8:
         img = np.clip(img, 0, 255).astype(np.uint8)
     img = finish(img)
-    from .common import alpha_blit, text_sprite, paper_label, px
-    # darken left side for text
     grad = np.clip(np.linspace(0.2, 1.4, W), 0, 1)[None, :, None]
     img = (img * grad).astype(np.uint8)
     big = text_sprite(th.get("text", story.get("title", "")), th.get("size", 150), "title",
@@ -186,29 +232,75 @@ def fmt_ts(sec):
     return f"{sec // 60}:{sec % 60:02d}"
 
 
+def srt_ts(sec):
+    ms = int(round(sec * 1000))
+    h, ms = divmod(ms, 3600000)
+    m, ms = divmod(ms, 60000)
+    s, ms = divmod(ms, 1000)
+    return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+
+
+def write_srt(scenes, path):
+    rows = []
+    for sc in scenes:
+        for s0, s1, txt in sc["subs"]:
+            rows.append((sc["start"] + s0, sc["start"] + s1, txt))
+    with open(path, "w", encoding="utf-8") as fh:
+        for i, (a, b, txt) in enumerate(rows, 1):
+            fh.write(f"{i}\n{srt_ts(a)} --> {srt_ts(b)}\n{txt}\n\n")
+
+
+SETTINGS = """- Visibility: pehle Unlisted, check karke Public (ya Schedule: shaam 7-9 baje PK time)
+- Audience: "No, it's not made for kids"
+- Category: Education
+- Video language: Hindi | Subtitles: subtitles.srt upload karein
+- Altered or synthetic content: "No" (paper animation hai, asli lagne wala insaan ya waqia nahi)
+- License: Standard YouTube License | Allow embedding: On
+- Comments: On | Playlist: "Tareekh Ki Ansuni Kahaniyan"
+- End screen: aakhri 15-20 sec mein 1 video + Subscribe element
+- Cards: beech mein kisi related video ka card
+- Thumbnail: thumbnail.jpg"""
+
+
 def write_upload_notes(story, scenes, total, path):
     yt = story.get("youtube", {})
     chapters = [(sc["start"], sc["chapter"]) for sc in scenes if sc.get("chapter")]
-    if chapters and chapters[0][0] > 0.5:
+    if chapters:
         chapters[0] = (0, chapters[0][1])
-    lines = ["TITLE:", yt.get("title", story.get("title", "")), "",
-             "DESCRIPTION:", yt.get("description", "").strip(), ""]
-    if len(chapters) >= 3:
-        lines.append("Chapters:")
-        lines += [f"{fmt_ts(s)} {c}" for s, c in chapters]
-        lines.append("")
-    if stock.CREDITS:
-        lines.append("Stock credits:")
-        lines += sorted(set(stock.CREDITS))
-        lines.append("")
+    clean = []  # YouTube needs each chapter >= 10 s
+    for s, c in chapters:
+        if clean and s - clean[-1][0] < 10:
+            continue
+        clean.append((s, c))
+    titles = yt.get("titles") or [yt.get("title", story.get("title", ""))]
+    desc = [yt.get("description", "").strip(), ""]
+    if len(clean) >= 3:
+        desc.append("⏱️ Chapters:")
+        desc += [f"{fmt_ts(s)} {c}" for s, c in clean]
+        desc.append("")
     if story.get("sources"):
-        lines.append("Sources:")
-        lines += story["sources"]
-        lines.append("")
-    lines += ["TAGS:", ", ".join(yt.get("tags", [])), "",
-              f"Length: {fmt_ts(total)}",
-              "Upload tips: category Education; language Hindi/Urdu. Paper animation is clearly not real footage, "
-              "so the altered/synthetic disclosure is usually not needed - check YouTube Studio wording."]
+        desc.append("📚 Sources:")
+        desc += story["sources"]
+        desc.append("")
+    credits = sorted(set(stock.CREDITS))
+    if credits:
+        desc.append("🎞️ Stock footage / photos:")
+        desc += credits
+        desc.append("")
+    desc.append("🎵 Music: original (Infinite Uplift Studio)")
+    if yt.get("hashtags"):
+        desc += ["", " ".join(yt["hashtags"])]
+    tags = yt.get("tags", [])
+    keep = []
+    for tg in tags:  # YouTube tag box limit is 500 characters
+        if len(", ".join(keep + [tg])) > 480:
+            break
+        keep.append(tg)
+    lines = ["===== TITLES (koi ek chunein) ====="] + [f"{i + 1}. {t}" for i, t in enumerate(titles)]
+    lines += ["", "===== DESCRIPTION =====", "\n".join(desc).strip(), "",
+              "===== TAGS =====", ", ".join(keep), "",
+              "===== SETTINGS =====", SETTINGS, "",
+              f"Length: {fmt_ts(total)}"]
     with open(path, "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines))
 
@@ -221,14 +313,19 @@ def main(folder):
     print(f"[1/4] Voice for '{slug}'", flush=True)
     scenes, total, voice = build_timeline(story)
     print(f"      length {fmt_ts(total)}", flush=True)
+    checking = not (os.environ.get("STUDIO_LIMIT") or os.environ.get("STUDIO_OFFLINE"))
+    if checking and not (MIN_LEN <= total <= MAX_LEN):
+        sys.exit(f"Video length {fmt_ts(total)} is outside the 4:00-10:00 rule. "
+                 f"Shorten/extend the script and push again.")
     print("[2/4] Music + mix", flush=True)
     wav = os.path.join(out_dir, "audio.wav")
     audio.write_wav(wav, build_audio(story, scenes, total, voice))
     print("[3/4] Video frames", flush=True)
     mp4 = os.path.join(out_dir, f"{slug}.mp4")
-    render_video(scenes, total, wav, mp4)
-    print("[4/4] Thumbnail + upload notes", flush=True)
+    render_video(story, scenes, total, wav, mp4)
+    print("[4/4] Thumbnail, subtitles, upload notes", flush=True)
     render_thumbnail(story, scenes, os.path.join(out_dir, "thumbnail.jpg"))
+    write_srt(scenes, os.path.join(out_dir, "subtitles.srt"))
     write_upload_notes(story, scenes, total, os.path.join(out_dir, "upload.txt"))
     os.remove(wav)
     print(f"Done -> {out_dir}", flush=True)

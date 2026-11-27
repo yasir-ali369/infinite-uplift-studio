@@ -51,11 +51,12 @@ def pexels_video(query, index=0):
     if not vids:
         return None
     v = vids[index % len(vids)]
-    files = [f for f in v.get("video_files", []) if f.get("width") and f["width"] >= 1280
-             and f.get("file_type") == "video/mp4"]
-    files.sort(key=lambda f: f["width"])
+    files = [f for f in v.get("video_files", []) if f.get("width") and f.get("file_type") == "video/mp4"]
     if not files:
         return None
+    # smallest file that is still full HD; otherwise the biggest available
+    hd = sorted([f for f in files if f["width"] >= 1920], key=lambda f: f["width"])
+    files = hd or sorted(files, key=lambda f: -f["width"])
     path = _download(files[0]["link"], ".mp4")
     if path:
         CREDITS.append(f"Video by {v.get('user', {}).get('name', 'Pexels')} on Pexels: {v.get('url')}")
@@ -112,7 +113,7 @@ def pixabay_video(query, index=0):
         return None
     h = hits[index % len(hits)]
     vids = h.get("videos", {})
-    pick = vids.get("medium") or vids.get("large") or vids.get("small")
+    pick = vids.get("large") or vids.get("medium") or vids.get("small")
     if not pick or not pick.get("url"):
         return None
     path = _download(pick["url"], ".mp4")
@@ -121,8 +122,47 @@ def pixabay_video(query, index=0):
     return path
 
 
-def fetch(query, kind="video", index=0):
+COMMONS_OK = ("public domain", "pd", "cc0", "cc by 1", "cc by 2", "cc by 3", "cc by 4", "cc-by")
+
+
+def commons_photo(query, index=0):
+    """Wikimedia Commons image with a free licence (public domain / CC0 / CC BY).
+    House rule: only places, maps, objects, documents - never photos of real people."""
+    r = _get("https://commons.wikimedia.org/w/api.php",
+             headers={"User-Agent": "InfiniteUpliftStudio/1.0 (github.com/yasir-ali369)"},
+             params={"action": "query", "format": "json", "generator": "search",
+                     "gsrsearch": f"{query} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 15,
+                     "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1920})
+    if not r:
+        return None
+    pages = sorted(r.json().get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
+    good = []
+    for pg in pages:
+        ii = (pg.get("imageinfo") or [{}])[0]
+        meta = ii.get("extmetadata", {})
+        lic = meta.get("LicenseShortName", {}).get("value", "").lower()
+        if ii.get("width", 0) < 900 or not any(lic.startswith(k) for k in COMMONS_OK) or "sa" in lic.replace("-", " ").split():
+            continue
+        good.append((pg, ii, lic, meta))
+    if not good:
+        return None
+    pg, ii, lic, meta = good[index % len(good)]
+    url = ii.get("thumburl") or ii.get("url")
+    path = _download(url, ".jpg")
+    if path:
+        import re
+        artist = re.sub("<[^>]+>", "", meta.get("Artist", {}).get("value", "Unknown")).strip()
+        CREDITS.append(f"{pg.get('title')} by {artist} ({lic}), Wikimedia Commons: "
+                       f"{ii.get('descriptionurl', '')}")
+    return path
+
+
+def fetch(query, kind="video", index=0, source=None):
     """Returns (path, 'video'|'image') or (None, None)."""
+    if source == "commons":
+        path = commons_photo(query, index)
+        if path:
+            return path, "image"
     order = ([pexels_video, pixabay_video, pexels_photo, pixabay_photo] if kind == "video"
              else [pexels_photo, pixabay_photo, pexels_video, pixabay_video])
     for fn in order:
@@ -153,7 +193,7 @@ def grade(img, look):
 
 
 class StockClip:
-    def __init__(self, path, kind, look="sepia"):
+    def __init__(self, path, kind, look="sepia", start=0.0):
         self.kind, self.look = kind, look
         self.img = None
         self.cap = None
@@ -164,17 +204,29 @@ class StockClip:
             self.cap = cv2.VideoCapture(path)
             self.fps = self.cap.get(cv2.CAP_PROP_FPS) or 25
             self.last = None
+            if start:
+                n = self.cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0
+                self.cap.set(cv2.CAP_PROP_POS_FRAMES, int(min(start * self.fps, max(0, n - 30))))
+            self.step = self.fps / 24.0  # play at real speed in a 24 fps video
+            self.pos = 1.0
         self.ok = (self.img is not None) or (self.cap is not None and self.cap.isOpened())
 
     def frame(self, t, p, zoom=(1.0, 1.12)):
         if self.kind == "image":
             base = self.img
         else:
-            ok, fr = self.cap.read()
-            if not ok:
-                self.cap.set(cv2.CAP_PROP_POS_FRAMES, 0)
-                ok, fr = self.cap.read()
-            if ok:
+            # read as many source frames as needed to keep real-time speed
+            self.pos += self.step
+            ok, fr = True, None
+            while self.pos >= 1.0:
+                ok, f2 = self.cap.read()
+                if not ok:
+                    self.cap.set(cv2.CAP_PROP_POS_FRAMES, 0)
+                    ok, f2 = self.cap.read()
+                if ok:
+                    fr = f2
+                self.pos -= 1.0
+            if fr is not None:
                 self.last = _cover(fr[..., ::-1])
             base = self.last
             if base is None:

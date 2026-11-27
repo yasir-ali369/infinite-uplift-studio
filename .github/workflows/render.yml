@@ -8,12 +8,18 @@ on:
   workflow_dispatch:
     inputs:
       story:
-        description: "Story folder name (e.g. ek-din-ka-mulk)"
+        description: "Story folder name (e.g. 001-ek-din-ka-mulk)"
         required: true
+
+permissions:
+  contents: write
 
 concurrency:
   group: render-${{ github.ref }}
   cancel-in-progress: false
+
+env:
+  KEEP_VIDEOS: "20"   # oldest videos are deleted first when there are more than this
 
 jobs:
   render:
@@ -42,14 +48,13 @@ jobs:
             list="${{ github.event.inputs.story }}"
           else
             list=$(git diff --name-only HEAD~1 HEAD -- 'stories/*/story.json' 2>/dev/null | cut -d/ -f2 | sort -u | tr '\n' ' ')
-            if [ -z "$list" ]; then
-              list=$(ls stories | tr '\n' ' ')
-            fi
           fi
+          list=$(for s in $list; do [ -f "stories/$s/story.json" ] && echo -n "$s "; done)
           echo "Stories: $list"
           echo "list=$list" >> "$GITHUB_OUTPUT"
 
       - name: Render
+        if: steps.pick.outputs.list != ''
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
@@ -60,10 +65,29 @@ jobs:
             echo "::endgroup::"
           done
 
-      - name: Upload video
-        uses: actions/upload-artifact@v4
-        with:
-          name: videos-${{ github.run_number }}
-          path: output/
-          retention-days: 7
-          compression-level: 0
+      - name: Publish to Videos (Releases)
+        if: steps.pick.outputs.list != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for d in output/*/; do
+            s=$(basename "$d")
+            tag="video-$s-$(date -u +%Y%m%d-%H%M)"
+            gh release create "$tag" "$d$s.mp4" "$d/thumbnail.jpg" "$d/subtitles.srt" "$d/upload.txt" \
+              --title "$s ($(date -u '+%d %b %Y'))" --notes-file "$d/upload.txt" --latest
+            echo "===== UPLOAD NOTES $s ====="
+            cat "$d/upload.txt"
+            echo "===== END NOTES ====="
+          done
+
+      - name: Delete oldest videos beyond limit
+        if: steps.pick.outputs.list != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list --limit 200 --json tagName,createdAt \
+            --jq 'map(select(.tagName | startswith("video-"))) | sort_by(.createdAt) | reverse | .[(env.KEEP_VIDEOS|tonumber):] | .[].tagName' |
+          while read -r tag; do
+            echo "Deleting old video $tag"
+            gh release delete "$tag" --yes --cleanup-tag
+          done

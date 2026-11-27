@@ -6,11 +6,13 @@ Tareekhi kahaniyon ki 8-10 minute ki animated videos (Hindi/Urdu voice, paper-cu
 
 1. Claude se chat mein topic batayein. Claude research karke `stories/<naam>/story.json` likhega aur yahan push karega.
 2. Push hote hi **Actions** tab mein "Render video" khud chal jata hai (takreeban 20-40 minute).
-3. Run khatam ho to us run ko kholein, neeche **Artifacts** mein `videos-...` download karein. Is zip mein milega:
+3. Video tayyar hote hi repo ke **Releases** (videos) page par aa jati hai: https://github.com/yasir-ali369/infinite-uplift-studio/releases
+   Har video ke saath milega:
    - `<naam>.mp4` - final video (1920x1080)
    - `thumbnail.jpg` - YouTube thumbnail (1280x720)
-   - `upload.txt` - title, description, chapters, tags, sources aur stock credits
-4. Video 7 din baad khud delete ho jati hai, is liye pehle download kar lein.
+   - `subtitles.srt` - YouTube par upload karne ke liye subtitles
+   - `upload.txt` - titles, SEO description (chapters ke saath), tags aur settings
+4. Sirf naye 20 videos rakhe jate hain; is se zyada hon to sab se purani video pehle delete hoti hai.
 
 Kisi purani story ko dobara render karna ho: **Actions → Render video → Run workflow** aur story ka folder naam likh dein (jaise `ek-din-ka-mulk`).
 
@@ -46,4 +48,4 @@ python -m studio.render stories/ek-din-ka-mulk
 STUDIO_SCALE=0.5 python -m studio.render stories/ek-din-ka-mulk   # jaldi preview
 ```
 
-Story likhne ka format: `docs/STORY_FORMAT.md`.
+Story likhne ka format: `docs/STORY_FORMAT.md`. Channel ke rules: `docs/CHANNEL_RULES.md`. Claude ke liye hidayat: `CLAUDE.md`.

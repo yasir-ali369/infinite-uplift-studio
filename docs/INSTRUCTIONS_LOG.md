@@ -1,0 +1,21 @@
+# Owner instructions log
+
+Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
+
+## 2026-11-27
+- Revive the Infinite Uplift channel with original content that can be monetized; no clips of other creators.
+- Long videos like Zem TV: history facts and incidents, story-driven, curious.
+- Animation with maps and characters that follow the story; realistic stock where needed.
+- Voice: free, natural, Hindi/Urdu mix with modern English words (not the owner's own voice).
+- Everything free; machine-independent, runs on GitHub; Claude does all the work.
+- Pilot topic: "Ek Din Ka Mulk" (Carpatho-Ukraine, 1939).
+- Save every instruction in the repo so any Claude chat given the repo link knows what to do.
+- Keep everything organised; videos in a separate place for direct download; when space is
+  needed delete the oldest videos first.
+- Narration at 1.25x; length follows the script but stays between 4 and 10 minutes.
+- Subscribe popup in the middle of the video, small, bottom-centre.
+- Very strong hook at the start with questions about the video (Zem TV style) and strong visuals.
+- Visuals must match each dialogue line; mix animation and realistic footage.
+- 1080p quality.
+- After each video send in chat (separate boxes): SEO description with chapters, titles, tags,
+  and the YouTube settings to use.

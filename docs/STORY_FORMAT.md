@@ -8,19 +8,22 @@ One folder per video: `stories/<slug>/story.json`. Pushing it to `main` renders 
 |---|---|
 | `slug` | folder/output name |
 | `voice` | edge-tts voice, default `hi-IN-MadhurNeural` (also `hi-IN-SwaraNeural`, `ur-PK-AsadNeural`, `ur-PK-UzmaNeural`) |
-| `rate` | speaking speed, e.g. `"+4%"` |
+| `rate` | speaking speed, default `"+25%"` (1.25x house rule) |
 | `music_mood` | `mystery`, `epic`, `sad`, `hope` (procedural music) |
 | `music_db` | music level under voice, default `-21` |
-| `youtube` | `title`, `description`, `tags` |
+| `youtube` | `titles` (3 options), `description` (SEO, keywords in first 2 lines), `tags`, `hashtags` |
+| `subscribe_at` | when the subscribe popup appears, fraction of length (default 0.45) |
 | `thumbnail` | `scene` (index), `at` (0-1), `text`, `tag`, `size` |
 | `sources` | list of URLs, printed in upload notes |
 | `scenes` | list of scenes (below) |
 
-Target ~1,150-1,300 spoken words for 8-9 minutes.
+At 1.25x, ~170-180 spoken words = 1 minute. Keep the video between 4 and 10 minutes.
 
 ## Every scene
 
-- `lines`: `[{"say": "<Devanagari for the voice>", "sub": "<Roman Urdu subtitle>", "pause": 0.28}]`. Write numbers/years in words in `say` (उन्नीस सौ उनतालीस), digits in `sub`.
+- `lines`: `[{"say": "<Devanagari for the voice>", "sub": "<Roman Urdu subtitle>", "pause": 0.22,
+  "visual": {<any scene spec>}, "text": "BIG POP TEXT", "text_color": "red", "punch": ["zoom","flash","shake","boom"]}]`.
+  `visual` replaces the scene picture while that line is spoken (match visuals to the dialogue). Write numbers/years in words in `say` (उन्नीस सौ उनतालीस), digits in `sub`.
 - `tag`: yellow paper tag top-left (date/place)
 - `chapter`: YouTube chapter title (auto timestamps)
 - `sfx`: `whoosh` (default between scenes), `boom`, or `none`
@@ -37,7 +40,8 @@ Target ~1,150-1,300 spoken words for 8-9 minutes.
 `flag` = `{x, at, colors, w, h}`, `chars` = `[{type, x, y, at, until, action: idle|talk|march|fear, x2, enter: left|right|up, flip, seed}]`.
 Character types: `priest, politician, soldier_hu, officer_hu, sich, student, villager_m, villager_f, soviet, diplomat`.
 
-**`stock`**: `query`, `kind` = `video|image`, `look` = `sepia|bw|cold|plain`, `pick` (result index), `fallback` (a stage scene used if nothing is found).
+**`stock`**: `query`, `kind` = `video|image`, `look` = `sepia|bw|cold|plain`, `pick` (result index), `from` (start second in the clip),
+`source: "commons"` (Wikimedia Commons free-licence photo; places/objects only, never real people), `fallback` (a stage scene used if nothing is found).
 
 **`title`**: `text`, `kicker`, `sub`, `bg`, `mood`, `size`, `color`.
 
