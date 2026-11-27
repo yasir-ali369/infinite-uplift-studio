@@ -1,0 +1,1526 @@
+{
+ "slug": "002-black-friday-ka-sach",
+ "title": "Black Friday Ka Asli Sach",
+ "voice": "hi-IN-MadhurNeural",
+ "music_mood": "curious",
+ "music_db": -21,
+ "subscribe_at": 0.5,
+ "thumbnail": {
+  "at": 0.7,
+  "text": "BLACK FRIDAY KA ASLI SACH",
+  "tag": "1869 KA SCAM",
+  "size": 150,
+  "visual": {
+   "type": "stage",
+   "bg": "city",
+   "mood": "battle",
+   "fx": [
+    "smoke"
+   ],
+   "board": {
+    "label": "GOLD, 24 SEP 1869",
+    "from": 160,
+    "to": 133,
+    "at": 0.0,
+    "until": 0.6,
+    "x": 0.76,
+    "y": 0.26,
+    "size": 190
+   },
+   "chars": [
+    {
+     "type": "financier",
+     "x": 0.8,
+     "y": 0.98,
+     "height": 560,
+     "action": "idle",
+     "flip": true
+    }
+   ]
+  }
+ },
+ "youtube": {
+  "titles": [
+   "Why Is It Called Black Friday? The Dark True History (1869 Gold Scam to Today)",
+   "The Real Story Behind Black Friday | Gold Panic of 1869 & Philadelphia Police",
+   "Black Friday Was Never About Profit | The Hidden History Nobody Tells You"
+  ],
+  "description": "Why is it called Black Friday? The real history of Black Friday is darker than the 'stores go from red to black' story. In this history documentary (Hindi/Urdu narration) we tell both Black Fridays: the Gold Panic of 24 September 1869, when Jay Gould and Jim Fisk tried to corner America's gold market, and the Philadelphia police who named the chaotic day after Thanksgiving 'Black Friday' in the 1950s-60s.\n\nYou will learn how Gould got close to President Ulysses S. Grant, how the government's $4 million gold sale crashed the price within minutes, the two versions of whether Grant knew, why Roosevelt moved Thanksgiving in 1939, why the 'Big Friday' rebrand failed, when the 'in the black' profit story first appeared (1981), how Black Friday spread to Europe, the Netherlands and Pakistan ('Blessed Friday'), and the tragic 2008 Walmart stampede.\n\nWhere sources disagree (gold prices, the year the police first used the name), we show both versions.\n\nShould Black Friday get a new name? Tell us in the comments, and subscribe to Infinite Uplift for more true stories from history.",
+  "hashtags": [
+   "#BlackFriday",
+   "#History",
+   "#BlackFridayHistory",
+   "#TrueStory",
+   "#HistoryDocumentary"
+  ],
+  "tags": [
+   "black friday",
+   "why is it called black friday",
+   "black friday history",
+   "real history of black friday",
+   "black friday origin",
+   "black friday 1869",
+   "gold panic 1869",
+   "jay gould jim fisk",
+   "ulysses s grant gold scandal",
+   "philadelphia police black friday",
+   "big friday",
+   "black friday myth",
+   "black friday stampede 2008",
+   "blessed friday",
+   "history documentary",
+   "history in hindi",
+   "history in urdu",
+   "true story",
+   "infinite uplift"
+  ]
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Black_Friday_(1869)",
+  "https://www.britannica.com/event/Black-Friday",
+  "https://www.pbs.org/wgbh/americanexperience/features/grant-black-friday/",
+  "https://libertystreeteconomics.newyorkfed.org/2016/01/crisis-chronicles-the-gold-panic-of-1869-americas-first-black-friday/",
+  "https://en.wikipedia.org/wiki/Black_Friday_(shopping)",
+  "https://www.history.com/articles/black-friday-thanksgiving-origins-history",
+  "https://www.snopes.com/fact-check/black-friday-2",
+  "https://www.inquirer.com/archive/black-friday-thanksgiving-origins-history-philly-20221122.html",
+  "https://www.cbsnews.com/philadelphia/news/the-little-known-philadelphia-origins-of-black-friday",
+  "https://money.cnn.com/2014/11/28/news/black-friday-history/",
+  "https://www.democracynow.org/2008/12/1/wal_mart_worker_crushed_to_death",
+  "https://thedailyrecord.com/2008/12/04/walmart-mall-operator-face-suit-by-family-of-trampled-temp-worker/"
+ ],
+ "scenes": [
+  {
+   "type": "stage",
+   "bg": "city",
+   "mood": "night",
+   "chapter": "Intro",
+   "tension": 0.6,
+   "music": "mystery",
+   "crowd": {
+    "type": [
+     "shopper_m",
+     "shopper_f"
+    ],
+    "n": 9,
+    "action": "march",
+    "dx": 0.25,
+    "height": 300,
+    "y": 0.83
+   },
+   "lines": [
+    {
+     "say": "हर साल नवंबर के आख़िरी हफ़्ते में, दुनिया भर में करोड़ों लोग एक सेल के पीछे भागते हैं।",
+     "sub": "Har saal November ke aakhri hafte mein, dunya bhar mein croron log ek sale ke peeche bhaagte hain.",
+     "text": "BLACK FRIDAY",
+     "punch": [
+      "zoom",
+      "boom"
+     ]
+    },
+    {
+     "say": "लेकिन साल की सबसे बड़ी सेल का नाम ब्लैक, यानी काला, क्यों?",
+     "sub": "Lekin saal ki sab se bari sale ka naam Black, yani kaala, kyun?",
+     "text": "KAALA FRIDAY?",
+     "text_color": "red",
+     "punch": [
+      "zoom",
+      "flash"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "store",
+      "mood": "day",
+      "crowd": {
+       "n": 6,
+       "action": "idle",
+       "height": 300,
+       "y": 0.9
+      }
+     }
+    },
+    {
+     "say": "क्या सच में इस दिन दुकानें लॉस से निकलकर प्रॉफ़िट में आती हैं? या ये कहानी बाद में बनाई गई?",
+     "sub": "Kya sach mein is din dukanein loss se nikal kar profit mein aati hain? Ya yeh kahani baad mein banayi gayi?",
+     "text": "PROFIT YA JHOOT?",
+     "punch": [
+      "zoom",
+      "shake"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "city",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "shopper_f",
+        "x": 0.4,
+        "action": "talk"
+       },
+       {
+        "type": "shopper_m",
+        "x": 0.6,
+        "action": "idle",
+        "flip": true
+       }
+      ]
+     }
+    },
+    {
+     "say": "डेढ़ सौ साल पहले का असली ब्लैक फ्राइडे क्या था, जब दो आदमियों ने अमेरिका का सारा सोना क़ब्ज़े में लेने का प्लान बनाया?",
+     "sub": "150 saal pehle ka asli Black Friday kya tha, jab do aadmiyon ne America ka saara sona qabze mein lene ka plan banaya?",
+     "text": "1869: SONE KA SCAM",
+     "text_color": "yellow",
+     "punch": [
+      "zoom",
+      "flash"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "exchange",
+      "mood": "battle",
+      "board": {
+       "from": 132,
+       "to": 160,
+       "at": 0.05,
+       "until": 0.9
+      },
+      "crowd": {
+       "type": [
+        "broker",
+        "fisk",
+        "broker",
+        "financier"
+       ],
+       "n": 7,
+       "action": "fear",
+       "height": 330,
+       "y": 0.84
+      }
+     }
+    },
+    {
+     "say": "ये नाम असल में किसने रखा? और एक सेल में, एक इंसान की जान कैसे चली गई?",
+     "sub": "Yeh naam asal mein kisne rakha? Aur ek sale mein, ek insaan ki jaan kaise chali gayi?",
+     "text": "KISNE? KAISE?",
+     "punch": [
+      "zoom",
+      "boom"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "city",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "police_us",
+        "x": 0.4,
+        "y": 0.92,
+        "action": "talk"
+       },
+       {
+        "type": "worker",
+        "x": 0.62,
+        "y": 0.92,
+        "action": "fear",
+        "flip": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BLACK FRIDAY KA ASLI SACH",
+   "kicker": "SACHI KAHANI",
+   "sub": "1869 se aaj tak",
+   "bg": "city",
+   "mood": "dusk",
+   "sfx": "boom",
+   "music": "curious",
+   "lines": [
+    {
+     "say": "आज की कहानी में एक नहीं, दो ब्लैक फ्राइडे हैं। और दोनों, आपकी सोच से कहीं ज़्यादा डार्क हैं।",
+     "sub": "Aaj ki kahani mein ek nahi, do Black Friday hain. Aur dono, aap ki soch se kahin zyada dark hain."
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "store",
+   "mood": "day",
+   "chapter": "The story everyone believes",
+   "music": "curious",
+   "tag": "THE POPULAR STORY",
+   "crowd": {
+    "n": 7,
+    "action": "idle",
+    "height": 300,
+    "y": 0.9
+   },
+   "lines": [
+    {
+     "say": "पहले वो कहानी सुनिए, जो लगभग हर कोई मानता है।",
+     "sub": "Pehle woh kahani suniye, jo taqreeban har koi maanta hai."
+    },
+    {
+     "say": "कहा जाता है कि दुकानें साल भर लॉस में चलती हैं, और हिसाब की किताबों में लॉस लाल स्याही से, यानी रेड में लिखा जाता था।",
+     "sub": "Kaha jata hai ke dukanein saal bhar loss mein chalti hain, aur hisaab ki kitabon mein loss laal syahi se, yani red mein likha jata tha.",
+     "visual": {
+      "type": "stock",
+      "query": "accounting ledger book",
+      "kind": "video",
+      "look": "sepia",
+      "pick": 0,
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "फिर थैंक्सगिविंग के अगले दिन इतनी बिक्री होती है, कि दुकानें प्रॉफ़िट में, यानी ब्लैक में आ जाती हैं।",
+     "sub": "Phir Thanksgiving ke agle din itni bikri hoti hai, ke dukanein profit mein, yani black mein aa jati hain.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "RED",
+        "small": "loss",
+        "color": "red"
+       },
+       {
+        "big": "BLACK",
+        "small": "profit",
+        "color": "black"
+       }
+      ]
+     }
+    },
+    {
+     "say": "सुनने में सही लगता है। लेकिन असली कहानी जानने के लिए, हमें डेढ़ सौ साल पीछे जाना होगा।",
+     "sub": "Sunne mein sahi lagta hai. Lekin asli kahani jaanne ke liye, humein 150 saal peeche jana hoga.",
+     "text": "LEKIN...",
+     "punch": [
+      "zoom"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "tag": "USA, 1869",
+   "chapter": "America in 1869",
+   "music": "mystery",
+   "view": [
+    -96,
+    39,
+    46
+   ],
+   "to": [
+    -76,
+    40.5,
+    14
+   ],
+   "highlight": [
+    {
+     "iso": "USA",
+     "color": "usa",
+     "at": 0.02,
+     "alpha": 0.6
+    }
+   ],
+   "markers": [
+    {
+     "name": "New York",
+     "lon": -74.0,
+     "lat": 40.71,
+     "at": 0.35,
+     "kind": "star",
+     "color": "red"
+    },
+    {
+     "name": "Washington",
+     "lon": -77.04,
+     "lat": 38.9,
+     "at": 0.45,
+     "dx": -1
+    }
+   ],
+   "lines": [
+    {
+     "say": "साल है अठारह सौ उनहत्तर। अमेरिका अभी-अभी एक ख़ूनी सिविल वॉर से निकला है।",
+     "sub": "Saal hai 1869. America abhi abhi ek khooni civil war se nikla hai."
+    },
+    {
+     "say": "जंग के दौरान सरकार ने ग्रीनबैक्स नाम के काग़ज़ी नोट छापे, जिनके बदले सोना नहीं मिलता था।",
+     "sub": "Jung ke liye sarkar ne greenbacks naam ke kaghzi note chhaape the, jin ke badle sona nahi milta tha.",
+     "visual": {
+      "type": "stock",
+      "query": "old paper money",
+      "kind": "image",
+      "look": "sepia",
+      "pick": 0,
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "इसलिए सोना बहुत क़ीमती बन गया। न्यू यॉर्क में एक ख़ास हॉल था, गोल्ड रूम, जहाँ दिन भर सोने का सट्टा चलता था।",
+     "sub": "Is liye sona bohat qeemti ban gaya. New York mein ek khaas hall tha, Gold Room, jahan din bhar sone ka satta chalta tha.",
+     "visual": {
+      "type": "stage",
+      "bg": "exchange",
+      "mood": "day",
+      "board": {
+       "from": 132,
+       "to": 136,
+       "at": 0.1,
+       "until": 0.9
+      },
+      "crowd": {
+       "type": [
+        "broker",
+        "broker",
+        "financier"
+       ],
+       "n": 6,
+       "action": "talk",
+       "height": 330,
+       "y": 0.84
+      }
+     }
+    },
+    {
+     "say": "और सोने का सबसे बड़ा ज़ख़ीरा किसके पास था? अमेरिकी सरकार के ख़ज़ाने के पास। लगभग दस करोड़ डॉलर का सोना।",
+     "sub": "Aur sone ka sab se bara zakheera kis ke paas tha? Amriki sarkar ke khazane ke paas. Taqreeban 100 million dollar ka sona.",
+     "text": "$100 MILLION",
+     "text_color": "yellow",
+     "visual": {
+      "type": "stock",
+      "query": "gold bars",
+      "kind": "video",
+      "look": "plain",
+      "pick": 0,
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "hall",
+   "mood": "dusk",
+   "chapter": "The gold plan",
+   "tension": 0.4,
+   "chars": [
+    {
+     "type": "financier",
+     "x": 0.38,
+     "action": "talk"
+    },
+    {
+     "type": "fisk",
+     "x": 0.62,
+     "action": "idle",
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "say": "पहला, जे गूल्ड। एरी रेलरोड का डायरेक्टर, और वॉल स्ट्रीट का सबसे चालाक खिलाड़ी।",
+     "sub": "Pehla, Jay Gould. Erie Railroad ka director, aur Wall Street ka sab se chalaak khiladi.",
+     "text": "JAY GOULD",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "financier",
+        "x": 0.5,
+        "action": "talk",
+        "enter": "left"
+       }
+      ]
+     }
+    },
+    {
+     "say": "दूसरा, जिम फ़िस्क। उसका पार्टनर, शोर-शराबे वाला आदमी, जिसे लोग जुबली जिम कहते थे।",
+     "sub": "Doosra, Jim Fisk. Us ka partner, shor sharabe wala aadmi, jise log Jubilee Jim kehte the.",
+     "text": "JIM FISK",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "fisk",
+        "x": 0.5,
+        "action": "talk",
+        "enter": "right"
+       }
+      ]
+     }
+    },
+    {
+     "say": "प्लान सीधा था। चुपके से बाज़ार का सोना ख़रीदते जाओ, क़ीमत ऊपर ले जाओ, और फिर ऊँचे दाम पर बेच दो।",
+     "sub": "Plan seedha tha. Chupke se bazaar ka sona khareedte jao, qeemat upar le jao, aur phir oonche daam par bech do."
+    },
+    {
+     "say": "लेकिन एक ख़तरा था। अगर सरकार ने अपना सोना बाज़ार में बेच दिया, तो क़ीमत गिर जाएगी, और प्लान ख़त्म।",
+     "sub": "Lekin ek khatra tha. Agar sarkar ne apna sona bazaar mein bech diya, to qeemat gir jayegi, aur plan khatam.",
+     "visual": {
+      "type": "stock",
+      "query": "gold coins",
+      "kind": "video",
+      "look": "plain",
+      "pick": 0,
+      "fallback": {
+       "bg": "hall",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "तो सवाल ये था, प्रेसिडेंट को सोना बेचने से कैसे रोका जाए?",
+     "sub": "To sawal yeh tha, President ko sona bechne se kaise roka jaye?",
+     "text": "PRESIDENT KO KAISE ROKEN?",
+     "punch": [
+      "zoom"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "hall",
+   "mood": "day",
+   "chapter": "Getting close to the President",
+   "tension": 0.45,
+   "tag": "WASHINGTON",
+   "chars": [
+    {
+     "type": "president",
+     "x": 0.35,
+     "action": "talk"
+    },
+    {
+     "type": "financier",
+     "x": 0.62,
+     "flip": true,
+     "action": "talk"
+    }
+   ],
+   "lines": [
+    {
+     "say": "उस वक़्त प्रेसिडेंट थे यूलिसिस एस ग्रांट। और यहाँ एंट्री होती है एबल कॉर्बिन की, जिसकी शादी प्रेसिडेंट की छोटी बहन से हुई थी।",
+     "sub": "Us waqt President the Ulysses S. Grant. Aur yahan entry hoti hai Abel Corbin ki, jis ki shaadi President ki chhoti behen se hui thi."
+    },
+    {
+     "say": "कॉर्बिन के ज़रिए गूल्ड प्रेसिडेंट तक पहुँचा, और समझाया कि सोना महँगा रहे, तो अमेरिकी फ़सलें बाहर ज़्यादा बिकेंगी।",
+     "sub": "Corbin ke zariye Gould President tak pohncha, aur samjhaya ke sona mehnga rahe, to Amriki faslein bahar zyada bikengi."
+    },
+    {
+     "say": "गूल्ड ने न्यू यॉर्क में ट्रेज़री के एक बड़े अफ़सर, डैनियल बटरफ़ील्ड, को दस हज़ार डॉलर का चेक भी दिया। ताकि सरकार के हर मूव की ख़बर पहले मिल जाए।",
+     "sub": "Gould ne New York mein Treasury ke ek bare afsar, Daniel Butterfield, ko 10,000 dollar ka cheque bhi diya. Taake sarkar ke har move ki khabar pehle mil jaye.",
+     "text": "$10,000 CHEQUE",
+     "text_color": "red",
+     "punch": [
+      "zoom"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "financier",
+        "x": 0.4,
+        "action": "talk"
+       },
+       {
+        "type": "broker",
+        "x": 0.62,
+        "flip": true
+       }
+      ]
+     }
+    },
+    {
+     "say": "सितंबर की शुरुआत में ग्रांट ने अपने ट्रेज़री सेक्रेटरी को लिखा, कि सोने की क़ीमत गिरना, वेस्ट के किसानों के लिए नुक़सान है। और सरकार की सोने की बिक्री रोक दी गई।",
+     "sub": "September ki shuruat mein Grant ne apne Treasury Secretary ko likha, ke sone ki qeemat girna West ke kisanon ke liye nuqsan hai. Aur sarkar ki sone ki bikri rok di gayi.",
+     "text": "SALE BAND!",
+     "punch": [
+      "shake"
+     ]
+    },
+    {
+     "say": "गूल्ड का प्लान काम कर रहा था।",
+     "sub": "Gould ka plan kaam kar raha tha.",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "exchange",
+   "mood": "day",
+   "chapter": "The price climbs",
+   "tension": 0.6,
+   "tag": "NEW YORK, SEP 1869",
+   "board": {
+    "from": 132,
+    "to": 141,
+    "at": 0.05,
+    "until": 0.7
+   },
+   "crowd": {
+    "type": [
+     "broker",
+     "fisk",
+     "broker",
+     "financier"
+    ],
+    "n": 7,
+    "action": "fear",
+    "height": 330,
+    "y": 0.84
+   },
+   "lines": [
+    {
+     "say": "बीस सितंबर से गूल्ड और फ़िस्क ने ज़ोरदार ख़रीदारी शुरू की। सोने की क़ीमत हर दिन ऊपर जाने लगी।",
+     "sub": "20 September se Gould aur Fisk ne zordaar khareedari shuru ki. Sone ki qeemat har din upar jaane lagi."
+    },
+    {
+     "say": "बाईस सितंबर तक, एक अंदाज़े के मुताबिक़ उनके पास पाँच से छह करोड़ डॉलर का सोना था। न्यू यॉर्क की पब्लिक सप्लाई का लगभग तीन गुना।",
+     "sub": "22 September tak, ek andaze ke mutabiq un ke paas 50 se 60 million dollar ka sona tha. New York ki public supply ka taqreeban teen guna.",
+     "text": "$50-60 MILLION",
+     "text_color": "yellow",
+     "punch": [
+      "zoom"
+     ]
+    },
+    {
+     "say": "पूरा बाज़ार अब इन दो आदमियों की मुट्ठी में था।",
+     "sub": "Poora bazaar ab in do aadmiyon ki mutthi mein tha."
+    },
+    {
+     "say": "लेकिन उसी हफ़्ते, कुछ ऐसा हुआ, जिसने पूरा खेल पलट दिया।",
+     "sub": "Lekin usi hafte, kuch aisa hua, jis ne poora khel palat diya.",
+     "text": "KHEL PALAT GAYA",
+     "punch": [
+      "flash"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "hall",
+   "mood": "night",
+   "chapter": "The President finds out",
+   "tension": 0.55,
+   "chars": [
+    {
+     "type": "president",
+     "x": 0.42,
+     "action": "talk"
+    },
+    {
+     "type": "diplomat",
+     "x": 0.64,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "say": "प्रेसिडेंट के सेक्रेटरी, होरेस पोर्टर, ने बताया कि गूल्ड ने उसे पाँच लाख डॉलर के गोल्ड अकाउंट की ऑफ़र दी थी।",
+     "sub": "President ke secretary, Horace Porter, ne bataya ke Gould ne use 5 lakh dollar ke gold account ki offer di thi."
+    },
+    {
+     "say": "ग्रांट को समझ आ गया, कि उनका इस्तेमाल हो रहा है।",
+     "sub": "Grant ko samajh aa gaya, ke un ka istemal ho raha hai.",
+     "text": "ISTEMAL!",
+     "text_color": "red",
+     "punch": [
+      "zoom",
+      "boom"
+     ]
+    },
+    {
+     "say": "प्रेसिडेंट की पत्नी ने कॉर्बिन के घर ख़त भेजा, कि इस सट्टे से दूर रहो।",
+     "sub": "President ki biwi ne Corbin ke ghar khat bheja, ke is satte se door raho.",
+     "visual": {
+      "type": "stock",
+      "query": "old letter writing quill",
+      "kind": "video",
+      "look": "sepia",
+      "pick": 0,
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "तेईस सितंबर को गूल्ड को उस ख़त का पता चला। उसने कहा, अगर ये ख़त बाहर आया, तो मैं बर्बाद हो जाऊँगा।",
+     "sub": "23 September ko Gould ko us khat ka pata chala. Us ne kaha, agar yeh khat bahar aaya, to main barbaad ho jaunga."
+    },
+    {
+     "say": "फिर उसने एक ठंडी चाल चली। बाहर फ़िस्क और एजेंट ज़ोर-शोर से ख़रीदते रहे, और अंदर ही अंदर गूल्ड अपना सोना चुपके से बेचने लगा।",
+     "sub": "Phir us ne ek thandi chaal chali. Bahar Fisk aur agent zor shor se khareedte rahe, aur andar hi andar Gould apna sona chupke se bechne laga.",
+     "text": "CHUPKE SE SELL",
+     "punch": [
+      "zoom"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "financier",
+        "x": 0.5,
+        "action": "talk"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "exchange",
+   "mood": "battle",
+   "chapter": "Friday, 24 September 1869",
+   "tension": 0.9,
+   "tag": "24 SEPTEMBER 1869",
+   "sfx": "boom",
+   "fx": [
+    "smoke"
+   ],
+   "board": {
+    "from": 141,
+    "to": 160,
+    "at": 0.02,
+    "until": 0.25
+   },
+   "crowd": {
+    "type": [
+     "broker",
+     "fisk",
+     "broker",
+     "financier"
+    ],
+    "n": 7,
+    "action": "fear",
+    "height": 330,
+    "y": 0.84
+   },
+   "lines": [
+    {
+     "say": "चौबीस सितंबर, अठारह सौ उनहत्तर। जुम्मे का दिन। गोल्ड रूम लोगों से खचाखच भरा है।",
+     "sub": "24 September 1869. Jumme ka din. Gold Room logon se khachakhach bhara hai."
+    },
+    {
+     "say": "क़ीमत एक सौ पचपन... एक सौ साठ... लोग चीख़ रहे हैं, और ब्रोकर पागलों की तरह ख़रीद रहे हैं।",
+     "sub": "Qeemat 155... 160... Log cheekh rahe hain, aur broker paagalon ki tarah khareed rahe hain.",
+     "punch": [
+      "shake"
+     ]
+    },
+    {
+     "say": "उधर वॉशिंगटन में, प्रेसिडेंट ग्रांट फ़ैसला कर चुके थे। ऑर्डर गया, सरकार चार मिलियन डॉलर का सोना बाज़ार में बेचेगी।",
+     "sub": "Udhar Washington mein, President Grant faisla kar chuke the. Order gaya, sarkar 4 million dollar ka sona bazaar mein bechegi.",
+     "text": "$4 MILLION SONA",
+     "text_color": "yellow",
+     "punch": [
+      "zoom",
+      "boom"
+     ],
+     "visual": {
+      "type": "map",
+      "view": [
+       -76,
+       40,
+       7
+      ],
+      "to": [
+       -74.8,
+       40.2,
+       5.5
+      ],
+      "highlight": [
+       {
+        "iso": "USA",
+        "color": "usa",
+        "alpha": 0.5
+       }
+      ],
+      "markers": [
+       {
+        "name": "Washington",
+        "lon": -77.04,
+        "lat": 38.9,
+        "at": 0.0,
+        "dx": -1
+       },
+       {
+        "name": "New York",
+        "lon": -74.0,
+        "lat": 40.71,
+        "at": 0.05,
+        "kind": "burst",
+        "color": "red"
+       }
+      ],
+      "arrows": [
+       {
+        "from": [
+         -77.04,
+         38.9
+        ],
+        "to": [
+         -74.0,
+         40.71
+        ],
+        "at": 0.15,
+        "dur": 0.4,
+        "color": "gold",
+        "bend": 0.2
+       }
+      ]
+     }
+    },
+    {
+     "say": "ख़बर गोल्ड रूम तक पहुँची, और कुछ ही मिनटों में, क़ीमत धड़ाम से नीचे आ गिरी।",
+     "sub": "Khabar Gold Room tak pohnchi, aur kuch hi minuton mein, qeemat dharaam se neeche aa giri.",
+     "text": "CRASH!",
+     "text_color": "red",
+     "punch": [
+      "shake",
+      "flash",
+      "boom"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "exchange",
+      "mood": "battle",
+      "fx": [
+       "smoke",
+       "flash"
+      ],
+      "board": {
+       "from": 160,
+       "to": 135,
+       "at": 0.05,
+       "until": 0.6
+      },
+      "crowd": {
+       "type": [
+        "broker",
+        "fisk",
+        "broker",
+        "financier"
+       ],
+       "n": 7,
+       "action": "fear",
+       "height": 330,
+       "y": 0.84
+      }
+     }
+    },
+    {
+     "say": "यहाँ सोर्सेज़ के आँकड़े थोड़े अलग हैं। एक के मुताबिक़ क़ीमत एक सौ साठ से एक सौ अड़तीस पर आई। ब्रिटानिका के मुताबिक़, एक सौ साढ़े तिरेसठ से एक सौ तैंतीस पर।",
+     "sub": "Yahan sources ke aankre thore alag hain. Ek ke mutabiq qeemat 160 se 138 par aayi. Britannica ke mutabiq, 163.5 se 133 par.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "$160 → $138",
+        "small": "Version 1",
+        "color": "red"
+       },
+       {
+        "big": "$163.5 → $133",
+        "small": "Version 2 (Britannica)",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "जिन्होंने ऊँचे दाम पर सोना ख़रीदा था, वो मिनटों में बर्बाद हो गए। और उस दिन को नाम मिला... ब्लैक फ्राइडे।",
+     "sub": "Jinhon ne oonche daam par sona khareeda tha, woh minuton mein barbaad ho gaye. Aur us din ko naam mila... Black Friday.",
+     "punch": [
+      "zoom",
+      "boom"
+     ],
+     "visual": {
+      "type": "title",
+      "text": "BLACK FRIDAY",
+      "kicker": "24 SEPTEMBER 1869",
+      "sub": "Pehla Black Friday",
+      "bg": "city",
+      "mood": "battle",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "chapter": "Who paid the price",
+   "tension": 0.5,
+   "music": "sad",
+   "items": [
+    {
+     "big": "-20%",
+     "small": "stock market, 1 hafte mein",
+     "color": "red"
+    },
+    {
+     "big": "DARJANON",
+     "small": "brokerage firms diwaliya",
+     "color": "black"
+    }
+   ],
+   "lines": [
+    {
+     "say": "अगले एक हफ़्ते में स्टॉक मार्केट लगभग बीस परसेंट गिर गया। दर्जनों ब्रोकरेज कंपनियाँ दिवालिया हो गईं।",
+     "sub": "Agle ek hafte mein stock market taqreeban 20 percent gir gaya. Darjanon brokerage companiyan diwaliya ho gayin."
+    },
+    {
+     "say": "सबसे बड़ी मार पड़ी किसानों पर। शिकागो में गेहूँ की क़ीमत, एक डॉलर चालीस सेंट से गिरकर, सतहत्तर सेंट पर आ गई।",
+     "sub": "Sab se bari maar pari kisanon par. Chicago mein gehun ki qeemat, 1 dollar 40 cent se gir kar, 77 cent par aa gayi.",
+     "text": "$1.40 → $0.77",
+     "text_color": "red",
+     "visual": {
+      "type": "stock",
+      "query": "wheat field harvest",
+      "kind": "video",
+      "look": "sepia",
+      "pick": 0,
+      "fallback": {
+       "bg": "field",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "और जे गूल्ड? वो बच निकला, क्योंकि वो पहले ही अपना सोना बेच चुका था। उसे कभी सज़ा नहीं हुई।",
+     "sub": "Aur Jay Gould? Woh bach nikla, kyunke woh pehle hi apna sona bech chuka tha. Use kabhi saza nahi hui.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "financier",
+        "x": 0.5,
+        "action": "idle"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "hall",
+   "mood": "grey",
+   "chapter": "Did the President know? Two versions",
+   "tension": 0.4,
+   "music": "mystery",
+   "chars": [
+    {
+     "type": "president",
+     "x": 0.5,
+     "action": "idle"
+    }
+   ],
+   "lines": [
+    {
+     "say": "अब बड़ा सवाल। क्या प्रेसिडेंट ग्रांट को इस प्लान का पता था? इस पर दो वर्ज़न हैं।",
+     "sub": "Ab bara sawal. Kya President Grant ko is plan ka pata tha? Is par do version hain.",
+     "text": "2 VERSIONS",
+     "punch": [
+      "zoom"
+     ]
+    },
+    {
+     "say": "पहला वर्ज़न: कांग्रेस की जाँच, जिसके चेयरमैन जेम्स गारफ़ील्ड थे, उसने ग्रांट को बेक़सूर माना, और ब्लेम गूल्ड, कॉर्बिन और बटरफ़ील्ड पर डाला।",
+     "sub": "Pehla version: Congress ki inquiry, jis ke chairman James Garfield the, us ne Grant ko beqasoor maana, aur blame Gould, Corbin aur Butterfield par dala.",
+     "visual": {
+      "type": "quote",
+      "text": "Grant ne koi ghalti nahi ki",
+      "by": "Congress inquiry, 1870 (Version 1)"
+     }
+    },
+    {
+     "say": "दूसरा वर्ज़न: राइटर हेनरी एडम्स ने अठारह सौ सत्तर में इस पूरे स्कैम पर लिखा, और इशारा किया कि ग्रांट को इसकी ख़बर थी।",
+     "sub": "Doosra version: writer Henry Adams ne 1870 mein is poore scam par likha, aur ishara kiya ke Grant ko is ki khabar thi.",
+     "visual": {
+      "type": "quote",
+      "text": "President ko sab pata tha?",
+      "by": "Henry Adams, 1870 (Version 2)"
+     }
+    },
+    {
+     "say": "एक गवाह ने एक लेजर में फ़र्स्ट लेडी के नाम पच्चीस हज़ार डॉलर की एंट्री देखने का दावा किया। जाँच वालों ने कहा, एंट्री सिर्फ़ ढाई सौ डॉलर की थी।",
+     "sub": "Ek gawah ne ek ledger mein First Lady ke naam 25,000 dollar ki entry dekhne ka daawa kiya. Inquiry walon ne kaha, entry sirf 250 dollar ki thi.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "$25,000?",
+        "small": "gawah ka daawa",
+        "color": "red"
+       },
+       {
+        "big": "$250?",
+        "small": "inquiry ka jawab",
+        "color": "black"
+       }
+      ]
+     }
+    },
+    {
+     "say": "सच क्या था? आज तक साफ़ नहीं।",
+     "sub": "Sach kya tha? Aaj tak saaf nahi.",
+     "pause": 0.3
+    },
+    {
+     "say": "लेकिन रुकिए। आज वाले सेल के ब्लैक फ्राइडे का, इस स्कैम से कोई सीधा रिश्ता नहीं। उसकी कहानी शुरू होती है, लगभग नब्बे साल बाद, फ़िलाडेल्फ़िया की सड़कों पर।",
+     "sub": "Lekin rukiye. Aaj wale sale ke Black Friday ka, is scam se koi seedha rishta nahi. Us ki kahani shuru hoti hai, taqreeban 90 saal baad, Philadelphia ki sarkon par.",
+     "text": "90 SAAL BAAD...",
+     "punch": [
+      "zoom",
+      "flash"
+     ],
+     "pause": 0.4,
+     "visual": {
+      "type": "map",
+      "view": [
+       -80,
+       40,
+       16
+      ],
+      "to": [
+       -75.2,
+       40,
+       4
+      ],
+      "highlight": [
+       {
+        "iso": "USA",
+        "color": "usa",
+        "alpha": 0.5
+       }
+      ],
+      "markers": [
+       {
+        "name": "Philadelphia",
+        "lon": -75.16,
+        "lat": 39.95,
+        "at": 0.3,
+        "kind": "star",
+        "color": "red"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "city",
+   "mood": "day",
+   "chapter": "Philadelphia police and the worst traffic",
+   "tension": 0.5,
+   "tag": "PHILADELPHIA, 1950s-60s",
+   "crowd": {
+    "type": [
+     "shopper_m",
+     "shopper_f"
+    ],
+    "n": 9,
+    "action": "march",
+    "dx": 0.25,
+    "height": 300,
+    "y": 0.83
+   },
+   "chars": [
+    {
+     "type": "police_us",
+     "x": 0.5,
+     "y": 0.93,
+     "action": "talk"
+    }
+   ],
+   "lines": [
+    {
+     "say": "फ़िलाडेल्फ़िया, उन्नीस सौ पचास और साठ का दौर।",
+     "sub": "Philadelphia, 1950 aur 60 ka daur."
+    },
+    {
+     "say": "थैंक्सगिविंग के अगले दिन, आस-पास के इलाक़ों से हज़ारों लोग शॉपिंग के लिए शहर के सेंटर में आ जाते थे।",
+     "sub": "Thanksgiving ke agle din, aas paas ke ilaqon se hazaron log shopping ke liye sheher ke center mein aa jate the."
+    },
+    {
+     "say": "ऊपर से अगले दिन, शहर में आर्मी और नेवी का मशहूर फ़ुटबॉल मैच होता था, जिसे देखने एक लाख से ज़्यादा लोग आते थे।",
+     "sub": "Upar se agle din, sheher mein Army aur Navy ka mashhoor football match hota tha, jise dekhne 1 lakh se zyada log aate the.",
+     "text": "ARMY vs NAVY",
+     "visual": {
+      "type": "stock",
+      "query": "american football stadium crowd",
+      "kind": "video",
+      "look": "bw",
+      "pick": 0,
+      "fallback": {
+       "bg": "field",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "स्कूल बंद, सड़कें जाम, और फ़ुटपाथ पर पैर रखने की जगह नहीं।",
+     "sub": "School band, sarkein jaam, aur footpath par pair rakhne ki jagah nahi.",
+     "text": "TRAFFIC JAM!",
+     "punch": [
+      "shake"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "traffic jam city",
+      "kind": "video",
+      "look": "bw",
+      "pick": 0,
+      "fallback": {
+       "bg": "city",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "उस दिन किसी ट्रैफ़िक पुलिस वाले को छुट्टी नहीं मिलती थी, और पुलिस बैंड तक को सड़कों पर भेज दिया जाता।",
+     "sub": "Us din kisi traffic police wale ko chhutti nahi milti thi, aur police band tak ko sarkon par bhej diya jata."
+    },
+    {
+     "say": "एक रिपोर्टर ने बाद में लिखा, कि ट्रॉम्बोन बजाने वाले को ट्रैफ़िक कंट्रोल करते देखना, कोई अजीब बात नहीं थी।",
+     "sub": "Ek reporter ne baad mein likha, ke trombone bajane wale ko traffic control karte dekhna, koi ajeeb baat nahi thi.",
+     "visual": {
+      "type": "stage",
+      "bg": "city",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "reporter",
+        "x": 0.35,
+        "y": 0.93,
+        "action": "talk"
+       },
+       {
+        "type": "police_us",
+        "x": 0.62,
+        "y": 0.93,
+        "action": "fear",
+        "flip": true
+       }
+      ]
+     }
+    },
+    {
+     "say": "थके-हारे पुलिस वालों ने इस दिन को एक नाम दिया... ब्लैक फ्राइडे। और अगले दिन को, ब्लैक सैटरडे।",
+     "sub": "Thake haare police walon ne is din ko ek naam diya... Black Friday. Aur agle din ko, Black Saturday.",
+     "text": "BLACK FRIDAY",
+     "punch": [
+      "zoom",
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "chapter": "When was it named? Different versions",
+   "music": "curious",
+   "items": [
+    {
+     "big": "1951",
+     "small": "magazine: chhutti ka bahana",
+     "color": "black"
+    },
+    {
+     "big": "1961",
+     "small": "Philadelphia police",
+     "color": "red"
+    },
+    {
+     "big": "1966?",
+     "small": "kuch reports ke mutabiq",
+     "color": "blue"
+    }
+   ],
+   "lines": [
+    {
+     "say": "ये नाम पहली बार कब आया? यहाँ भी अलग वर्ज़न हैं।",
+     "sub": "Yeh naam pehli baar kab aaya? Yahan bhi alag version hain.",
+     "punch": [
+      "zoom"
+     ]
+    },
+    {
+     "say": "उन्नीस सौ इक्यावन में एक मैगज़ीन ने इसे वो दिन कहा, जब मज़दूर बीमारी का बहाना बनाकर, चार दिन की छुट्टी कर लेते थे।",
+     "sub": "1951 mein ek magazine ne ise woh din kaha, jab mazdoor beemari ka bahana bana kar, 4 din ki chhutti kar lete the."
+    },
+    {
+     "say": "उन्नीस सौ इकसठ की एक न्यूज़लेटर बताती है, कि तब तक फ़िलाडेल्फ़िया पुलिस में ये नाम आम हो चुका था।",
+     "sub": "1961 ki ek newsletter batati hai, ke tab tak Philadelphia police mein yeh naam aam ho chuka tha."
+    },
+    {
+     "say": "जबकि कुछ रिपोर्ट्स कहती हैं, कि पुलिस ने ये नाम उन्नीस सौ छियासठ में दिया।",
+     "sub": "Jab ke kuch reports kehti hain, ke police ne yeh naam 1966 mein diya."
+    },
+    {
+     "say": "लेकिन जो नाम चल पड़ा, वो पुलिस वाला ही था।",
+     "sub": "Lekin jo naam chal para, woh police wala hi tha."
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "store",
+   "mood": "day",
+   "chapter": "Big Friday and the clever flip",
+   "music": "curious",
+   "chars": [
+    {
+     "type": "politician",
+     "x": 0.38,
+     "action": "talk"
+    },
+    {
+     "type": "shopper_f",
+     "x": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "say": "दुकानदारों को ये नाम बिल्कुल पसंद नहीं आया। काला दिन? ऐसे तो कस्टमर शहर आने से ही डरेंगे।",
+     "sub": "Dukandaron ko yeh naam bilkul pasand nahi aaya. Kaala din? Aise to customer sheher aane se hi darenge."
+    },
+    {
+     "say": "उन्नीस सौ इकसठ में शहर के अफ़सरों और दुकानदारों ने नया नाम चलाने की कोशिश की... बिग फ्राइडे।",
+     "sub": "1961 mein sheher ke afsaron aur dukandaron ne naya naam chalane ki koshish ki... Big Friday.",
+     "text": "BIG FRIDAY?",
+     "text_color": "blue",
+     "punch": [
+      "zoom"
+     ]
+    },
+    {
+     "say": "किसी ने भाव नहीं दिया। नया नाम कुछ ही दिनों में भुला दिया गया।",
+     "sub": "Kisi ne bhaao nahi diya. Naya naam kuch hi dinon mein bhula diya gaya.",
+     "text": "FAIL",
+     "text_color": "red",
+     "punch": [
+      "shake"
+     ]
+    },
+    {
+     "say": "तब दुकानदारों ने एक कमाल का मूव खेला। नाम नहीं बदल सके, तो उसका मतलब बदल दिया।",
+     "sub": "Tab dukandaron ne ek kamaal ka move khela. Naam nahi badal sake, to us ka matlab badal diya.",
+     "text": "MATLAB BADAL DIYA",
+     "text_color": "yellow",
+     "punch": [
+      "zoom",
+      "boom"
+     ]
+    },
+    {
+     "say": "रेड से ब्लैक वाली, यानी लॉस से प्रॉफ़िट वाली कहानी, अब तक के रिकॉर्ड में पहली बार उन्नीस सौ इक्यासी में छपी। यानी पुलिस वाले नाम के लगभग बीस साल बाद।",
+     "sub": "Red se black wali, yani loss se profit wali kahani, ab tak ke record mein pehli baar 1981 mein chhapi. Yani police wale naam ke taqreeban 20 saal baad.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "1961",
+        "small": "police ka naam",
+        "color": "red"
+       },
+       {
+        "big": "1981",
+        "small": "profit wali kahani chhapi",
+        "color": "black"
+       }
+      ]
+     }
+    },
+    {
+     "say": "तो जो कहानी आपने शुरू में सुनी, वो असली वजह नहीं, बाद में की गई ब्रैंडिंग थी।",
+     "sub": "To jo kahani aap ne shuru mein suni, woh asli wajah nahi, baad mein ki gayi branding thi.",
+     "text": "SIRF BRANDING",
+     "punch": [
+      "zoom"
+     ]
+    },
+    {
+     "say": "सोशल मीडिया पर एक कहानी वायरल होती है, कि ये नाम ग़ुलामों की बिक्री से आया। इसका कोई सबूत नहीं, ये नाम ग़ुलामी ख़त्म होने के लगभग सौ साल बाद आया।",
+     "sub": "Social media par ek kahani viral hoti hai, ke yeh naam ghulamon ki bikri se aaya. Is ka koi saboot nahi, yeh naam ghulami khatam hone ke taqreeban 100 saal baad aaya.",
+     "text": "KOI SABOOT NAHI"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "chapter": "From Philadelphia to the world",
+   "music": "hope",
+   "tag": "THE WORLD",
+   "view": [
+    -60,
+    38,
+    130
+   ],
+   "to": [
+    30,
+    38,
+    130
+   ],
+   "highlight": [
+    {
+     "iso": "USA",
+     "color": "black",
+     "at": 0.02,
+     "alpha": 0.7
+    },
+    {
+     "iso": "NOR",
+     "color": "black",
+     "at": 0.35,
+     "alpha": 0.7
+    },
+    {
+     "iso": "NLD",
+     "color": "black",
+     "at": 0.45,
+     "alpha": 0.8
+    },
+    {
+     "iso": "GBR",
+     "color": "black",
+     "at": 0.5,
+     "alpha": 0.7
+    },
+    {
+     "iso": "PAK",
+     "color": "green",
+     "at": 0.7,
+     "alpha": 0.8
+    },
+    {
+     "iso": "EGY",
+     "color": "white",
+     "at": 0.75,
+     "alpha": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "say": "धीरे-धीरे ये नाम पूरे अमेरिका में फैला, और फिर यूरोप पहुँचा। नॉर्वे में दो हज़ार दस में, और नीदरलैंड्स में दो हज़ार पंद्रह में, सिर्फ़ पैंतीस दुकानों से शुरुआत हुई।",
+     "sub": "Dheere dheere yeh naam poore America mein phaila, aur phir Europe pohncha. Norway mein 2010 mein, aur Netherlands mein 2015 mein, sirf 35 dukanon se shuruat hui."
+    },
+    {
+     "say": "पाकिस्तान में इसे नाम दिया गया, ब्लेस्ड फ्राइडे। और मिस्र में, व्हाइट फ्राइडे।",
+     "sub": "Pakistan mein ise naam diya gaya, Blessed Friday. Aur Misr mein, White Friday.",
+     "text": "BLESSED FRIDAY",
+     "text_color": "green"
+    },
+    {
+     "say": "दो हज़ार उन्नीस में, सिर्फ़ अमेरिका में, ब्लैक फ्राइडे वीकेंड पर लोगों ने लगभग उनहत्तर बिलियन डॉलर ख़र्च किए।",
+     "sub": "2019 mein, sirf America mein, Black Friday weekend par logon ne taqreeban 69 billion dollar kharch kiye.",
+     "text": "$69 BILLION",
+     "text_color": "yellow",
+     "punch": [
+      "zoom",
+      "boom"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "shopping bags",
+      "kind": "video",
+      "look": "plain",
+      "pick": 0,
+      "fallback": {
+       "bg": "store",
+       "mood": "day"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "city",
+   "mood": "night",
+   "chapter": "The darkest Black Friday",
+   "tension": 0.75,
+   "music": "sad",
+   "tag": "NEW YORK, 28 NOV 2008",
+   "crowd": {
+    "type": [
+     "shopper_m",
+     "shopper_f"
+    ],
+    "n": 11,
+    "action": "idle",
+    "height": 290,
+    "y": 0.84
+   },
+   "lines": [
+    {
+     "say": "लेकिन इस चमकदार सेल का, एक काला चेहरा भी है।",
+     "sub": "Lekin is chamakdaar sale ka, ek kaala chehra bhi hai."
+    },
+    {
+     "say": "अट्ठाईस नवंबर, दो हज़ार आठ। न्यू यॉर्क के लॉन्ग आइलैंड पर एक वॉलमार्ट स्टोर। सुबह पाँच बजे सेल खुलनी थी।",
+     "sub": "28 November 2008. New York ke Long Island par ek Walmart store. Subah 5 baje sale khulni thi.",
+     "text": "5:00 AM"
+    },
+    {
+     "say": "बाहर लगभग दो हज़ार लोग जमा थे। कुछ तो पिछली सुबह से लाइन में खड़े थे।",
+     "sub": "Bahar taqreeban 2,000 log jama the. Kuch to pichhli subah se line mein khare the.",
+     "text": "2,000 LOG"
+    },
+    {
+     "say": "दरवाज़े के अंदर था चौंतीस साल का जदिमितई डामूर, एक टेम्पररी वर्कर, जिसे यहाँ आए सिर्फ़ एक हफ़्ता हुआ था।",
+     "sub": "Darwaze ke andar tha 34 saal ka Jdimytai Damour, ek temporary worker, jise yahan aaye sirf ek hafta hua tha.",
+     "visual": {
+      "type": "stage",
+      "bg": "store",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "worker",
+        "x": 0.5,
+        "y": 0.92,
+        "action": "idle"
+       }
+      ]
+     }
+    },
+    {
+     "say": "भीड़ ने काँच के दरवाज़े तोड़ दिए। डामूर नीचे गिरा, और सैकड़ों लोग, उसके ऊपर से और आस-पास से, अंदर भागते चले गए।",
+     "sub": "Bheer ne kaanch ke darwaze tor diye. Damour neeche gira, aur saikron log, us ke upar se aur aas paas se, andar bhaagte chale gaye.",
+     "punch": [
+      "shake",
+      "boom"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "store",
+      "mood": "night",
+      "fx": [
+       "flash"
+      ],
+      "crowd": {
+       "type": [
+        "shopper_m",
+        "shopper_f"
+       ],
+       "n": 10,
+       "action": "march",
+       "dx": 0.5,
+       "x0": -0.4,
+       "x1": 0.5,
+       "height": 300,
+       "y": 0.9
+      }
+     }
+    },
+    {
+     "say": "उसकी जान चली गई। एक गवाह के मुताबिक़, जब लोगों को बाहर जाने को कहा गया, तो वो शिकायत करने लगे कि हम तो कल से लाइन में हैं।",
+     "sub": "Us ki jaan chali gayi. Ek gawah ke mutabiq, jab logon ko bahar jane ko kaha gaya, to woh shikayat karne lage ke hum to kal se line mein hain."
+    },
+    {
+     "say": "रिटेल इंडस्ट्री के मुताबिक़, वो ब्लैक फ्राइडे की भीड़ में, काम के दौरान मरने वाला पहला स्टोर वर्कर था।",
+     "sub": "Retail industry ke mutabiq, woh Black Friday ki bheer mein, kaam ke dauran marne wala pehla store worker tha.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "city",
+   "mood": "dusk",
+   "chapter": "The lesson",
+   "music": "hope",
+   "chars": [
+    {
+     "type": "shopper_m",
+     "x": 0.5,
+     "action": "idle"
+    }
+   ],
+   "lines": [
+    {
+     "say": "अठारह सौ उनहत्तर हो, या दो हज़ार आठ, दोनों ब्लैक फ्राइडे में एक चीज़ कॉमन है। लालच, और घबराहट।",
+     "sub": "1869 ho, ya 2008, dono Black Friday mein ek cheez common hai. Laalach, aur ghabrahat.",
+     "text": "LAALACH + GHABRAHAT",
+     "text_color": "red",
+     "punch": [
+      "zoom"
+     ]
+    },
+    {
+     "say": "एक में लोग सोने के पीछे भागे, दूसरे में डिस्काउंट के पीछे।",
+     "sub": "Ek mein log sone ke peeche bhaage, doosre mein discount ke peeche.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "1869",
+        "small": "sone ke peeche",
+        "color": "yellow"
+       },
+       {
+        "big": "2008",
+        "small": "discount ke peeche",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "तो अगली सेल पर ख़ुद से एक सवाल पूछिए। क्या मुझे ये चीज़ सच में चाहिए, या सिर्फ़ इसलिए ले रहा हूँ, कि ये आज सस्ती है?",
+     "sub": "To agli sale par khud se ek sawal poochiye. Kya mujhe yeh cheez sach mein chahiye, ya sirf is liye le raha hoon, ke yeh aaj sasti hai?",
+     "visual": {
+      "type": "quote",
+      "text": "Zaroorat hai, ya sirf sasti hai?",
+      "by": "Sale se pehle ek sawal"
+     }
+    },
+    {
+     "say": "अब आप बताइए। क्या ब्लैक फ्राइडे का नाम बदल देना चाहिए? कमेंट में ज़रूर लिखिए।",
+     "sub": "Ab aap bataiye. Kya Black Friday ka naam badal dena chahiye? Comment mein zaroor likhiye.",
+     "text": "AAP KYA KEHTE HAIN?"
+    },
+    {
+     "say": "और ऐसी ही सच्ची कहानियों के लिए, चैनल को सब्सक्राइब कर लीजिए।",
+     "sub": "Aur aisi hi sachi kahaniyon ke liye, channel ko subscribe kar lijiye.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -22,6 +22,10 @@
 - 100% original: own script, own animation, free voice, free stock. Never reuse other creators' videos.
 - Every video must be unique: different hook style, visual mix and pacing each time.
 - Facts must be researched and sourced. No made-up details.
+- **Two (or more) versions:** when sources disagree on a story, a number or a date (or there is a
+  popular version and a researched one), show ALL versions to the audience on screen and in the
+  narration ("Version 1 ... Version 2 ..."), say which sources say what, and do not hide any.
+  Debunk viral myths only with a source.
 
 ## Length and pace
 - Narration speed **1.25x** (edge-tts rate `+25%`, the default).

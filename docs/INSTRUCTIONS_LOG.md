@@ -32,3 +32,6 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
   places in the pilot). Language modern and easy Hindi/Urdu; difficult words in common English.
 - Channel is a general education channel: true stories, facts, science, health, current affairs, psychology, history. The pilot went into the History playlist.
 - Subscribe button: mid-video at the exact middle, popping up from the bottom in the bottom-right corner (not centre). At the end, when the narrator says to subscribe, the animation appears in the centre of the frame.
+- Video 002: Black Friday history (1869 gold panic + Philadelphia police origin), combined into one video.
+- If a story has two versions, keep both in front of the audience.
+- Owner trusts Claude with hook and structure (already in the rules); propose ideas first, build after approval.

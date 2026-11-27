@@ -139,11 +139,155 @@ def _hall(mood):
     return arr
 
 
+def _city_layer(width, mood, seed):
+    """1950s-60s downtown: tall store blocks with awnings, signs and lit windows."""
+    rng = np.random.default_rng(seed + 40)
+    img = Image.new("RGBA", (width, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    base = H * 0.74
+    night = mood in ("night", "battle")
+    walls = [(196, 150, 120), (176, 170, 150), (150, 120, 100), (210, 196, 170)]
+    if night:
+        walls = [(66, 62, 86), (56, 58, 82), (76, 70, 92), (60, 54, 74)]
+    awn = [(196, 52, 44), (38, 92, 170), (74, 120, 84), (238, 190, 52)]
+    x = -px(20)
+    i = 0
+    while x < width:
+        w = rng.uniform(170, 260) * SCALE
+        h = rng.uniform(260, 470) * SCALE
+        wall = walls[i % 4]
+        d.rectangle([x, base - h, x + w, base], fill=wall, outline=_outline(wall), width=px(2))
+        d.rectangle([x - px(4), base - h - px(14), x + w + px(4), base - h], fill=_outline(wall))
+        rows = int((h - 120 * SCALE) / (52 * SCALE))
+        for r in range(rows):
+            for c in range(3):
+                wx = x + w * (0.14 + 0.28 * c)
+                wy = base - h + px(26) + r * 52 * SCALE
+                lit = night and rng.random() < 0.55
+                d.rectangle([wx, wy, wx + w * 0.16, wy + 30 * SCALE],
+                            fill=(250, 214, 120) if lit else (90, 100, 110) if not night else (40, 40, 60))
+        # shop front + awning
+        d.rectangle([x + w * 0.08, base - px(95), x + w * 0.92, base], fill=(230, 220, 180) if not night else (250, 214, 120))
+        a = awn[i % 4]
+        for k in range(6):
+            col = a if k % 2 == 0 else (245, 240, 228)
+            d.polygon([(x + w * (0.04 + 0.153 * k), base - px(118)), (x + w * (0.04 + 0.153 * (k + 1)), base - px(118)),
+                       (x + w * (0.04 + 0.153 * (k + 1)), base - px(92)), (x + w * (0.04 + 0.153 * k), base - px(92))], fill=col)
+        if i % 2 == 0:
+            sw, sh_ = w * 0.5, px(44)
+            sx, sy = x + w * 0.25, base - h * 0.55
+            d.rectangle([sx, sy, sx + sw, sy + sh_], fill=(196, 52, 44), outline=(250, 246, 236), width=px(3))
+        x += w + rng.uniform(6, 26) * SCALE
+        i += 1
+    # road + pavement
+    d.rectangle([0, base, width, base + px(26)], fill=(150, 146, 136) if not night else (60, 60, 76))
+    d.rectangle([0, base + px(26), width, H], fill=(70, 70, 74) if not night else (30, 30, 42))
+    for k in range(0, width, px(120)):
+        d.rectangle([k, H * 0.9, k + px(60), H * 0.9 + px(8)], fill=(238, 220, 150))
+    return pil_to_rgba(img)
+
+
+def _car(d, x, y, w, body, night):
+    h = w * 0.32
+    d.rounded_rectangle([x, y - h, x + w, y], radius=int(h * 0.3), fill=body, outline=_outline(body), width=px(2))
+    d.polygon([(x + w * 0.22, y - h), (x + w * 0.32, y - h * 1.7), (x + w * 0.7, y - h * 1.7), (x + w * 0.8, y - h)],
+              fill=tuple(int(c * 0.85) for c in body))
+    d.polygon([(x + w * 0.3, y - h * 1.05), (x + w * 0.36, y - h * 1.55), (x + w * 0.49, y - h * 1.55), (x + w * 0.49, y - h * 1.05)],
+              fill=(180, 200, 210))
+    d.polygon([(x + w * 0.53, y - h * 1.05), (x + w * 0.53, y - h * 1.55), (x + w * 0.66, y - h * 1.55), (x + w * 0.73, y - h * 1.05)],
+              fill=(180, 200, 210))
+    for cx_ in (0.22, 0.78):
+        d.ellipse([x + w * cx_ - h * 0.42, y - h * 0.42, x + w * cx_ + h * 0.42, y + h * 0.42], fill=(26, 24, 24))
+        d.ellipse([x + w * cx_ - h * 0.18, y - h * 0.18, x + w * cx_ + h * 0.18, y + h * 0.18], fill=(170, 170, 170))
+    lamp = (255, 240, 170) if night else (240, 230, 200)
+    d.ellipse([x + w - px(14), y - h * 0.8, x + w + px(2), y - h * 0.5], fill=lamp)
+
+
+def _traffic_layer(width, mood, seed):
+    rng = np.random.default_rng(seed + 77)
+    img = Image.new("RGBA", (width, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    night = mood in ("night", "battle")
+    bodies = [(196, 52, 44), (38, 92, 170), (238, 190, 52), (74, 120, 84), (236, 226, 204), (46, 104, 112)]
+    x = 0
+    while x < width:
+        w = rng.uniform(200, 250) * SCALE
+        _car(d, x, H * 0.86, w, bodies[int(rng.integers(0, 6))], night)
+        x += w + rng.uniform(10, 40) * SCALE
+    return pil_to_rgba(img)
+
+
+def _store(mood):
+    """Shop interior: shelves of boxes and a big sale banner."""
+    img = Image.new("RGB", (W, H), (226, 214, 190))
+    d = ImageDraw.Draw(img)
+    rng = np.random.default_rng(5)
+    cols = [(196, 52, 44), (38, 92, 170), (238, 190, 52), (74, 120, 84), (46, 104, 112), (236, 226, 204)]
+    for row in range(3):
+        y = H * (0.56 + 0.12 * row)
+        d.rectangle([0, y, W, y + px(12)], fill=(120, 86, 60))
+        x = px(10)
+        while x < W:
+            bw, bh = rng.uniform(50, 110) * SCALE, rng.uniform(50, 100) * SCALE
+            c = cols[int(rng.integers(0, 6))]
+            d.rectangle([x, y - bh, x + bw, y], fill=c, outline=_outline(c), width=px(2))
+            x += bw + rng.uniform(4, 14) * SCALE
+    d.rectangle([W * 0.25, H * 0.31, W * 0.75, H * 0.44], fill=(196, 52, 44), outline=(250, 246, 236), width=px(6))
+    from .common import font
+    f = font("title", 110)
+    d.text((W * 0.5, H * 0.375), "SALE  -70%", font=f, fill=(250, 246, 236), anchor="mm")
+    for k, (tx, ty) in enumerate(((0.1, 0.3), (0.9, 0.28))):
+        d.polygon([(W * tx - px(70), H * ty), (W * tx + px(70), H * ty), (W * tx + px(70), H * ty + px(80)),
+                   (W * tx, H * ty + px(110)), (W * tx - px(70), H * ty + px(80))], fill=(238, 190, 52))
+        d.text((W * tx, H * ty + px(45)), ("-50%", "DEAL")[k], font=font("title", 52), fill=(40, 34, 30), anchor="mm")
+    d.rectangle([0, H * 0.82, W, H], fill=(190, 176, 150))
+    for k in range(16):
+        d.line([(k * W / 16, H * 0.82), (k * W / 16 - W * 0.04, H)], fill=(170, 156, 130), width=px(3))
+    arr = np.array(img).astype(np.float32)
+    if mood == "night":
+        arr *= 0.6
+    return arr
+
+
+def _exchange(mood):
+    """1869 New York Gold Room: wooden hall, columns, big price board."""
+    img = Image.new("RGB", (W, H), (120, 82, 56))
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, W, H * 0.1], fill=(86, 58, 40))
+    for i in range(6):
+        cx = W * (0.08 + 0.168 * i)
+        d.rectangle([cx - px(26), H * 0.1, cx + px(26), H * 0.8], fill=(176, 150, 110), outline=(120, 96, 66), width=px(3))
+        d.rectangle([cx - px(36), H * 0.1, cx + px(36), H * 0.14], fill=(150, 124, 90))
+    # blackboard behind
+    d.rectangle([W * 0.3, H * 0.3, W * 0.7, H * 0.56], fill=(34, 40, 36), outline=(150, 110, 60), width=px(10))
+    d.rectangle([0, H * 0.78, W, H], fill=(84, 56, 40))
+    for k in range(14):
+        d.line([(k * W / 14, H * 0.78), (k * W / 14 - W * 0.05, H)], fill=(70, 46, 34), width=px(3))
+    arr = np.array(img).astype(np.float32)
+    if mood in ("night", "battle"):
+        arr *= 0.65
+    if mood == "battle":
+        arr[..., 0] *= 1.25
+    return np.clip(arr, 0, 255)
+
+
 @lru_cache(maxsize=16)
 def background_layers(kind, mood, seed=3):
     """Returns (sky float32 HxWx3, [ (rgba layer, parallax factor) ])."""
     if kind == "hall":
         return _hall(mood), []
+    if kind == "store":
+        return _store(mood), []
+    if kind == "exchange":
+        return _exchange(mood), []
+    if kind == "city":
+        sky = _sky(mood)
+        width = int(W * 1.4)
+        cols = MOUNTAIN_SETS[mood]
+        r = _ridge(width, H * 0.5, H * 0.1, seed * 10)
+        return sky, [(_layer_rgba(width, r, cols[0]), 0.1),
+                     (_city_layer(width, mood, seed), 0.6),
+                     (_traffic_layer(int(W * 2), mood, seed), 2.2)]
     sky = _sky(mood)
     width = int(W * 1.25)
     cols = MOUNTAIN_SETS[mood]
@@ -178,7 +322,7 @@ def _moon_stars(img, t, mood):
 def render_background(kind, mood, t, drift=1.0):
     sky, layers = background_layers(kind, mood)
     img = sky.copy()
-    if kind != "hall":
+    if kind not in ("hall", "store", "exchange"):
         img = img.astype(np.uint8)
         _moon_stars(img, t, mood)
         img = img.astype(np.float32)
@@ -204,6 +348,17 @@ CHAR_STYLES = {
     "villager_f": dict(coat=(236, 230, 214), skirt=(170, 50, 46), scarf_head=(200, 140, 40)),
     "soviet": dict(coat=(110, 100, 70), hat="pilotka", rifle=True, belt=(70, 50, 36)),
     "diplomat": dict(coat=(36, 36, 44), tie=(40, 40, 40), hat="none", glasses=True),
+    # 1869 New York
+    "financier": dict(coat=(28, 28, 34), tie=(40, 40, 40), hat="tophat", beard=(44, 34, 30)),
+    "fisk": dict(coat=(110, 50, 46), vest=(200, 160, 70), hat="tophat", mustache=True),
+    "president": dict(coat=(34, 38, 58), tie=(30, 30, 30), hat="none", beard=(110, 76, 50), hair=(110, 76, 50)),
+    "broker": dict(coat=(96, 84, 70), tie=(120, 40, 40), hat="bowler", mustache=True),
+    # 1960s / today
+    "police_us": dict(coat=(34, 52, 100), hat="police", belt=(30, 26, 24), badge=True),
+    "reporter": dict(coat=(120, 96, 70), tie=(38, 92, 170), hat="fedora", glasses=True),
+    "shopper_m": dict(coat=(46, 104, 150), hat="none", hair=(50, 36, 30), bag=(196, 52, 44)),
+    "shopper_f": dict(coat=(190, 70, 110), skirt=(60, 60, 90), hair=(70, 44, 30), long_hair=True, bag=(238, 190, 52)),
+    "worker": dict(coat=(150, 150, 150), vest=(38, 92, 170), hat="none", hair=(30, 24, 22), tag=True),
 }
 
 
@@ -273,6 +428,16 @@ def character_sprite(kind, height=440, seed=0):
     if st.get("rifle"):
         d.line(P((96, 120), (70, 330)), fill=(92, 62, 40), width=int(12 * s))
         d.line(P((97, 112), (101, 70)), fill=(170, 170, 170), width=int(4 * s))
+    if st.get("long_hair"):
+        d.rounded_rectangle(P((-50, 50), (50, 180)), radius=int(30 * s), fill=st["hair"])
+    if st.get("bag"):
+        b = st["bag"]
+        d.arc(P((62, 270), (96, 320)), 180, 360, fill=_outline(b), width=int(5 * s))
+        d.rectangle(P((56, 296), (104, 360)), fill=b, outline=_outline(b), width=lw)
+    if st.get("badge"):
+        d.polygon(P((-36, 180), (-22, 180), (-22, 196), (-29, 204), (-36, 196)), fill=(238, 190, 52))
+    if st.get("tag"):
+        d.rectangle(P((-40, 180), (-14, 194)), fill=(250, 246, 236))
     # neck + head
     d.rectangle(P((-12, 128), (12, 152)), fill=skin)
     d.ellipse(P((-44, 46), (44, 140)), fill=skin, outline=_outline(skin), width=lw)
@@ -292,6 +457,8 @@ def character_sprite(kind, height=440, seed=0):
         d.line(P((-10, 120), (10, 120)), fill=(150, 80, 70), width=int(4 * s))
     if st.get("mustache"):
         d.polygon(P((-20, 108), (20, 108), (14, 116), (-14, 116)), fill=(60, 44, 36))
+    if st.get("hair") and st.get("hat", "none") == "none":
+        d.chord(P((-46, 40), (46, 112)), 180, 360, fill=st["hair"])
     # hats
     hat = st.get("hat")
     if hat == "kamilavka":
@@ -315,6 +482,18 @@ def character_sprite(kind, height=440, seed=0):
     elif hat == "cap":
         d.chord(P((-44, 34), (44, 100)), 180, 360, fill=(70, 60, 50))
         d.polygon(P((10, 64), (60, 70), (10, 74)), fill=(50, 42, 36))
+    elif hat == "tophat":
+        d.ellipse(P((-58, 52), (58, 68)), fill=(20, 20, 24))
+        d.rectangle(P((-36, -10), (36, 60)), fill=(24, 24, 28))
+        d.rectangle(P((-36, 44), (36, 52)), fill=(120, 40, 40))
+    elif hat == "bowler":
+        d.ellipse(P((-56, 54), (56, 68)), fill=(40, 34, 30))
+        d.chord(P((-40, 18), (40, 96)), 180, 360, fill=(46, 40, 34))
+    elif hat == "police":
+        d.ellipse(P((-48, 30), (48, 60)), fill=(30, 46, 90))
+        d.rectangle(P((-40, 46), (40, 66)), fill=(24, 24, 30))
+        d.chord(P((-32, 58), (32, 80)), 0, 180, fill=(14, 14, 16))
+        d.ellipse(P((-7, 40), (7, 54)), fill=(238, 190, 52))
     elif hat == "pilotka":
         d.polygon(P((-44, 66), (44, 66), (30, 40), (-30, 40)), fill=(110, 100, 70))
         d.ellipse(P((-6, 46), (6, 58)), fill=(200, 40, 40))
@@ -467,6 +646,47 @@ def draw_flag(img, t, x, y, w, h, colors):
                          tuple(int(v * shade) for v in c), cv2.LINE_AA, shift=3)
 
 
+def _crowd(spec):
+    """Expand {"crowd": {...}} into many characters (shoppers, brokers...)."""
+    types = spec.get("type", ["shopper_m", "shopper_f"])
+    if isinstance(types, str):
+        types = [types]
+    n = spec.get("n", 8)
+    rng = np.random.default_rng(spec.get("seed", 5))
+    out = []
+    for i in range(n):
+        x = spec.get("x0", 0.05) + (spec.get("x1", 0.95) - spec.get("x0", 0.05)) * (i + rng.uniform(-0.3, 0.3)) / max(1, n - 1)
+        c = dict(type=types[i % len(types)], x=x, y=spec.get("y", 0.82) + rng.uniform(-0.03, 0.03),
+                 height=int(spec.get("height", 300) * rng.uniform(0.9, 1.1)), seed=i + spec.get("seed", 5),
+                 action=spec.get("action", "idle"), flip=bool(rng.random() < 0.5) if spec.get("action") != "march" else False,
+                 at=spec.get("at", 0.0))
+        if spec.get("action") == "march":
+            c["x2"] = x + spec.get("dx", 0.4)
+        out.append(c)
+    return out
+
+
+def draw_board(img, b, t, p, dur):
+    """Animated price board: number runs from `from` to `to` (gold price, sale price...)."""
+    at, until = b.get("at", 0.05), b.get("until", 0.85)
+    if p < at - 0.02:
+        return
+    k = ease(min(1.0, max(0.0, (p - at) / max(1e-6, until - at))))
+    v0, v1 = b.get("from", 100), b.get("to", 160)
+    v = v0 + (v1 - v0) * k
+    falling = v1 < v0
+    col = color(b.get("color", "red" if falling else "green"))
+    dec = b.get("decimals", 0)
+    txt = f"{b.get('prefix', '$')}{v:,.{dec}f}{b.get('suffix', '')}"
+    from .common import text_sprite
+    lab = text_sprite(b.get("label", "GOLD"), 46, fnt="bold", fill="yellow", stroke=4)
+    num = text_sprite(txt, b.get("size", 130), fnt="title", fill=col, stroke=6)
+    cx, cy = W * b.get("x", 0.5), H * b.get("y", 0.45)
+    alpha_blit(img, lab, cx - lab.shape[1] / 2, cy - num.shape[0] / 2 - lab.shape[0] + px(10))
+    shake = math.sin(t * 40) * px(4) if 0.02 < k < 0.98 else 0
+    alpha_blit(img, num, cx - num.shape[1] / 2 + shake, cy - num.shape[0] / 2)
+
+
 def render_stage(scene, t, dur):
     p = t / max(dur, 1e-6)
     kind = scene.get("bg", "mountains")
@@ -486,7 +706,12 @@ def render_stage(scene, t, dur):
             fh = px(fl.get("h", 150))
             draw_flag(img, t, W * fl.get("x", 0.5), H * 0.12 + (1 - rise) * H * 0.3,
                       px(fl.get("w", 240)), fh, fl.get("colors", ["blue", "yellow"]))
-    for c in sorted(scene.get("chars", []), key=lambda c: c.get("y", 0.86)):
+    if scene.get("board"):
+        draw_board(img, scene["board"], t, p, dur)
+    chars = list(scene.get("chars", []))
+    if scene.get("crowd"):
+        chars += _crowd(scene["crowd"])
+    for c in sorted(chars, key=lambda c: c.get("y", 0.86)):
         draw_character(img, c, t, p, dur)
     if "snow" in fx:
         fx_snow(img, t)
