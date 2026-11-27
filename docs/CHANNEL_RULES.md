@@ -26,8 +26,9 @@
 - 1080p (1920x1080), 24 fps.
 
 ## On-screen extras
-- A small **subscribe popup** slides up at bottom-centre in the middle of the video
-  (`subscribe_at`, default 0.45 of the length).
+- A small **subscribe popup** pops up at bottom-centre in the middle of the video
+  (`subscribe_at`, default 0.45 of the length). It is ONLY a plain red SUBSCRIBE button with
+  animation and a finger that taps it (turns grey "SUBSCRIBED"). No logo, no channel name.
 - Roman Urdu subtitles burned in; subtitles.srt also exported.
 
 ## Language

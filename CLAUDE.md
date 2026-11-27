@@ -30,7 +30,7 @@ This repo makes long-form history/incident videos for the YouTube channel **Infi
 - `studio/render.py`: timeline (voice per line), audio mix, frame loop, thumbnail, SRT, upload notes
 - `studio/maps.py`: paper maps, regions (REGIONS dict for historical borders), arrows, markers
 - `studio/stage.py`: backgrounds, puppet characters (CHAR_STYLES), effects
-- `studio/cards.py`: title/fact/quote cards, subtitles, pop text, punch fx, subscribe popup
+- `studio/cards.py`: title/fact/quote cards, subtitles, pop text, punch fx, subscribe button popup
 - `studio/stock.py`: Pexels, Pixabay, Wikimedia Commons (free licences only)
 - `studio/audio.py`: edge-tts voice, original procedural music, sfx, mixing
 - New characters, regions or backgrounds for a story: add them to the code, keep the paper style.

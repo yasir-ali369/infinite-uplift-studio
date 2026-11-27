@@ -173,55 +173,62 @@ def apply_punch(img, lt, kinds):
 
 
 def _subscribe_sprites():
+    """Plain red SUBSCRIBE button (no logo, no channel name) + a pointing hand."""
     from PIL import Image, ImageDraw
     from .common import font, pil_to_rgba
     out = []
     for done in (False, True):
-        w, h = px(560), px(120)
-        im = Image.new("RGBA", (w + px(20), h + px(20)), (0, 0, 0, 0))
+        w, h = px(330), px(96)
+        im = Image.new("RGBA", (w + px(16), h + px(18)), (0, 0, 0, 0))
         d = ImageDraw.Draw(im)
-        d.rounded_rectangle([px(8), px(12), w + px(8), h + px(12)], radius=px(30), fill=(0, 0, 0, 90))
-        d.rounded_rectangle([0, 0, w, h], radius=px(30), fill=(250, 248, 242, 255))
-        d.ellipse([px(18), px(18), px(102), px(102)], fill=(38, 92, 170, 255))
-        f = font("title", 36)
-        d.text((px(60), px(60)), "IU", font=f, fill=(255, 255, 255, 255), anchor="mm")
-        d.text((px(118), px(40)), "Infinite Uplift", font=font("bold", 30), fill=(30, 28, 26, 255), anchor="lm")
-        d.text((px(118), px(80)), "Ansuni kahaniyan", font=font("regular", 20),
-               fill=(110, 104, 96, 255), anchor="lm")
-        bx0, by0, bx1, by1 = px(372), px(30), px(540), px(90)
-        d.rounded_rectangle([bx0, by0, bx1, by1], radius=px(12),
-                            fill=(120, 120, 120, 255) if done else (204, 28, 28, 255))
-        d.text(((bx0 + bx1) / 2, (by0 + by1) / 2), "SUBSCRIBED" if done else "SUBSCRIBE",
-               font=font("bold", 22), fill=(255, 255, 255, 255), anchor="mm")
+        d.rounded_rectangle([px(6), px(10), w + px(6), h + px(10)], radius=px(20), fill=(0, 0, 0, 100))
+        d.rounded_rectangle([0, 0, w, h], radius=px(20),
+                            fill=(110, 110, 110, 255) if done else (214, 30, 30, 255))
+        d.text((w / 2, h / 2), "SUBSCRIBED" if done else "SUBSCRIBE", font=font("bold", 36),
+               fill=(255, 255, 255, 255), anchor="mm")
         out.append(pil_to_rgba(im))
-    # hand cursor
-    cur = Image.new("RGBA", (px(60), px(70)), (0, 0, 0, 0))
-    d = ImageDraw.Draw(cur)
-    pts = [(0, 0), (0, 52), (14, 40), (24, 64), (34, 60), (24, 36), (42, 36)]
-    pts = [(px(x) + px(4), px(y) + px(2)) for x, y in pts]
-    d.polygon(pts, fill=(255, 255, 255, 255), outline=(20, 20, 20, 255), width=max(1, px(3)))
-    out.append(pil_to_rgba(cur))
+    # pointing hand (index finger up)
+    s = SCALE_HAND = px(1)
+    hw, hh = px(110), px(150)
+    hand = Image.new("RGBA", (hw, hh), (0, 0, 0, 0))
+    d = ImageDraw.Draw(hand)
+    skin, line = (255, 222, 190, 255), (40, 30, 26, 255)
+    lw = max(1, px(4))
+    d.rounded_rectangle([px(38), px(4), px(62), px(80)], radius=px(12), fill=skin, outline=line, width=lw)
+    d.rounded_rectangle([px(20), px(62), px(96), px(140)], radius=px(26), fill=skin, outline=line, width=lw)
+    d.rounded_rectangle([px(4), px(74), px(34), px(110)], radius=px(14), fill=skin, outline=line, width=lw)
+    for x in (px(62), px(80)):
+        d.line([(x, px(70)), (x, px(92))], fill=line, width=lw)
+    d.rounded_rectangle([px(41), px(66), px(59), px(76)], radius=px(4), fill=skin)
+    out.append(pil_to_rgba(hand))
     return out
 
 
 def overlay_subscribe(img, lt, dur=4.6):
-    """Small subscribe card that slides up at bottom-centre, gets 'clicked'."""
+    """Subscribe button pops up at bottom-centre, a finger taps it, it turns grey, slides away."""
     if lt < 0 or lt > dur:
         return
-    card, card_done, cursor = _spr(("subscribe",), _subscribe_sprites)
-    k_in = ease_out(lt / 0.45)
-    k_out = ease((lt - (dur - 0.45)) / 0.45)
-    y_rest = H - card.shape[0] - px(190)
-    y = y_rest + (1 - k_in) * px(260) + k_out * px(260)
-    x = W / 2 - card.shape[1] / 2
-    clicked = lt > 2.0
-    alpha_blit(img, card_done if clicked else card, x, y, 1 - k_out)
-    # cursor travels to the button and clicks
-    if 0.9 < lt < dur - 0.5:
-        p = ease((lt - 0.9) / 1.0)
-        tx, ty = x + px(455), y + px(62)
-        cx = lerp(x + card.shape[1] + px(120), tx, p)
-        cy = lerp(y + px(160), ty, p)
-        if 1.95 < lt < 2.15:
-            cv2.circle(img, (int(tx), int(ty)), px(26), (255, 255, 255), max(1, px(3)), cv2.LINE_AA)
-        alpha_blit(img, cursor, cx, cy, 1 - k_out)
+    btn, btn_done, hand = _spr(("subscribe2",), _subscribe_sprites)
+    k_in = ease_out(lt / 0.4)
+    k_out = ease((lt - (dur - 0.4)) / 0.4)
+    tap = 1.9
+    clicked = lt > tap
+    # bounce-in, press-down on tap
+    sc_ = (0.6 + 0.4 * k_in) * (0.92 if tap - 0.05 < lt < tap + 0.15 else 1.0)
+    b = btn_done if clicked else btn
+    b = cv2.resize(b, None, fx=sc_, fy=sc_, interpolation=cv2.INTER_LINEAR)
+    cx = W / 2
+    cy = H - px(400) + (1 - k_in) * px(120) + k_out * px(220)
+    x, y = cx - b.shape[1] / 2, cy - b.shape[0] / 2
+    alpha_blit(img, b, x, y, (1 - k_out) * min(1, k_in * 1.5))
+    if 0.7 < lt < dur - 0.3:
+        p = ease((lt - 0.7) / 1.1)
+        tx, ty = cx + px(60), cy + px(10)
+        hx = lerp(cx + px(330), tx, p)
+        hy = lerp(cy + px(220), ty, p)
+        if tap - 0.05 < lt < tap + 0.15:
+            hy += px(8)
+        if tap < lt < tap + 0.35:
+            r = int(px(20) + (lt - tap) * px(120))
+            cv2.circle(img, (int(tx), int(ty)), r, (255, 255, 255), max(1, px(4)), cv2.LINE_AA)
+        alpha_blit(img, hand, hx - px(50), hy - px(6), 1 - k_out)

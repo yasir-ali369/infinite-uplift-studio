@@ -19,3 +19,4 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - 1080p quality.
 - After each video send in chat (separate boxes): SEO description with chapters, titles, tags,
   and the YouTube settings to use.
+- Subscribe popup: no logo and no "Infinite Uplift" text; just a simple animated SUBSCRIBE button with a finger tapping it. Apply to the current video too.
