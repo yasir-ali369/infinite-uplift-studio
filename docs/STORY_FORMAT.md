@@ -1,0 +1,48 @@
+# story.json format
+
+One folder per video: `stories/<slug>/story.json`. Pushing it to `main` renders it on GitHub Actions.
+
+## Top level
+
+| Key | Meaning |
+|---|---|
+| `slug` | folder/output name |
+| `voice` | edge-tts voice, default `hi-IN-MadhurNeural` (also `hi-IN-SwaraNeural`, `ur-PK-AsadNeural`, `ur-PK-UzmaNeural`) |
+| `rate` | speaking speed, e.g. `"+4%"` |
+| `music_mood` | `mystery`, `epic`, `sad`, `hope` (procedural music) |
+| `music_db` | music level under voice, default `-21` |
+| `youtube` | `title`, `description`, `tags` |
+| `thumbnail` | `scene` (index), `at` (0-1), `text`, `tag`, `size` |
+| `sources` | list of URLs, printed in upload notes |
+| `scenes` | list of scenes (below) |
+
+Target ~1,150-1,300 spoken words for 8-9 minutes.
+
+## Every scene
+
+- `lines`: `[{"say": "<Devanagari for the voice>", "sub": "<Roman Urdu subtitle>", "pause": 0.28}]`. Write numbers/years in words in `say` (उन्नीस सौ उनतालीस), digits in `sub`.
+- `tag`: yellow paper tag top-left (date/place)
+- `chapter`: YouTube chapter title (auto timestamps)
+- `sfx`: `whoosh` (default between scenes), `boom`, or `none`
+- `tension`: 0-1 heartbeat pulse in the music
+
+## Scene types
+
+**`map`**: `view` and `to` = `[lon, lat, span_in_degrees]`, `move` = `[start, end]` fraction.
+`highlight` = `[{iso, color, at, alpha}]` (ISO3 like `HUN`), `regions` = `[{id | coords, color, at, until, pulse}]` (ids in `studio/maps.py` REGIONS),
+`labels` = `[{text, lon, lat, at, size, style}]`, `markers` = `[{name, lon, lat, at, kind: dot|star|burst, color, dx}]`,
+`arrows` = `[{from:[lon,lat], to:[lon,lat], at, dur, color, bend, width}]`. All `at` values are fractions (0-1) of the scene.
+
+**`stage`**: `bg` = `mountains|town|battle|field|hall`, `mood` = `day|dusk|night|battle|grey`, `fx` = `snow|smoke|flash|embers`,
+`flag` = `{x, at, colors, w, h}`, `chars` = `[{type, x, y, at, until, action: idle|talk|march|fear, x2, enter: left|right|up, flip, seed}]`.
+Character types: `priest, politician, soldier_hu, officer_hu, sich, student, villager_m, villager_f, soviet, diplomat`.
+
+**`stock`**: `query`, `kind` = `video|image`, `look` = `sepia|bw|cold|plain`, `pick` (result index), `fallback` (a stage scene used if nothing is found).
+
+**`title`**: `text`, `kicker`, `sub`, `bg`, `mood`, `size`, `color`.
+
+**`fact`**: `items` = `[{big, small, color}]` (1-3 items, revealed one by one).
+
+**`quote`**: `text`, `by`.
+
+Colors: `red, blue, yellow, green, teal, grey, white, black, ink, hungary, czech, carpatho, poland, romania, germany, soviet` or `#rrggbb`.

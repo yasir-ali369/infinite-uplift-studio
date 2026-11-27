@@ -1,0 +1,69 @@
+name: Render video
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "stories/*/story.json"
+  workflow_dispatch:
+    inputs:
+      story:
+        description: "Story folder name (e.g. ek-din-ka-mulk)"
+        required: true
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Pick stories to render
+        id: pick
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            list="${{ github.event.inputs.story }}"
+          else
+            list=$(git diff --name-only HEAD~1 HEAD -- 'stories/*/story.json' 2>/dev/null | cut -d/ -f2 | sort -u | tr '\n' ' ')
+            if [ -z "$list" ]; then
+              list=$(ls stories | tr '\n' ' ')
+            fi
+          fi
+          echo "Stories: $list"
+          echo "list=$list" >> "$GITHUB_OUTPUT"
+
+      - name: Render
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          for s in ${{ steps.pick.outputs.list }}; do
+            echo "::group::Render $s"
+            python -m studio.render "stories/$s"
+            echo "::endgroup::"
+          done
+
+      - name: Upload video
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos-${{ github.run_number }}
+          path: output/
+          retention-days: 7
+          compression-level: 0
