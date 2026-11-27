@@ -12,7 +12,7 @@ One folder per video: `stories/<slug>/story.json`. Pushing it to `main` renders 
 | `music_mood` | default mood for calm scenes: `mystery`, `curious`, `epic`, `sad`, `hope` |
 | `music_db` | music level under voice, default `-21` |
 | `youtube` | ENGLISH: `titles` (3 options), `description` (SEO, keywords in first 2 lines), `tags`, `hashtags` |
-| `subscribe_at` | when the subscribe popup appears, fraction of length (default 0.45) |
+| `subscribe_at` | mid-video corner popup time as fraction of length (default 0.5 = exact middle) |
 | `thumbnail` | `scene` (index), `at` (0-1), `text`, `tag`, `size` |
 | `sources` | list of URLs, printed in upload notes |
 | `scenes` | list of scenes (below) |
@@ -23,7 +23,8 @@ At 1.25x, ~170-180 spoken words = 1 minute. Keep the video between 4 and 10 minu
 
 - `lines`: `[{"say": "<Devanagari for the voice>", "sub": "<Roman Urdu subtitle>", "pause": 0.22,
   "visual": {<any scene spec>}, "text": "BIG POP TEXT", "text_color": "red", "punch": ["zoom","flash","shake","boom"]}]`.
-  `visual` replaces the scene picture while that line is spoken (match visuals to the dialogue). Write numbers/years in words in `say` (उन्नीस सौ उनतालीस), digits in `sub`.
+  `visual` replaces the scene picture while that line is spoken (match visuals to the dialogue).
+  `"subscribe": true` shows the centre subscribe animation on that line (automatic when the line says "सब्सक्राइब"). Write numbers/years in words in `say` (उन्नीस सौ उनतालीस), digits in `sub`.
 - `tag`: yellow paper tag top-left (date/place)
 - `chapter`: YouTube chapter title in English (auto timestamps)
 - `sfx`: `whoosh` (default between scenes), `boom`, or `none`

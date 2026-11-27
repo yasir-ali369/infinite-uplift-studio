@@ -204,26 +204,32 @@ def _subscribe_sprites():
     return out
 
 
-def overlay_subscribe(img, lt, dur=4.6):
-    """Subscribe button pops up at bottom-centre, a finger taps it, it turns grey, slides away."""
+def overlay_subscribe(img, lt, dur=4.6, pos="corner"):
+    """Subscribe button pops up (bottom-right corner mid-video, or centre of the frame when the
+    narrator asks to subscribe), a finger taps it, it turns grey, then it slides away."""
     if lt < 0 or lt > dur:
         return
     btn, btn_done, hand = _spr(("subscribe2",), _subscribe_sprites)
+    big = 1.45 if pos == "center" else 1.0
     k_in = ease_out(lt / 0.4)
     k_out = ease((lt - (dur - 0.4)) / 0.4)
     tap = 1.9
     clicked = lt > tap
     # bounce-in, press-down on tap
-    sc_ = (0.6 + 0.4 * k_in) * (0.92 if tap - 0.05 < lt < tap + 0.15 else 1.0)
+    sc_ = big * (0.6 + 0.4 * k_in) * (0.92 if tap - 0.05 < lt < tap + 0.15 else 1.0)
     b = btn_done if clicked else btn
     b = cv2.resize(b, None, fx=sc_, fy=sc_, interpolation=cv2.INTER_LINEAR)
-    cx = W / 2
-    cy = H - px(400) + (1 - k_in) * px(120) + k_out * px(220)
+    if pos == "center":
+        cx = W / 2
+        cy = H / 2 + (1 - k_in) * px(120) + k_out * px(220)
+    else:  # bottom-right, rises from the bottom edge
+        cx = W - px(230)
+        cy = H - px(330) + (1 - k_in) * px(380) + k_out * px(380)
     x, y = cx - b.shape[1] / 2, cy - b.shape[0] / 2
     alpha_blit(img, b, x, y, (1 - k_out) * min(1, k_in * 1.5))
     if 0.7 < lt < dur - 0.3:
         p = ease((lt - 0.7) / 1.1)
-        tx, ty = cx + px(60), cy + px(10)
+        tx, ty = cx + px(60) * big, cy + px(10)
         hx = lerp(cx + px(330), tx, p)
         hy = lerp(cy + px(220), ty, p)
         if tap - 0.05 < lt < tap + 0.15:
@@ -231,4 +237,5 @@ def overlay_subscribe(img, lt, dur=4.6):
         if tap < lt < tap + 0.35:
             r = int(px(20) + (lt - tap) * px(120))
             cv2.circle(img, (int(tx), int(ty)), r, (255, 255, 255), max(1, px(4)), cv2.LINE_AA)
-        alpha_blit(img, hand, hx - px(50), hy - px(6), 1 - k_out)
+        hd = hand if big == 1.0 else cv2.resize(hand, None, fx=big, fy=big)
+        alpha_blit(img, hd, hx - px(50) * big, hy - px(6), 1 - k_out)

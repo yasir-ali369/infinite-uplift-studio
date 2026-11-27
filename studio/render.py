@@ -69,7 +69,12 @@ def build_timeline(story):
 
 
 def subscribe_time(story, total):
-    return total * story.get("subscribe_at", 0.45)
+    return total * story.get("subscribe_at", 0.5)
+
+
+def asks_subscribe(line):
+    """Centre popup when the narrator asks viewers to subscribe."""
+    return line.get("subscribe", "सब्सक्राइब" in line.get("say", "") or "subscribe" in line.get("sub", "").lower())
 
 
 def build_audio(story, scenes, total, voice):
@@ -93,7 +98,11 @@ def build_audio(story, scenes, total, voice):
             elif wi > 0 and (fx or line.get("visual")):
                 add(sc["start"] + w0 - 0.2, audio.whoosh(i + 100) * 0.6)
     if not os.environ.get("STUDIO_LIMIT"):
-        add(subscribe_time(story, total) + 2.0, audio.click())
+        add(subscribe_time(story, total) + 1.9, audio.click())
+    for sc in scenes:
+        for w0, _, line in sc["windows"]:
+            if asks_subscribe(line):
+                add(sc["start"] + w0 + 1.9, audio.click())
     base_mood = story.get("music_mood", "mystery")
     segments = []
     for sc in scenes:
@@ -208,7 +217,9 @@ def render_video(story, scenes, total, wav_path, out_path):
                 if s0 <= t < s1:
                     overlay_sub(img, txt)
                     break
-            overlay_subscribe(img, fi / FPS - sub_t, SUBSCRIBE_DUR)
+            overlay_subscribe(img, fi / FPS - sub_t, SUBSCRIBE_DUR, "corner")
+            if win and asks_subscribe(win[2]):
+                overlay_subscribe(img, t - win[0], max(3.0, win[1] - win[0]), "center")
             proc.stdin.write(img.tobytes())
             last = img
             done += 1

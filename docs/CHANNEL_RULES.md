@@ -59,9 +59,12 @@ footage, on-screen dates/numbers); chapters with cliffhangers; ending with a tak
 question to the audience. Titles use curiosity ("Why...", "The day...", "Downfall of...").
 
 ## On-screen extras
-- A small **subscribe popup** pops up at bottom-centre in the middle of the video
-  (`subscribe_at`, default 0.45 of the length). It is ONLY a plain red SUBSCRIBE button with
-  animation and a finger that taps it (turns grey "SUBSCRIBED"). No logo, no channel name.
+- Subscribe popup = ONLY a plain red SUBSCRIBE button with animation and a finger that taps
+  it (turns grey "SUBSCRIBED"). No logo, no channel name.
+  - **Mid-video:** at the exact middle of the video (8 min video -> 4:00), it rises from the
+    bottom edge in the **bottom-right corner**, never in the centre of the frame.
+  - **End:** when the narrator asks to subscribe (line contains "सब्सक्राइब"/"subscribe", or
+    `"subscribe": true` on the line) the same animation appears **in the centre of the frame**.
 - Roman Urdu subtitles burned in; subtitles.srt also exported.
 
 ## Language and voice

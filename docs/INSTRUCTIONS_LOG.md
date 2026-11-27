@@ -31,3 +31,4 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - Voice: smooth, native, no AI feel; same voice quality and loudness throughout (it dipped in
   places in the pilot). Language modern and easy Hindi/Urdu; difficult words in common English.
 - Channel is a general education channel: true stories, facts, science, health, current affairs, psychology, history. The pilot went into the History playlist.
+- Subscribe button: mid-video at the exact middle, popping up from the bottom in the bottom-right corner (not centre). At the end, when the narrator says to subscribe, the animation appears in the centre of the frame.
