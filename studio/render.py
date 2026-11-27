@@ -94,13 +94,16 @@ def build_audio(story, scenes, total, voice):
                 add(sc["start"] + w0 - 0.2, audio.whoosh(i + 100) * 0.6)
     if not os.environ.get("STUDIO_LIMIT"):
         add(subscribe_time(story, total) + 2.0, audio.click())
-    intensity = np.zeros(int(total) + 2)
+    base_mood = story.get("music_mood", "mystery")
+    segments = []
     for sc in scenes:
         lvl = sc.get("tension", 0.0)
-        intensity[int(sc["start"]):int(sc["start"] + sc["dur"]) + 1] = lvl
+        mood = sc.get("music") or ("action" if lvl >= 0.8 else "tension" if lvl >= 0.4 else base_mood)
+        segments.append((sc["start"], sc["start"] + sc["dur"], mood))
     music = audio.user_music(total + 1)
     if music is None:
-        music = audio.pad_music(total + 1, story.get("music_mood", "mystery"), intensity)
+        seed = sum(ord(c) * (i + 1) for i, c in enumerate(story.get("slug", "x")))
+        music = audio.score(segments, total + 1, seed)
     return audio.mix(voice, music, sfx, story.get("music_db", -21))
 
 
@@ -131,6 +134,18 @@ def make_renderer(spec, dur):
         print(f"  stock '{spec['query']}' not available -> paper fallback", flush=True)
         return lambda t: render_stage(fb, t, dur)
     return lambda t: render_stage(spec, t, dur)
+
+
+def camera_drift(img, p, seed):
+    """Slow push-in + pan so paper scenes never feel static (Zem TV style movement)."""
+    z = 1.0 + 0.07 * p
+    h, w = img.shape[:2]
+    cw, ch = int(w / z), int(h / z)
+    dirx = (-1, 1, 0, 1, -1)[seed % 5]
+    x0 = int((w - cw) / 2 + dirx * (w - cw) / 2 * (p - 0.5))
+    y0 = int((h - ch) / 2)
+    x0 = max(0, min(w - cw, x0))
+    return cv2.resize(img[y0:y0 + ch, x0:x0 + cw], (w, h), interpolation=cv2.INTER_LINEAR)
 
 
 def render_video(story, scenes, total, wav_path, out_path):
@@ -164,10 +179,16 @@ def render_video(story, scenes, total, wav_path, out_path):
                     break
             if win and win[3]:
                 img = win[3](t - win[0])
+                vtype = win[2]["visual"].get("type", "stage")
+                vp = (t - win[0]) / max(1e-6, win[1] - win[0])
             else:
                 img = base(t)
+                vtype = sc.get("type", "stage")
+                vp = t / sc["dur"]
             if img.dtype != np.uint8:
                 img = np.clip(img, 0, 255).astype(np.uint8)
+            if vtype in ("stage", "title", "fact", "quote"):
+                img = camera_drift(img, vp, si)
             if sc.get("tag") and not (win and win[3] and win[2]["visual"].get("type") == "stock"):
                 overlay_tag(img, sc["tag"], t)
             img = finish(img)

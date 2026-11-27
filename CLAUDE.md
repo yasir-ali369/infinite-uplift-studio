@@ -9,8 +9,12 @@ This repo makes long-form history/incident videos for the YouTube channel **Infi
 - Reply in **Roman Urdu** with English terms. Direct, step-by-step, complete outputs.
 - The owner does not code. Do all repo work yourself; tell him only what to click or check.
 
+## If the owner only sends the repo link
+Read this file and `docs/CHANNEL_RULES.md`, then ask (in Roman Urdu) which he wants:
+his own topic, his rough story idea, or trending-topic research (offer 3-5 researched topics).
+
 ## Making a new video (the workflow)
-1. Owner gives a topic (or ask for one and suggest 3 curiosity-style topics).
+1. Owner gives a topic / rough idea, or asks for trending topics (research them on the web).
 2. Research it on the web first. Every date, number and name must come from a source;
    put the source URLs in `sources`. If sources disagree, say so in the script.
 3. Write `stories/NNN-slug/story.json` (next free number) following `docs/STORY_FORMAT.md`
@@ -24,7 +28,9 @@ This repo makes long-form history/incident videos for the YouTube channel **Infi
 6. Watch the run with `gh run list` / `gh run view`. When done, read the job log: it prints
    upload.txt between `===== UPLOAD NOTES` and `===== END NOTES =====`.
 7. Send the owner in chat, each in its own code block: **Titles**, **Description**
-   (SEO, with real chapter timestamps), **Tags**, **Settings**. Plus the Releases link.
+   (English, SEO, with real chapter timestamps), **Tags** (English), **Settings**. Plus the Releases link.
+8. Be honest: Claude cannot watch or hear the final video (downloads are blocked in the
+   sandbox). Say what was checked (preview frames, logs) and ask the owner to review.
 
 ## Code map
 - `studio/render.py`: timeline (voice per line), audio mix, frame loop, thumbnail, SRT, upload notes

@@ -233,3 +233,151 @@ def click():
     tb = np.arange(L) / SR
     y = np.sin(2 * np.pi * 1800 * tb) * np.exp(-tb * 60) + np.sin(2 * np.pi * 900 * tb) * np.exp(-tb * 40)
     return (y / np.abs(y).max() * 0.5).astype(np.float32)
+
+
+# --------------------------------------------------------------------------
+# Situational score: a different original track for every video, and the mood
+# changes with the scene (mystery -> tension -> action -> sad -> hope ...).
+# --------------------------------------------------------------------------
+MOODS = {
+    #           progression (root, kind)                       bpm  layers
+    "mystery": ([("A", "m"), ("F", ""), ("D", "m"), ("E", "")], 70, ("pad", "bells", "drone")),
+    "curious": ([("D", "m"), ("A#", ""), ("C", ""), ("A", "m")], 92, ("pad", "arp", "tick")),
+    "tension": ([("E", "m"), ("F", ""), ("E", "m"), ("D#", "")], 84, ("drone", "pulse", "strings")),
+    "action":  ([("D", "m"), ("A#", ""), ("C", ""), ("A", "")], 118, ("drums", "arp", "drone", "strings")),
+    "sad":     ([("A", "m"), ("E", "m"), ("F", ""), ("C", "")], 62, ("pad", "piano")),
+    "hope":    ([("C", ""), ("G", ""), ("A", "m"), ("F", "")], 84, ("pad", "piano", "arp")),
+    "epic":    ([("D", "m"), ("A#", ""), ("F", ""), ("C", "")], 96, ("strings", "drums", "pad")),
+}
+
+
+def _tone(f, t, rng, kind):
+    if kind == "pad":
+        out = 0
+        for det in (-0.7, 0.0, 0.7):
+            ph = rng.uniform(0, 6.28)
+            out = out + np.sin(2 * np.pi * (f + det) * t + ph) + 0.25 * np.sin(4 * np.pi * (f + det) * t + ph)
+        return out / 3
+    if kind == "strings":
+        vib = 1 + 0.004 * np.sin(2 * np.pi * 5.5 * t)
+        ph = 2 * np.pi * f * np.cumsum(vib) / SR
+        return sum(np.sin(ph * k) / k for k in range(1, 7))
+    if kind == "piano":
+        return (np.sin(2 * np.pi * f * t) + 0.5 * np.sin(4 * np.pi * f * t) + 0.2 * np.sin(6 * np.pi * f * t)) * np.exp(-t * 2.2)
+    if kind == "pluck":
+        return (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 7)
+    if kind == "bell":
+        return (np.sin(2 * np.pi * f * t) * np.exp(-t * 1.8) + 0.4 * np.sin(2 * np.pi * 2.76 * f * t) * np.exp(-t * 3.5))
+    return np.sin(2 * np.pi * f * t)
+
+
+def _note(out, start, length, f, rng, kind, gain):
+    s0 = int(start * SR)
+    L = int(length * SR)
+    if s0 >= len(out) or L <= 0:
+        return
+    L = min(L, len(out) - s0)
+    t = np.arange(L) / SR
+    env = np.clip(t / 0.02, 0, 1) * np.clip((length - t) / 0.3, 0, 1)
+    if kind in ("pad", "strings"):
+        env = np.clip(t / min(1.2, length / 3), 0, 1) * np.clip((length - t) / min(1.5, length / 3), 0, 1)
+    out[s0:s0 + L] += (_tone(f, t, rng, kind) * env * gain).astype(np.float32)
+
+
+def _drum(out, start, kind, gain):
+    s0 = int(start * SR)
+    L = int(0.45 * SR)
+    if s0 + L >= len(out):
+        return
+    t = np.arange(L) / SR
+    if kind == "kick":
+        f = 60 * np.exp(-t * 10) + 42
+        y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 8)
+    elif kind == "tom":
+        f = 110 * np.exp(-t * 6) + 70
+        y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 7)
+    else:  # tick / hat
+        y = np.random.default_rng(int(start * 100)).normal(0, 1, L) * np.exp(-t * 60) * 0.3
+    out[s0:s0 + L] += (y * gain).astype(np.float32)
+
+
+def mood_music(seconds, mood, seed):
+    """One continuous original piece for a mood. seed makes every video different."""
+    rng = np.random.default_rng(seed)
+    prog, bpm, layers = MOODS.get(mood, MOODS["mystery"])
+    # each video: transpose, tempo and progression order vary with the seed
+    shift = int(rng.integers(-3, 4))
+    bpm = bpm * rng.uniform(0.92, 1.08)
+    r = int(rng.integers(0, len(prog)))
+    prog = prog[r:] + prog[:r]
+    beat = 60.0 / bpm
+    bar = beat * 4
+    n = int(seconds * SR) + SR
+    out = np.zeros(n, np.float32)
+    names = list(NOTE.keys())
+    for k in range(int(seconds / bar) + 2):
+        root, kind = prog[k % len(prog)]
+        idx = (NOTE[root] + 9 + shift) % 12
+        third = 3 if kind == "m" else 4
+        chord = [names[idx], names[(idx + third) % 12], names[(idx + 7) % 12]]
+        b0 = k * bar
+        if "pad" in layers:
+            for j, nm in enumerate(chord):
+                _note(out, b0, bar + 0.6, hz(nm, 3 if j == 0 else 4), rng, "pad", 0.05)
+        if "strings" in layers:
+            for j, nm in enumerate(chord[:2]):
+                _note(out, b0, bar + 0.4, hz(nm, 3), rng, "strings", 0.035)
+        if "drone" in layers:
+            _note(out, b0, bar + 0.5, hz(chord[0], 2), rng, "pad", 0.09)
+        if "piano" in layers:
+            for i in range(4):
+                if rng.random() < 0.8:
+                    nm = chord[int(rng.integers(0, 3))]
+                    _note(out, b0 + i * beat, beat * 2, hz(nm, 4 + int(rng.integers(0, 2))), rng, "piano", 0.07)
+        if "arp" in layers:
+            pat = [0, 1, 2, 1, 0, 2, 1, 2]
+            for i in range(8):
+                nm = chord[pat[(i + k) % 8]]
+                _note(out, b0 + i * beat / 2, beat * 0.6, hz(nm, 4 + (i % 3 == 2)), rng, "pluck", 0.05)
+        if "bells" in layers and rng.random() < 0.7:
+            nm = chord[int(rng.integers(0, 3))]
+            _note(out, b0 + rng.uniform(0, bar - 1), 3.0, hz(nm, 5), rng, "bell", 0.04)
+        if "pulse" in layers:
+            for i in range(4):
+                _drum(out, b0 + i * beat, "kick", 0.25 if i % 2 == 0 else 0.15)
+        if "drums" in layers:
+            for i in range(8):
+                if i % 4 == 0:
+                    _drum(out, b0 + i * beat / 2, "kick", 0.35)
+                if i in (3, 7):
+                    _drum(out, b0 + i * beat / 2, "tom", 0.22)
+                _drum(out, b0 + i * beat / 2, "tick", 0.12)
+        if "tick" in layers:
+            for i in range(8):
+                _drum(out, b0 + i * beat / 2, "tick", 0.08)
+    return out[:int(seconds * SR)]
+
+
+def score(segments, total, seed):
+    """segments: [(start, end, mood)] -> one track with 2 s crossfades between moods."""
+    n = int(total * SR)
+    out = np.zeros(n, np.float32)
+    merged = []
+    for s, e, m in segments:
+        if merged and merged[-1][2] == m:
+            merged[-1][1] = e
+        else:
+            merged.append([s, e, m])
+    xf = 2.0
+    for i, (s, e, m) in enumerate(merged):
+        a0, a1 = int(max(0, s - xf / 2) * SR), int(min(total, e + xf / 2) * SR)
+        seg = mood_music((a1 - a0) / SR + 0.1, m, seed + sum(map(ord, m)) + i * 7)[:a1 - a0]
+        seg = seg / (np.abs(seg).max() + 1e-6)
+        L = len(seg)
+        k = min(int(xf * SR), L // 2)
+        if i > 0 and k:
+            seg[:k] *= np.linspace(0, 1, k)
+        if i < len(merged) - 1 and k:
+            seg[-k:] *= np.linspace(1, 0, k)
+        out[a0:a0 + L] += seg
+    return out / (np.abs(out).max() + 1e-6)

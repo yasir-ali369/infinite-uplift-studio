@@ -6,37 +6,36 @@
  "music_db": -21,
  "youtube": {
   "titles": [
-   "Woh Mulk Jo Sirf 1 Din Zinda Raha | Carpatho-Ukraine 1939 Ki Sachi Kahani",
-   "1 Din Ka Mulk: Subah Azadi, Shaam Ko Hamla | Ansuni Tareekh",
-   "Padri Jo 1 Din Ka President Bana | Carpatho-Ukraine Ki Kahani"
+   "The Country That Lasted Only One Day | Carpatho-Ukraine 1939 True Story",
+   "A Country Born and Invaded on the Same Day | Carpatho-Ukraine 1939",
+   "The Priest Who Was President for One Day | Forgotten WW2 History"
   ],
-  "description": "Ek mulk jo sirf ek din zinda raha: Carpatho-Ukraine ki sachi kahani (1939). 15 March 1939 ko Khust mein is chhote se mulk ne azadi ka elaan kiya, apna jhanda, constitution aur president chuna, aur usi din Hungary ki fauj ne hamla kar diya.\n\nIs video mein: Munich Agreement aur Czechoslovakia ka bikharna, First Vienna Award, nayi capital Khust, 'ek din ka president' Avgustyn Voloshyn, Khust ke paas ki jang, aur World War 2 ke baad is ilaqe ka anjaam (aaj ka Zakarpattia, Ukraine).\n\nNote: Maps samjhane ke liye banaye gaye hain, sarhadein taqreeban (approximate) hain.\n\nAapke hisaab se kya yeh mulk bach sakta tha? Comment mein batayein, aur aisi ansuni tareekhi kahaniyon ke liye Infinite Uplift ko subscribe karein.",
+  "description": "Carpatho-Ukraine: the country that lasted only one day. On 15 March 1939, in the small mountain town of Khust, Carpatho-Ukraine declared independence, adopted a flag, a constitution and a president, and on the very same day Hungary invaded.\n\nIn this history documentary (Hindi/Urdu narration) we explain how the Munich Agreement and the First Vienna Award broke up Czechoslovakia, why Khust became a capital overnight, who Avgustyn Voloshyn, the 'president for one day', was, what happened in the battle near Khust, and how the region became today's Zakarpattia in Ukraine.\n\nNote: the maps are illustrative and borders are approximate.\n\nCould this country have survived? Tell us in the comments, and subscribe to Infinite Uplift for more untold stories from history.",
   "hashtags": [
    "#History",
    "#CarpathoUkraine",
    "#WW2",
-   "#UrduHistory",
-   "#HindiDocumentary"
+   "#HistoryDocumentary",
+   "#UntoldHistory"
   ],
   "tags": [
    "carpatho ukraine",
-   "ek din ka mulk",
-   "one day country",
    "country that lasted one day",
-   "history in urdu",
-   "history in hindi",
-   "ww2 history urdu",
-   "hungary invasion 1939",
+   "one day country",
+   "carpatho ukraine 1939",
+   "hungarian invasion of carpatho ukraine",
    "avgustyn voloshyn",
-   "munich agreement",
-   "vienna award 1938",
-   "czechoslovakia history",
-   "zakarpattia",
-   "unknown history",
-   "ansuni tareekh",
-   "infinite uplift",
-   "urdu documentary",
-   "hindi documentary"
+   "first vienna award",
+   "munich agreement 1938",
+   "czechoslovakia 1939",
+   "zakarpattia history",
+   "ww2 history",
+   "forgotten history",
+   "untold history",
+   "history documentary",
+   "history in hindi",
+   "history in urdu",
+   "infinite uplift"
   ]
  },
  "thumbnail": {
@@ -230,7 +229,7 @@
   {
    "type": "map",
    "tag": "EUROPE, 1938",
-   "chapter": "1938 ka Europe",
+   "chapter": "Europe in 1938",
    "view": [
     14,
     50,
@@ -344,7 +343,7 @@
   {
    "type": "map",
    "tag": "SUBCARPATHIAN RUS",
-   "chapter": "Paharon ka ilaqa",
+   "chapter": "A forgotten mountain land",
    "view": [
     19,
     49,
@@ -474,7 +473,7 @@
    "bg": "hall",
    "mood": "day",
    "tag": "OCTOBER 1938",
-   "chapter": "Autonomy aur Voloshyn",
+   "chapter": "Autonomy and the priest Voloshyn",
    "chars": [
     {
      "type": "politician",
@@ -539,7 +538,7 @@
   {
    "type": "map",
    "tag": "2 NOVEMBER 1938",
-   "chapter": "Vienna ka faisla",
+   "chapter": "The First Vienna Award",
    "sfx": "boom",
    "tension": 0.3,
    "view": [
@@ -667,7 +666,7 @@
    "bg": "town",
    "mood": "day",
    "tag": "KHUST, 1938-39",
-   "chapter": "Khust: nayi capital",
+   "chapter": "Khust becomes the capital",
    "fx": [
     "snow"
    ],
@@ -743,7 +742,7 @@
   {
    "type": "map",
    "tag": "JANUARY - MARCH 1939",
-   "chapter": "Hungary ki nazar",
+   "chapter": "Hungary wants it back",
    "tension": 0.4,
    "view": [
     21.0,
@@ -850,7 +849,7 @@
   {
    "type": "map",
    "tag": "14-15 MARCH 1939",
-   "chapter": "Czechoslovakia toot gaya",
+   "chapter": "Czechoslovakia collapses",
    "tension": 0.6,
    "view": [
     17,
@@ -985,7 +984,7 @@
    "bg": "hall",
    "mood": "day",
    "tag": "15 MARCH 1939, KHUST",
-   "chapter": "15 March: ek mulk ka janam",
+   "chapter": "15 March 1939: a country is born",
    "flag": {
     "x": 0.62,
     "at": 0.45,
@@ -1101,7 +1100,7 @@
   {
    "type": "map",
    "tag": "15 MARCH 1939",
-   "chapter": "Hungary ka hamla",
+   "chapter": "The Hungarian invasion",
    "sfx": "boom",
    "tension": 0.9,
    "view": [
@@ -1301,7 +1300,7 @@
   {
    "type": "map",
    "tag": "17-18 MARCH 1939",
-   "chapter": "President ka farar",
+   "chapter": "The president escapes",
    "tension": 0.5,
    "view": [
     23.4,
@@ -1495,7 +1494,7 @@
    "bg": "town",
    "mood": "grey",
    "tag": "PRAGUE, 1945",
-   "chapter": "Voloshyn ka anjaam",
+   "chapter": "Voloshyn's fate",
    "chars": [
     {
      "type": "priest",
@@ -1549,7 +1548,7 @@
   {
    "type": "map",
    "tag": "1944 - 1946",
-   "chapter": "Aaj ka Zakarpattia",
+   "chapter": "Zakarpattia today",
    "view": [
     23.5,
     48.6,
@@ -1628,7 +1627,7 @@
    "query": "Carpathian mountains sunset",
    "kind": "video",
    "look": "plain",
-   "chapter": "Sabaq",
+   "chapter": "The lesson",
    "fallback": {
     "bg": "mountains",
     "mood": "dusk",

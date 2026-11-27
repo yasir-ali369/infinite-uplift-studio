@@ -20,3 +20,11 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - After each video send in chat (separate boxes): SEO description with chapters, titles, tags,
   and the YouTube settings to use.
 - Subscribe popup: no logo and no "Infinite Uplift" text; just a simple animated SUBSCRIBE button with a finger tapping it. Apply to the current video too.
+- Titles, description and tags in English, SEO-friendly, relevant keywords only.
+- From now on the owner may send only the repo link; Claude must know the workflow from the repo.
+- Owner may ask for trending-topic research or give a rough story idea; Claude researches,
+  keeps facts accurate, makes it curious and writes the script.
+- Hook = only questions and engaging lines; engaging, situational, intelligent narration that
+  keeps viewers till the end.
+- New music every video, free sources, curious and changing with the situation.
+- Very good visualization with movement; follow the Zem TV format for now.

@@ -9,9 +9,9 @@ One folder per video: `stories/<slug>/story.json`. Pushing it to `main` renders 
 | `slug` | folder/output name |
 | `voice` | edge-tts voice, default `hi-IN-MadhurNeural` (also `hi-IN-SwaraNeural`, `ur-PK-AsadNeural`, `ur-PK-UzmaNeural`) |
 | `rate` | speaking speed, default `"+25%"` (1.25x house rule) |
-| `music_mood` | `mystery`, `epic`, `sad`, `hope` (procedural music) |
+| `music_mood` | default mood for calm scenes: `mystery`, `curious`, `epic`, `sad`, `hope` |
 | `music_db` | music level under voice, default `-21` |
-| `youtube` | `titles` (3 options), `description` (SEO, keywords in first 2 lines), `tags`, `hashtags` |
+| `youtube` | ENGLISH: `titles` (3 options), `description` (SEO, keywords in first 2 lines), `tags`, `hashtags` |
 | `subscribe_at` | when the subscribe popup appears, fraction of length (default 0.45) |
 | `thumbnail` | `scene` (index), `at` (0-1), `text`, `tag`, `size` |
 | `sources` | list of URLs, printed in upload notes |
@@ -25,9 +25,10 @@ At 1.25x, ~170-180 spoken words = 1 minute. Keep the video between 4 and 10 minu
   "visual": {<any scene spec>}, "text": "BIG POP TEXT", "text_color": "red", "punch": ["zoom","flash","shake","boom"]}]`.
   `visual` replaces the scene picture while that line is spoken (match visuals to the dialogue). Write numbers/years in words in `say` (उन्नीस सौ उनतालीस), digits in `sub`.
 - `tag`: yellow paper tag top-left (date/place)
-- `chapter`: YouTube chapter title (auto timestamps)
+- `chapter`: YouTube chapter title in English (auto timestamps)
 - `sfx`: `whoosh` (default between scenes), `boom`, or `none`
-- `tension`: 0-1 heartbeat pulse in the music
+- `tension`: 0-1 (sets the music mood when `music` is not given)
+- `music`: `mystery|curious|tension|action|sad|hope|epic` (situational score, new per video)
 
 ## Scene types
 
