@@ -153,6 +153,7 @@ def render_video(story, scenes, total, wav_path, out_path):
            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", wav_path,
            "-c:v", "libx264", "-preset", os.environ.get("STUDIO_PRESET", "veryfast"),
            "-crf", os.environ.get("STUDIO_CRF", "19"), "-pix_fmt", "yuv420p",
+           "-af", "loudnorm=I=-14:TP=-1.5:LRA=7", "-ar", "48000",
            "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", out_path]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     prev_last = None

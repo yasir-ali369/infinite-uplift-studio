@@ -28,3 +28,5 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
   keeps viewers till the end.
 - New music every video, free sources, curious and changing with the situation.
 - Very good visualization with movement; follow the Zem TV format for now.
+- Voice: smooth, native, no AI feel; same voice quality and loudness throughout (it dipped in
+  places in the pilot). Language modern and easy Hindi/Urdu; difficult words in common English.

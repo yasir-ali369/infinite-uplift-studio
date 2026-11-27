@@ -1,0 +1,26 @@
+name: Voice samples
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install edge-tts
+      - run: python -m studio.voice_samples
+      - name: Publish samples
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete voice-samples --yes --cleanup-tag 2>/dev/null || true
+          gh release create voice-samples output/voice-samples/*.mp3 \
+            --title "Voice samples (sun kar ek voice chunein)" --latest=false \
+            --notes "Har voice 2 speed par: speed25% (1.25x) aur speed10%. Jo sab se natural lage uska naam Claude ko bata dein."

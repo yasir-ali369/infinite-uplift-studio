@@ -61,9 +61,18 @@ question to the audience. Titles use curiosity ("Why...", "The day...", "Downfal
   animation and a finger that taps it (turns grey "SUBSCRIBED"). No logo, no channel name.
 - Roman Urdu subtitles burned in; subtitles.srt also exported.
 
-## Language
-- Narration: Hindustani (Hindi/Urdu mix) with modern English words, written in Devanagari
-  in `say` so the Hindi voice reads it naturally. Subtitles in Roman Urdu in `sub`.
+## Language and voice
+- Narration: **easy, modern Hindustani** (simple Hindi/Urdu that everyone understands).
+  Replace any difficult Hindi or Urdu word with the common English word people actually use
+  (e.g. "plan", "deal", "border", "army", "president", "attack"). No bookish words like
+  "ख़ुदमुख़्तार", "मुनज़्ज़म", "तस्दीक़", "संगठित", "घोषित". Written in Devanagari in `say` so the voice
+  reads it naturally. Subtitles in Roman Urdu in `sub`.
+- Voice must sound smooth, native and **not AI-like**, with the **same loudness from start
+  to end** (no dips). The renderer levels every line, compresses the voice and normalises to
+  YouTube loudness (-14 LUFS). Pick the voice the owner approves from the "Voice samples"
+  release (Actions → Voice samples); default `hi-IN-MadhurNeural`.
+- Write for the ear: short sentences, natural pauses (`pause`), commas where a person
+  would breathe, no long lists in one line.
 
 ## Delivery
 - Videos are published as GitHub **Releases** ("Videos" on the repo page): mp4, thumbnail,

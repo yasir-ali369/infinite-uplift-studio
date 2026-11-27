@@ -53,7 +53,30 @@ def speak(text, voice, rate="+0%", pitch="+0Hz"):
     nz = np.where(np.abs(a) > 0.01)[0]
     if len(nz):
         a = a[max(0, nz[0] - int(0.03 * SR)): nz[-1] + int(0.08 * SR)]
-    return a
+    return level_line(a)
+
+
+def level_line(a, target_db=-20.0):
+    """Same loudness for every line (TTS lines come out at different levels)."""
+    voiced = a[np.abs(a) > 0.02]
+    if len(voiced) < SR * 0.1:
+        return a
+    rms = np.sqrt(np.mean(voiced ** 2))
+    g = 10 ** (target_db / 20) / (rms + 1e-9)
+    return np.clip(a * min(g, 8.0), -1, 1).astype(np.float32)
+
+
+def compress(x, thresh_db=-22.0, ratio=3.0, win=0.03):
+    """Gentle compressor so the voice stays even (no dips or jumps)."""
+    k = max(1, int(win * SR))
+    env = np.sqrt(np.convolve(x ** 2, np.ones(k) / k, mode="same")) + 1e-9
+    env_db = 20 * np.log10(env)
+    over = np.maximum(0, env_db - thresh_db)
+    gain_db = -over * (1 - 1 / ratio)
+    # smooth gain changes
+    gk = max(1, int(0.08 * SR))
+    gain_db = np.convolve(gain_db, np.ones(gk) / gk, mode="same")
+    return (x * 10 ** (gain_db / 20)).astype(np.float32)
 
 
 # --------------------------------------------------------------------------
@@ -210,7 +233,8 @@ def envelope(x, win=0.25):
 def mix(voice, music, sfx, music_db=-20, duck_db=-10):
     n = len(voice)
     music = music[:n] if len(music) >= n else np.pad(music, (0, n - len(music)))
-    v = voice / (np.abs(voice).max() + 1e-6) * 0.89
+    v = compress(voice)
+    v = v / (np.abs(v).max() + 1e-6) * 0.89
     env = envelope(v)
     env = env / (env.max() + 1e-6)
     duck = 10 ** ((duck_db * np.clip(env * 3, 0, 1)) / 20)
