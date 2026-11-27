@@ -30,3 +30,4 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - Very good visualization with movement; follow the Zem TV format for now.
 - Voice: smooth, native, no AI feel; same voice quality and loudness throughout (it dipped in
   places in the pilot). Language modern and easy Hindi/Urdu; difficult words in common English.
+- Channel is a general education channel: true stories, facts, science, health, current affairs, psychology, history. The pilot went into the History playlist.

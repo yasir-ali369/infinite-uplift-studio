@@ -15,7 +15,10 @@
 - Goal: keep viewers watching till the end. End with a lesson and a question for comments.
 
 ## Content
-- Niche: history facts, incidents, curious "ansuni" stories (Zem TV style storytelling).
+- Niche: general **education** channel in Hindi/Urdu: true stories, history, facts, science,
+  health, psychology, current affairs, general knowledge (Zem TV style storytelling).
+- Each video goes in its topic playlist (e.g. "Untold History & True Stories"); suggest the
+  playlist in the upload notes.
 - 100% original: own script, own animation, free voice, free stock. Never reuse other creators' videos.
 - Every video must be unique: different hook style, visual mix and pacing each time.
 - Facts must be researched and sourced. No made-up details.
