@@ -164,13 +164,23 @@ def fetch(query, kind="video", index=0, source=None):
         path = commons_photo(query, index)
         if path:
             return path, "image"
-    order = ([pexels_video, pixabay_video, pexels_photo, pixabay_photo] if kind == "video"
-             else [pexels_photo, pixabay_photo, pexels_video, pixabay_video])
+    # Owner rule: use BOTH APIs. Alternate which one goes first per query, and never reuse a clip in one video.
+    first_pixabay = int(hashlib.md5(query.encode()).hexdigest(), 16) % 2 == 1
+    vids = [pixabay_video, pexels_video] if first_pixabay else [pexels_video, pixabay_video]
+    pics = [pixabay_photo, pexels_photo] if first_pixabay else [pexels_photo, pixabay_photo]
+    order = vids + pics if kind == "video" else pics + vids
     for fn in order:
-        path = fn(query, index)
-        if path:
-            return path, ("video" if path.endswith(".mp4") else "image")
+        for i in range(index, index + 6):
+            path = fn(query, i)
+            if not path:
+                break
+            if path not in USED:
+                USED.add(path)
+                return path, ("video" if path.endswith(".mp4") else "image")
     return None, None
+
+
+USED = set()  # clips already used in this render
 
 
 def _cover(img):

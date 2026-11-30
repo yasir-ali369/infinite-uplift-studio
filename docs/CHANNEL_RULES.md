@@ -112,3 +112,13 @@ question to the audience. Titles use curiosity ("Why...", "The day...", "Downfal
   (Stock credits are only written in upload.txt for the owner's record. Only no-attribution licences are used.)
 - **Copyright:** never draw or show other companies' characters, logos or game/film footage (e.g. GTA's
   Jason/Lucia, Rockstar logo). Use original characters and a matching theme instead.
+
+## Visual variety rules (owner, 2026-11-30, after video 003)
+- **Every sentence (line) gets a NEW visual**: a new animation setup OR a new stock clip. Never keep the same
+  picture for the next line. Only the **characters** may repeat (same look all video).
+- **Mix stock + animation all through the video**: at least ~40% of lines are real stock clips (Pexels AND
+  Pixabay are both used, the tool alternates them and never reuses a clip), so the video does not look fully animated.
+- **Never repeat an animation/background**, especially in the hook: what the audience sees in the first
+  30 sec must NOT come back before the middle. Example of the mistake: the car/traffic animation was used again
+  and again (city/neon backgrounds have traffic; car chases): max 2 car scenes per video.
+- Before pushing, run `python -m studio.check stories/NNN-slug` and fix every FAIL (and the WARNs).

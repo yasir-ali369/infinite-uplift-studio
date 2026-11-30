@@ -19,17 +19,19 @@ his own topic, his rough story idea, or trending-topic research (offer 3-5 resea
    put the source URLs in `sources`. If sources disagree, say so in the script.
 3. Write `stories/NNN-slug/story.json` (next free number) following `docs/STORY_FORMAT.md`
    and every rule in `docs/CHANNEL_RULES.md`.
-4. Preview locally before pushing (no voice/stock in the sandbox):
+4. Run `python -m studio.check stories/NNN-slug` (owner's variety rules: new visual every line, 40%+ stock,
+   no repeated animation, hook looks not reused before the middle). Fix every FAIL.
+5. Preview locally before pushing (no voice/stock in the sandbox):
    `STUDIO_OFFLINE=1 STUDIO_SCALE=0.5 python -m studio.render stories/NNN-slug`
    and look at frames (ffmpeg -ss ... -frames:v 1).
-5. Commit and push to `main`. The "Render video" GitHub Action renders it (~20-30 min),
+6. Commit and push to `main`. The "Render video" GitHub Action renders it (~20-30 min),
    publishes it under **Releases** (mp4, thumbnail, subtitles.srt, upload.txt) and deletes the
    oldest videos when there are more than 20.
-6. Watch the run with `gh run list` / `gh run view`. When done, read the job log: it prints
+7. Watch the run with `gh run list` / `gh run view`. When done, read the job log: it prints
    upload.txt between `===== UPLOAD NOTES` and `===== END NOTES =====`.
-7. Send the owner in chat, each in its own code block: **Titles**, **Description**
+8. Send the owner in chat, each in its own code block: **Titles**, **Description**
    (English, SEO, with real chapter timestamps), **Tags** (English), **Settings**. Plus the Releases link.
-8. Be honest: Claude cannot watch or hear the final video (downloads are blocked in the
+9. Be honest: Claude cannot watch or hear the final video (downloads are blocked in the
    sandbox). Say what was checked (preview frames, logs) and ask the owner to review.
 
 ## Code map

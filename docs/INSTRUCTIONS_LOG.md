@@ -43,3 +43,6 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - Relevant sound effect whenever something new appears (example: "destroyed" = glass breaking).
 - Narrator: energetic per situation, smooth, fluent, native, modern words.
 - Description must not say we used stock footage/animation or how the video was made.
+- (after 003) Use much more stock video from both APIs (Pexels + Pixabay), mixed with animation, so the video is not all animated.
+- Every sentence needs a new visual (new animation or new stock clip). Do not repeat animations (the car animation was repeated, even in the hook). Audience wants everything new except the characters.
+- Added `studio/check.py` to enforce this before every push.
