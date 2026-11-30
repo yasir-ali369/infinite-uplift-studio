@@ -409,15 +409,31 @@
    ]
   },
   {
-   "type": "stock",
-   "query": "comic book collection plastic bags",
-   "look": "plain",
+   "type": "stage",
+   "bg": "hall",
+   "mood": "grey",
    "chapter": "1996: Marvel diwaliya",
+   "book": {
+    "title": "COMICS = INVESTMENT?",
+    "sub": "1990s",
+    "price": "$$$",
+    "color": "#b8862b",
+    "x": 0.5,
+    "y": 0.45,
+    "w": 300
+   },
    "music": "tension",
    "tension": 0.4,
-   "fallback": {
-    "bg": "store",
-    "mood": "day"
+   "crowd": {
+    "type": [
+     "shopper_m",
+     "shopper_f",
+     "fan_m"
+    ],
+    "n": 7,
+    "y": 0.95,
+    "height": 320,
+    "action": "cheer"
    },
    "lines": [
     {
@@ -2029,13 +2045,18 @@
       "notify"
      ],
      "visual": {
-      "type": "stock",
-      "query": "person booking tickets on smartphone",
-      "kind": "video",
-      "look": "plain",
-      "fallback": {
-       "bg": "office",
-       "mood": "night"
+      "type": "stage",
+      "bg": "cinema",
+      "mood": "night",
+      "screen": {
+       "kind": "phone",
+       "title": "BOOKED",
+       "title_color": "green",
+       "x": 0.5,
+       "y": 0.56,
+       "w": 320,
+       "text": "17 DEC\nDAY 1 SHOW\n\nHOUSEFULL\n2 LAKH+ TICKETS",
+       "size": 34
       }
      }
     },
@@ -2115,13 +2136,18 @@
       "pop"
      ],
      "visual": {
-      "type": "stock",
-      "query": "person typing comment on phone",
-      "kind": "video",
-      "look": "plain",
-      "fallback": {
-       "bg": "office",
-       "mood": "dusk"
+      "type": "stage",
+      "bg": "gamer_room",
+      "mood": "night",
+      "screen": {
+       "kind": "phone",
+       "title": "COMMENTS",
+       "title_color": "purple",
+       "x": 0.5,
+       "y": 0.56,
+       "w": 320,
+       "text": "Haan, tootega!\n\nNahi, Endgame\nhi king hai\n\nAap ka jawab?",
+       "size": 34
       }
      }
     },
