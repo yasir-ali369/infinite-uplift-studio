@@ -315,14 +315,9 @@ def write_upload_notes(story, scenes, total, path):
         desc.append("📚 Sources:")
         desc += story["sources"]
         desc.append("")
-    credits = sorted(set(stock.CREDITS))
-    if credits:
-        desc.append("🎞️ Stock footage / photos:")
-        desc += credits
-        desc.append("")
-    desc.append("🎵 Music: original (Infinite Uplift Studio)")
+    # Owner rule: the description never says how the video was made (no stock/animation/music lines).
     if yt.get("hashtags"):
-        desc += ["", " ".join(yt["hashtags"])]
+        desc += [" ".join(yt["hashtags"])]
     tags = yt.get("tags", [])
     keep = []
     for tg in tags:  # YouTube tag box limit is 500 characters
@@ -333,6 +328,8 @@ def write_upload_notes(story, scenes, total, path):
     lines += ["", "===== DESCRIPTION =====", "\n".join(desc).strip(), "",
               "===== TAGS =====", ", ".join(keep), "",
               "===== SETTINGS =====", SETTINGS, "",
+              "===== STOCK USED (sirf record ke liye, description mein NAHI daalna) =====",
+              "\n".join(sorted(set(stock.CREDITS))) or "-", "",
               f"Length: {fmt_ts(total)}"]
     with open(path, "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines))

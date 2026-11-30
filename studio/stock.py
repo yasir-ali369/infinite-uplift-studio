@@ -122,7 +122,8 @@ def pixabay_video(query, index=0):
     return path
 
 
-COMMONS_OK = ("public domain", "pd", "cc0", "cc by 1", "cc by 2", "cc by 3", "cc by 4", "cc-by")
+# Only licences that need NO attribution (owner rule: description never mentions stock/how it was made)
+COMMONS_OK = ("public domain", "pd", "cc0")
 
 
 def commons_photo(query, index=0):

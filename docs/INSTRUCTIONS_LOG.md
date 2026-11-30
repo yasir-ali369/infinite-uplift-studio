@@ -35,3 +35,11 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - Video 002: Black Friday history (1869 gold panic + Philadelphia police origin), combined into one video.
 - If a story has two versions, keep both in front of the audience.
 - Owner trusts Claude with hook and structure (already in the rules); propose ideas first, build after approval.
+
+## 2026-11-30
+- Next video: GTA 6 (trending). Owner wants game theme, energetic narration, unique question hook.
+- Engaging, non-repetitive animation; same character keeps the same costume; smart stock use.
+- Hook first 30 sec: fast-changing visuals. Music throughout, matching the situation.
+- Relevant sound effect whenever something new appears (example: "destroyed" = glass breaking).
+- Narrator: energetic per situation, smooth, fluent, native, modern words.
+- Description must not say we used stock footage/animation or how the video was made.

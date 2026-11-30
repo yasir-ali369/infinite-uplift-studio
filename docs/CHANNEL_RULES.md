@@ -93,3 +93,22 @@ question to the audience. Titles use curiosity ("Why...", "The day...", "Downfal
 - **Titles, description, tags and chapter names are in ENGLISH**, SEO-friendly: main keyword
   in the title and first two lines of the description, relevant keywords only (no spam),
   3-5 hashtags at the end. Settings notes for the owner stay in Roman Urdu.
+
+## Engagement rules (owner, 2026-11-30)
+- **Animation and graphics must be engaging and NOT repetitive.** Do not reuse the same scene/pose/card
+  again and again unless the story needs it. Every scene should look different from the last one.
+- **Same character = same look.** A recurring person keeps the same costume all video (a priest always in a
+  priest's robe, a police officer always in uniform) and his actions match what the line says.
+- **Use stock footage intelligently:** only when the clip really matches the line; otherwise animation.
+- **Hook (first ~30 sec): visuals change fast** (new visual every 2-4 sec: cuts, pop text, zooms, new elements).
+- **Music all through the video**, in the background, changing with the situation (tension, sad, hope, action).
+- **Sound effects:** whenever something NEW appears on screen (tag, card, character, animation) play a
+  relevant sound. Match the meaning: something destroyed = glass breaking, money = cash register/coins,
+  crash = impact, phone/notification = pop, police = siren, crowd = murmur, etc.
+- **Narrator voice:** energetic ("josh") and following the situation (fast/excited in action, calm/slow in
+  sad parts), smooth, fluent, native-sounding, never stuck or robotic; modern easy Hindi/Urdu with common
+  English words.
+- **Description:** never mention stock footage, animation, music source or how the video was made.
+  (Stock credits are only written in upload.txt for the owner's record. Only no-attribution licences are used.)
+- **Copyright:** never draw or show other companies' characters, logos or game/film footage (e.g. GTA's
+  Jason/Lucia, Rockstar logo). Use original characters and a matching theme instead.
