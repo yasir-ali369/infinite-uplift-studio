@@ -50,3 +50,6 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - Stock video must match the sentence, no irrelevant visual. Narration engaging. Every video: question hook + subscribe button.
 - QA before every render (studio.check now also runs in GitHub Actions). Keep GitHub organized (docs/VIDEOS.md).
 - Next: video 004 Galwan Valley (film Maatrubhumi releases 4 Dec 2026); re-render 003 GTA with new visuals.
+- Next video 005: Marvel, bankruptcy to billions, before Avengers: Doomsday (India 17 Dec, worldwide 18 Dec).
+- No logos: write the company/hero NAME big on a plain colour background instead. No lookalike heroes, no actor photos.
+- Upload schedule (one video every Friday): 4 Dec = GTA 6 (003), 11 Dec = Galwan (004), 18 Dec = Marvel (005).

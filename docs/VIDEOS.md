@@ -9,5 +9,8 @@ Every video has its own folder in `stories/` (script + visuals in `story.json`).
 | 002 | `stories/002-black-friday-ka-sach` | Black Friday: 1869 gold scam + Philadelphia police | Facts and Figures | Rendered, uploaded |
 | 003 | `stories/003-gta-6-13-saal-ka-intezaar` | GTA 6: 13 years of waiting, records, leak, delays | Facts and Figures | Re-rendered with new visual rules (48% stock) |
 | 004 | `stories/004-galwan-valley-ki-raat` | Galwan Valley clash 2020 (film Maatrubhumi, 4 Dec 2026) | History | Rendered (52% stock) |
+| 005 | `stories/005-marvel-diwaliya-se-billions` | Marvel: bankruptcy (1996) to $4B, Avengers: Doomsday | Facts and Figures | Rendered (46% stock) |
+
+**Upload schedule (Fridays):** 4 Dec: 003 GTA 6 · 11 Dec: 004 Galwan · 18 Dec: 005 Marvel
 
 Update this table with every new video.

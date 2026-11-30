@@ -1,0 +1,2186 @@
+{
+ "slug": "005-marvel-diwaliya-se-billions",
+ "title": "Marvel: Diwaliya Se Billions",
+ "voice": "hi-IN-MadhurNeural",
+ "music_mood": "curious",
+ "music_db": -21,
+ "subscribe_at": 0.5,
+ "thumbnail": {
+  "at": 0.5,
+  "text": "DIWALIYA SE $4 BILLION",
+  "tag": "MARVEL KI SACHI KAHANI",
+  "size": 140,
+  "visual": {
+   "type": "stage",
+   "bg": "lot",
+   "mood": "dusk",
+   "studios": [
+    {
+     "name": "MARVEL",
+     "color": "#c0392b",
+     "x": 0.7,
+     "w": 600,
+     "h": 460,
+     "stamp": "BANKRUPT",
+     "stamp_at": 0.0
+    }
+   ],
+   "chars": [
+    {
+     "type": "hero_a",
+     "x": 0.25,
+     "y": 0.95,
+     "height": 520
+    }
+   ]
+  }
+ },
+ "youtube": {
+  "titles": [
+   "Marvel Was Bankrupt in 1996. How Did It Become a $4 Billion Company? | Story Before Avengers: Doomsday",
+   "How Marvel Went From Bankruptcy to Billions | Sony's $25 Million Mistake & Iron Man's Big Gamble",
+   "Marvel Ki Sachi Kahani: Diwaliya Se $4 Billion Tak | Avengers Doomsday Special"
+  ],
+  "description": "In 1996 Marvel filed for bankruptcy. Just 13 years later Disney bought it for $4 billion. How did a broke comic book company turn into the biggest film franchise in the world, and why did tickets for Avengers: Doomsday sell in crores a month before release?\n\nThis is the true business story of Marvel: Timely Comics and the 10-cent Marvel Comics #1 in 1939, the heroes of the 1960s, the comics bubble and the bankruptcy of 27 December 1996, selling the film rights of Spider-Man, X-Men, Hulk and Blade, the $25,000 Blade deal, Sony's famous $25 million decision, Iron Man being called a lousy property, the $525 million loan with heroes as collateral, Iron Man's $585 million in 2008, Disney's $4 billion deal and Steve Jobs' role, who really saved Marvel, and Robert Downey Jr.'s return as Doctor Doom in Avengers: Doomsday (India 17 December, worldwide 18 December 2026).\n\nWhere sources give different numbers, we show you every version.\n\nWill Avengers: Doomsday break Endgame's opening record? Tell us in the comments and subscribe to Infinite Uplift for more facts and true stories.\n\nThis is an independent facts video. Not affiliated with Marvel, Disney, Sony or any studio. All names belong to their owners.",
+  "hashtags": [
+   "#Marvel",
+   "#AvengersDoomsday",
+   "#DoctorDoom",
+   "#FactsAndFigures",
+   "#TrueStory"
+  ],
+  "tags": [
+   "marvel",
+   "marvel history",
+   "marvel bankruptcy",
+   "marvel bankrupt 1996",
+   "how marvel became successful",
+   "avengers doomsday",
+   "avengers doomsday india",
+   "doctor doom",
+   "robert downey jr doctor doom",
+   "disney marvel 4 billion",
+   "sony marvel 25 million",
+   "iron man 2008",
+   "marvel story in hindi",
+   "marvel story in urdu",
+   "mcu history",
+   "facts and figures",
+   "infinite uplift"
+  ]
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Marvel_Comics_1",
+  "https://en.wikipedia.org/wiki/Timely_Comics",
+  "https://en.wikipedia.org/wiki/Marvel_Entertainment",
+  "https://screencrush.com/marvel-bankruptcy-billions/",
+  "https://www.denofgeek.com/movies/how-marvel-went-from-bankruptcy-to-billions/",
+  "https://www.lovemoney.com/gallerylist/527909/how-marvel-went-from-broke-to-billions",
+  "https://www.slate.com/business/2012/09/marvel-comics-and-the-movies-the-business-story-behind-the-avengers.html",
+  "https://www.hollywoodreporter.com/features/marvel-studios-origin-secrets-revealed-889795",
+  "https://www.science20.com/content/the_marvel_mcu_was_so_tenuous_the_company_had_to_take_out_a_loan_to_make_a_film_and_used_the_characters_as_collateral",
+  "https://comicbook.com/marvel/news/sony-turned-down-marvel-movie-rights-25-million/",
+  "https://qz.com/1209392/sony-turned-down-the-rights-to-black-panther-and-the-avengers-in-1998",
+  "https://www.slashfilm.com/556316/sony-marvel-deal/",
+  "https://cinemablend.com/news/2312272/why-sony-only-bought-the-rights-to-spider-man-from-marvel",
+  "https://www.boxofficemojo.com/article/ed4017554436",
+  "https://www.superherohype.com/?p=89471",
+  "https://comicbook.com/marvel/news/marvel-studios-almost-died-2000s-recession",
+  "https://www.gamesradar.com/new-line-cinema-iron-man-mcu",
+  "https://www.cbr.com/apple-steve-jobs-disney-marvel-acquisition/",
+  "https://www.slashfilm.com/1466501/marvel-mcu-disney-deal-steve-jobs-phone-call",
+  "https://www.slashfilm.com/569328/steve-jobs-thought-iron-man-2-sucked/",
+  "https://businessinsider.in/tech/news/before-his-death-steve-jobs-told-bob-iger-to-retire-from-disney-and-try-to-enjoy-the-good-things-in-life-report/amp_articleshow/113185694.cms",
+  "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+  "https://www.sacnilk.com/news/avengers-doomsday-india-release-date-preponed-to-december-17-one-day-before-the-us",
+  "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_First_Day_Advance_Booking_Report",
+  "https://www.hollywoodreporterindia.com/features/insight/avengers-doomsday-nears-15-crore-in-india-presales-a-month-ahead-of-release",
+  "https://www.esquireindia.co.in/entertainment/at-the-movies/avengers-doomsday-advance-booking-open-today-ticket-price-in-india-rs-420-up-to-rs-1500-bookmyshow-district",
+  "https://www.hollywoodreporter.com/heat-vision/avengers-endgame-passes-avatar-become-no-1-film-all-time-1225121",
+  "https://gulfnews.com/entertainment/how-much-has-avengers-endgame-earned-the-full-7-year-box-office-total-as-it-chases-avatar-again-1.500690401"
+ ],
+ "scenes": [
+  {
+   "type": "stock",
+   "query": "comic books stack colorful",
+   "look": "plain",
+   "chapter": "Intro",
+   "music": "hype",
+   "tension": 0.5,
+   "fallback": {
+    "bg": "office",
+    "mood": "night"
+   },
+   "lines": [
+    {
+     "say": "जो कंपनी उन्नीस सौ छियानवे में दिवालिया हो चुकी थी, वो सिर्फ़ तेरह साल बाद, चार बिलियन डॉलर में कैसे बिकी?",
+     "sub": "Jo company 1996 mein diwaliya ho chuki thi, woh sirf 13 saal baad, 4 billion dollar mein kaise biki?",
+     "energy": "high",
+     "text": "DIWALIYA SE $4 BILLION?",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "जिस हीरो को एक स्टूडियो ने बेकार कहकर ठुकरा दिया, उसी ने मार्वल को कैसे बचाया?",
+     "sub": "Jis hero ko ek studio ne bekaar keh kar thukra diya, usi ne Marvel ko kaise bachaya?",
+     "energy": "high",
+     "text": "'BEKAAR' HERO?",
+     "text_color": "red",
+     "punch": [
+      "shake"
+     ],
+     "sfx": [
+      "glass"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "man crumpling paper throwing trash",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "सोनी ने लगभग सारे हीरोज़, सिर्फ़ पच्चीस मिलियन डॉलर में लेने से इनकार क्यों कर दिया?",
+     "sub": "Sony ne taqreeban saare heroes, sirf 25 million dollar mein lene se inkaar kyun kar diya?",
+     "text": "$25 MILLION: NO?",
+     "sfx": [
+      "riser"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "counting dollar bills hands",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "exchange",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "और एवेंजर्स की नई फ़िल्म के टिकट, रिलीज़ से एक महीना पहले ही, करोड़ों में क्यों बिक गए?",
+     "sub": "Aur Avengers ki nayi film ke tickets, release se ek mahina pehle hi, croron mein kyun bik gaye?",
+     "text": "CRORON KI BOOKING!",
+     "text_color": "yellow",
+     "sfx": [
+      "cash"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "cinema ticket counter queue people",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "store",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "आज की कहानी, मार्वल की। दिवालिया होने से, बिलियंस तक का सफ़र।",
+     "sub": "Aaj ki kahani, Marvel ki. Diwaliya hone se, billions tak ka safar.",
+     "energy": "high",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "audience watching movie cinema dark",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MARVEL: DIWALIYA SE BILLIONS",
+   "kicker": "SACHI KAHANI",
+   "sub": "1939 se Avengers: Doomsday tak",
+   "bg": "stage",
+   "mood": "night",
+   "sfx": "boom",
+   "music": "curious",
+   "lines": [
+    {
+     "say": "चलिए, शुरुआत से चलते हैं।",
+     "sub": "Chaliye, shuruaat se chalte hain.",
+     "energy": "high"
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "vintage printing press newspaper",
+   "look": "sepia",
+   "chapter": "1939: Ek 10 cent ki comic",
+   "music": "curious",
+   "tag": "NEW YORK, AMERICA",
+   "fallback": {
+    "bg": "town",
+    "mood": "day"
+   },
+   "lines": [
+    {
+     "say": "साल उन्नीस सौ उनतालीस। न्यूयॉर्क। मार्टिन गुडमैन नाम का एक पब्लिशर, सस्ती मैगज़ीन छापता था।",
+     "sub": "Saal 1939. New York. Martin Goodman naam ka ek publisher, sasti magazines chhapta tha.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "उसने एक नई कंपनी खोली, टाइमली कॉमिक्स। और निकाली एक कॉमिक: मार्वल कॉमिक्स नंबर वन। क़ीमत, सिर्फ़ दस सेंट।",
+     "sub": "Us ne ek nayi company kholi, Timely Comics. Aur nikaali ek comic: Marvel Comics number 1. Qeemat, sirf 10 cent.",
+     "text": "10 CENT",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "day",
+      "book": {
+       "title": "MARVEL COMICS #1",
+       "sub": "1939",
+       "price": "10c",
+       "color": "#2a6fb0",
+       "x": 0.62,
+       "y": 0.56
+      },
+      "chars": [
+       {
+        "type": "publisher",
+        "x": 0.25,
+        "action": "talk"
+       }
+      ]
+     }
+    },
+    {
+     "say": "पहली छपाई की लगभग अस्सी हज़ार कॉपियाँ, फ़ौरन बिक गईं। दूसरी छपाई, आठ लाख। कुल मिलाकर, क़रीब नौ लाख।",
+     "sub": "Pehli chhapai ki taqreeban 80 hazaar copies, foran bik gayin. Doosri chhapai, 8 lakh. Kul mila kar, qareeb 9 lakh.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "80,000",
+        "small": "Pehli printing",
+        "color": "green"
+       },
+       {
+        "big": "800,000",
+        "small": "Doosri printing",
+        "color": "yellow"
+       },
+       {
+        "big": "~9 LAKH",
+        "small": "Total",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और आज? उसी कॉमिक की एक कॉपी, दो हज़ार बाईस में, चौबीस लाख डॉलर में बिकी।",
+     "sub": "Aur aaj? Usi comic ki ek copy, 2022 mein, 24 lakh dollar mein biki.",
+     "energy": "high",
+     "sfx": [
+      "cash"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "dusk",
+      "board": {
+       "label": "10 CENT KI COMIC, 2022 MEIN",
+       "from": 0.1,
+       "to": 2400000,
+       "prefix": "$",
+       "y": 0.45
+      }
+     }
+    },
+    {
+     "say": "फिर उन्नीस सौ साठ के दशक में, स्टैन ली, जैक किर्बी और स्टीव डिटको जैसे लोगों ने, नए हीरो बनाए।",
+     "sub": "Phir 1960s mein, Stan Lee, Jack Kirby aur Steve Ditko jaise logon ne, naye heroes banaye.",
+     "visual": {
+      "type": "stock",
+      "query": "artist drawing sketch pencil paper",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "फ़ैंटास्टिक फ़ोर, स्पाइडर-मैन, हल्क, आयरन मैन, और एवेंजर्स। सब कुछ ही सालों में।",
+     "sub": "Fantastic Four, Spider-Man, Hulk, Iron Man, aur Avengers. Sab kuch hi saalon mein.",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "day",
+      "namecard": [
+       {
+        "text": "FANTASTIC FOUR",
+        "bg": "#3a5068",
+        "w": 560,
+        "size": 70,
+        "x": 0.3,
+        "y": 0.4,
+        "at": 0.0
+       },
+       {
+        "text": "SPIDER-MAN",
+        "bg": "#3a5068",
+        "w": 560,
+        "size": 70,
+        "x": 0.7,
+        "y": 0.4,
+        "at": 0.15
+       },
+       {
+        "text": "HULK",
+        "bg": "#3a5068",
+        "w": 360,
+        "size": 70,
+        "x": 0.2,
+        "y": 0.62,
+        "at": 0.3
+       },
+       {
+        "text": "IRON MAN",
+        "bg": "#3a5068",
+        "w": 480,
+        "size": 70,
+        "x": 0.5,
+        "y": 0.62,
+        "at": 0.45
+       },
+       {
+        "text": "AVENGERS",
+        "bg": "#3a5068",
+        "w": 480,
+        "size": 70,
+        "x": 0.8,
+        "y": 0.62,
+        "at": 0.6
+       }
+      ]
+     }
+    },
+    {
+     "say": "इन हीरोज़ की ख़ास बात? वो परफ़ेक्ट नहीं थे। किराया, नौकरी, घर के झगड़े। लोगों को लगा, ये तो हम जैसे हैं।",
+     "sub": "In heroes ki khaas baat? Woh perfect nahi the. Kiraya, naukri, ghar ke jhagre. Logon ko laga, yeh to hum jaise hain.",
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "hero_a",
+        "x": 0.35,
+        "action": "talk"
+       },
+       {
+        "type": "artist",
+        "x": 0.65,
+        "flip": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "comic book collection plastic bags",
+   "look": "plain",
+   "chapter": "1996: Marvel diwaliya",
+   "music": "tension",
+   "tension": 0.4,
+   "fallback": {
+    "bg": "store",
+    "mood": "day"
+   },
+   "lines": [
+    {
+     "say": "उन्नीस सौ नब्बे के दशक में, कॉमिक्स का बबल आया। लोग कॉमिक्स को इन्वेस्टमेंट समझ कर, ढेरों में ख़रीदने लगे।",
+     "sub": "1990s mein, comics ka bubble aaya. Log comics ko investment samajh kar, dheron mein khareedne lage.",
+     "sfx": [
+      "coins"
+     ]
+    },
+    {
+     "say": "लेकिन बबल फूटा। बिक्री गिर गई। और कंपनी पर क़र्ज़ बढ़ता चला गया।",
+     "sub": "Lekin bubble phoota. Bikri gir gayi. Aur company par qarz barhta chala gaya.",
+     "energy": "high",
+     "sfx": [
+      "glass"
+     ],
+     "punch": [
+      "shake"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "stock market crash red numbers screen",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "exchange",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "मार्वल का शेयर, जो कभी पैंतीस डॉलर से ऊपर था, गिरकर सिर्फ़ दो डॉलर अड़तीस सेंट रह गया। और कंपनी पर, छह सौ दस मिलियन डॉलर का क़र्ज़।",
+     "sub": "Marvel ka share, jo kabhi 35 dollar se upar tha, gir kar sirf 2 dollar 38 cent reh gaya. Aur company par, 610 million dollar ka qarz.",
+     "sfx": [
+      "thud"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "falling stock chart graph red",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "exchange",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "और सत्ताईस दिसंबर, उन्नीस सौ छियानवे को, मार्वल ने बैंकरप्सी फ़ाइल कर दी।",
+     "sub": "Aur 27 December 1996 ko, Marvel ne bankruptcy file kar di.",
+     "energy": "sad",
+     "sfx": [
+      "thud"
+     ],
+     "text": "27 DEC 1996",
+     "visual": {
+      "type": "stage",
+      "bg": "lot",
+      "mood": "dusk",
+      "studios": [
+       {
+        "name": "MARVEL",
+        "color": "#c0392b",
+        "x": 0.5,
+        "w": 560,
+        "h": 440,
+        "stamp": "BANKRUPT",
+        "stamp_at": 0.35,
+        "shake": true
+       }
+      ]
+     }
+    },
+    {
+     "say": "एक तिहाई से ज़्यादा मुलाज़िम, नौकरी से निकाल दिए गए।",
+     "sub": "Ek tihai se zyada mulazim, naukri se nikaal diye gaye.",
+     "energy": "sad",
+     "visual": {
+      "type": "stock",
+      "query": "office worker carrying box leaving",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "और मज़े की बात, उस वक़्त मार्वल का सब से बड़ा क़र्ज़ा किस का था? डिज़्नी का। सत्रह लाख डॉलर।",
+     "sub": "Aur mazay ki baat, us waqt Marvel ka sab se bara qarza kis ka tha? Disney ka. 17 lakh dollar.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "exchange",
+      "mood": "dusk",
+      "board": {
+       "label": "SAB SE BARA QARZ: DISNEY",
+       "from": 0,
+       "to": 1700000,
+       "prefix": "$",
+       "color": "red",
+       "y": 0.44
+      }
+     }
+    },
+    {
+     "say": "कंपनी किस के हाथ जाए, इस पर अदालत में लंबी जंग चली।",
+     "sub": "Company kis ke haath jaye, is par adaalat mein lambi jang chali.",
+     "sfx": [
+      "thud"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "courtroom judge gavel",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "आख़िर उन्नीस सौ अट्ठानवे में, खिलौने बनाने वाली कंपनी टॉय बिज़ के साथ मर्जर हुआ। और कंट्रोल आया आइक पर्लमटर और अवी अराद के हाथ।",
+     "sub": "Aakhir 1998 mein, khilone banane wali company Toy Biz ke saath merger hua. Aur control aaya Ike Perlmutter aur Avi Arad ke haath.",
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "fixer",
+        "x": 0.35,
+        "action": "talk"
+       },
+       {
+        "type": "producer",
+        "x": 0.65,
+        "flip": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "lot",
+   "mood": "day",
+   "chapter": "Heroes ki sale",
+   "music": "curious",
+   "studios": [
+    {
+     "name": "MARVEL",
+     "color": "#c0392b",
+     "x": 0.14,
+     "w": 360,
+     "h": 280
+    },
+    {
+     "name": "SONY",
+     "color": "#1f5fa8",
+     "x": 0.42,
+     "w": 330,
+     "h": 280,
+     "at": 0.05
+    },
+    {
+     "name": "FOX",
+     "color": "#b8862b",
+     "x": 0.66,
+     "w": 300,
+     "h": 280,
+     "at": 0.1
+    },
+    {
+     "name": "UNIVERSAL",
+     "color": "#3d4f7d",
+     "x": 0.88,
+     "w": 300,
+     "h": 280,
+     "at": 0.15
+    }
+   ],
+   "lines": [
+    {
+     "say": "कंपनी को पैसा चाहिए था। तो मार्वल ने अपने हीरोज़ के फ़िल्म राइट्स, दूसरे स्टूडियोज़ को बेचने शुरू कर दिए।",
+     "sub": "Company ko paisa chahiye tha. To Marvel ne apne heroes ke film rights, doosre studios ko bechne shuru kar diye.",
+     "sfx": [
+      "whoosh"
+     ]
+    },
+    {
+     "say": "स्पाइडर-मैन गया, सोनी के पास।",
+     "sub": "Spider-Man gaya, Sony ke paas.",
+     "energy": "high",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "lot",
+      "mood": "day",
+      "studios": [
+       {
+        "name": "MARVEL",
+        "color": "#c0392b",
+        "x": 0.14,
+        "w": 360,
+        "h": 280
+       },
+       {
+        "name": "SONY",
+        "color": "#1f5fa8",
+        "x": 0.42,
+        "w": 330,
+        "h": 280,
+        "at": 0.05
+       },
+       {
+        "name": "FOX",
+        "color": "#b8862b",
+        "x": 0.66,
+        "w": 300,
+        "h": 280,
+        "at": 0.1
+       },
+       {
+        "name": "UNIVERSAL",
+        "color": "#3d4f7d",
+        "x": 0.88,
+        "w": 300,
+        "h": 280,
+        "at": 0.15
+       }
+      ],
+      "transfer": [
+       {
+        "text": "SPIDER-MAN",
+        "color0": "#c0392b",
+        "color": "#1f5fa8",
+        "from": [
+         0.14,
+         0.52
+        ],
+        "to": [
+         0.42,
+         0.48
+        ],
+        "at": 0.15,
+        "until": 0.6,
+        "w": 400,
+        "size": 60
+       }
+      ]
+     }
+    },
+    {
+     "say": "एक्स-मेन, फ़ैंटास्टिक फ़ोर और डेयरडेविल, गए फ़ॉक्स के पास।",
+     "sub": "X-Men, Fantastic Four aur Daredevil, gaye Fox ke paas.",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "lot",
+      "mood": "day",
+      "studios": [
+       {
+        "name": "MARVEL",
+        "color": "#c0392b",
+        "x": 0.14,
+        "w": 360,
+        "h": 280
+       },
+       {
+        "name": "SONY",
+        "color": "#1f5fa8",
+        "x": 0.42,
+        "w": 330,
+        "h": 280,
+        "at": 0.05
+       },
+       {
+        "name": "FOX",
+        "color": "#b8862b",
+        "x": 0.66,
+        "w": 300,
+        "h": 280,
+        "at": 0.1
+       },
+       {
+        "name": "UNIVERSAL",
+        "color": "#3d4f7d",
+        "x": 0.88,
+        "w": 300,
+        "h": 280,
+        "at": 0.15
+       }
+      ],
+      "transfer": [
+       {
+        "text": "X-MEN",
+        "color0": "#c0392b",
+        "color": "#b8862b",
+        "from": [
+         0.14,
+         0.52
+        ],
+        "to": [
+         0.66,
+         0.31
+        ],
+        "at": 0.05,
+        "until": 0.4,
+        "w": 400,
+        "size": 60
+       },
+       {
+        "text": "FANTASTIC FOUR",
+        "color0": "#c0392b",
+        "color": "#b8862b",
+        "from": [
+         0.14,
+         0.52
+        ],
+        "to": [
+         0.66,
+         0.4
+        ],
+        "at": 0.25,
+        "until": 0.6,
+        "w": 460,
+        "size": 60
+       },
+       {
+        "text": "DAREDEVIL",
+        "color0": "#c0392b",
+        "color": "#b8862b",
+        "from": [
+         0.14,
+         0.52
+        ],
+        "to": [
+         0.66,
+         0.49
+        ],
+        "at": 0.45,
+        "until": 0.8,
+        "w": 400,
+        "size": 60
+       }
+      ]
+     }
+    },
+    {
+     "say": "हल्क की फ़िल्म के राइट्स, ज़्यादातर रिपोर्ट्स के मुताबिक़, यूनिवर्सल के पास गए। कुछ रिपोर्ट्स यहाँ पैरामाउंट का नाम भी लेती हैं।",
+     "sub": "Hulk ki film ke rights, zyada tar reports ke mutabiq, Universal ke paas gaye. Kuch reports yahan Paramount ka naam bhi leti hain.",
+     "visual": {
+      "type": "stage",
+      "bg": "lot",
+      "mood": "dusk",
+      "studios": [
+       {
+        "name": "MARVEL",
+        "color": "#c0392b",
+        "x": 0.14,
+        "w": 360,
+        "h": 330
+       },
+       {
+        "name": "UNIVERSAL",
+        "color": "#3d4f7d",
+        "x": 0.5,
+        "w": 340,
+        "h": 330
+       },
+       {
+        "name": "PARAMOUNT?",
+        "color": "#4f8fc0",
+        "x": 0.84,
+        "w": 340,
+        "h": 330,
+        "dim": true
+       }
+      ],
+      "transfer": [
+       {
+        "text": "HULK",
+        "color0": "#c0392b",
+        "color": "#3d4f7d",
+        "from": [
+         0.14,
+         0.52
+        ],
+        "to": [
+         0.5,
+         0.5
+        ],
+        "at": 0.15,
+        "until": 0.6,
+        "w": 400,
+        "size": 60
+       }
+      ]
+     }
+    },
+    {
+     "say": "और ब्लेड नाम का हीरो, गया न्यू लाइन सिनेमा के पास।",
+     "sub": "Aur Blade naam ka hero, gaya New Line Cinema ke paas.",
+     "visual": {
+      "type": "stage",
+      "bg": "lot",
+      "mood": "night",
+      "studios": [
+       {
+        "name": "MARVEL",
+        "color": "#c0392b",
+        "x": 0.2,
+        "w": 360,
+        "h": 330
+       },
+       {
+        "name": "NEW LINE",
+        "color": "#5a5f6b",
+        "x": 0.72,
+        "w": 380,
+        "h": 330
+       }
+      ],
+      "transfer": [
+       {
+        "text": "BLADE",
+        "color0": "#c0392b",
+        "color": "#5a5f6b",
+        "from": [
+         0.14,
+         0.52
+        ],
+        "to": [
+         0.72,
+         0.5
+        ],
+        "at": 0.15,
+        "until": 0.6,
+        "w": 400,
+        "size": 60
+       }
+      ]
+     }
+    },
+    {
+     "say": "ब्लेड उन्नीस सौ अट्ठानवे में आई, और सिर्फ़ अमेरिका में, सत्तर मिलियन डॉलर कमा लिए।",
+     "sub": "Blade 1998 mein aayi, aur sirf America mein, 70 million dollar kama liye.",
+     "visual": {
+      "type": "stock",
+      "query": "movie theater marquee lights night",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "मार्वल को कितना मिला? सिर्फ़ पच्चीस हज़ार डॉलर।",
+     "sub": "Marvel ko kitna mila? Sirf 25 hazaar dollar.",
+     "energy": "high",
+     "sfx": [
+      "glass"
+     ],
+     "punch": [
+      "shake"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "exchange",
+      "mood": "grey",
+      "board": {
+       "label": "MARVEL KA HISSA",
+       "from": 70000000,
+       "to": 25000,
+       "prefix": "$",
+       "y": 0.44
+      }
+     }
+    },
+    {
+     "say": "एक्स-मेन भी हिट हुई। लेकिन फ़्लैट फ़ीस वाली डील की वजह से, उसकी कामयाबी से मार्वल को कुछ एक्स्ट्रा नहीं मिला।",
+     "sub": "X-Men bhi hit hui. Lekin flat fee wali deal ki wajah se, us ki kamyabi se Marvel ko kuch extra nahi mila.",
+     "visual": {
+      "type": "stock",
+      "query": "film projector light beam dark",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "फिर दो हज़ार दो में स्पाइडर-मैन आई। पहली दो फ़िल्मों ने मिलकर, लगभग दो बिलियन डॉलर कमाए।",
+     "sub": "Phir 2002 mein Spider-Man aayi. Pehli do filmon ne mil kar, taqreeban 2 billion dollar kamaye.",
+     "sfx": [
+      "crowd"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "movie premiere red carpet crowd",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "stage",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "और मार्वल के हिस्से में? सिर्फ़ बासठ मिलियन। एक रिपोर्ट कहती है, डीवीडी और टीवी मिलाकर कमाई तीन बिलियन थी। दोनों सूरत में, मार्वल का हिस्सा वही बासठ मिलियन।",
+     "sub": "Aur Marvel ke hisse mein? Sirf 62 million. Ek report kehti hai, DVD aur TV mila kar kamai 3 billion thi. Dono soorat mein, Marvel ka hissa wohi 62 million.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "$2 BILLION",
+        "small": "Version 1: box office",
+        "color": "yellow"
+       },
+       {
+        "big": "$3 BILLION",
+        "small": "Version 2: DVD + TV ke saath",
+        "color": "yellow"
+       },
+       {
+        "big": "$62 MILLION",
+        "small": "Marvel ka hissa",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "उस वक़्त मार्वल के अवी अराद ने कहा था, अकेला स्पाइडर-मैन, एक बिलियन डॉलर का है।",
+     "sub": "Us waqt Marvel ke Avi Arad ne kaha tha, akela Spider-Man, ek billion dollar ka hai.",
+     "visual": {
+      "type": "quote",
+      "text": "Spider-Man alone is worth a billion dollars.",
+      "by": "Avi Arad, Marvel"
+     }
+    },
+    {
+     "say": "लेकिन एक चीज़ मार्वल को चला रही थी: खिलौने। सिर्फ़ पहले साल में, स्पाइडर-मैन के खिलौनों से, एक सौ पचपन मिलियन डॉलर।",
+     "sub": "Lekin ek cheez Marvel ko chala rahi thi: khilone. Sirf pehle saal mein, Spider-Man ke khilonon se, 155 million dollar.",
+     "sfx": [
+      "coins"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "toy store shelves colorful",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "store",
+       "mood": "day"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "office",
+   "mood": "grey",
+   "chapter": "Sony ka $25 million wala faisla",
+   "music": "mystery",
+   "tension": 0.3,
+   "chars": [
+    {
+     "type": "exec",
+     "x": 0.32,
+     "action": "talk"
+    },
+    {
+     "type": "fixer",
+     "x": 0.68,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "say": "उन्नीस सौ अट्ठानवे में, सोनी का एक एग्ज़िक्यूटिव, यायर लैंडो, स्पाइडर-मैन के राइट्स लेने मार्वल आया।",
+     "sub": "1998 mein, Sony ka ek executive, Yair Landau, Spider-Man ke rights lene Marvel aaya.",
+     "sfx": [
+      "click"
+     ]
+    },
+    {
+     "say": "मार्वल के नए बॉस आइक पर्लमटर ने कहा: सिर्फ़ स्पाइडर-मैन क्यों? लगभग सारे हीरोज़ ले लो। आयरन मैन, थॉर, ब्लैक पैंथर, ऐंट-मैन। सिर्फ़ पच्चीस मिलियन डॉलर में।",
+     "sub": "Marvel ke naye boss Ike Perlmutter ne kaha: sirf Spider-Man kyun? Taqreeban saare heroes le lo. Iron Man, Thor, Black Panther, Ant-Man. Sirf 25 million dollar mein.",
+     "sfx": [
+      "type"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "day",
+      "screen": {
+       "kind": "monitor",
+       "title": "MARVEL KI OFFER",
+       "x": 0.5,
+       "y": 0.5,
+       "text": "IRON MAN\nTHOR\nBLACK PANTHER\nANT-MAN\n+ taqreeban baqi sab\n\nKEEMAT: $25,000,000",
+       "size": 40,
+       "type_time": 3.0
+      }
+     }
+    },
+    {
+     "say": "लैंडो ये ऑफ़र लेकर, अपने बॉसेज़ के पास गया।",
+     "sub": "Landau yeh offer le kar, apne bosses ke paas gaya.",
+     "visual": {
+      "type": "stock",
+      "query": "business meeting boardroom table",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "जवाब आया: बाक़ी मार्वल कैरेक्टर्स की किसी को परवाह नहीं। जाओ, सिर्फ़ स्पाइडर-मैन की डील करो।",
+     "sub": "Jawab aaya: baqi Marvel characters ki kisi ko parwah nahi. Jao, sirf Spider-Man ki deal karo.",
+     "energy": "high",
+     "sfx": [
+      "thud"
+     ],
+     "visual": {
+      "type": "quote",
+      "text": "Baqi Marvel characters ki kisi ko parwah nahi. Sirf Spider-Man ki deal karo.",
+      "by": "Sony bosses ka jawab (Ben Fritz ki kitaab, WSJ)"
+     }
+    },
+    {
+     "say": "स्पाइडर-मैन की डील कितने में हुई? यहाँ भी दो वर्ज़न हैं। एक: दस मिलियन डॉलर, और फ़िल्मों की कमाई का पाँच परसेंट। दूसरा: सात मिलियन।",
+     "sub": "Spider-Man ki deal kitne mein hui? Yahan bhi do version hain. Ek: 10 million dollar, aur filmon ki kamai ka 5 percent. Doosra: 7 million.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "$10M + 5%",
+        "small": "Version 1 (WSJ)",
+        "color": "green"
+       },
+       {
+        "big": "$7M",
+        "small": "Version 2 (kuch reports)",
+        "color": "yellow"
+       }
+      ]
+     }
+    },
+    {
+     "say": "ज़रा सोचिए। अगर सोनी उस दिन हाँ कह देता, तो आज एवेंजर्स शायद सोनी की होती।",
+     "sub": "Zara sochiye. Agar Sony us din haan keh deta, to aaj Avengers shayad Sony ki hoti.",
+     "energy": "calm",
+     "sfx": [
+      "riser"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "town",
+      "mood": "night",
+      "studios": [
+       {
+        "name": "SONY",
+        "color": "#1f5fa8",
+        "x": 0.5,
+        "w": 520,
+        "h": 420,
+        "glow": true
+       }
+      ],
+      "namecard": {
+       "text": "AVENGERS?",
+       "bg": "#1f5fa8",
+       "w": 600,
+       "size": 90,
+       "y": 0.4,
+       "at": 0.4
+      }
+     }
+    },
+    {
+     "say": "लेकिन इसी इनकार ने, मार्वल को एक नया आइडिया दिया।",
+     "sub": "Lekin isi inkaar ne, Marvel ko ek naya idea diya.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "light bulb idea dark",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "night"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "film script pages desk",
+   "look": "plain",
+   "chapter": "Bekaar hero aur sab se bada jua",
+   "music": "tension",
+   "tension": 0.5,
+   "fallback": {
+    "bg": "office",
+    "mood": "day"
+   },
+   "lines": [
+    {
+     "say": "आयरन मैन के राइट्स भी बिक चुके थे, न्यू लाइन सिनेमा के पास।",
+     "sub": "Iron Man ke rights bhi bik chuke the, New Line Cinema ke paas."
+    },
+    {
+     "say": "लेकिन न्यू लाइन को लगा, ये एक बेकार कैरेक्टर है। फ़िल्म बनी ही नहीं, और राइट्स वापस मार्वल के पास आ गए।",
+     "sub": "Lekin New Line ko laga, yeh ek bekaar character hai. Film bani hi nahi, aur rights wapas Marvel ke paas aa gaye.",
+     "energy": "high",
+     "sfx": [
+      "glass"
+     ],
+     "text": "'LOUSY PROPERTY'",
+     "text_color": "red",
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "night",
+      "namecard": {
+       "text": "IRON MAN",
+       "bg": "#7a5a1e",
+       "w": 700,
+       "size": 110,
+       "y": 0.42,
+       "strike": true,
+       "strike_at": 0.45
+      }
+     }
+    },
+    {
+     "say": "दो हज़ार तीन में, डेविड मैज़ल नाम का एक शख़्स मार्वल में आया। उसका आइडिया था: हीरोज़ दूसरों को मत बेचो। अपनी फ़िल्में ख़ुद बनाओ।",
+     "sub": "2003 mein, David Maisel naam ka ek shakhs Marvel mein aaya. Us ka idea tha: heroes doosron ko mat becho. Apni filmein khud banao.",
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "banker",
+        "x": 0.4,
+        "action": "talk"
+       }
+      ],
+      "screen": {
+       "kind": "monitor",
+       "title": "PLAN",
+       "x": 0.7,
+       "y": 0.42,
+       "w": 560,
+       "text": "Heroes becho mat.\nFilmein KHUD banao.",
+       "size": 40
+      }
+     }
+    },
+    {
+     "say": "उस वक़्त पूरी मार्वल कंपनी की वैल्यू? सिर्फ़ चार सौ मिलियन डॉलर।",
+     "sub": "Us waqt poori Marvel company ki value? Sirf 400 million dollar.",
+     "sfx": [
+      "coins"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "exchange",
+      "mood": "day",
+      "board": {
+       "label": "MARVEL KI VALUE, 2003",
+       "from": 0,
+       "to": 400000000,
+       "prefix": "$",
+       "color": "yellow",
+       "y": 0.44
+      }
+     }
+    },
+    {
+     "say": "लेकिन फ़िल्म बनाने का पैसा कहाँ से आता? दो हज़ार पाँच में, मार्वल ने मेरिल लिंच से, पाँच सौ पच्चीस मिलियन डॉलर का लोन लिया।",
+     "sub": "Lekin film banane ka paisa kahan se aata? 2005 mein, Marvel ne Merrill Lynch se, 525 million dollar ka loan liya.",
+     "sfx": [
+      "cash"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "bank building exterior columns",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "शर्त ये थी: इस पैसे से, सात साल में, दस तक फ़िल्में बननी थीं। हर फ़िल्म का बजट, पैंतालीस से एक सौ अस्सी मिलियन डॉलर।",
+     "sub": "Shart yeh thi: is paise se, saat saal mein, 10 tak filmein banni thin. Har film ka budget, 45 se 180 million dollar.",
+     "sfx": [
+      "click"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "film clapperboard movie set",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "stage",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "और गिरवी क्या रखा? अपने हीरोज़! कैप्टन अमेरिका, एवेंजर्स, ब्लैक पैंथर, डॉक्टर स्ट्रेंज, और कई और।",
+     "sub": "Aur girvi kya rakha? Apne heroes! Captain America, Avengers, Black Panther, Doctor Strange, aur kai aur.",
+     "energy": "high",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "town",
+      "mood": "grey",
+      "studios": [
+       {
+        "name": "MARVEL",
+        "color": "#c0392b",
+        "x": 0.16,
+        "w": 360,
+        "h": 330
+       },
+       {
+        "name": "MERRILL LYNCH",
+        "color": "#2e7d4f",
+        "x": 0.78,
+        "w": 420,
+        "h": 360
+       }
+      ],
+      "transfer": [
+       {
+        "text": "CAPTAIN AMERICA",
+        "color0": "#c0392b",
+        "color": "#2e7d4f",
+        "from": [
+         0.14,
+         0.52
+        ],
+        "to": [
+         0.5,
+         0.42
+        ],
+        "at": 0.05,
+        "until": 0.35,
+        "w": 460,
+        "size": 54
+       },
+       {
+        "text": "AVENGERS",
+        "color0": "#c0392b",
+        "color": "#2e7d4f",
+        "from": [
+         0.14,
+         0.52
+        ],
+        "to": [
+         0.5,
+         0.52
+        ],
+        "at": 0.2,
+        "until": 0.5,
+        "w": 400,
+        "size": 54
+       },
+       {
+        "text": "BLACK PANTHER",
+        "color0": "#c0392b",
+        "color": "#2e7d4f",
+        "from": [
+         0.14,
+         0.52
+        ],
+        "to": [
+         0.5,
+         0.62
+        ],
+        "at": 0.35,
+        "until": 0.65,
+        "w": 440,
+        "size": 54
+       },
+       {
+        "text": "DOCTOR STRANGE",
+        "color0": "#c0392b",
+        "color": "#2e7d4f",
+        "from": [
+         0.14,
+         0.52
+        ],
+        "to": [
+         0.5,
+         0.72
+        ],
+        "at": 0.5,
+        "until": 0.8,
+        "w": 440,
+        "size": 54
+       }
+      ]
+     }
+    },
+    {
+     "say": "मतलब, अगर फ़िल्में फ़्लॉप होतीं, तो बैंक इन हीरोज़ का मालिक बन जाता। ये था, मार्वल का सब से बड़ा जुआ।",
+     "sub": "Matlab, agar filmein flop hoteen, to bank in heroes ka maalik ban jata. Yeh tha, Marvel ka sab se bada jua.",
+     "energy": "high",
+     "text": "SAB SE BADA JUA",
+     "sfx": [
+      "riser"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "casino dice rolling table",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "बाद में केविन फ़ाइगी ने कहा, दो हज़ार आठ के फ़ाइनेंशियल क्राइसिस के बाद, ये लोन कभी नहीं मिलता। मार्वल ने बिल्कुल सही वक़्त पर दाँव लगाया था।",
+     "sub": "Baad mein Kevin Feige ne kaha, 2008 ke financial crisis ke baad, yeh loan kabhi na milta. Marvel ne bilkul sahi waqt par daao lagaya tha.",
+     "visual": {
+      "type": "stock",
+      "query": "financial crisis wall street 2008",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "exchange",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "और मेरिल लिंच ख़ुद? उस क्राइसिस में, अरबों डॉलर का नुक़सान उठाकर, बैंक ऑफ़ अमेरिका को बिक गया।",
+     "sub": "Aur Merrill Lynch khud? Us crisis mein, arbon dollar ka nuqsan utha kar, Bank of America ko bik gaya.",
+     "energy": "high",
+     "sfx": [
+      "glass"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "newspaper headlines economy crisis",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "exchange",
+       "mood": "grey"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "stage",
+   "mood": "day",
+   "chapter": "2008: Iron Man",
+   "music": "synth",
+   "tension": 0.4,
+   "chars": [
+    {
+     "type": "shadow_gold",
+     "x": 0.5,
+     "y": 0.98,
+     "height": 470
+    }
+   ],
+   "namecard": {
+    "text": "ROBERT DOWNEY JR.",
+    "bg": "#7a5a1e",
+    "w": 760,
+    "size": 80,
+    "y": 0.68,
+    "at": 0.25,
+    "sub": "IRON MAN"
+   },
+   "lines": [
+    {
+     "say": "पहली फ़िल्म के लिए चुना गया, वही बेकार कहा गया हीरो: आयरन मैन। और हीरो बने रॉबर्ट डाउनी जूनियर, जिनका करियर उस वक़्त मुश्किल में था।",
+     "sub": "Pehli film ke liye chuna gaya, wohi bekaar kaha gaya hero: Iron Man. Aur hero bane Robert Downey Junior, jin ka career us waqt mushkil mein tha.",
+     "sfx": [
+      "camera"
+     ]
+    },
+    {
+     "say": "पूरी मार्वल का भविष्य, अब एक ही फ़िल्म पर टिका था।",
+     "sub": "Poori Marvel ka mustaqbil, ab ek hi film par tika tha.",
+     "energy": "calm",
+     "sfx": [
+      "riser"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "film crew camera on set",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "stage",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "दो मई, दो हज़ार आठ। आयरन मैन रिलीज़ हुई।",
+     "sub": "2 May 2008. Iron Man release hui.",
+     "energy": "high",
+     "text": "2 MAY 2008",
+     "sfx": [
+      "boom"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "cinema",
+      "mood": "night",
+      "namecard": {
+       "text": "IRON MAN",
+       "bg": "#7a5a1e",
+       "w": 640,
+       "size": 110,
+       "y": 0.47,
+       "sub": "2008"
+      }
+     }
+    },
+    {
+     "say": "और दुनिया भर में कमाए, पाँच सौ पचासी मिलियन डॉलर।",
+     "sub": "Aur duniya bhar mein kamaye, 585 million dollar.",
+     "energy": "hype",
+     "sfx": [
+      "cash"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "lot",
+      "mood": "day",
+      "studios": [
+       {
+        "name": "MARVEL",
+        "color": "#c0392b",
+        "x": 0.5,
+        "w": 520,
+        "h": 360,
+        "glow": true
+       }
+      ],
+      "fx": [
+       "money"
+      ],
+      "board": {
+       "label": "IRON MAN: DUNIYA BHAR MEIN",
+       "from": 0,
+       "to": 585000000,
+       "prefix": "$",
+       "y": 0.36
+      }
+     }
+    },
+    {
+     "say": "जिस हीरो को बेकार कहा गया था, वही मार्वल को बचाने वाला बन गया।",
+     "sub": "Jis hero ko bekaar kaha gaya tha, wohi Marvel ko bachane wala ban gaya.",
+     "energy": "high",
+     "sfx": [
+      "crowd"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "audience cheering clapping theater",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "और फ़िल्म के आख़िर में, एक छोटा सा सीन था। जिसमें पहली बार एक लफ़्ज़ आया: एवेंजर्स।",
+     "sub": "Aur film ke aakhir mein, ek chhota sa scene tha. Jis mein pehli baar ek lafz aaya: Avengers.",
+     "energy": "calm",
+     "sfx": [
+      "riser"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "cinema",
+      "mood": "dusk",
+      "namecard": {
+       "text": "AVENGERS",
+       "bg": "#2b2f3a",
+       "w": 620,
+       "size": 110,
+       "y": 0.47,
+       "at": 0.4,
+       "sub": "end-credit scene"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "business handshake signing contract",
+   "look": "plain",
+   "chapter": "2009: Disney ki $4 billion deal",
+   "music": "cool",
+   "fallback": {
+    "bg": "office",
+    "mood": "day"
+   },
+   "lines": [
+    {
+     "say": "सिर्फ़ एक साल बाद, एक बहुत बड़ी कंपनी ने दरवाज़ा खटखटाया।",
+     "sub": "Sirf ek saal baad, ek bohat bari company ne darwaza khatkhataya.",
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "इकतीस अगस्त, दो हज़ार नौ। डिज़्नी ने मार्वल को, चार बिलियन डॉलर में ख़रीद लिया।",
+     "sub": "31 August 2009. Disney ne Marvel ko, 4 billion dollar mein khareed liya.",
+     "energy": "hype",
+     "text": "$4 BILLION",
+     "sfx": [
+      "cash"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "lot",
+      "mood": "dusk",
+      "studios": [
+       {
+        "name": "MARVEL",
+        "color": "#c0392b",
+        "x": 0.22,
+        "w": 400,
+        "h": 340
+       },
+       {
+        "name": "DISNEY",
+        "color": "#6a48a8",
+        "x": 0.74,
+        "w": 440,
+        "h": 380,
+        "at": 0.1,
+        "glow": true
+       }
+      ],
+      "transfer": [
+       {
+        "text": "MARVEL",
+        "color0": "#c0392b",
+        "color": "#6a48a8",
+        "from": [
+         0.22,
+         0.5
+        ],
+        "to": [
+         0.74,
+         0.46
+        ],
+        "at": 0.3,
+        "until": 0.7,
+        "w": 400,
+        "size": 64
+       }
+      ]
+     }
+    },
+    {
+     "say": "लेकिन डील से पहले, डिज़्नी के सीईओ बॉब आइगर ने एक शख़्स से बात की: स्टीव जॉब्स। वो डिज़्नी के सब से बड़े शेयरहोल्डर थे।",
+     "sub": "Lekin deal se pehle, Disney ke CEO Bob Iger ne ek shakhs se baat ki: Steve Jobs. Woh Disney ke sab se bare shareholder the.",
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "film_boss",
+        "x": 0.33,
+        "action": "talk"
+       },
+       {
+        "type": "tech_ceo",
+        "x": 0.67,
+        "flip": true
+       }
+      ]
+     }
+    },
+    {
+     "say": "जॉब्स ने ख़ुद कहा, उन्होंने ज़िंदगी में कभी कोई कॉमिक नहीं पढ़ी। सिर्फ़ दस सेकंड कागज़ात देखे, और पूछा: क्या ये दूसरा पिक्सार है?",
+     "sub": "Jobs ne khud kaha, unhon ne zindagi mein kabhi koi comic nahi parhi. Sirf 10 second kaghzaat dekhe, aur poocha: kya yeh doosra Pixar hai?",
+     "sfx": [
+      "notify"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "dusk",
+      "screen": {
+       "kind": "phone",
+       "title": "MESSAGE",
+       "x": 0.5,
+       "y": 0.56,
+       "w": 320,
+       "text": "Comic? Kabhi\nnahi parhi.\n\nKya yeh doosra\nPIXAR hai?",
+       "size": 34
+      }
+     }
+    },
+    {
+     "say": "फिर जॉब्स ने मार्वल के बॉस आइक पर्लमटर को ख़ुद फ़ोन किया, और आइगर की गारंटी दी।",
+     "sub": "Phir Jobs ne Marvel ke boss Ike Perlmutter ko khud phone kiya, aur Iger ki guarantee di.",
+     "sfx": [
+      "beep"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "businessman talking on phone window",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "और एक मज़ेदार बात। बाद में जॉब्स ने आइगर से कहा था, आयरन मैन टू बेकार थी।",
+     "sub": "Aur ek mazedaar baat. Baad mein Jobs ne Iger se kaha tha, Iron Man 2 bekaar thi.",
+     "energy": "high",
+     "sfx": [
+      "pop"
+     ],
+     "text": "'IRON MAN 2 BEKAAR'",
+     "visual": {
+      "type": "stock",
+      "query": "man laughing at phone",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "लेकिन वो चार बिलियन? सिर्फ़ मार्वल की फ़िल्मों ने, दो हज़ार चौबीस तक, तीस बिलियन डॉलर से ज़्यादा कमा लिए।",
+     "sub": "Lekin woh 4 billion? Sirf Marvel ki filmon ne, 2024 tak, 30 billion dollar se zyada kama liye.",
+     "energy": "hype",
+     "sfx": [
+      "coins"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "exchange",
+      "mood": "night",
+      "fx": [
+       "money"
+      ],
+      "board": {
+       "label": "MARVEL FILMEIN: KUL KAMAI",
+       "from": 4,
+       "to": 30,
+       "prefix": "$",
+       "suffix": " BILLION+",
+       "y": 0.44
+      }
+     }
+    },
+    {
+     "say": "दो हज़ार उन्नीस में, एवेंजर्स एंडगेम ने, पहले ही वीकेंड में एक पॉइंट दो बिलियन डॉलर कमाए। और सिर्फ़ पाँच दिन में, एक बिलियन पार।",
+     "sub": "2019 mein, Avengers Endgame ne, pehle hi weekend mein 1.2 billion dollar kamaye. Aur sirf 5 din mein, 1 billion paar.",
+     "energy": "high",
+     "sfx": [
+      "crowd"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "crowded cinema hall audience popcorn",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "chess pieces strategy close up",
+   "look": "plain",
+   "chapter": "Marvel ko asal mein kis ne bachaya?",
+   "music": "mystery",
+   "tension": 0.3,
+   "fallback": {
+    "bg": "office",
+    "mood": "night"
+   },
+   "lines": [
+    {
+     "say": "अब सवाल: मार्वल को असल में बचाया किस ने? यहाँ भी अलग अलग वर्ज़न हैं।",
+     "sub": "Ab sawal: Marvel ko asal mein bachaya kis ne? Yahan bhi alag alag version hain.",
+     "text": "KIS NE BACHAYA?",
+     "sfx": [
+      "riser"
+     ]
+    },
+    {
+     "say": "पहला वर्ज़न: आइक पर्लमटर। उन्होंने ख़र्चे काटे, और कंपनी को बैंकरप्सी से बाहर निकाला।",
+     "sub": "Pehla version: Ike Perlmutter. Unhon ne kharche kaate, aur company ko bankruptcy se bahar nikala.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "fixer",
+        "x": 0.25,
+        "action": "talk"
+       }
+      ],
+      "namecard": {
+       "text": "VERSION 1: PERLMUTTER",
+       "bg": "#5a4632",
+       "w": 900,
+       "size": 70,
+       "x": 0.6,
+       "y": 0.45
+      }
+     }
+    },
+    {
+     "say": "दूसरा: अवी अराद। जिन्होंने एक्स-मेन और स्पाइडर-मैन की फ़िल्मों से, हॉलीवुड में मार्वल का नाम ज़िंदा रखा।",
+     "sub": "Doosra: Avi Arad. Jinhon ne X-Men aur Spider-Man ki filmon se, Hollywood mein Marvel ka naam zinda rakha.",
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "producer",
+        "x": 0.25,
+        "action": "talk"
+       }
+      ],
+      "namecard": {
+       "text": "VERSION 2: ARAD",
+       "bg": "#7a2e3a",
+       "w": 760,
+       "size": 70,
+       "x": 0.62,
+       "y": 0.45
+      }
+     }
+    },
+    {
+     "say": "तीसरा: डेविड मैज़ल और केविन फ़ाइगी। जिन्होंने अपनी फ़िल्में ख़ुद बनाने का जुआ खेला।",
+     "sub": "Teesra: David Maisel aur Kevin Feige. Jinhon ne apni filmein khud banane ka jua khela.",
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "grey",
+      "chars": [
+       {
+        "type": "banker",
+        "x": 0.2,
+        "action": "talk"
+       },
+       {
+        "type": "capper",
+        "x": 0.36,
+        "flip": true
+       }
+      ],
+      "namecard": {
+       "text": "VERSION 3: MAISEL + FEIGE",
+       "bg": "#2e5a4f",
+       "w": 900,
+       "size": 66,
+       "x": 0.66,
+       "y": 0.45
+      }
+     }
+    },
+    {
+     "say": "सच शायद ये है, कि तीनों के बग़ैर, ये कहानी पूरी नहीं होती।",
+     "sub": "Sach shayad yeh hai, ke teenon ke baghair, yeh kahani poori nahi hoti.",
+     "energy": "calm",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "PERLMUTTER",
+        "small": "Kharche + bankruptcy se bahar",
+        "color": "yellow"
+       },
+       {
+        "big": "ARAD",
+        "small": "Hollywood mein naam",
+        "color": "red"
+       },
+       {
+        "big": "MAISEL + FEIGE",
+        "small": "Khud filmein",
+        "color": "green"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "comic con convention crowd",
+   "look": "plain",
+   "chapter": "2026: Avengers Doomsday",
+   "music": "hype",
+   "tension": 0.5,
+   "fallback": {
+    "bg": "stage",
+    "mood": "night"
+   },
+   "lines": [
+    {
+     "say": "सत्ताईस जुलाई, दो हज़ार चौबीस। सैन डिएगो कॉमिक-कॉन। हॉल एच में, हज़ारों फ़ैंस।",
+     "sub": "27 July 2024. San Diego Comic-Con. Hall H mein, hazaron fans.",
+     "energy": "high",
+     "sfx": [
+      "crowd"
+     ]
+    },
+    {
+     "say": "स्टेज पर आया एक नक़ाबपोश शख़्स। नक़ाब उतरा, और सामने थे, रॉबर्ट डाउनी जूनियर, जिन्होंने दस फ़िल्मों में आयरन मैन का किरदार निभाया था। लेकिन इस बार आयरन मैन नहीं। डॉक्टर डूम।",
+     "sub": "Stage par aaya ek naqaabposh shakhs. Naqaab utra, aur saamne the, Robert Downey Junior, jinhon ne 10 filmon mein Iron Man ka kirdaar ada kiya tha. Lekin is baar Iron Man nahi. Doctor Doom.",
+     "energy": "hype",
+     "sfx": [
+      "boom"
+     ],
+     "punch": [
+      "zoom"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "grey",
+      "chars": [
+       {
+        "type": "shadow_gold",
+        "x": 0.5,
+        "y": 0.98,
+        "height": 440
+       }
+      ],
+      "crowd": {
+       "type": [
+        "fan_m",
+        "fan_f"
+       ],
+       "n": 9,
+       "y": 1.02,
+       "height": 240,
+       "action": "cheer",
+       "at": 0.5
+      },
+      "namecard": [
+       {
+        "text": "IRON MAN, 2008",
+        "bg": "#7a5a1e",
+        "w": 560,
+        "size": 70,
+        "x": 0.25,
+        "y": 0.4,
+        "strike": true,
+        "strike_at": 0.45
+       },
+       {
+        "text": "DOCTOR DOOM, 2026",
+        "bg": "#3b3550",
+        "w": 600,
+        "size": 70,
+        "x": 0.75,
+        "y": 0.4,
+        "at": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "say": "उनके लफ़्ज़ थे: नया मास्क, वही काम।",
+     "sub": "Un ke lafz the: naya mask, wohi kaam.",
+     "energy": "high",
+     "visual": {
+      "type": "quote",
+      "text": "New mask, same task.",
+      "by": "Robert Downey Jr., Comic-Con 2024"
+     }
+    },
+    {
+     "say": "फ़िल्म पहले मई दो हज़ार पच्चीस में आनी थी। फिर मई दो हज़ार छब्बीस। और आख़िर में, अठारह दिसंबर दो हज़ार छब्बीस।",
+     "sub": "Film pehle May 2025 mein aani thi. Phir May 2026. Aur aakhir mein, 18 December 2026.",
+     "sfx": [
+      "click"
+     ],
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "MAY 2025",
+        "small": "Pehli date",
+        "color": "red"
+       },
+       {
+        "big": "MAY 2026",
+        "small": "Doosri date",
+        "color": "red"
+       },
+       {
+        "big": "18 DEC 2026",
+        "small": "Final",
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और भारत में, अमेरिका से भी एक दिन पहले, सत्रह दिसंबर को।",
+     "sub": "Aur Bharat mein, America se bhi ek din pehle, 17 December ko.",
+     "text": "INDIA: 17 DEC",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "india mumbai city night lights",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "सत्रह नवंबर को बुकिंग खुली। और पहले दिन के शोज़ के लिए ही, साढ़े सोलह करोड़ रुपये के टिकट बिक गए।",
+     "sub": "17 November ko booking khuli. Aur pehle din ke shows ke liye hi, saadhe 16 crore rupay ke tickets bik gaye.",
+     "energy": "hype",
+     "sfx": [
+      "cash"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "cinema",
+      "mood": "day",
+      "board": {
+       "label": "DAY 1 ADVANCE BOOKING",
+       "from": 0,
+       "to": 16.5,
+       "prefix": "Rs ",
+       "suffix": " CRORE",
+       "decimals": 1,
+       "y": 0.47
+      }
+     }
+    },
+    {
+     "say": "दो लाख से ज़्यादा टिकट, रिलीज़ से अट्ठाईस दिन पहले।",
+     "sub": "Do lakh se zyada tickets, release se 28 din pehle.",
+     "sfx": [
+      "notify"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "person booking tickets on smartphone",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "और रिपोर्ट्स के मुताबिक़, दुनिया भर में एडवांस सेल, एक सौ पचास मिलियन डॉलर पार।",
+     "sub": "Aur reports ke mutabiq, duniya bhar mein advance sale, 150 million dollar paar.",
+     "energy": "high",
+     "sfx": [
+      "coins"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "globe world map lights rotating",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "सोचिए। जो कंपनी उन्नीस सौ छियानवे में दिवालिया थी, आज उसकी एक फ़िल्म के टिकट, महीना भर पहले बिक रहे हैं।",
+     "sub": "Sochiye. Jo company 1996 mein diwaliya thi, aaj us ki ek film ke tickets, mahina bhar pehle bik rahe hain.",
+     "energy": "high",
+     "sfx": [
+      "cheer"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "cinema",
+      "mood": "grey",
+      "crowd": {
+       "type": [
+        "fan_m",
+        "fan_f",
+        "shopper_m",
+        "shopper_f"
+       ],
+       "n": 10,
+       "y": 0.98,
+       "height": 280,
+       "action": "cheer"
+      },
+      "fx": [
+       "confetti"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "fireworks night sky celebration",
+   "look": "plain",
+   "chapter": "Kya Doomsday record todegi?",
+   "music": "hype",
+   "tension": 0.3,
+   "fallback": {
+    "bg": "lot",
+    "mood": "night"
+   },
+   "lines": [
+    {
+     "say": "तो अब सब से बड़ा सवाल। क्या डूम्सडे, एंडगेम का एक पॉइंट दो बिलियन वाला ओपनिंग रिकॉर्ड तोड़ पाएगी?",
+     "sub": "To ab sab se bara sawal. Kya Doomsday, Endgame ka 1.2 billion wala opening record tor payegi?",
+     "energy": "high",
+     "text": "RECORD TOOTEGA?",
+     "sfx": [
+      "riser"
+     ]
+    },
+    {
+     "say": "आपका क्या ख़याल है? अपना जवाब, कमेंट्स में ज़रूर लिखिए।",
+     "sub": "Aap ka kya khayal hai? Apna jawab, comments mein zaroor likhiye.",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "person typing comment on phone",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "और याद रखिए: कभी कभी, जिस चीज़ को दुनिया बेकार कहती है, वही सब से बड़ा ख़ज़ाना निकलती है।",
+     "sub": "Aur yaad rakhiye: kabhi kabhi, jis cheez ko duniya bekaar kehti hai, wohi sab se bara khazana nikalti hai.",
+     "energy": "calm",
+     "visual": {
+      "type": "stage",
+      "bg": "neon_road",
+      "mood": "night",
+      "studios": [
+       {
+        "name": "MARVEL",
+        "color": "#c0392b",
+        "x": 0.5,
+        "w": 480,
+        "h": 380,
+        "glow": true
+       }
+      ],
+      "chars": [
+       {
+        "type": "hero_a",
+        "x": 0.16,
+        "action": "cheer"
+       },
+       {
+        "type": "hero_b",
+        "x": 0.84,
+        "action": "cheer",
+        "flip": true
+       },
+       {
+        "type": "hero_c",
+        "x": 0.3,
+        "y": 0.9,
+        "action": "cheer"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और ऐसी ही सच्ची कहानियों के लिए, चैनल को सब्सक्राइब कर लीजिए।",
+     "sub": "Aur aisi hi sachi kahaniyon ke liye, channel ko subscribe kar lijiye.",
+     "energy": "high",
+     "pause": 1.0,
+     "visual": {
+      "type": "stock",
+      "query": "city skyline sunrise timelapse",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "dusk"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

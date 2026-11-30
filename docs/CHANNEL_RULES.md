@@ -112,6 +112,11 @@ question to the audience. Titles use curiosity ("Why...", "The day...", "Downfal
   (Stock credits are only written in upload.txt for the owner's record. Only no-attribution licences are used.)
 - **Copyright:** never draw or show other companies' characters, logos or game/film footage (e.g. GTA's
   Jason/Lucia, Rockstar logo). Use original characters and a matching theme instead.
+- **No logos, no lookalikes (owner, 2026-11-30, Marvel video):** no company logo (Marvel, Sony, Disney, Fox...),
+  no hero that looks like a real character (no Spider-Man/Hulk-style cartoon), no photos of real actors.
+  Instead: the NAME in big text on a plain colour card (`namecard`), paper studio buildings with the name
+  (`studios`), name cards moving between studios (`transfer`), original paper heroes (`hero_a/b/c`) and
+  silhouettes with a name label (`shadow_gold`). Never a costume pattern (e.g. red + web) behind a name.
 
 ## Visual variety rules (owner, 2026-11-30, after video 003)
 - **Every sentence (line) gets a NEW visual**: a new animation setup OR a new stock clip. Never keep the same

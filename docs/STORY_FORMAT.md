@@ -38,7 +38,7 @@ At 1.25x, ~170-180 spoken words = 1 minute. Keep the video between 4 and 10 minu
 `labels` = `[{text, lon, lat, at, size, style}]`, `markers` = `[{name, lon, lat, at, kind: dot|star|burst, color, dx}]`,
 `arrows` = `[{from:[lon,lat], to:[lon,lat], at, dur, color, bend, width}]`. All `at` values are fractions (0-1) of the scene.
 
-**`stage`**: `bg` = `mountains|town|battle|field|hall|city|store|exchange|neon|neon_road|office|gamer_room|stage`, `mood` = `day|dusk|night|battle|grey`, `fx` = `snow|smoke|flash|embers`,
+**`stage`**: `bg` = `mountains|town|battle|field|hall|city|store|exchange|neon|neon_road|office|gamer_room|stage|lot|cinema`, `mood` = `day|dusk|night|battle|grey`, `fx` = `snow|smoke|flash|embers`,
 `flag` = `{x, at, colors, w, h}`, `chars` = `[{type, x, y, at, until, action: idle|talk|march|fear, x2, enter: left|right|up, flip, seed}]`.
 Character types: `priest, politician, soldier_hu, officer_hu, sich, student, villager_m, villager_f, soviet, diplomat`,
 `financier, fisk, president, broker` (1869 New York), `police_us, reporter, shopper_m, shopper_f, worker` (1960s/today).
@@ -70,3 +70,12 @@ Colors: `red, blue, yellow, green, teal, grey, white, black, ink, hungary, czech
   crowd/cheer, camera, riser, glitch, thud, click, whoosh, boom`; dict form `{"name", "at" (0-1 of line or seconds), "gain"}`.
   A line with pop `text` and no sfx gets a pop sound automatically. Scene `sfx` can also be any of these names.
 - Music moods: `mystery, curious, tension, action, sad, hope, epic, synth, hype, cool`.
+
+
+### Film-business elements (stage scenes)
+- `studios`: list of paper buildings `{name, color, x, w, h, at, glow, dim, shake, stamp, stamp_at}` (name only, never a logo).
+- `transfer`: list of name cards flying `{text, color0, color, from:[x,y], to:[x,y], at, until, w, size}` (e.g. film rights).
+- `namecard`: one or a list of big plain-colour name cards `{text, bg, sub, x, y, w, size, at, until, strike, strike_at}`.
+- `book`: generic comic book `{title, sub, price, color, x, y, w}` (no real cover art).
+- Characters: `hero_a`, `hero_b`, `hero_c` (original caped heroes), `shadow_gold` (silhouette, gold rim), `publisher`,
+  `artist`, `lawyer`, `banker`, `producer`, `fixer`, `film_boss`, `tech_ceo`, `capper`.

@@ -412,6 +412,10 @@ def background_layers(kind, mood, seed=3):
         return _gamer_room(mood), []
     if kind == "stage":
         return _stage(mood), []
+    if kind == "lot":
+        return _lot(mood), []
+    if kind == "cinema":
+        return _cinema(mood), []
     if kind == "neon":
         return _neon_sky(), [(_neon_skyline(int(W * 1.5), seed), 0.5),
                              (_traffic_layer(int(W * 2), "night", seed), 2.4)]
@@ -461,7 +465,7 @@ def _moon_stars(img, t, mood):
 def render_background(kind, mood, t, drift=1.0):
     sky, layers = background_layers(kind, mood)
     img = sky.copy()
-    if kind not in ("hall", "store", "exchange", "office", "gamer_room", "stage", "neon", "neon_road"):
+    if kind not in ("hall", "store", "exchange", "office", "gamer_room", "stage", "neon", "neon_road", "cinema"):
         img = img.astype(np.uint8)
         _moon_stars(img, t, mood)
         img = img.astype(np.float32)
@@ -515,6 +519,21 @@ CHAR_STYLES = {
     # mystery silhouettes (for story characters we must not draw, e.g. a game's leads)
     "shadow_m": dict(coat=(16, 14, 22), hat="none", hair=(16, 14, 22), silhouette=True),
     "shadow_f": dict(coat=(16, 14, 22), skirt=(16, 14, 22), hair=(16, 14, 22), long_hair=True, silhouette=True),
+    "shadow_gold": dict(coat=(16, 14, 22), hat="none", hair=(16, 14, 22), silhouette=True, rim=(255, 200, 60)),
+    # comics + film business (paper puppets, generic looks)
+    "publisher": dict(coat=(84, 70, 60), tie=(150, 40, 40), hat="fedora", glasses=True),
+    "artist": dict(coat=(236, 230, 214), vest=(90, 70, 56), hat="none", hair=(40, 30, 26), glasses=True),
+    "lawyer": dict(coat=(40, 40, 48), tie=(90, 30, 40), hat="none", hair=(70, 60, 50), glasses=True, bag=(90, 60, 40)),
+    "banker": dict(coat=(30, 34, 46), vest=(120, 120, 130), tie=(38, 92, 170), hat="none", hair=(120, 110, 100)),
+    "producer": dict(coat=(110, 40, 50), hat="none", hair=(40, 30, 26), glasses=True, beard=(60, 50, 44)),
+    "fixer": dict(coat=(60, 66, 80), tie=(238, 190, 52), hat="none", hair=(30, 24, 22)),
+    "film_boss": dict(coat=(26, 34, 60), tie=(40, 40, 40), hat="none", hair=(200, 200, 200), glasses=True),
+    "tech_ceo": dict(coat=(18, 18, 20), hat="none", hair=(120, 110, 100), glasses=True),
+    "capper": dict(coat=(50, 50, 56), hat="cap", hair=(40, 30, 26), glasses=True),
+    # ORIGINAL paper superheroes (owner rule: never a real company's hero)
+    "hero_a": dict(coat=(20, 140, 140), hat="none", hair=(30, 24, 20), cape=(232, 122, 40), mask=(232, 122, 40), belt=(238, 190, 52)),
+    "hero_b": dict(coat=(110, 60, 150), hat="none", hair=(60, 40, 30), cape=(236, 186, 52), mask=(236, 186, 52), belt=(60, 40, 90)),
+    "hero_c": dict(coat=(150, 160, 172), hat="none", hair=(20, 18, 16), cape=(30, 150, 150), mask=(30, 150, 150), belt=(40, 40, 50), long_hair=True),
 }
 
 
@@ -541,6 +560,11 @@ def character_sprite(kind, height=440, seed=0):
     def P(*pts):
         return [(cx + x * s, y * s) for x, y in pts]
 
+    # cape (drawn first, behind everything)
+    if st.get("cape"):
+        cp = st["cape"]
+        d.polygon(P((-58, 150), (58, 150), (96, 455), (40, 440), (0, 458), (-40, 440), (-96, 455)),
+                  fill=cp, outline=_outline(cp), width=lw)
     # legs
     if st.get("long"):
         d.polygon(P((-62, 150), (62, 150), (78, 470), (-78, 470)), fill=coat, outline=ol, width=lw)
@@ -603,6 +627,12 @@ def character_sprite(kind, height=440, seed=0):
     d.ellipse(P((12, 84), (22, 96)), fill=eye)
     d.line(P((-26, 76), (-10, 74)), fill=eye, width=int(4 * s))
     d.line(P((10, 74), (26, 76)), fill=eye, width=int(4 * s))
+    if st.get("mask"):
+        d.rounded_rectangle(P((-42, 76), (42, 104)), radius=int(12 * s), fill=st["mask"])
+        d.ellipse(P((-26, 82), (-8, 98)), fill=(250, 250, 250))
+        d.ellipse(P((8, 82), (26, 98)), fill=(250, 250, 250))
+        d.ellipse(P((-20, 86), (-13, 94)), fill=eye)
+        d.ellipse(P((13, 86), (20, 94)), fill=eye)
     if st.get("glasses"):
         d.ellipse(P((-28, 80), (-6, 100)), outline=eye, width=int(3 * s))
         d.ellipse(P((6, 80), (28, 100)), outline=eye, width=int(3 * s))
@@ -681,7 +711,8 @@ def character_sprite(kind, height=440, seed=0):
         arr[..., :3] = (16, 12, 24)
         edge = cv2.dilate(arr[..., 3], np.ones((5, 5), np.uint8)) - arr[..., 3]
         rim = np.zeros_like(arr)
-        rim[..., 0], rim[..., 1], rim[..., 2], rim[..., 3] = 255, 70, 160, edge
+        rc = st.get("rim", (255, 70, 160))
+        rim[..., 0], rim[..., 1], rim[..., 2], rim[..., 3] = rc[0], rc[1], rc[2], edge
         arr = np.where(edge[..., None] > 0, rim, arr)
     a = arr[..., 3].astype(np.float32)
     sh = cv2.GaussianBlur(a, (0, 0), 6 * s)
@@ -897,6 +928,10 @@ def render_stage(scene, t, dur):
             fh = px(fl.get("h", 150))
             draw_flag(img, t, W * fl.get("x", 0.5), H * 0.12 + (1 - rise) * H * 0.3,
                       px(fl.get("w", 240)), fh, fl.get("colors", ["blue", "yellow"]))
+    if scene.get("studios"):
+        draw_studios(img, scene["studios"], t, p, dur)
+    if scene.get("book"):
+        draw_book(img, scene["book"], t, p, dur)
     if scene.get("board"):
         draw_board(img, scene["board"], t, p, dur)
     if scene.get("screen"):
@@ -908,6 +943,10 @@ def render_stage(scene, t, dur):
         draw_character(img, c, t, p, dur)
     if scene.get("chase"):
         draw_chase(img, scene["chase"], t, p, dur)
+    if scene.get("namecard"):
+        draw_namecards(img, scene["namecard"], t, p, dur)
+    if scene.get("transfer"):
+        draw_transfers(img, scene["transfer"], t, p, dur)
     if "snow" in fx:
         fx_snow(img, t)
     if "embers" in fx:
@@ -1042,3 +1081,222 @@ def fx_money(img, t, n=40, seed=8):
         box = cv2.boxPoints(((x, y), (w, h * abs(math.cos(t * 3 + ph)) + px(4)), ang)).astype(np.int32)
         cv2.fillPoly(img, [box], (90, 170, 100), cv2.LINE_AA)
         cv2.polylines(img, [box], True, (40, 110, 60), px(2), cv2.LINE_AA)
+
+
+# --------------------------------------------------------------------------
+# Film-business elements (Marvel video): studio buildings, rights cards,
+# big name cards, comic book. NO real logos / character designs: names only.
+# --------------------------------------------------------------------------
+def _lot(mood):
+    """Film studio lot: sky, far hills, flat paper ground (studios stand on it)."""
+    img = Image.fromarray(np.clip(_sky(mood), 0, 255).astype(np.uint8))
+    d = ImageDraw.Draw(img, "RGBA")
+    cols = MOUNTAIN_SETS[mood]
+    r = _ridge(W, H * 0.6, H * 0.08, 77)
+    d.polygon([(0, H)] + [(x, r[x]) for x in range(0, W, 8)] + [(W, H)], fill=cols[1])
+    d.rectangle([0, H * 0.82, W, H], fill=(150, 146, 136) if mood == "day" else (60, 58, 66))
+    for x in range(0, W, px(160)):
+        d.rectangle([x, H * 0.905, x + px(80), H * 0.915], fill=(236, 226, 204, 160))
+    return np.array(img.convert("RGB")).astype(np.float32)
+
+
+def _cinema(mood):
+    """Dark cinema hall: glowing screen, projector beam, rows of seats."""
+    img = Image.new("RGB", (W, H), (16, 10, 14))
+    d = ImageDraw.Draw(img, "RGBA")
+    d.rectangle([0, 0, W * 0.1, H], fill=(90, 20, 30))
+    d.rectangle([W * 0.9, 0, W, H], fill=(90, 20, 30))
+    for i in range(6):
+        d.line([(W * 0.02 * i, 0), (W * 0.02 * i, H)], fill=(60, 12, 20), width=px(6))
+        d.line([(W - W * 0.02 * i, 0), (W - W * 0.02 * i, H)], fill=(60, 12, 20), width=px(6))
+    d.rectangle([W * 0.16, H * 0.3, W * 0.84, H * 0.66], fill=(200, 210, 230))
+    d.polygon([(W * 0.5, H * 0.02), (W * 0.16, H * 0.3), (W * 0.84, H * 0.3)], fill=(255, 250, 220, 26))
+    for row in range(3):
+        y = H * (0.78 + row * 0.08)
+        for k in range(16):
+            x = W * (k / 15) + (row % 2) * px(40)
+            d.rounded_rectangle([x - px(46), y - px(40), x + px(46), y + px(60)], radius=px(18), fill=(54 - row * 10, 16, 24))
+    return np.array(img.convert("RGB")).astype(np.float32)
+
+
+def _fit_font(text, fnt, size, max_w):
+    from .common import font as _f
+    while size > 12:
+        f = _f(fnt, size)
+        if ImageDraw.Draw(Image.new("RGB", (4, 4))).textlength(text, font=f) <= max_w:
+            return f
+        size -= 4
+    return _f(fnt, size)
+
+
+@lru_cache(maxsize=64)
+def _studio_sprite(name, col, w, h):
+    w, h = px(w), px(h)
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    col = tuple(col)
+    wall = tuple(int(232 * 0.8 + c * 0.2) for c in col)
+    sign = int(h * 0.26)
+    d.rectangle([0, sign, w - 1, h - 1], fill=wall, outline=_outline(wall), width=px(4))
+    d.rectangle([0, 0, w - 1, sign], fill=col, outline=_outline(col), width=px(5))
+    f = _fit_font(name, "title", min(110, int(sign / SCALE * 0.62)), w * 0.86)
+    tw = d.textlength(name, font=f)
+    bb = d.textbbox((0, 0), name, font=f)
+    d.text(((w - tw) / 2, sign / 2 - (bb[3] - bb[1]) / 2 - bb[1]), name, font=f, fill=(255, 255, 255),
+           stroke_width=px(3), stroke_fill=_outline(col))
+    cols = max(2, w // px(90))
+    for r in range(3):
+        for c in range(cols):
+            x0 = w * (c + 0.25) / cols
+            y0 = sign + (h - sign) * (0.08 + r * 0.22)
+            d.rectangle([x0, y0, x0 + w * 0.5 / cols, y0 + (h - sign) * 0.13], fill=(250, 226, 150), outline=_outline(wall), width=px(2))
+    d.rectangle([w * 0.4, h - (h - sign) * 0.24, w * 0.6, h - 1], fill=_outline(wall))
+    return pil_to_rgba(img)
+
+
+def draw_studios(img, lst, t, p, dur):
+    """Paper studio buildings with a big NAME sign in the studio colour.
+    {"name": "SONY", "color": "#1f5fa8", "x": .5, "w": 420, "h": 380, "at": 0,
+     "stamp": "BANKRUPT", "stamp_at": .5, "shake": true, "glow": true, "dim": false}"""
+    from .common import text_sprite
+    for b in lst:
+        at = b.get("at", 0.0)
+        if p < at:
+            continue
+        local = (p - at) * dur
+        spr = _studio_sprite(b["name"], tuple(color(b.get("color", "red"))), b.get("w", 420), b.get("h", 380))
+        rise = ease_out(min(1.0, local / 0.6))
+        ground = H * b.get("y", 0.86)
+        x = W * b.get("x", 0.5) - spr.shape[1] / 2
+        if b.get("shake") and p > b.get("stamp_at", at):
+            x += math.sin(t * 50) * px(5)
+        y = ground - spr.shape[0] * rise
+        if b.get("glow"):
+            g = np.zeros_like(img)
+            pulse = 0.5 + 0.5 * math.sin(t * 5)
+            cv2.rectangle(g, (int(x - px(20)), int(y - px(20))), (int(x + spr.shape[1] + px(20)), int(ground)),
+                          tuple(int(c) for c in color(b.get("color", "red"))), -1)
+            img[:] = np.clip(img.astype(np.int16) + (cv2.GaussianBlur(g, (0, 0), px(30)) * (0.25 + 0.25 * pulse)).astype(np.int16), 0, 255).astype(np.uint8)
+        alpha_blit(img, spr[: int(spr.shape[0] * rise) + 1] if rise < 1 else spr, x, y, 0.55 if b.get("dim") else 1.0)
+        if b.get("stamp") and p >= b.get("stamp_at", 0.5):
+            k = min(1.0, (p - b.get("stamp_at", 0.5)) * dur / 0.25)
+            st = text_sprite(b["stamp"], int(b.get("stamp_size", 70) * (2.2 - 1.2 * k)), fnt="title", fill="red", stroke=6, stroke_fill="white")
+            M = cv2.getRotationMatrix2D((st.shape[1] / 2, st.shape[0] / 2), 14, 1.0)
+            st = cv2.warpAffine(st, M, (st.shape[1], st.shape[0]))
+            alpha_blit(img, st, W * b.get("x", 0.5) - st.shape[1] / 2, ground - spr.shape[0] * 0.5 - st.shape[0] / 2)
+
+
+@lru_cache(maxsize=64)
+def _card_sprite(text, col, size, w):
+    w = px(w)
+    f = _fit_font(text, "title", size, w * 0.88)
+    d0 = ImageDraw.Draw(Image.new("RGB", (4, 4)))
+    bb = d0.textbbox((0, 0), text, font=f)
+    h = int((bb[3] - bb[1]) * 1.9)
+    img = Image.new("RGBA", (w + px(12), h + px(12)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    col = tuple(col)
+    d.rounded_rectangle([px(10), px(10), w + px(10), h + px(10)], radius=px(18), fill=(0, 0, 0, 90))
+    d.rounded_rectangle([0, 0, w, h], radius=px(18), fill=col, outline=_outline(col), width=px(5))
+    tw = d.textlength(text, font=f)
+    d.text(((w - tw) / 2, h / 2 - (bb[3] - bb[1]) / 2 - bb[1]), text, font=f, fill=(255, 255, 255),
+           stroke_width=px(3), stroke_fill=_outline(col))
+    return pil_to_rgba(img)
+
+
+def draw_transfers(img, lst, t, p, dur):
+    """Name cards flying from one place to another (rights moving between studios).
+    {"text": "SPIDER-MAN", "color": "#1f5fa8", "from": [.2, .5], "to": [.8, .5], "at": .2, "until": .6}"""
+    for c in lst:
+        if p < c.get("show", 0.0):
+            continue
+        at, until = c.get("at", 0.2), c.get("until", 0.6)
+        k = ease(min(1.0, max(0.0, (p - at) / max(1e-6, until - at))))
+        (x0, y0), (x1, y1) = c.get("from", [0.25, 0.5]), c.get("to", [0.75, 0.5])
+        x = lerp(x0, x1, k)
+        y = lerp(y0, y1, k) - math.sin(math.pi * k) * c.get("arc", 0.12)
+        col0 = color(c.get("color0", c.get("color", "red")))
+        col1 = color(c.get("color", "red"))
+        col = tuple(int(lerp(a, b, k)) for a, b in zip(col0, col1)) if k < 1 else tuple(col1)
+        spr = _card_sprite(c["text"], col, c.get("size", 64), c.get("w", 420))
+        alpha_blit(img, spr, W * x - spr.shape[1] / 2, H * y - spr.shape[0] / 2)
+
+
+def draw_namecards(img, lst, t, p, dur):
+    """Big plain-colour name cards (character / company NAMES instead of logos or designs).
+    {"text": "IRON MAN", "bg": "#b8862b", "sub": "1963", "x": .5, "y": .56, "w": 900, "at": 0}"""
+    from .common import text_sprite
+    if isinstance(lst, dict):
+        lst = [lst]
+    for c in lst:
+        at = c.get("at", 0.0)
+        if p < at or p > c.get("until", 2.0):
+            continue
+        local = (p - at) * dur
+        pop = ease_out(min(1.0, local / 0.3))
+        spr = _card_sprite(c["text"], tuple(color(c.get("bg", "red"))), c.get("size", 120), c.get("w", 900))
+        if pop < 1:
+            sc = 0.6 + 0.4 * pop
+            spr = cv2.resize(spr, (max(2, int(spr.shape[1] * sc)), max(2, int(spr.shape[0] * sc))))
+        cx, cy = W * c.get("x", 0.5), H * c.get("y", 0.56)
+        if c.get("strike") and p > c.get("strike_at", 0.5):
+            pass
+        alpha_blit(img, spr, cx - spr.shape[1] / 2, cy - spr.shape[0] / 2)
+        if c.get("sub"):
+            ss = text_sprite(c["sub"], c.get("sub_size", 56), fnt="bold", fill=c.get("sub_color", "yellow"), stroke=5)
+            alpha_blit(img, ss, cx - ss.shape[1] / 2, cy + spr.shape[0] / 2 + px(10))
+        if c.get("strike") and p > c.get("strike_at", 0.5):
+            k = min(1.0, (p - c.get("strike_at", 0.5)) * dur / 0.3)
+            x0 = int(cx - spr.shape[1] / 2)
+            cv2.line(img, (x0, int(cy + spr.shape[0] * 0.3)), (int(x0 + spr.shape[1] * k), int(cy - spr.shape[0] * 0.3)),
+                     (220, 30, 30), px(16), cv2.LINE_AA)
+
+
+@lru_cache(maxsize=16)
+def _book_sprite(title, sub, price, col, w):
+    w = px(w)
+    h = int(w * 1.42)
+    img = Image.new("RGBA", (w + px(16), h + px(16)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    col = tuple(col)
+    d.rectangle([px(14), px(14), w + px(14), h + px(14)], fill=(0, 0, 0, 90))
+    d.rectangle([0, 0, w, h], fill=(244, 236, 214), outline=(40, 34, 30), width=px(5))
+    d.rectangle([0, 0, w, h * 0.2], fill=col, outline=(40, 34, 30), width=px(5))
+    f = _fit_font(title, "title", 90, w * 0.86)
+    tw = d.textlength(title, font=f)
+    d.text(((w - tw) / 2, h * 0.04), title, font=f, fill=(255, 255, 255), stroke_width=px(3), stroke_fill=(40, 34, 30))
+    # generic burst + speed lines (no real cover art)
+    cx, cy = w * 0.5, h * 0.58
+    pts = []
+    for i in range(24):
+        r = w * (0.38 if i % 2 == 0 else 0.24)
+        a = math.pi * 2 * i / 24
+        pts.append((cx + r * math.cos(a), cy + r * math.sin(a)))
+    d.polygon(pts, fill=(250, 210, 60), outline=(40, 34, 30))
+    for i in range(10):
+        a = math.pi * 2 * i / 10
+        d.line([(cx + w * 0.42 * math.cos(a), cy + w * 0.42 * math.sin(a)), (cx + w * 0.6 * math.cos(a), cy + w * 0.6 * math.sin(a))],
+               fill=(40, 34, 30), width=px(4))
+    f2 = _fit_font(sub, "title", 70, w * 0.4)
+    tw = d.textlength(sub, font=f2)
+    d.text((cx - tw / 2, cy - px(36)), sub, font=f2, fill=(196, 52, 44), stroke_width=px(2), stroke_fill=(40, 34, 30))
+    d.ellipse([w * 0.72, h * 0.22, w * 0.96, h * 0.22 + w * 0.24], fill=(255, 255, 255), outline=(40, 34, 30), width=px(3))
+    f3 = _fit_font(price, "bold", 44, w * 0.2)
+    tw = d.textlength(price, font=f3)
+    d.text((w * 0.84 - tw / 2, h * 0.22 + w * 0.06), price, font=f3, fill=(40, 34, 30))
+    return pil_to_rgba(img)
+
+
+def draw_book(img, b, t, p, dur):
+    """A generic paper comic book (title text + burst, never real cover art)."""
+    at = b.get("at", 0.0)
+    if p < at:
+        return
+    local = (p - at) * dur
+    spr = _book_sprite(b.get("title", "COMICS #1"), b.get("sub", "1939"), b.get("price", "10c"),
+                       tuple(color(b.get("color", "red"))), b.get("w", 360))
+    k = ease_out(min(1.0, local / 0.5))
+    ang = (1 - k) * 25 + math.sin(t * 1.5) * 2
+    M = cv2.getRotationMatrix2D((spr.shape[1] / 2, spr.shape[0] / 2), ang, 0.5 + 0.5 * k)
+    spr = cv2.warpAffine(spr, M, (spr.shape[1], spr.shape[0]))
+    alpha_blit(img, spr, W * b.get("x", 0.5) - spr.shape[1] / 2, H * b.get("y", 0.56) - spr.shape[0] / 2)
