@@ -507,6 +507,11 @@ CHAR_STYLES = {
     "hacker": dict(coat=(70, 74, 90), hat="hood"),
     "fan_m": dict(coat=(38, 92, 170), hat="cap", hair=(30, 24, 20)),
     "fan_f": dict(coat=(238, 120, 60), skirt=(40, 40, 60), hair=(40, 26, 20), long_hair=True),
+    # Himalaya border (neutral: two uniform colours, no national symbols)
+    "soldier_in": dict(coat=(108, 116, 74), hat="helmet", belt=(70, 50, 36)),
+    "officer_in": dict(coat=(108, 116, 74), hat="peaked", belt=(70, 50, 36), mustache=True),
+    "soldier_cn": dict(coat=(64, 86, 70), hat="ushanka", belt=(40, 36, 30)),
+    "explorer": dict(coat=(150, 110, 70), long=True, hat="pagri", beard=(40, 30, 26), belt=(90, 60, 40)),
     # mystery silhouettes (for story characters we must not draw, e.g. a game's leads)
     "shadow_m": dict(coat=(16, 14, 22), hat="none", hair=(16, 14, 22), silhouette=True),
     "shadow_f": dict(coat=(16, 14, 22), skirt=(16, 14, 22), hair=(16, 14, 22), long_hair=True, silhouette=True),
@@ -643,6 +648,15 @@ def character_sprite(kind, height=440, seed=0):
         d.chord(P((-56, 30), (56, 150)), 160, 380, fill=(56, 60, 74))
         d.polygon(P((-56, 92), (-44, 150), (-36, 92)), fill=(56, 60, 74))
         d.polygon(P((56, 92), (44, 150), (36, 92)), fill=(56, 60, 74))
+    elif hat == "ushanka":
+        d.ellipse(P((-50, 30), (50, 92)), fill=(70, 84, 64))
+        d.rectangle(P((-50, 66), (50, 80)), fill=(150, 130, 100))
+        d.rounded_rectangle(P((-58, 74), (-40, 120)), radius=int(6 * s), fill=(150, 130, 100))
+        d.rounded_rectangle(P((40, 74), (58, 120)), radius=int(6 * s), fill=(150, 130, 100))
+    elif hat == "pagri":
+        d.ellipse(P((-52, 34), (52, 92)), fill=(230, 220, 200))
+        for k in range(3):
+            d.arc(P((-50, 40 + k * 12), (50, 96 + k * 6)), 200, 340, fill=(200, 188, 166), width=int(4 * s))
     elif hat == "tophat":
         d.ellipse(P((-58, 52), (58, 68)), fill=(20, 20, 24))
         d.rectangle(P((-36, -10), (36, 60)), fill=(24, 24, 28))

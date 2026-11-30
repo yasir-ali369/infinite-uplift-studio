@@ -53,6 +53,17 @@ jobs:
           echo "Stories: $list"
           echo "list=$list" >> "$GITHUB_OUTPUT"
 
+      - name: QA check (owner rules) before render
+        if: steps.pick.outputs.list != ''
+        run: |
+          for s in ${{ steps.pick.outputs.list }}; do
+            n=$(echo "$s" | cut -d- -f1 | sed 's/^0*//')
+            if [ "${n:-0}" -ge 3 ]; then
+              echo "== QA $s =="
+              python -m studio.check "stories/$s"
+            fi
+          done
+
       - name: Render
         if: steps.pick.outputs.list != ''
         env:

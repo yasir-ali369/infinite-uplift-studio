@@ -1,0 +1,1977 @@
+{
+ "slug": "004-galwan-valley-ki-raat",
+ "title": "Galwan Ki Woh Raat",
+ "voice": "hi-IN-MadhurNeural",
+ "music_mood": "mystery",
+ "music_db": -21,
+ "subscribe_at": 0.5,
+ "thumbnail": {
+  "at": 0.5,
+  "text": "GALWAN KI WOH RAAT",
+  "tag": "EK BHI GOLI NAHI CHALI",
+  "size": 150,
+  "visual": {
+   "type": "stage",
+   "bg": "mountains",
+   "mood": "battle",
+   "fx": [
+    "snow",
+    "smoke"
+   ],
+   "chars": [
+    {
+     "type": "soldier_in",
+     "x": 0.6,
+     "y": 0.95,
+     "height": 520
+    },
+    {
+     "type": "soldier_cn",
+     "x": 0.85,
+     "y": 0.95,
+     "height": 520,
+     "flip": true
+    }
+   ]
+  }
+ },
+ "youtube": {
+  "titles": [
+   "Galwan Valley Clash 2020: The Night No Gun Was Fired | Real Story Behind Maatrubhumi",
+   "India vs China at Galwan: What Really Happened on 15 June 2020? | Both Sides Explained",
+   "Galwan Ki Raat: 20 Soldiers, 0 Bullets and a Mystery Death Toll | True Story"
+  ],
+  "description": "Two nuclear powers, thousands of soldiers, and not a single bullet fired. So how did 20 Indian soldiers die in one night in Galwan Valley, and why did China stay silent about its losses for eight months?\n\nThis is the true story behind the Galwan Valley clash of 15 June 2020, now the subject of Salman Khan's film Maatrubhumi (releasing 4 December 2026): the Ladakhi explorer Ghulam Rasool Galwan who gave the river its name, the 1962 war and the Line of Actual Control, the 1996 no-firearms agreement, the night at Patrolling Point 14, the claims of India and China side by side, the different death-toll numbers, the app ban, and the 2024 patrolling agreement.\n\nWhere sources and governments disagree, we show every version and take no side.\n\nWhat do you think solves disputes like this: talks or strength? Tell us in the comments and subscribe to Infinite Uplift for more true stories.",
+  "hashtags": [
+   "#Galwan",
+   "#GalwanValley",
+   "#Maatrubhumi",
+   "#History",
+   "#TrueStory"
+  ],
+  "tags": [
+   "galwan valley",
+   "galwan valley clash",
+   "galwan clash 2020",
+   "india china clash",
+   "india china border",
+   "galwan real story",
+   "maatrubhumi",
+   "maatrubhumi real story",
+   "salman khan galwan",
+   "colonel santosh babu",
+   "line of actual control",
+   "lac",
+   "ghulam rasool galwan",
+   "aksai chin",
+   "1962 war",
+   "history in hindi",
+   "history in urdu",
+   "true story",
+   "infinite uplift"
+  ]
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Galwan_River",
+  "https://en.wikipedia.org/wiki/Rasool_Galwan",
+  "https://theprint.in/opinion/ghulam-rassul-galwan-the-man-who-named-the-galwan-river-the-site-of-india-china-stand-off/432533",
+  "https://www.outlookindia.com/website/story/india-news-servants-of-sahibs-in-demand-in-kashmir-as-india-china-face-off-in-galwan-valley/353621",
+  "https://www.scmp.com/news/china/diplomacy/article/3094884/china-india-border-dispute-its-origins-and-impact",
+  "https://amp.scmp.com/week-asia/explained/article/3089397/how-india-and-chinas-deadliest-clash-decades-came-about",
+  "https://www.khaleejtimes.com/world/asia/key-dates-in-india-china-border-tensions",
+  "https://www.vice.com/en/article/china-india-clash-troops-himalayan-border-weapons/",
+  "https://scroll.in/latest/964821/indian-army-officer-killed-two-soldiers-injured-in-violent-face-off-with-china-in-eastern-ladakh",
+  "https://www.sbs.com.au/news/article/a-border-dispute-unresolved-for-almost-60-years-is-at-the-heart-of-india-china-tensions/vaeb23xx0",
+  "https://scroll.in/article/964844/",
+  "https://www.npr.org/2020/06/16/877781736/3-indian-troops-dead-after-clashes-with-chinese-soldiers-near-border",
+  "https://www.zee5.com/articles/galwan-clash-hero-colonel-santosh-babu-awarded-maha-vir-chakra-posthumously-7",
+  "https://en.wikipedia.org/wiki/B._Santosh_Babu",
+  "https://www.dawn.com/news/1564130/fists-stones-and-clubs-china-and-indias-brutal-high-altitude-low-tech-battle",
+  "https://www.pressreader.com/india/hindustan-times-chandigarh/20200619/281801401214062",
+  "https://www.aljazeera.com/news/2021/2/19/china-admits-it-lost-four-soldiers-in-2020-india-border-clash",
+  "https://www.tribuneindia.com/news/nation/china-officially-admits-five-military-officers-soldiers-killed-in-galwan-clash-with-indian-army-214636",
+  "https://wikiwand.com/en/Galwan_Valley_clash",
+  "https://www.tribuneindia.com/news/nation/china-lost-38-soldiers-in-galwan-oz-media-report-366773",
+  "https://www.tribuneindia.com/news/india/4-yrs-after-galwan-china-toll-a-mystery-630929",
+  "https://www.aljazeera.com/economy/2020/06/29/india-bans-59-mostly-chinese-apps-amid-border-dispute/",
+  "https://amp.scmp.com/news/asia/south-asia/article/3091106/india-bans-59-chinese-apps-including-tiktok-and-wechat-after",
+  "https://scroll.in/latest/965298/ladakh-clash-indian-soldiers-allowed-to-use-firearms-along-lac-in-extraordinary-circumstances",
+  "https://www.rfa.org/english/news/china/soldiers-02192021151630.html",
+  "https://www.deccanherald.com/amp/story/india/last-months-patrolling-pact-with-china-implemented-with-agreed-timelines-government-3297604",
+  "https://www.newsonair.gov.in/india-china-commences-military-disengagement-in-depsang-demchok-along-lac",
+  "https://www.freepressjournal.in/amp/entertainment/salman-khans-maatrubhumi-undergoes-major-changes-ministry-of-defence-doesnt-want-china-to-be-mentioned-in-film-report",
+  "https://www.newsbytesapp.com/news/entertainment/salman-khan-s-team-addresses-certification-rumours/story",
+  "https://www.newsbytesapp.com/news/entertainment/salman-khan-s-maatrubhumi-set-for-december-release/story"
+ ],
+ "scenes": [
+  {
+   "type": "stock",
+   "query": "himalaya snow mountains aerial",
+   "look": "plain",
+   "chapter": "Intro",
+   "music": "tension",
+   "tension": 0.6,
+   "fallback": {
+    "bg": "mountains",
+    "mood": "dusk"
+   },
+   "lines": [
+    {
+     "say": "दो न्यूक्लियर ताक़तें। हज़ारों फ़ौजी। लेकिन एक भी गोली नहीं चली।",
+     "sub": "Do nuclear taaqatein. Hazaron fauji. Lekin ek bhi goli nahi chali.",
+     "energy": "high",
+     "text": "EK BHI GOLI NAHI?",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "फिर भी एक ही रात में, बीस भारतीय फ़ौजी मारे गए। कैसे?",
+     "sub": "Phir bhi ek hi raat mein, 20 Bharti fauji maare gaye. Kaise?",
+     "energy": "high",
+     "text": "20 FAUJI. KAISE?",
+     "text_color": "red",
+     "punch": [
+      "shake"
+     ],
+     "sfx": [
+      "boom"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "dark mountains night fog",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "चीन ने अपने नुक़सान पर, पूरे आठ महीने चुप्पी क्यों साधे रखी?",
+     "sub": "China ne apne nuqsan par, poore 8 mahine chuppi kyun saadhe rakhi?",
+     "text": "8 MAHINE CHUPPI?",
+     "sfx": [
+      "riser"
+     ],
+     "visual": {
+      "type": "map",
+      "view": [
+       95,
+       32,
+       50
+      ],
+      "to": [
+       100,
+       34,
+       40
+      ],
+      "highlight": [
+       {
+        "iso": "CHN",
+        "color": "red",
+        "at": 0.05,
+        "alpha": 0.55
+       }
+      ]
+     }
+    },
+    {
+     "say": "और जिस नदी के किनारे ये सब हुआ, उसका नाम एक कश्मीरी मूल के खोजी के नाम पर क्यों है?",
+     "sub": "Aur jis nadi ke kinare yeh sab hua, us ka naam ek Kashmiri nasl ke khoji ke naam par kyun hai?",
+     "text": "GALWAN KAUN THA?",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "mountain river flowing rocks",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "आज की कहानी, गलवान वैली की उस रात की। वही रात, जिस पर अब सलमान ख़ान की फ़िल्म आ रही है।",
+     "sub": "Aaj ki kahani, Galwan Valley ki us raat ki. Wohi raat, jis par ab Salman Khan ki film aa rahi hai.",
+     "energy": "high",
+     "text": "4 DECEMBER: FILM",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "cinema theater seats screen",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GALWAN KI WOH RAAT",
+   "kicker": "SACHI KAHANI",
+   "sub": "15 June 2020, Ladakh",
+   "bg": "mountains",
+   "mood": "night",
+   "sfx": "boom",
+   "music": "mystery",
+   "lines": [
+    {
+     "say": "चलिए, इस कहानी की जड़ तक चलते हैं।",
+     "sub": "Chaliye, is kahani ki jar tak chalte hain.",
+     "energy": "high"
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "ladakh mountains horses caravan",
+   "look": "sepia",
+   "chapter": "1899: The man behind the name",
+   "music": "curious",
+   "tag": "LADAKH, 1899",
+   "fallback": {
+    "bg": "mountains",
+    "mood": "day"
+   },
+   "lines": [
+    {
+     "say": "कहानी शुरू होती है अठारह सौ निन्यानवे में। लेह, लद्दाख का एक इक्कीस साल का नौजवान, ग़ुलाम रसूल।",
+     "sub": "Kahani shuru hoti hai 1899 mein. Leh, Ladakh ka ek 21 saal ka naujawan, Ghulam Rasool.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "वो अंग्रेज़ों की एक एक्सपीडिशन का कारवाँ संभाल रहा था, बर्फ़ीले पहाड़ों के बीच से रास्ता ढूँढते हुए।",
+     "sub": "Woh angrezon ki ek expedition ka caravan sambhal raha tha, barfeele paharon ke beech se raasta dhoondte hue.",
+     "visual": {
+      "type": "stage",
+      "bg": "mountains",
+      "mood": "day",
+      "fx": [
+       "snow"
+      ],
+      "chars": [
+       {
+        "type": "explorer",
+        "x": 0.2,
+        "y": 0.92,
+        "action": "march",
+        "x2": 0.6
+       }
+      ]
+     }
+    },
+    {
+     "say": "और फिर उनके सामने आई, एक तेज़ बहती नदी। लगभग अस्सी किलोमीटर लंबी।",
+     "sub": "Aur phir un ke saamne aayi, ek tez behti nadi. Taqreeban 80 kilometer lambi.",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "glacier river valley",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "अंग्रेज़ अफ़सर इतना ख़ुश हुआ, कि उसने इस रास्ते को, इस लोकल नौजवान के नाम पर रख दिया। उस दौर में ये बहुत कम होता था।",
+     "sub": "Angrez afsar itna khush hua, ke us ne is raaste ko, is local naujawan ke naam par rakh diya. Us daur mein yeh bohat kam hota tha.",
+     "text": "GALWAN NULLAH",
+     "text_color": "yellow",
+     "visual": {
+      "type": "stock",
+      "query": "old map vintage",
+      "kind": "image",
+      "look": "sepia",
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "बाद में ग़ुलाम रसूल, लद्दाख में अंग्रेज़ अफ़सर के सबसे बड़े लोकल असिस्टेंट, यानी अक्साकल बने।",
+     "sub": "Baad mein Ghulam Rasool, Ladakh mein angrez afsar ke sab se bare local assistant, yani Aksakal bane.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "explorer",
+        "x": 0.4,
+        "y": 0.92,
+        "action": "talk"
+       },
+       {
+        "type": "diplomat",
+        "x": 0.62,
+        "flip": true
+       }
+      ]
+     }
+    },
+    {
+     "say": "और उन्होंने अपनी ज़िंदगी पर एक किताब भी लिखी, सर्वेंट ऑफ़ साहिब्स, जो उन्नीस सौ तेईस में छपी।",
+     "sub": "Aur unhon ne apni zindagi par ek kitaab bhi likhi, Servant of Sahibs, jo 1923 mein chhapi.",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "old book pages turning",
+      "kind": "video",
+      "look": "sepia",
+      "fallback": {
+       "bg": "hall",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "लेकिन यहाँ भी दो वर्ज़न हैं। एक: नाम उसकी बहादुरी के सम्मान में रखा गया। दूसरा: कुछ लोग कहते हैं, गलवान क़बीले के कुछ लोग इसी रास्ते पर कारवाँ लूटते थे, इसलिए ये नाम पड़ा।",
+     "sub": "Lekin yahan bhi do version hain. Ek: naam us ki bahaduri ke samman mein rakha gaya. Doosra: kuch log kehte hain, Galwan qabeele ke kuch log isi raaste par caravan lootte the, is liye yeh naam para.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "SAMMAN?",
+        "small": "Version 1: explorer ke naam par",
+        "color": "green"
+       },
+       {
+        "big": "LUTERE?",
+        "small": "Version 2: Galwan qabeela",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "सवा सौ साल बाद, यही नाम, एशिया की दो सबसे बड़ी ताक़तों के टकराव की पहचान बन गया।",
+     "sub": "Sawa sau saal baad, yahi naam, Asia ki do sab se bari taaqaton ke takrao ki pehchaan ban gaya.",
+     "energy": "high",
+     "sfx": [
+      "boom"
+     ],
+     "visual": {
+      "type": "map",
+      "view": [
+       79,
+       34,
+       16
+      ],
+      "to": [
+       78.4,
+       34.6,
+       6
+      ],
+      "markers": [
+       {
+        "name": "Galwan",
+        "lon": 78.2,
+        "lat": 34.75,
+        "at": 0.3,
+        "kind": "star",
+        "color": "red"
+       },
+       {
+        "name": "Leh",
+        "lon": 77.58,
+        "lat": 34.16,
+        "at": 0.1
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "chapter": "1962, the LAC and a promise",
+   "music": "mystery",
+   "tag": "INDIA - CHINA",
+   "view": [
+    88,
+    30,
+    40
+   ],
+   "to": [
+    80,
+    33,
+    18
+   ],
+   "highlight": [
+    {
+     "iso": "IND",
+     "color": "blue",
+     "at": 0.02,
+     "alpha": 0.5
+    },
+    {
+     "iso": "CHN",
+     "color": "red",
+     "at": 0.1,
+     "alpha": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "name": "Aksai Chin",
+     "lon": 79.4,
+     "lat": 35.2,
+     "at": 0.4,
+     "kind": "star",
+     "color": "red"
+    }
+   ],
+   "lines": [
+    {
+     "say": "ये झगड़ा पुराना है। बॉर्डर का विवाद, पहली बार खुलकर, उन्नीस सौ उनसठ में, नेहरू के बीजिंग दौरे के वक़्त भड़का।",
+     "sub": "Yeh jhagra purana hai. Border ka tanaza, pehli baar khul kar, 1959 mein, Nehru ke Beijing daure ke waqt bharka.",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "map",
+      "view": [
+       97,
+       33,
+       40
+      ],
+      "to": [
+       97,
+       34,
+       36
+      ],
+      "markers": [
+       {
+        "name": "New Delhi",
+        "lon": 77.2,
+        "lat": 28.6,
+        "at": 0.05,
+        "dx": -1
+       },
+       {
+        "name": "Beijing",
+        "lon": 116.4,
+        "lat": 39.9,
+        "at": 0.2,
+        "kind": "star",
+        "color": "red"
+       }
+      ],
+      "arrows": [
+       {
+        "from": [
+         77.2,
+         28.6
+        ],
+        "to": [
+         116.4,
+         39.9
+        ],
+        "at": 0.25,
+        "dur": 0.5,
+        "color": "gold",
+        "bend": 0.2
+       }
+      ]
+     }
+    },
+    {
+     "say": "उन्नीस सौ बासठ में, भारत और चीन के बीच जंग हुई, जिसमें सैकड़ों चीनी और हज़ारों भारतीय मारे गए।",
+     "sub": "1962 mein, Bharat aur China ke beech jung hui, jis mein saikron Chini aur hazaron Bharti maare gaye.",
+     "sfx": [
+      "boom"
+     ],
+     "visual": {
+      "type": "map",
+      "view": [
+       88,
+       30,
+       40
+      ],
+      "to": [
+       80,
+       33,
+       18
+      ],
+      "highlight": [
+       {
+        "iso": "IND",
+        "color": "blue",
+        "at": 0.02,
+        "alpha": 0.5
+       },
+       {
+        "iso": "CHN",
+        "color": "red",
+        "at": 0.1,
+        "alpha": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "say": "जंग के बाद, अक्साई चिन चीन के पास रहा। जबकि भारत, आज भी पूरे अक्साई चिन पर अपना दावा करता है।",
+     "sub": "Jung ke baad, Aksai Chin China ke paas raha. Jab ke Bharat, aaj bhi poore Aksai Chin par apna daawa karta hai.",
+     "text": "AKSAI CHIN",
+     "visual": {
+      "type": "map",
+      "view": [
+       79.5,
+       35,
+       8
+      ],
+      "to": [
+       79.4,
+       35.2,
+       4
+      ],
+      "highlight": [
+       {
+        "iso": "CHN",
+        "color": "red",
+        "alpha": 0.35
+       }
+      ],
+      "markers": [
+       {
+        "name": "Aksai Chin",
+        "lon": 79.4,
+        "lat": 35.2,
+        "at": 0.1,
+        "kind": "burst",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "दोनों के बीच कोई तय बॉर्डर नहीं, बल्कि एक लाइन है। लाइन ऑफ़ एक्चुअल कंट्रोल, लगभग तीन हज़ार चार सौ अठासी किलोमीटर लंबी।",
+     "sub": "Dono ke beech koi tay border nahi, balke ek line hai. Line of Actual Control, taqreeban 3,488 kilometer lambi.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "grey",
+      "board": {
+       "label": "LAC (KM)",
+       "from": 0,
+       "to": 3488,
+       "at": 0.1,
+       "until": 0.7,
+       "prefix": "",
+       "y": 0.4,
+       "color": "yellow",
+       "size": 120
+      }
+     }
+    },
+    {
+     "say": "उन्नीस सौ तिरानवे से, दोनों मुल्कों ने कई समझौते किए, और बीस से ज़्यादा दौर की बॉर्डर बातचीत हुई।",
+     "sub": "1993 se, dono mulkon ne kai samjhaute kiye, aur 20 se zyada daur ki border baat cheet hui.",
+     "text": "20+ DAUR BAATCHEET",
+     "visual": {
+      "type": "stock",
+      "query": "diplomats conference table meeting",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "और उन्नीस सौ छियानवे में, दोनों ने एक अनोखा वादा किया। लाइन के दो किलोमीटर के अंदर, कोई गोली या धमाका नहीं।",
+     "sub": "Aur 1996 mein, dono ne ek anokha waada kiya. Line ke 2 kilometer ke andar, koi goli ya dhamaka nahi.",
+     "text": "NO GUNS: 2 KM",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "signing agreement document pen",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "इससे पहले, उन्नीस सौ सड़सठ में, सिक्किम के नाथू ला में भी ज़ोरदार झड़पें हुईं। भारत के मुताबिक़, उसके लगभग अस्सी फ़ौजी मारे गए, और चीन की तरफ़ चार सौ तक नुक़सान हुआ। चीन के आँकड़े अलग हैं।",
+     "sub": "Is se pehle, 1967 mein, Sikkim ke Nathu La mein bhi zordaar jharpein huin. Bharat ke mutabiq, us ke taqreeban 80 fauji maare gaye, aur China ki taraf 400 tak nuqsan hua. China ke aankre alag hain.",
+     "sfx": [
+      "boom"
+     ],
+     "visual": {
+      "type": "map",
+      "view": [
+       89,
+       27.8,
+       6
+      ],
+      "to": [
+       88.85,
+       27.4,
+       3
+      ],
+      "markers": [
+       {
+        "name": "Nathu La, 1967",
+        "lon": 88.83,
+        "lat": 27.39,
+        "at": 0.2,
+        "kind": "star",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "आख़िरी बार इस बॉर्डर पर किसी की जान गई थी, उन्नीस सौ पचहत्तर में, अरुणाचल के तुलुंग ला में, जहाँ चार भारतीय फ़ौजी मारे गए।",
+     "sub": "Aakhri baar is border par kisi ki jaan gayi thi, 1975 mein, Arunachal ke Tulung La mein, jahan chaar Bharti fauji maare gaye.",
+     "visual": {
+      "type": "map",
+      "view": [
+       90,
+       28,
+       14
+      ],
+      "to": [
+       91.6,
+       27.9,
+       6
+      ],
+      "highlight": [
+       {
+        "iso": "IND",
+        "color": "blue",
+        "alpha": 0.4
+       }
+      ],
+      "markers": [
+       {
+        "name": "Tulung La, 1975",
+        "lon": 91.9,
+        "lat": 27.85,
+        "at": 0.25,
+        "kind": "burst",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "उसके बाद पूरे पैंतालीस साल, इस सरहद पर, एक भी फ़ौजी की जान नहीं गई।",
+     "sub": "Us ke baad poore 45 saal, is sarhad par, ek bhi fauji ki jaan nahi gayi.",
+     "energy": "calm",
+     "text": "45 SAAL SHANTI",
+     "visual": {
+      "type": "stock",
+      "query": "calm snowy mountain peaks clouds",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "day"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "mountain lake blue water",
+   "look": "plain",
+   "chapter": "Summer 2020: the standoff",
+   "music": "tension",
+   "tension": 0.45,
+   "tag": "MAY 2020",
+   "fallback": {
+    "bg": "mountains",
+    "mood": "day"
+   },
+   "lines": [
+    {
+     "say": "फिर आया दो हज़ार बीस। मई में, पैंगोंग झील के पास, दोनों तरफ़ के सैकड़ों फ़ौजियों में हाथापाई हुई।",
+     "sub": "Phir aaya 2020. May mein, Pangong jheel ke paas, dono taraf ke saikron faujiyon mein haathapaai hui.",
+     "energy": "high",
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "एक बड़ी वजह बताई जाती है, गलवान वैली में भारत का सड़क बनाने का काम।",
+     "sub": "Ek bari wajah batayi jati hai, Galwan Valley mein Bharat ka sarak banane ka kaam.",
+     "text": "NAYI SARAK",
+     "visual": {
+      "type": "stock",
+      "query": "mountain road construction",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "जल्दी ही दोनों तरफ़ से हज़ारों फ़ौजी, तोपें और भारी गाड़ियाँ पहाड़ों पर पहुँचने लगीं।",
+     "sub": "Jaldi hi dono taraf se hazaron fauji, topein aur bhaari gaariyan paharon par pohanchne lagin.",
+     "sfx": [
+      "engine"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "military trucks convoy mountain road",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "छह जून को, दोनों सेनाओं के अफ़सर मिले, और तय हुआ कि दोनों थोड़ा पीछे हटेंगे।",
+     "sub": "6 June ko, dono senaon ke afsar mile, aur tay hua ke dono thora peeche hatenge.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "officer_in",
+        "x": 0.38,
+        "y": 0.92,
+        "action": "talk"
+       },
+       {
+        "type": "soldier_cn",
+        "x": 0.62,
+        "flip": true,
+        "action": "talk"
+       }
+      ]
+     }
+    },
+    {
+     "say": "लेकिन क्या ये वादा निभाया गया? यहीं से, दोनों मुल्कों की कहानियाँ अलग-अलग हो जाती हैं।",
+     "sub": "Lekin kya yeh waada nibhaya gaya? Yahin se, dono mulkon ki kahaniyan alag alag ho jati hain.",
+     "text": "WAADA TOOTA?",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "riser"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "storm clouds over mountains",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "और चीनी सरकारी मीडिया के मुताबिक़, इसी दौरान चीन ने वहाँ, माहिर पर्वतारोही और मार्शल आर्ट्स फ़ाइटर्स भी भेजे।",
+     "sub": "Aur Chini sarkari media ke mutabiq, isi dauran China ne wahan, mahir parvatarohi aur martial arts fighters bhi bheje.",
+     "text": "MARTIAL ARTS FIGHTERS",
+     "visual": {
+      "type": "stock",
+      "query": "mountain climbers snow rope",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "day"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "chapter": "The night of 15 June 2020",
+   "music": "tension",
+   "tension": 0.8,
+   "tag": "15 JUNE 2020",
+   "view": [
+    78.4,
+    34.6,
+    5
+   ],
+   "to": [
+    78.2,
+    34.75,
+    1.6
+   ],
+   "markers": [
+    {
+     "name": "Patrol Point 14",
+     "lon": 78.2,
+     "lat": 34.75,
+     "at": 0.3,
+     "kind": "burst",
+     "color": "red"
+    }
+   ],
+   "lines": [
+    {
+     "say": "पंद्रह जून, दो हज़ार बीस। पैट्रोलिंग पॉइंट चौदह, गलवान और श्योक नदी के संगम के पास।",
+     "sub": "15 June, 2020. Patrolling Point 14, Galwan aur Shyok nadi ke sangam ke paas.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "समुद्र तल से, लगभग साढ़े चार हज़ार मीटर की ऊँचाई।",
+     "sub": "Samundar tal se, taqreeban saadhe chaar hazaar meter ki oonchai.",
+     "text": "4,500 METER",
+     "visual": {
+      "type": "stock",
+      "query": "high altitude snow ridge clouds",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "शाम क़रीब छह बजे, सोलह बिहार के कमांडिंग ऑफ़िसर, कर्नल संतोष बाबू, लगभग तीस फ़ौजियों के साथ ये देखने पहुँचे, कि चीनी ढाँचे हटे या नहीं।",
+     "sub": "Shaam qareeb 6 baje, 16 Bihar ke commanding officer, Colonel Santosh Babu, taqreeban 30 faujiyon ke saath yeh dekhne pohanche, ke Chini dhaanche hate ya nahi.",
+     "visual": {
+      "type": "stage",
+      "bg": "mountains",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "officer_in",
+        "x": 0.05,
+        "y": 0.92,
+        "action": "march",
+        "x2": 0.4
+       }
+      ],
+      "crowd": {
+       "type": [
+        "soldier_in"
+       ],
+       "n": 4,
+       "x0": -0.3,
+       "x1": 0.1,
+       "action": "march",
+       "dx": 0.3,
+       "height": 320,
+       "y": 0.9
+      }
+     }
+    },
+    {
+     "say": "भारत के मुताबिक़, चीनी फ़ौजियों से वापस जाने को कहा गया, लेकिन उन्होंने इनकार कर दिया।",
+     "sub": "Bharat ke mutabiq, Chini faujiyon se wapas jane ko kaha gaya, lekin unhon ne inkaar kar diya.",
+     "sfx": [
+      "thud"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "mountains",
+      "mood": "night",
+      "fx": [
+       "snow"
+      ],
+      "crowd": {
+       "type": [
+        "soldier_in",
+        "soldier_in",
+        "officer_in"
+       ],
+       "n": 5,
+       "x0": 0.05,
+       "x1": 0.4,
+       "action": "talk",
+       "height": 320,
+       "y": 0.9,
+       "seed": 5
+      },
+      "chars": [
+       {
+        "type": "soldier_cn",
+        "x": 0.62,
+        "y": 0.9,
+        "flip": true,
+        "height": 320,
+        "seed": 0
+       },
+       {
+        "type": "soldier_cn",
+        "x": 0.7,
+        "y": 0.9,
+        "flip": true,
+        "height": 320,
+        "seed": 1
+       },
+       {
+        "type": "soldier_cn",
+        "x": 0.78,
+        "y": 0.9,
+        "flip": true,
+        "height": 320,
+        "seed": 2
+       },
+       {
+        "type": "soldier_cn",
+        "x": 0.86,
+        "y": 0.9,
+        "flip": true,
+        "height": 320,
+        "seed": 3
+       }
+      ]
+     }
+    },
+    {
+     "say": "और फिर शुरू हुई, एक ऐसी लड़ाई, जैसी आज के दौर में शायद ही कहीं देखी गई हो।",
+     "sub": "Aur phir shuru hui, ek aisi larai, jaisi aaj ke daur mein shayad hi kahin dekhi gayi ho.",
+     "energy": "hype",
+     "text": "LARAI SHURU",
+     "text_color": "red",
+     "punch": [
+      "shake",
+      "flash"
+     ],
+     "sfx": [
+      "boom",
+      {
+       "name": "crowd",
+       "at": 0.3
+      }
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "mountains",
+      "mood": "battle",
+      "fx": [
+       "smoke",
+       "flash"
+      ],
+      "crowd": {
+       "type": [
+        "soldier_in",
+        "soldier_in",
+        "officer_in"
+       ],
+       "n": 5,
+       "x0": 0.05,
+       "x1": 0.4,
+       "action": "fear",
+       "height": 320,
+       "y": 0.9,
+       "seed": 11
+      },
+      "chars": [
+       {
+        "type": "soldier_cn",
+        "x": 0.55,
+        "y": 0.9,
+        "flip": true,
+        "height": 320,
+        "action": "fear",
+        "seed": 3
+       },
+       {
+        "type": "soldier_cn",
+        "x": 0.64,
+        "y": 0.9,
+        "flip": true,
+        "height": 320,
+        "action": "fear",
+        "seed": 4
+       },
+       {
+        "type": "soldier_cn",
+        "x": 0.73,
+        "y": 0.9,
+        "flip": true,
+        "height": 320,
+        "action": "fear",
+        "seed": 5
+       },
+       {
+        "type": "soldier_cn",
+        "x": 0.8200000000000001,
+        "y": 0.9,
+        "flip": true,
+        "height": 320,
+        "action": "fear",
+        "seed": 6
+       }
+      ]
+     }
+    },
+    {
+     "say": "दोनों तरफ़ के फ़ौजियों के पास बंदूकें थीं, लेकिन किसी ने चलाई नहीं, क्योंकि समझौता था।",
+     "sub": "Dono taraf ke faujiyon ke paas bandookein thin, lekin kisi ne chalayi nahi, kyunke samjhauta tha.",
+     "visual": {
+      "type": "stock",
+      "query": "soldier silhouette night",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "रिपोर्ट्स के मुताबिक़, ये लड़ाई एक बार में नहीं, बल्कि कई दौर में हुई। पहला दौर, शाम छह बजे के आस-पास।",
+     "sub": "Reports ke mutabiq, yeh larai ek baar mein nahi, balke kai daur mein hui. Pehla daur, shaam 6 baje ke aas paas.",
+     "text": "KAI DAUR",
+     "visual": {
+      "type": "stock",
+      "query": "flashlights in the dark night",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "भारतीय मीडिया रिपोर्ट्स के मुताबिक़, हमला हुआ, कीलों वाले डंडों, कंटीले तारों में लिपटी लाठियों, और पत्थरों से।",
+     "sub": "Bharti media reports ke mutabiq, hamla hua, keelon wale dandon, kanteele taaron mein lipti laathiyon, aur pattharon se.",
+     "energy": "high",
+     "text": "DANDE, TAAR, PATTHAR",
+     "sfx": [
+      "thud",
+      {
+       "name": "thud",
+       "at": 0.4
+      },
+      {
+       "name": "glass",
+       "at": 0.75
+      }
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "barbed wire close up",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "battle"
+      }
+     }
+    },
+    {
+     "say": "ये झड़प घंटों चली। अँधेरे में, बर्फ़ीली हवा में।",
+     "sub": "Yeh jharap ghanton chali. Andhere mein, barfeeli hawa mein.",
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "snow storm night wind",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "कई फ़ौजी, गलवान नदी के बर्फ़ीले पानी में गिर गए।",
+     "sub": "Kai fauji, Galwan nadi ke barfeele paani mein gir gaye.",
+     "energy": "sad",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "icy river rapids",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "कर्नल संतोष बाबू बुरी तरह ज़ख़्मी हुए, और उनकी जान चली गई। उम्र, सिर्फ़ सैंतीस साल।",
+     "sub": "Colonel Santosh Babu buri tarah zakhmi hue, aur un ki jaan chali gayi. Umar, sirf 37 saal.",
+     "energy": "sad",
+     "visual": {
+      "type": "quote",
+      "text": "Colonel B. Santosh Babu (1983 - 2020)",
+      "by": "Commanding Officer, 16 Bihar"
+     }
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "chapter": "Who crossed first? Two versions",
+   "music": "mystery",
+   "tension": 0.4,
+   "items": [
+    {
+     "big": "INDIA",
+     "small": "China ne status quo badalne ki koshish ki",
+     "color": "blue"
+    },
+    {
+     "big": "CHINA",
+     "small": "Indian troops ne line cross ki",
+     "color": "red"
+    }
+   ],
+   "lines": [
+    {
+     "say": "अब सबसे बड़ा सवाल। लाइन पहले किसने क्रॉस की? दोनों मुल्कों के जवाब, बिल्कुल उलटे हैं।",
+     "sub": "Ab sab se bara sawal. Line pehle kis ne cross ki? Dono mulkon ke jawab, bilkul ulte hain.",
+     "energy": "high",
+     "punch": [
+      "zoom"
+     ],
+     "text": "KIS NE CROSS KI?",
+     "visual": {
+      "type": "stock",
+      "query": "two roads crossing aerial",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "भारत का कहना है: चीन ने एकतरफ़ा, ज़मीन पर हालात बदलने की कोशिश की।",
+     "sub": "Bharat ka kehna hai: China ne ektarfa, zameen par haalaat badalne ki koshish ki.",
+     "visual": {
+      "type": "quote",
+      "text": "China ne yatha-sthiti ektarfa badalne ki koshish ki",
+      "by": "India, Ministry of External Affairs"
+     }
+    },
+    {
+     "say": "चीन का कहना है: भारतीय फ़ौज ने वादा तोड़ा, और ग़ैरक़ानूनी तौर पर लाइन पार की।",
+     "sub": "China ka kehna hai: Bharti fauj ne waada tora, aur ghair qanooni taur par line paar ki.",
+     "visual": {
+      "type": "quote",
+      "text": "Indian fauj ne waada tora aur line paar ki",
+      "by": "China, PLA Western Theatre Command"
+     }
+    },
+    {
+     "say": "हम यहाँ किसी का पक्ष नहीं ले रहे। दोनों के दावे आपके सामने हैं।",
+     "sub": "Hum yahan kisi ka paksh nahi le rahe. Dono ke daawe aap ke saamne hain.",
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "balance scale justice",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "grey"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "chapter": "The death toll mystery",
+   "music": "sad",
+   "tension": 0.3,
+   "items": [
+    {
+     "big": "20",
+     "small": "Bharti fauji maare gaye",
+     "color": "red"
+    },
+    {
+     "big": "76",
+     "small": "zakhmi",
+     "color": "black"
+    }
+   ],
+   "lines": [
+    {
+     "say": "भारत ने अपने बीस फ़ौजियों की मौत का ऐलान किया। छिहत्तर ज़ख़्मी हुए।",
+     "sub": "Bharat ne apne 20 faujiyon ki maut ka elaan kiya. 76 zakhmi hue.",
+     "energy": "sad"
+    },
+    {
+     "say": "पहले सिर्फ़ तीन की ख़बर आई थी: एक अफ़सर और दो जवान। फिर अगले दिन, ये नंबर बीस तक पहुँच गया।",
+     "sub": "Pehle sirf teen ki khabar aayi thi: ek afsar aur do jawan. Phir agle din, yeh number 20 tak pohanch gaya.",
+     "energy": "sad",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "board": {
+       "label": "REPORTED",
+       "from": 3,
+       "to": 20,
+       "at": 0.3,
+       "until": 0.8,
+       "prefix": "",
+       "y": 0.4,
+       "color": "red",
+       "size": 130
+      }
+     }
+    },
+    {
+     "say": "चीन ने माना कि नुक़सान हुआ है, लेकिन कितना? ये नहीं बताया।",
+     "sub": "China ne maana ke nuqsan hua hai, lekin kitna? Yeh nahi bataya.",
+     "text": "KITNE?",
+     "visual": {
+      "type": "stock",
+      "query": "newspaper headlines printing press",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "चीन के सरकारी अख़बार ग्लोबल टाइम्स के एडिटर ने बस इतना ट्वीट किया, कि चीनी तरफ़ भी नुक़सान हुआ है।",
+     "sub": "China ke sarkari akhbaar Global Times ke editor ne bas itna tweet kiya, ke Chini taraf bhi nuqsan hua hai.",
+     "sfx": [
+      "notify"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "night",
+      "screen": {
+       "kind": "phone",
+       "title": "TWEET",
+       "title_color": "blue",
+       "text": "Chinese side also\nsuffered casualties",
+       "x": 0.7,
+       "y": 0.58,
+       "w": 300
+      },
+      "chars": [
+       {
+        "type": "reporter",
+        "x": 0.3,
+        "y": 0.95,
+        "action": "type"
+       }
+      ]
+     }
+    },
+    {
+     "say": "पूरे आठ महीने बाद, फ़रवरी दो हज़ार इक्कीस में, चीन ने पहली बार माना: उसके चार फ़ौजी मारे गए। तीन लड़ाई में, और एक नदी पार करते हुए।",
+     "sub": "Poore 8 mahine baad, February 2021 mein, China ne pehli baar maana: us ke chaar fauji maare gaye. Teen larai mein, aur ek nadi paar karte hue.",
+     "energy": "high",
+     "text": "CHINA: 4",
+     "text_color": "red",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "grey",
+      "crowd": {
+       "type": [
+        "soldier_cn"
+       ],
+       "n": 4,
+       "x0": 0.25,
+       "x1": 0.75,
+       "action": "idle",
+       "height": 340,
+       "y": 0.9,
+       "seed": 21
+      }
+     }
+    },
+    {
+     "say": "लेकिन बाक़ी अंदाज़े बिल्कुल अलग हैं। अमेरिकी इंटेलिजेंस के हवाले से बीस से पैंतीस, और रूसी सोर्सेज़ के मुताबिक़, पैंतालीस से ज़्यादा।",
+     "sub": "Lekin baqi andaze bilkul alag hain. Amriki intelligence ke hawale se 20 se 35, aur Russi sources ke mutabiq, 45 se zyada.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "4",
+        "small": "China (official)",
+        "color": "red"
+       },
+       {
+        "big": "20-35",
+        "small": "US intelligence (reports)",
+        "color": "blue"
+       },
+       {
+        "big": "45+",
+        "small": "Russian sources",
+        "color": "black"
+       }
+      ]
+     }
+    },
+    {
+     "say": "एक भारतीय सुरक्षा अफ़सर ने तो ये भी कहा, कि कम से कम चौदह चीनी फ़ौजी ज़ख़्मी हुए, जिनमें से आठ की बाद में मौत हो गई। यानी एक और अलग नंबर।",
+     "sub": "Ek Bharti security afsar ne to yeh bhi kaha, ke kam se kam 14 Chini fauji zakhmi hue, jin mein se 8 ki baad mein maut ho gayi. Yani ek aur alag number.",
+     "visual": {
+      "type": "quote",
+      "text": "14 zakhmi, jin mein se 8 ki maut?",
+      "by": "Ek Bharti security afsar (report)"
+     }
+    },
+    {
+     "say": "और एक ऑस्ट्रेलियाई अख़बार ने, चीनी सोशल मीडिया की जाँच के बाद दावा किया, कि कम से कम अड़तीस चीनी फ़ौजी, अँधेरे में नदी पार करते हुए बह गए।",
+     "sub": "Aur ek Australian akhbaar ne, Chini social media ki jaanch ke baad daawa kiya, ke kam se kam 38 Chini fauji, andhere mein nadi paar karte hue beh gaye.",
+     "text": "38?",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "dark river night water",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "चीन इन दावों को नहीं मानता। असली नंबर? आज तक एक रहस्य है।",
+     "sub": "China in daawon ko nahi maanta. Asli number? Aaj tak ek raaz hai.",
+     "text": "AAJ TAK RAAZ",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "riser"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "mountains",
+      "mood": "grey",
+      "fx": [
+       "snow"
+      ],
+      "chars": [
+       {
+        "type": "shadow_m",
+        "x": 0.5,
+        "y": 0.9,
+        "height": 520
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "protest crowd street india",
+   "look": "plain",
+   "chapter": "After the night",
+   "music": "tension",
+   "tension": 0.5,
+   "fallback": {
+    "bg": "town",
+    "mood": "day",
+    "crowd": {
+     "type": [
+      "villager_m",
+      "villager_f"
+     ],
+     "n": 8,
+     "action": "march",
+     "dx": 0.2,
+     "height": 300
+    }
+   },
+   "lines": [
+    {
+     "say": "भारत में ग़ुस्सा फूट पड़ा। लोग सड़कों पर उतरे, चीनी सामान के बायकॉट की आवाज़ें उठीं।",
+     "sub": "Bharat mein ghussa phoot para. Log sarkon par utre, Chini samaan ke boycott ki awaazein uthin.",
+     "energy": "high",
+     "sfx": [
+      "crowd"
+     ]
+    },
+    {
+     "say": "उन्तीस जून को, भारत ने टिकटॉक समेत, उनसठ ऐप्स पर पाबंदी लगा दी।",
+     "sub": "29 June ko, Bharat ne TikTok samet, 59 apps par paabandi laga di.",
+     "energy": "high",
+     "text": "59 APPS BAN",
+     "text_color": "red",
+     "sfx": [
+      "notify",
+      {
+       "name": "glass",
+       "at": 0.5
+      }
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "gamer_room",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "fan_m",
+        "x": 0.3,
+        "y": 0.92,
+        "action": "shock"
+       }
+      ],
+      "screen": {
+       "kind": "phone",
+       "title": "BLOCKED",
+       "title_color": "red",
+       "text": "59 apps\nnot available\nin India",
+       "x": 0.74,
+       "y": 0.58,
+       "w": 300
+      }
+     }
+    },
+    {
+     "say": "और टिकटॉक के लिए, भारत सबसे बड़ा इंटरनेशनल मार्केट था। लगभग बारह करोड़ यूज़र्स।",
+     "sub": "Aur TikTok ke liye, Bharat sab se bara international market tha. Taqreeban 12 crore users.",
+     "text": "12 CRORE USERS",
+     "visual": {
+      "type": "stock",
+      "query": "people scrolling smartphones",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "एक रिपोर्ट के मुताबिक़, टिकटॉक के पूरी दुनिया में दो अरब डाउनलोड्स में से, इकसठ करोड़ से ज़्यादा, सिर्फ़ भारत से थे।",
+     "sub": "Ek report ke mutabiq, TikTok ke poori dunya mein 2 arab downloads mein se, 61 crore se zyada, sirf Bharat se the.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "2 ARAB",
+        "small": "TikTok downloads (duniya)",
+        "color": "black"
+       },
+       {
+        "big": "61 CRORE+",
+        "small": "sirf Bharat se",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "बैन के बाद, भारतीय ऐप्स की चाँदी हो गई। एक देसी ऐप, चिंगारी, पर सिर्फ़ तीस मिनट में, एक लाख नए यूज़र्स आ गए।",
+     "sub": "Ban ke baad, Bharti apps ki chaandi ho gayi. Ek desi app, Chingari, par sirf 30 minute mein, ek lakh naye users aa gaye.",
+     "energy": "high",
+     "text": "30 MIN = 1 LAKH USERS",
+     "sfx": [
+      "ding",
+      {
+       "name": "pop",
+       "at": 0.3
+      },
+      {
+       "name": "pop",
+       "at": 0.5
+      }
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "day",
+      "board": {
+       "label": "NEW USERS",
+       "from": 0,
+       "to": 100000,
+       "at": 0.1,
+       "until": 0.7,
+       "prefix": "",
+       "y": 0.4,
+       "color": "green",
+       "size": 120
+      },
+      "chars": [
+       {
+        "type": "developer",
+        "x": 0.3,
+        "y": 0.95,
+        "action": "cheer"
+       }
+      ]
+     }
+    },
+    {
+     "say": "भारत ने फ़ौज के नियम भी बदले। अब ख़ास हालात में, सरहद पर हथियार चलाने की इजाज़त है।",
+     "sub": "Bharat ne fauj ke niyam bhi badle. Ab khaas haalaat mein, sarhad par hathiyar chalane ki ijazat hai.",
+     "visual": {
+      "type": "stock",
+      "query": "army soldiers training snow",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "कर्नल संतोष बाबू को, महावीर चक्र दिया गया, भारत का दूसरा सबसे बड़ा युद्धकालीन सम्मान।",
+     "sub": "Colonel Santosh Babu ko, Mahavir Chakra diya gaya, Bharat ka doosra sab se bara yudhkaaleen samman.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "military medal ceremony",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "और चीन ने भी, अपने मारे गए चार फ़ौजियों को, मरणोपरांत सम्मान दिए।",
+     "sub": "Aur China ne bhi, apne maare gaye chaar faujiyon ko, maranoparant samman diye.",
+     "visual": {
+      "type": "stock",
+      "query": "honor guard ceremony flags",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "grey"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "chapter": "Four years of standoff",
+   "music": "cool",
+   "tag": "2021 - 2024",
+   "view": [
+    78.8,
+    34,
+    6
+   ],
+   "to": [
+    78.6,
+    33.8,
+    4
+   ],
+   "markers": [
+    {
+     "name": "Pangong",
+     "lon": 78.7,
+     "lat": 33.75,
+     "at": 0.2,
+     "kind": "star",
+     "color": "blue"
+    }
+   ],
+   "lines": [
+    {
+     "say": "फ़रवरी दो हज़ार इक्कीस में, पैंगोंग झील से, दोनों सेनाएँ पीछे हटीं।",
+     "sub": "February 2021 mein, Pangong jheel se, dono senayein peeche hatin.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "लेकिन डेपसांग और डेमचोक में, आमने-सामने का तनाव, सालों तक चलता रहा।",
+     "sub": "Lekin Depsang aur Demchok mein, aamne saamne ka tanao, saalon tak chalta raha.",
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "army tents snow mountains",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "एक रिपोर्ट के मुताबिक़, चीन ने इस इलाक़े में, एक लाख तक फ़ौजी तैनात कर रखे थे।",
+     "sub": "Ek report ke mutabiq, China ne is ilaqe mein, ek lakh tak fauji tainaat kar rakhe the.",
+     "text": "1 LAKH FAUJI?",
+     "visual": {
+      "type": "stage",
+      "bg": "mountains",
+      "mood": "day",
+      "crowd": {
+       "type": [
+        "soldier_cn"
+       ],
+       "n": 12,
+       "x0": 0.02,
+       "x1": 0.98,
+       "action": "march",
+       "dx": 0.15,
+       "height": 260,
+       "y": 0.92,
+       "seed": 51
+      }
+     }
+    },
+    {
+     "say": "आख़िरकार, इक्कीस अक्टूबर, दो हज़ार चौबीस को, पैट्रोलिंग पर समझौता हुआ।",
+     "sub": "Aakhirkaar, 21 October, 2024 ko, patrolling par samjhauta hua.",
+     "energy": "high",
+     "text": "21 OCT 2024",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "handshake business meeting",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "और रूस के कज़ान शहर में, ब्रिक्स समिट के दौरान, मोदी और शी जिनपिंग ने इसे मंज़ूरी दी।",
+     "sub": "Aur Russia ke Kazan sheher mein, BRICS summit ke dauran, Modi aur Xi Jinping ne ise manzoori di.",
+     "visual": {
+      "type": "map",
+      "view": [
+       70,
+       48,
+       50
+      ],
+      "to": [
+       55,
+       52,
+       30
+      ],
+      "highlight": [
+       {
+        "iso": "RUS",
+        "color": "purple",
+        "alpha": 0.45
+       }
+      ],
+      "markers": [
+       {
+        "name": "Kazan",
+        "lon": 49.1,
+        "lat": 55.8,
+        "at": 0.3,
+        "kind": "star",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "बाईस अक्टूबर से, दोनों सेनाओं ने अपने टेंट और ढाँचे हटाने शुरू किए। और फिर, हर हफ़्ते एक-एक पैट्रोलिंग पर सहमति बनी।",
+     "sub": "22 October se, dono senaon ne apne tent aur dhaanche hatane shuru kiye. Aur phir, har hafte ek ek patrolling par sehmati bani.",
+     "sfx": [
+      "thud"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "dismantling tent camp",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "साढ़े चार साल का स्टैंडऑफ़, आख़िर ख़त्म होने की तरफ़ बढ़ा।",
+     "sub": "Saadhe chaar saal ka standoff, aakhir khatam hone ki taraf barha.",
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "sunrise over mountains timelapse",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "dusk"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "film clapperboard movie set",
+   "look": "plain",
+   "chapter": "The film and its controversy",
+   "music": "curious",
+   "tag": "MAATRUBHUMI, 4 DEC 2026",
+   "fallback": {
+    "bg": "stage",
+    "mood": "night"
+   },
+   "lines": [
+    {
+     "say": "अब, इसी कहानी पर बन रही है, सलमान ख़ान की फ़िल्म, मातृभूमि।",
+     "sub": "Ab, isi kahani par ban rahi hai, Salman Khan ki film, Maatrubhumi.",
+     "energy": "high",
+     "sfx": [
+      "camera"
+     ]
+    },
+    {
+     "say": "इसका टीज़र, सत्ताईस दिसंबर दो हज़ार पच्चीस को आया, सलमान के साठवें जन्मदिन पर। और रिपोर्ट्स के मुताबिक़, सलमान एक आर्मी अफ़सर का रोल कर रहे हैं, जो कर्नल संतोष बाबू से इंस्पायर्ड है।",
+     "sub": "Is ka teaser, 27 December 2025 ko aaya, Salman ke 60th birthday par. Aur reports ke mutabiq, Salman ek army officer ka role kar rahe hain, jo Colonel Santosh Babu se inspired hai.",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "birthday cake candles celebration",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "stage",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "रिपोर्ट्स के मुताबिक़, पहले इसका नाम था, बैटल ऑफ़ गलवान।",
+     "sub": "Reports ke mutabiq, pehle is ka naam tha, Battle of Galwan.",
+     "text": "BATTLE OF GALWAN?",
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "night",
+      "board": {
+       "label": "WORKING TITLE",
+       "from": 2020,
+       "to": 2020,
+       "at": 0.0,
+       "until": 0.1,
+       "prefix": "",
+       "y": 0.4,
+       "color": "cyan",
+       "size": 110
+      }
+     }
+    },
+    {
+     "say": "फिर एक रिपोर्ट आई, कि रक्षा मंत्रालय के कहने पर, फ़िल्म को दोबारा शूट करके, कहानी में काल्पनिक रंग डाला गया।",
+     "sub": "Phir ek report aayi, ke Defence Ministry ke kehne par, film ko dobara shoot kar ke, kahani mein kalpanik rang daala gaya.",
+     "visual": {
+      "type": "stock",
+      "query": "film camera crew shooting",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "stage",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "लेकिन फ़िल्म बनाने वालों ने, सेंसर बोर्ड में अटकने की ख़बरों को ग़लत बताया। और सलमान ने, दोबारा लिखने की अफ़वाहों को, सीधा बकवास कह दिया।",
+     "sub": "Lekin film banane walon ne, censor board mein atakne ki khabron ko ghalat bataya. Aur Salman ne dobara likhne ki afwahon ko seedha bakwaas keh diya.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "RESHOOT?",
+        "small": "Version 1: report",
+        "color": "red"
+       },
+       {
+        "big": "ALL OK?",
+        "small": "Version 2: makers",
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "say": "पहले ये फ़िल्म अप्रैल में आनी थी। लेकिन कई बार तारीख़ बदलने के बाद, अब ये, चार दिसंबर को सिनेमाघरों में आ रही है।",
+     "sub": "Pehle yeh film April mein aani thi. Lekin kai baar tareekh badalne ke baad, ab yeh, 4 December ko cinemaghron mein aa rahi hai.",
+     "energy": "high",
+     "text": "4 DECEMBER 2026",
+     "sfx": [
+      "crowd"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "night",
+      "fx": [
+       "confetti"
+      ],
+      "crowd": {
+       "type": [
+        "fan_m",
+        "fan_f"
+       ],
+       "n": 9,
+       "action": "cheer",
+       "height": 300,
+       "y": 0.98
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "soldier silhouette sunset",
+   "look": "plain",
+   "chapter": "The lesson",
+   "music": "hope",
+   "fallback": {
+    "bg": "mountains",
+    "mood": "dusk"
+   },
+   "lines": [
+    {
+     "say": "गलवान की कहानी बताती है, कि बिना एक गोली चले भी, जंग जैसी क़ीमत चुकानी पड़ सकती है।",
+     "sub": "Galwan ki kahani batati hai, ke bina ek goli chale bhi, jung jaisi qeemat chukani par sakti hai.",
+     "energy": "calm"
+    },
+    {
+     "say": "सरहद के दोनों तरफ़, माँओं ने अपने बेटे खोए। और सरहद? आज भी वहीं की वहीं है।",
+     "sub": "Sarhad ke dono taraf, maaon ne apne bete khoye. Aur sarhad? Aaj bhi wahin ki wahin hai.",
+     "energy": "sad",
+     "visual": {
+      "type": "stock",
+      "query": "candles burning in the dark",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "और गलवान जैसे कुछ इलाक़ों में, आज भी, पैट्रोलिंग पर रोक जारी है।",
+     "sub": "Aur Galwan jaise kuch ilaqon mein, aaj bhi, patrolling par rok jaari hai.",
+     "energy": "calm",
+     "text": "PATROLLING PAR ROK",
+     "visual": {
+      "type": "stock",
+      "query": "empty snowy mountain road",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "आपके हिसाब से, ऐसे झगड़ों का हल क्या है? बातचीत, या ताक़त? कमेंट में ज़रूर लिखिए।",
+     "sub": "Aap ke hisaab se, aise jhagdon ka hal kya hai? Baat cheet, ya taaqat? Comment mein zaroor likhiye.",
+     "energy": "high",
+     "text": "BAATCHEET YA TAAQAT?",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "fx": [
+       "embers"
+      ],
+      "chars": [
+       {
+        "type": "diplomat",
+        "x": 0.38,
+        "action": "talk"
+       },
+       {
+        "type": "politician",
+        "x": 0.62,
+        "flip": true,
+        "action": "talk"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और ऐसी ही सच्ची कहानियों के लिए, चैनल को सब्सक्राइब कर लीजिए।",
+     "sub": "Aur aisi hi sachi kahaniyon ke liye, channel ko subscribe kar lijiye.",
+     "energy": "high",
+     "pause": 1.0,
+     "visual": {
+      "type": "stage",
+      "bg": "mountains",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "explorer",
+        "x": 0.5,
+        "y": 0.92,
+        "action": "idle"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

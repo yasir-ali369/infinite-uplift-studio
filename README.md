@@ -2,6 +2,17 @@
 
 Tareekhi kahaniyon ki 8-10 minute ki animated videos (Hindi/Urdu voice, paper-cut animation, maps, free stock footage) poori tarah free mein GitHub par banane ka tool.
 
+## Repo ka naqsha
+
+| Kya | Kahan |
+|---|---|
+| Har video ki script + visuals | `stories/NNN-naam/story.json` |
+| Saari videos ki list | [`docs/VIDEOS.md`](docs/VIDEOS.md) |
+| Channel ke rules (owner ki har hidayat) | [`docs/CHANNEL_RULES.md`](docs/CHANNEL_RULES.md) |
+| Hidayat ka record (tareekh ke saath) | [`docs/INSTRUCTIONS_LOG.md`](docs/INSTRUCTIONS_LOG.md) |
+| story.json kaise likhte hain | [`docs/STORY_FORMAT.md`](docs/STORY_FORMAT.md) |
+| Render se pehle QA check | `python -m studio.check stories/NNN-naam` (GitHub par bhi khud chalta hai) |
+
 ## Video kaise banti hai
 
 1. Claude se chat mein topic batayein. Claude research karke `stories/<naam>/story.json` likhega aur yahan push karega.

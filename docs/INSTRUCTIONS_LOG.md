@@ -46,3 +46,7 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - (after 003) Use much more stock video from both APIs (Pexels + Pixabay), mixed with animation, so the video is not all animated.
 - Every sentence needs a new visual (new animation or new stock clip). Do not repeat animations (the car animation was repeated, even in the hook). Audience wants everything new except the characters.
 - Added `studio/check.py` to enforce this before every push.
+- Audience = Pakistan + India: research trending in both countries.
+- Stock video must match the sentence, no irrelevant visual. Narration engaging. Every video: question hook + subscribe button.
+- QA before every render (studio.check now also runs in GitHub Actions). Keep GitHub organized (docs/VIDEOS.md).
+- Next: video 004 Galwan Valley (film Maatrubhumi releases 4 Dec 2026); re-render 003 GTA with new visuals.

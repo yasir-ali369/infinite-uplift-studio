@@ -122,3 +122,17 @@ question to the audience. Titles use curiosity ("Why...", "The day...", "Downfal
   30 sec must NOT come back before the middle. Example of the mistake: the car/traffic animation was used again
   and again (city/neon backgrounds have traffic; car chases): max 2 car scenes per video.
 - Before pushing, run `python -m studio.check stories/NNN-slug` and fix every FAIL (and the WARNs).
+
+## Audience + QA rules (owner, 2026-11-30)
+- **Audience is Pakistan AND India.** When looking for topics, research trending searches/videos in BOTH
+  countries (Google Trends PK + IN, YouTube trending PK + IN) and prefer topics that work for both.
+  On India-Pakistan or India-China topics: show every side's claims equally, take no side.
+- **Stock must match the sentence.** Use stock only when the clip really shows what the line says;
+  if no relevant clip is likely, use animation. No irrelevant visual, ever.
+- **Narration engaging** all through: questions, cliffhangers, short punchy sentences, energy per line.
+- **Every video starts with a question hook** (first lines ask the audience questions).
+- **Subscribe button** (plain animated button + tapping finger, no logo) appears mid-video automatically and
+  again when the narrator asks to subscribe at the end. Every video ends with that ask.
+- **QA before every render:** `python -m studio.check` runs locally AND in GitHub Actions before rendering
+  (the render stops if a rule is broken), plus a local offline preview where frames are checked by eye.
+- **Keep GitHub organized:** one folder per video in `stories/`, the list of all videos in `docs/VIDEOS.md`.

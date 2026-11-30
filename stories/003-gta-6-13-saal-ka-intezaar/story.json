@@ -115,7 +115,17 @@
      "energy": "high",
      "sfx": [
       "siren"
-     ]
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "police car lights night",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     },
     {
      "say": "उसने एक बिलियन डॉलर कैसे कमा लिए?",
@@ -134,21 +144,13 @@
       }
      ],
      "visual": {
-      "type": "stage",
-      "bg": "stage",
-      "mood": "night",
-      "fx": [
-       "money"
-      ],
-      "board": {
-       "label": "BEFORE LAUNCH",
-       "from": 0,
-       "to": 1000000000,
-       "at": 0.0,
-       "until": 0.8,
-       "y": 0.42,
-       "color": "cyan",
-       "size": 120
+      "type": "stock",
+      "query": "counting money cash",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
       }
      }
     },
@@ -165,24 +167,14 @@
       "thud"
      ],
      "visual": {
-      "type": "stage",
-      "bg": "gamer_room",
-      "mood": "night",
-      "chars": [
-       {
-        "type": "gamer",
-        "x": 0.42,
-        "y": 0.92,
-        "action": "shock"
-       },
-       {
-        "type": "gamer_f",
-        "x": 0.6,
-        "y": 0.92,
-        "flip": true,
-        "action": "shock"
-       }
-      ]
+      "type": "stock",
+      "query": "hourglass sand time",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
      }
     },
     {
@@ -194,21 +186,13 @@
       "crowd"
      ],
      "visual": {
-      "type": "stage",
-      "bg": "stage",
-      "mood": "night",
-      "fx": [
-       "confetti"
-      ],
-      "crowd": {
-       "type": [
-        "fan_m",
-        "fan_f"
-       ],
-       "n": 9,
-       "action": "cheer",
-       "height": 300,
-       "y": 0.98
+      "type": "stock",
+      "query": "crowd cheering concert lights",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
       }
      }
     },
@@ -228,28 +212,13 @@
       }
      ],
      "visual": {
-      "type": "stage",
-      "bg": "office",
-      "mood": "night",
-      "fx": [
-       "glitch"
-      ],
-      "chars": [
-       {
-        "type": "hacker",
-        "x": 0.5,
-        "y": 0.98,
-        "height": 500,
-        "action": "type"
-       }
-      ],
-      "screen": {
-       "kind": "monitor",
-       "title": "SYSTEM BREACH",
-       "text": "access granted...",
-       "hacker": true,
-       "y": 0.44,
-       "w": 640
+      "type": "stock",
+      "query": "hacker typing code dark room",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
       }
      }
     }
@@ -384,24 +353,14 @@
       "thud"
      ],
      "visual": {
-      "type": "stage",
-      "bg": "office",
-      "mood": "day",
-      "chars": [
-       {
-        "type": "developer",
-        "x": 0.35,
-        "y": 0.95,
-        "action": "fear"
-       },
-       {
-        "type": "dev_f",
-        "x": 0.66,
-        "y": 0.95,
-        "flip": true,
-        "action": "talk"
-       }
-      ]
+      "type": "stock",
+      "query": "bored man yawning at computer",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
      }
     },
     {
@@ -483,24 +442,14 @@
       "ding"
      ],
      "visual": {
-      "type": "stage",
-      "bg": "office",
-      "mood": "day",
-      "chars": [
-       {
-        "type": "developer",
-        "x": 0.35,
-        "y": 0.95,
-        "action": "cheer"
-       },
-       {
-        "type": "dev_f",
-        "x": 0.66,
-        "y": 0.95,
-        "flip": true,
-        "action": "cheer"
-       }
-      ]
+      "type": "stock",
+      "query": "team celebrating office high five",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
      }
     },
     {
@@ -537,19 +486,13 @@
       }
      ],
      "visual": {
-      "type": "stage",
-      "bg": "city",
-      "mood": "grey",
-      "crowd": {
-       "type": [
-        "reporter",
-        "reporter",
-        "politician"
-       ],
-       "n": 6,
-       "action": "talk",
-       "height": 330,
-       "y": 0.92
+      "type": "stock",
+      "query": "paparazzi camera flashes",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
       }
      }
     },
@@ -597,7 +540,17 @@
      "energy": "high",
      "sfx": [
       "crowd"
-     ]
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "people queue outside store night",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     },
     {
      "say": "पहले ही दिन, आठ सौ मिलियन डॉलर की सेल।",
@@ -653,20 +606,13 @@
       }
      ],
      "visual": {
-      "type": "stage",
-      "bg": "city",
-      "mood": "night",
-      "crowd": {
-       "type": [
-        "fan_m",
-        "fan_f",
-        "gamer"
-       ],
-       "n": 10,
-       "action": "march",
-       "dx": 0.3,
-       "height": 300,
-       "y": 0.9
+      "type": "stock",
+      "query": "police tape night street",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
       }
      }
     },
@@ -688,7 +634,7 @@
      ],
      "visual": {
       "type": "stage",
-      "bg": "neon",
+      "bg": "neon_road",
       "mood": "night",
       "fx": [
        "money"
@@ -790,7 +736,7 @@
      ],
      "visual": {
       "type": "stage",
-      "bg": "neon",
+      "bg": "neon_road",
       "mood": "night",
       "fx": [
        "money"
@@ -895,20 +841,14 @@
       "cash"
      ],
      "visual": {
-      "type": "stage",
-      "bg": "neon",
-      "mood": "night",
-      "fx": [
-       "money"
-      ],
-      "chars": [
-       {
-        "type": "exec",
-        "x": 0.5,
-        "y": 0.92,
-        "action": "talk"
-       }
-      ]
+      "type": "stock",
+      "query": "online multiplayer gaming headset",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
      }
     },
     {
@@ -977,7 +917,17 @@
      "sfx": [
       "riser"
      ],
-     "pause": 0.4
+     "pause": 0.4,
+     "visual": {
+      "type": "stock",
+      "query": "storm clouds dark sky timelapse",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     }
    ]
   },
@@ -1029,14 +979,34 @@
      "text_color": "pink",
      "sfx": [
       "whoosh"
-     ]
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "florida aerial coastline",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     },
     {
      "say": "रिपोर्ट्स के मुताबिक़, शुरू में प्लान था, नॉर्थ और साउथ अमेरिका के बड़े हिस्से बनाने का। बाद में फ़ोकस छोटा करके, सिर्फ़ इस इलाक़े पर रखा गया।",
      "sub": "Reports ke mutabiq, shuru mein plan tha, North aur South America ke bare hisse banane ka. Baad mein focus chhota kar ke, sirf is ilaqe par rakha gaya.",
      "sfx": [
       "pop"
-     ]
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "north america globe earth",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     },
     {
      "say": "और इसका सबसे बड़ा शहर? वाइस सिटी, जो मियामी से मिलता जुलता है।",
@@ -1046,15 +1016,13 @@
       "engine"
      ],
      "visual": {
-      "type": "stage",
-      "bg": "neon",
-      "mood": "night",
-      "chase": {
-       "at": 0.1,
-       "until": 1.0,
-       "car": "cyan",
-       "police": 0,
-       "speed": 0.8
+      "type": "stock",
+      "query": "miami skyline night",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
       }
      }
     },
@@ -1217,7 +1185,17 @@
      "sub": "Aur isi leak ne, company ka ek bara raaz waqt se pehle khol diya: game mein ek female playable character.",
      "sfx": [
       "pop"
-     ]
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "woman silhouette city night",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     },
     {
      "say": "रिपोर्ट्स के मुताबिक़, ये हैक एक होटल के कमरे से हुआ, सिर्फ़ एक स्मार्टफ़ोन और एक फ़ायर टीवी स्टिक से।",
@@ -1268,27 +1246,14 @@
       "glass"
      ],
      "visual": {
-      "type": "stage",
-      "bg": "office",
-      "mood": "night",
-      "chars": [
-       {
-        "type": "developer",
-        "x": 0.35,
-        "y": 0.95,
-        "action": "fear"
-       },
-       {
-        "type": "dev_f",
-        "x": 0.66,
-        "y": 0.95,
-        "flip": true,
-        "action": "fear"
-       }
-      ],
-      "fx": [
-       "flash"
-      ]
+      "type": "stock",
+      "query": "broken glass shattered",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
      }
     },
     {
@@ -1296,24 +1261,14 @@
      "sub": "Phir bhi Rockstar ki parent company ne bharosa dilaya, ke is leak se game ke development par koi asar nahi parega.",
      "energy": "calm",
      "visual": {
-      "type": "stage",
-      "bg": "office",
-      "mood": "night",
-      "chars": [
-       {
-        "type": "exec",
-        "x": 0.4,
-        "y": 0.92,
-        "action": "talk"
-       },
-       {
-        "type": "developer",
-        "x": 0.65,
-        "y": 0.95,
-        "action": "idle",
-        "flip": true
-       }
-      ]
+      "type": "stock",
+      "query": "business meeting executives table",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
      }
     },
     {
@@ -1326,23 +1281,14 @@
       "boom"
      ],
      "visual": {
-      "type": "stage",
-      "bg": "hall",
-      "mood": "grey",
-      "chars": [
-       {
-        "type": "hacker",
-        "x": 0.6,
-        "y": 0.9,
-        "height": 440,
-        "action": "idle"
-       },
-       {
-        "type": "diplomat",
-        "x": 0.35,
-        "action": "talk"
-       }
-      ]
+      "type": "stock",
+      "query": "courtroom judge gavel",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
      }
     }
    ]
@@ -1384,24 +1330,14 @@
       "riser"
      ],
      "visual": {
-      "type": "stage",
-      "bg": "neon",
-      "mood": "night",
-      "chars": [
-       {
-        "type": "gamer",
-        "x": 0.4,
-        "y": 0.92,
-        "action": "talk"
-       },
-       {
-        "type": "gamer_f",
-        "x": 0.58,
-        "y": 0.92,
-        "flip": true,
-        "action": "idle"
-       }
-      ]
+      "type": "stock",
+      "query": "friends watching phone excited night",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
      }
     },
     {
@@ -1447,13 +1383,13 @@
      ],
      "visual": {
       "type": "stage",
-      "bg": "neon_road",
+      "bg": "stage",
       "mood": "night",
       "chars": [
        {
         "type": "shadow_f",
         "x": 0.5,
-        "y": 0.9,
+        "y": 0.92,
         "action": "idle",
         "height": 520,
         "enter": "left"
@@ -1474,7 +1410,33 @@
        "name": "ding",
        "at": 0.6
       }
-     ]
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "night",
+      "crowd": {
+       "type": [
+        "fan_m",
+        "fan_f"
+       ],
+       "n": 9,
+       "action": "cheer",
+       "height": 300,
+       "y": 0.98
+      },
+      "board": {
+       "label": "VIEWS IN 24 HOURS",
+       "from": 0,
+       "to": 90421491,
+       "at": 0.0,
+       "until": 0.7,
+       "prefix": "",
+       "y": 0.42,
+       "color": "cyan",
+       "size": 120
+      }
+     }
     },
     {
      "say": "मिस्टर बीस्ट का उनसठ मिलियन का रिकॉर्ड, पीछे छूट गया।",
@@ -1514,12 +1476,32 @@
        "name": "pop",
        "at": 0.4
       }
-     ]
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "thumbs up like hand",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     },
     {
      "say": "लेकिन एक बात साफ़ कर दें। सबसे ज़्यादा व्यूज़ का ओवरऑल रिकॉर्ड, अब भी बी टी एस के गाने बटर के पास था, एक सौ आठ मिलियन।",
      "sub": "Lekin ek baat saaf kar dein. Sab se zyada views ka overall record, ab bhi BTS ke gaane Butter ke paas tha, 108 million.",
-     "energy": "calm"
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "pop concert crowd lights",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     }
    ]
   },
@@ -1553,7 +1535,17 @@
      "text_color": "green",
      "sfx": [
       "ding"
-     ]
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "calendar pages flipping",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     },
     {
      "say": "फिर मई दो हज़ार पच्चीस में पहला झटका। गेम लेट है। नई तारीख़, छब्बीस मई दो हज़ार छब्बीस।",
@@ -1608,7 +1600,17 @@
      ],
      "sfx": [
       "glass"
-     ]
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "frustrated gamer controller",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     },
     {
      "say": "रॉकस्टार ने लिखा, हमें अफ़सोस है। अब गेम आएगा, उन्नीस नवंबर दो हज़ार छब्बीस को।",
@@ -1710,17 +1712,14 @@
       "zoom"
      ],
      "visual": {
-      "type": "stage",
-      "bg": "office",
-      "mood": "night",
-      "chars": [
-       {
-        "type": "exec",
-        "x": 0.5,
-        "y": 0.92,
-        "action": "talk"
-       }
-      ]
+      "type": "stock",
+      "query": "stacks of money cash",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
      }
     },
     {
@@ -1728,7 +1727,17 @@
      "sub": "Kuch reports ne kaha, 2 billion dollar. Kuch analysts ne kaha, 3 billion tak.",
      "sfx": [
       "coins"
-     ]
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "calculator financial chart",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     },
     {
      "say": "लेकिन रॉकस्टार की एक सीनियर एग्ज़िक्यूटिव ने, डेढ़ बिलियन वाली बात को ग़लत बताया, और असली रक़म आज तक नहीं बताई।",
@@ -1841,24 +1850,14 @@
       "ding"
      ],
      "visual": {
-      "type": "stage",
-      "bg": "gamer_room",
-      "mood": "night",
-      "chars": [
-       {
-        "type": "gamer",
-        "x": 0.42,
-        "y": 0.92,
-        "action": "cheer"
-       },
-       {
-        "type": "gamer_f",
-        "x": 0.6,
-        "y": 0.92,
-        "flip": true,
-        "action": "talk"
-       }
-      ]
+      "type": "stock",
+      "query": "watching tv streaming couch",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
      }
     },
     {
@@ -1911,7 +1910,25 @@
      ],
      "sfx": [
       "crowd"
-     ]
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "night",
+      "fx": [
+       "confetti"
+      ],
+      "crowd": {
+       "type": [
+        "fan_m",
+        "fan_f"
+       ],
+       "n": 9,
+       "action": "cheer",
+       "height": 300,
+       "y": 0.98
+      }
+     }
     },
     {
      "say": "लॉन्च से पहले ही, सोनी और माइक्रोसॉफ़्ट दोनों ने कन्फ़र्म किया, कि ये उनके स्टोर्स पर, अब तक का सबसे ज़्यादा प्री-ऑर्डर होने वाला गेम है।",
@@ -2013,7 +2030,17 @@
      ],
      "sfx": [
       "ding"
-     ]
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "five star rating review",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     },
     {
      "say": "और इस साल के गेम अवॉर्ड्स में, ये गेम ऑफ़ द ईयर के लिए भी नॉमिनेट हो चुका है।",
@@ -2021,7 +2048,17 @@
      "text": "GAME OF THE YEAR?",
      "sfx": [
       "crowd"
-     ]
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "award trophy stage",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     }
    ]
   },
@@ -2050,22 +2087,34 @@
       "zoom"
      ],
      "visual": {
-      "type": "stage",
-      "bg": "office",
-      "mood": "night",
-      "chars": [
-       {
-        "type": "exec",
-        "x": 0.5,
-        "y": 0.92,
-        "action": "idle"
-       }
-      ]
+      "type": "stock",
+      "query": "analyst laptop charts",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
      }
     },
     {
      "say": "एक अंदाज़ा कहता है सत्रह मिलियन कॉपीज़। दूसरा कहता है, लगभग उन्नीस मिलियन, और एक दशमलव आठ चार बिलियन डॉलर।",
-     "sub": "Ek andaza kehta hai 17 million copies. Doosra kehta hai, taqreeban 19 million, aur 1.84 billion dollar."
+     "sub": "Ek andaza kehta hai 17 million copies. Doosra kehta hai, taqreeban 19 million, aur 1.84 billion dollar.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "17.07M",
+        "small": "copies, $1.65B (Sensor Tower, 18 Nov)",
+        "color": "blue"
+       },
+       {
+        "big": "19.05M",
+        "small": "copies, $1.84B (launch morning report)",
+        "color": "red"
+       }
+      ]
+     }
     },
     {
      "say": "रॉकस्टार और उसकी पैरेंट कंपनी ने, अब तक कोई ऑफ़िशियल नंबर नहीं दिया।",
@@ -2075,23 +2124,30 @@
       "thud"
      ],
      "visual": {
-      "type": "stage",
-      "bg": "office",
-      "mood": "night",
-      "chars": [
-       {
-        "type": "exec",
-        "x": 0.5,
-        "y": 0.92,
-        "action": "idle"
-       }
-      ]
+      "type": "stock",
+      "query": "closed office door",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
      }
     },
     {
      "say": "कंपनी ने बस इतना कहा, कि लॉन्च के बाद, गेम की परफ़ॉर्मेंस पर और जानकारी देगी।",
      "sub": "Company ne bas itna kaha, ke launch ke baad, game ki performance par aur jaankari degi.",
-     "energy": "calm"
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "press conference microphones",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     },
     {
      "say": "फिर भी, इन अंदाज़ों की ख़बर आते ही, कंपनी के शेयर छह परसेंट से ज़्यादा ऊपर चले गए।",
@@ -2164,7 +2220,17 @@
     {
      "say": "एक बग से शुरू हुआ गेम, जिसे लगभग बंद कर दिया गया था, आज दुनिया की सबसे बड़ी एंटरटेनमेंट कहानियों में से एक है।",
      "sub": "Ek bug se shuru hua game, jise taqreeban band kar diya gaya tha, aaj dunya ki sab se bari entertainment kahaniyon mein se ek hai.",
-     "energy": "calm"
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "sunset city skyline timelapse",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     },
     {
      "say": "सबक़? कभी-कभी आपकी सबसे बड़ी ग़लती ही, आपकी सबसे बड़ी ताक़त बन जाती है।",
@@ -2178,7 +2244,17 @@
     {
      "say": "और दूसरा सबक़? सब्र। रॉकस्टार ने दो बार डेट आगे बढ़ाई, फ़ैन्स नाराज़ हुए, लेकिन आख़िर में, क्वालिटी ने ही रिकॉर्ड बनाए।",
      "sub": "Aur doosra sabaq? Sabr. Rockstar ne do baar date aage barhayi, fans naraz hue, lekin aakhir mein, quality ne hi record banaye.",
-     "energy": "calm"
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "waiting clock ticking",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     },
     {
      "say": "अब आप बताइए। क्या किसी गेम की क़ीमत अस्सी डॉलर होनी चाहिए? और क्या आपने ये गेम खेला? कमेंट में ज़रूर लिखिए।",
@@ -2187,13 +2263,46 @@
      "energy": "high",
      "sfx": [
       "pop"
-     ]
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "shopping price tag",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon_road",
+       "mood": "night"
+      }
+     }
     },
     {
      "say": "और ऐसी ही दिलचस्प कहानियों के लिए, चैनल को सब्सक्राइब कर लीजिए।",
      "sub": "Aur aisi hi dilchasp kahaniyon ke liye, channel ko subscribe kar lijiye.",
      "energy": "high",
-     "pause": 1.0
+     "pause": 1.0,
+     "visual": {
+      "type": "stage",
+      "bg": "gamer_room",
+      "mood": "night",
+      "fx": [
+       "confetti"
+      ],
+      "chars": [
+       {
+        "type": "gamer",
+        "x": 0.42,
+        "y": 0.92,
+        "action": "cheer"
+       },
+       {
+        "type": "gamer_f",
+        "x": 0.6,
+        "y": 0.92,
+        "flip": true,
+        "action": "cheer"
+       }
+      ]
+     }
     }
    ]
   }

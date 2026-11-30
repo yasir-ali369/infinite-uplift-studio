@@ -84,6 +84,14 @@ def main(path):
             b = bg_of(v)
             if b:
                 bgs.setdefault(b, []).append(line_no)
+    # hook must open with question(s)
+    first = story["scenes"][0].get("lines", [])[:3]
+    if not any("?" in l.get("say", "") for l in first):
+        problems.append("hook: the first lines must ask the audience a question (Zem TV style)")
+    # narrator asks to subscribe near the end (the animated button pops up then and mid-video automatically)
+    tail = [l for sc in story["scenes"][-2:] for l in sc.get("lines", [])]
+    if not any("सब्सक्राइब" in l.get("say", "") or "subscribe" in l.get("sub", "").lower() for l in tail):
+        problems.append("ending: narrator must ask viewers to subscribe (shows the subscribe button)")
     total = max(1, n)
     ratio = stock / total
     if ratio < 0.4:
