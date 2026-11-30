@@ -272,6 +272,10 @@ MOODS = {
     "sad":     ([("A", "m"), ("E", "m"), ("F", ""), ("C", "")], 62, ("pad", "piano")),
     "hope":    ([("C", ""), ("G", ""), ("A", "m"), ("F", "")], 84, ("pad", "piano", "arp")),
     "epic":    ([("D", "m"), ("A#", ""), ("F", ""), ("C", "")], 96, ("strings", "drums", "pad")),
+    # neon / game theme (synthwave): driving bass, arps, drums
+    "synth":   ([("A", "m"), ("F", ""), ("C", ""), ("G", "")], 104, ("bass", "arp", "drums", "pad")),
+    "hype":    ([("F", "m"), ("C#", ""), ("G#", ""), ("D#", "")], 122, ("bass", "arp", "drums", "strings")),
+    "cool":    ([("D", "m"), ("C", ""), ("A#", ""), ("C", "")], 92, ("bass", "pad", "tick", "bells")),
 }
 
 
@@ -288,6 +292,10 @@ def _tone(f, t, rng, kind):
         return sum(np.sin(ph * k) / k for k in range(1, 7))
     if kind == "piano":
         return (np.sin(2 * np.pi * f * t) + 0.5 * np.sin(4 * np.pi * f * t) + 0.2 * np.sin(6 * np.pi * f * t)) * np.exp(-t * 2.2)
+    if kind == "bass":
+        ph = (f * t) % 1.0
+        saw = 2 * ph - 1
+        return _onepole(saw.astype(np.float32), 0.25) * np.exp(-t * 1.5) * 1.6
     if kind == "pluck":
         return (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 7)
     if kind == "bell":
@@ -366,6 +374,10 @@ def mood_music(seconds, mood, seed):
         if "bells" in layers and rng.random() < 0.7:
             nm = chord[int(rng.integers(0, 3))]
             _note(out, b0 + rng.uniform(0, bar - 1), 3.0, hz(nm, 5), rng, "bell", 0.04)
+        if "bass" in layers:
+            for i in range(8):
+                nm = chord[0] if i % 4 != 3 else chord[2]
+                _note(out, b0 + i * beat / 2, beat * 0.45, hz(nm, 2), rng, "bass", 0.12)
         if "pulse" in layers:
             for i in range(4):
                 _drum(out, b0 + i * beat, "kick", 0.25 if i % 2 == 0 else 0.15)
@@ -405,3 +417,177 @@ def score(segments, total, seed):
             seg[-k:] *= np.linspace(1, 0, k)
         out[a0:a0 + L] += seg
     return out / (np.abs(out).max() + 1e-6)
+
+
+# --------------------------------------------------------------------------
+# Sound effects library (all procedural, original). Named sfx can be put on any line:
+#   "sfx": "cash" | ["pop", {"name": "siren", "at": 0.8, "gain": 0.7}]
+# --------------------------------------------------------------------------
+def _t(sec):
+    return np.arange(int(sec * SR)) / SR
+
+
+def _norm(y, g):
+    return (y / (np.abs(y).max() + 1e-6) * g).astype(np.float32)
+
+
+def _hp(x, a=0.6):
+    return x - _onepole(x.astype(np.float32), a)
+
+
+def sfx_pop(seed=0):
+    t = _t(0.18)
+    f = 500 + 900 * (t / t[-1])
+    y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 22)
+    return _norm(y, 0.45)
+
+
+def sfx_ding(seed=0):
+    t = _t(0.9)
+    y = sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) for f, d in ((1320, 4), (1980, 6), (2640, 9)))
+    y[int(0.12 * SR):] += (np.sin(2 * np.pi * 1760 * t) * np.exp(-t * 5))[:len(t) - int(0.12 * SR)]
+    return _norm(y, 0.4)
+
+
+def sfx_cash(seed=0):
+    rng = np.random.default_rng(seed)
+    t = _t(1.0)
+    drawer = _onepole(rng.normal(0, 1, len(t)).astype(np.float32), 0.2) * np.exp(-((t - 0.05) / 0.06) ** 2)
+    bell = sum(np.sin(2 * np.pi * f * t) * np.exp(-t * 3.5) for f in (2093, 2637, 3136))
+    bell[:int(0.08 * SR)] = 0
+    return _norm(drawer * 2 + bell * 0.8, 0.55)
+
+
+def sfx_coins(seed=0):
+    rng = np.random.default_rng(seed)
+    t = _t(1.1)
+    y = np.zeros(len(t))
+    for k in range(14):
+        s0 = int(rng.uniform(0, 0.8) * SR)
+        f = rng.uniform(3000, 6200)
+        L = len(t) - s0
+        tt = np.arange(L) / SR
+        y[s0:] += np.sin(2 * np.pi * f * tt) * np.exp(-tt * rng.uniform(18, 35)) * rng.uniform(0.4, 1)
+    return _norm(y, 0.4)
+
+
+def sfx_glass(seed=0):
+    rng = np.random.default_rng(seed)
+    t = _t(1.3)
+    crash = _hp(rng.normal(0, 1, len(t)), 0.5) * np.exp(-t * 7)
+    y = crash * 1.2
+    for k in range(26):
+        s0 = int(rng.uniform(0.02, 0.9) * SR)
+        f = rng.uniform(2500, 7500)
+        tt = np.arange(len(t) - s0) / SR
+        y[s0:] += np.sin(2 * np.pi * f * tt) * np.exp(-tt * rng.uniform(25, 60)) * rng.uniform(0.2, 0.7)
+    return _norm(y, 0.6)
+
+
+def sfx_siren(seed=0, sec=2.4):
+    t = _t(sec)
+    f = 900 + 380 * np.sin(2 * np.pi * 1.3 * t)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    y = np.sign(np.sin(ph)) * 0.4 + np.sin(ph)
+    env = np.minimum(1, t / 0.3) * np.minimum(1, (sec - t) / 0.6)
+    return _norm(_onepole(y.astype(np.float32), 0.35) * env, 0.32)
+
+
+def sfx_engine(seed=0, sec=1.8):
+    rng = np.random.default_rng(seed)
+    t = _t(sec)
+    f = 55 + 120 * (1 - np.exp(-t * 2.2))
+    ph = (np.cumsum(f) / SR) % 1.0
+    saw = 2 * ph - 1
+    y = _onepole(saw.astype(np.float32), 0.3) + 0.3 * _onepole(rng.normal(0, 1, len(t)).astype(np.float32), 0.1)
+    env = np.minimum(1, t / 0.1) * np.minimum(1, (sec - t) / 0.4)
+    return _norm(y * env, 0.45)
+
+
+def sfx_screech(seed=0):
+    rng = np.random.default_rng(seed)
+    t = _t(1.0)
+    n = _hp(rng.normal(0, 1, len(t)), 0.3)
+    tone = np.sin(2 * np.pi * (1900 + 120 * np.sin(2 * np.pi * 9 * t)) * t)
+    env = np.minimum(1, t / 0.05) * np.exp(-t * 1.8)
+    return _norm((n * 0.6 + tone) * env, 0.35)
+
+
+def sfx_type(seed=0, sec=1.2):
+    rng = np.random.default_rng(seed)
+    t = _t(sec)
+    y = np.zeros(len(t))
+    k = 0.0
+    while k < sec - 0.05:
+        s0 = int(k * SR)
+        L = int(0.03 * SR)
+        y[s0:s0 + L] += rng.normal(0, 1, L) * np.exp(-np.arange(L) / SR * 180)
+        k += rng.uniform(0.06, 0.14)
+    return _norm(_hp(y, 0.4), 0.3)
+
+
+def sfx_beep(seed=0):
+    t = _t(0.9)
+    y = np.zeros(len(t))
+    for k in range(3):
+        s0 = int(k * 0.28 * SR)
+        L = int(0.14 * SR)
+        y[s0:s0 + L] += np.sign(np.sin(2 * np.pi * 1000 * np.arange(L) / SR))
+    return _norm(_onepole(y.astype(np.float32), 0.5), 0.22)
+
+
+def sfx_crowd(seed=0, sec=2.5):
+    rng = np.random.default_rng(seed)
+    t = _t(sec)
+    n = _onepole(rng.normal(0, 1, len(t)).astype(np.float32), 0.12)
+    am = 1 + 0.5 * np.sin(2 * np.pi * 3.1 * t) * np.sin(2 * np.pi * 0.7 * t)
+    env = np.minimum(1, t / 0.25) * np.minimum(1, (sec - t) / 0.8)
+    return _norm(n * am * env, 0.35)
+
+
+def sfx_camera(seed=0):
+    rng = np.random.default_rng(seed)
+    t = _t(0.25)
+    y = rng.normal(0, 1, len(t)) * (np.exp(-t * 90) + 0.6 * np.exp(-((t - 0.09) * 70) ** 2))
+    return _norm(_hp(y, 0.4), 0.4)
+
+
+def sfx_riser(seed=0, sec=1.6):
+    rng = np.random.default_rng(seed)
+    t = _t(sec)
+    f = 200 + 1400 * (t / sec) ** 2
+    y = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.4 + _hp(rng.normal(0, 1, len(t)), 0.5) * (t / sec)
+    return _norm(y * (t / sec) ** 1.5, 0.35)
+
+
+def sfx_glitch(seed=0):
+    rng = np.random.default_rng(seed)
+    t = _t(0.7)
+    y = np.zeros(len(t))
+    k = 0
+    while k < len(t):
+        L = int(rng.uniform(0.02, 0.07) * SR)
+        f = rng.choice([180, 440, 1200, 2400])
+        seg = np.sign(np.sin(2 * np.pi * f * np.arange(L) / SR)) if rng.random() < 0.5 else rng.normal(0, 1, L)
+        y[k:k + L] = seg[:len(y[k:k + L])] * rng.uniform(0.2, 1)
+        k += L + int(rng.uniform(0, 0.03) * SR)
+    return _norm(y, 0.3)
+
+
+def sfx_thud(seed=0):
+    t = _t(0.5)
+    f = 90 * np.exp(-t * 8) + 40
+    y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 9)
+    return _norm(y, 0.6)
+
+
+SFX = {"pop": sfx_pop, "ding": sfx_ding, "notify": sfx_ding, "cash": sfx_cash, "coins": sfx_coins,
+       "glass": sfx_glass, "siren": sfx_siren, "engine": sfx_engine, "screech": sfx_screech,
+       "type": sfx_type, "keyboard": sfx_type, "beep": sfx_beep, "alarm": sfx_beep, "crowd": sfx_crowd,
+       "cheer": sfx_crowd, "camera": sfx_camera, "riser": sfx_riser, "glitch": sfx_glitch,
+       "thud": sfx_thud, "click": lambda seed=0: click(), "whoosh": whoosh, "boom": boom}
+
+
+def make_sfx(name, seed=0):
+    fn = SFX.get(name)
+    return fn(seed) if fn else None

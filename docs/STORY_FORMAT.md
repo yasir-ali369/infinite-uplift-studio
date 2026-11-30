@@ -38,7 +38,7 @@ At 1.25x, ~170-180 spoken words = 1 minute. Keep the video between 4 and 10 minu
 `labels` = `[{text, lon, lat, at, size, style}]`, `markers` = `[{name, lon, lat, at, kind: dot|star|burst, color, dx}]`,
 `arrows` = `[{from:[lon,lat], to:[lon,lat], at, dur, color, bend, width}]`. All `at` values are fractions (0-1) of the scene.
 
-**`stage`**: `bg` = `mountains|town|battle|field|hall|city|store|exchange`, `mood` = `day|dusk|night|battle|grey`, `fx` = `snow|smoke|flash|embers`,
+**`stage`**: `bg` = `mountains|town|battle|field|hall|city|store|exchange|neon|neon_road|office|gamer_room|stage`, `mood` = `day|dusk|night|battle|grey`, `fx` = `snow|smoke|flash|embers`,
 `flag` = `{x, at, colors, w, h}`, `chars` = `[{type, x, y, at, until, action: idle|talk|march|fear, x2, enter: left|right|up, flip, seed}]`.
 Character types: `priest, politician, soldier_hu, officer_hu, sich, student, villager_m, villager_f, soviet, diplomat`,
 `financier, fisk, president, broker` (1869 New York), `police_us, reporter, shopper_m, shopper_f, worker` (1960s/today).
@@ -56,3 +56,17 @@ Character types: `priest, politician, soldier_hu, officer_hu, sich, student, vil
 **`quote`**: `text`, `by`.
 
 Colors: `red, blue, yellow, green, teal, grey, white, black, ink, hungary, czech, carpatho, poland, romania, germany, soviet` or `#rrggbb`.
+
+
+## Game / modern theme additions (video 003)
+- Characters: `developer, dev_f, gamer, gamer_f, exec, hacker, fan_m, fan_f`, and `shadow_m, shadow_f`
+  (dark silhouettes with a neon rim, for people we must not draw, e.g. a game's own characters).
+- Actions: `idle, talk, march, fear, cheer, shock, type`.
+- `chase` = `{at, until, car, police, speed, size, y}` sports car chased by police cars with flashing lights.
+- `screen` = `{kind: monitor|phone, title, title_color, text ("\n" lines), hacker, x, y, w, size}` typed text card.
+- `fx`: `smoke, flash, snow, embers, confetti, money, glitch`.
+- Line `energy` = `hype|high|normal|calm|sad|whisper` (narrator speed + pitch follow the situation).
+- Line `sfx` = name or list: `pop, ding/notify, cash, coins, glass, siren, engine, screech, type, beep/alarm,
+  crowd/cheer, camera, riser, glitch, thud, click, whoosh, boom`; dict form `{"name", "at" (0-1 of line or seconds), "gain"}`.
+  A line with pop `text` and no sfx gets a pop sound automatically. Scene `sfx` can also be any of these names.
+- Music moods: `mystery, curious, tension, action, sad, hope, epic, synth, hype, cool`.

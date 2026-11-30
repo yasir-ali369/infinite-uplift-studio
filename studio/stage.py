@@ -7,7 +7,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 from .common import (H, SCALE, W, alpha_blit, color, ease, ease_out, lerp,
-                     pil_to_rgba, px)
+                     font, pil_to_rgba, px)
 
 # --------------------------------------------------------------------------
 # Backgrounds
@@ -271,6 +271,134 @@ def _exchange(mood):
     return np.clip(arr, 0, 255)
 
 
+
+# ---------------------------------------------------------------- neon / game theme
+NEON_PINK, NEON_CYAN, NEON_PURPLE = (255, 70, 160), (60, 230, 240), (150, 80, 255)
+
+
+def _neon_sky():
+    g = np.linspace(0, 1, H)[:, None, None]
+    top, mid, bot = np.array((24, 10, 52), np.float32), np.array((120, 30, 110), np.float32), np.array((255, 120, 90), np.float32)
+    sky = np.where(g < 0.55, top * (1 - g / 0.55) + mid * (g / 0.55), mid * (1 - (g - 0.55) / 0.45) + bot * ((g - 0.55) / 0.45))
+    sky = np.repeat(sky, W, 1).astype(np.float32)
+    img = Image.fromarray(sky.astype(np.uint8))
+    d = ImageDraw.Draw(img)
+    cx, cy, r = W * 0.5, H * 0.56, H * 0.24          # retro striped sun
+    for k in range(int(r * 2)):
+        y = cy - r + k
+        if y > cy + r * 0.15 and (int((y - cy) / px(14)) % 2 == 0):
+            continue
+        half = math.sqrt(max(0, r * r - (y - cy) ** 2))
+        f = k / (2 * r)
+        col = (int(255), int(220 - 120 * f), int(90 + 60 * f))
+        d.line([(cx - half, y), (cx + half, y)], fill=col)
+    rng = np.random.default_rng(9)
+    for _ in range(90):
+        x, y = rng.uniform(0, W), rng.uniform(0, H * 0.35)
+        d.point((x, y), fill=(255, 240, 255))
+    return np.array(img).astype(np.float32)
+
+
+def _palm(d, x, base, h, col):
+    top = (x + h * 0.08, base - h)
+    d.line([(x, base), top], fill=col, width=max(3, int(h * 0.05)))
+    for a in range(0, 360, 40):
+        ang = math.radians(a)
+        ex = top[0] + math.cos(ang) * h * 0.38
+        ey = top[1] + math.sin(ang) * h * 0.16 + h * 0.1
+        d.polygon([top, (ex, ey), (top[0] + math.cos(ang + 0.25) * h * 0.2, top[1] + math.sin(ang + 0.25) * h * 0.1)], fill=col)
+
+
+def _neon_skyline(width, seed):
+    rng = np.random.default_rng(seed + 11)
+    img = Image.new("RGBA", (width, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    base = H * 0.72
+    x = 0
+    while x < width:
+        w = rng.uniform(80, 190) * SCALE
+        h = rng.uniform(140, 420) * SCALE
+        body = (28, 14, 48)
+        d.rectangle([x, base - h, x + w, base], fill=body)
+        edge = [NEON_PINK, NEON_CYAN, NEON_PURPLE][int(rng.integers(0, 3))]
+        d.line([(x, base - h), (x + w, base - h)], fill=edge, width=px(3))
+        for r_ in range(int(h / (34 * SCALE))):
+            for c_ in range(int(w / (30 * SCALE))):
+                if rng.random() < 0.35:
+                    wx, wy = x + px(8) + c_ * 30 * SCALE, base - h + px(14) + r_ * 34 * SCALE
+                    d.rectangle([wx, wy, wx + px(12), wy + px(16)], fill=(255, 210, 120) if rng.random() < 0.7 else edge)
+        x += w + rng.uniform(4, 20) * SCALE
+    for k in range(12):
+        _palm(d, rng.uniform(0, width), base + px(10), rng.uniform(220, 330) * SCALE, (16, 6, 26))
+    # road + grid
+    d.rectangle([0, base, width, H], fill=(20, 8, 34))
+    for k in range(0, width, px(160)):
+        d.rectangle([k, H * 0.9, k + px(80), H * 0.9 + px(7)], fill=NEON_CYAN)
+    d.line([(0, base), (width, base)], fill=NEON_PINK, width=px(4))
+    return pil_to_rgba(img)
+
+
+def _office(mood):
+    """Game studio at night: rows of desks with glowing monitors."""
+    img = Image.new("RGB", (W, H), (38, 40, 58))
+    d = ImageDraw.Draw(img)
+    for i in range(4):  # windows with city lights
+        x0 = W * (0.06 + 0.24 * i)
+        d.rectangle([x0, H * 0.08, x0 + W * 0.18, H * 0.42], fill=(20, 22, 44), outline=(70, 74, 96), width=px(6))
+        rng = np.random.default_rng(i)
+        for _ in range(18):
+            wx, wy = x0 + rng.uniform(0.01, 0.17) * W, H * rng.uniform(0.2, 0.4)
+            d.rectangle([wx, wy, wx + px(6), wy + px(8)], fill=(250, 210, 120))
+    d.rectangle([0, H * 0.74, W, H], fill=(56, 50, 60))
+    for k in range(5):  # desks + monitors
+        x = W * (0.02 + 0.2 * k)
+        d.rectangle([x, H * 0.7, x + W * 0.17, H * 0.74], fill=(120, 90, 66))
+        d.rectangle([x + W * 0.03, H * 0.56, x + W * 0.14, H * 0.68], fill=(18, 20, 26))
+        d.rectangle([x + W * 0.035, H * 0.565, x + W * 0.135, H * 0.67], fill=(60, 190, 230) if k % 2 else (120, 230, 140))
+        for r in range(4):
+            d.line([(x + W * 0.045, H * (0.58 + r * 0.022)), (x + W * (0.07 + 0.012 * ((k + r) % 5)), H * (0.58 + r * 0.022))],
+                   fill=(20, 40, 60), width=px(3))
+        d.rectangle([x + W * 0.08, H * 0.68, x + W * 0.09, H * 0.7], fill=(30, 30, 34))
+    return np.array(img).astype(np.float32)
+
+
+def _gamer_room(mood):
+    img = Image.new("RGB", (W, H), (34, 28, 54))
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, W, px(10)], fill=NEON_PINK)          # LED strip
+    d.rectangle([0, H * 0.74, W, H], fill=(52, 40, 66))
+    # big TV with glow
+    d.rectangle([W * 0.3, H * 0.16, W * 0.7, H * 0.52], fill=(10, 10, 14))
+    d.rectangle([W * 0.31, H * 0.175, W * 0.69, H * 0.505], fill=(40, 120, 200))
+    d.rectangle([W * 0.31, H * 0.42, W * 0.69, H * 0.505], fill=(240, 110, 80))
+    d.rectangle([W * 0.45, H * 0.52, W * 0.55, H * 0.56], fill=(20, 20, 24))
+    # posters + shelf
+    for i, col in enumerate((NEON_CYAN, (238, 190, 52), NEON_PURPLE)):
+        x = W * (0.05 + 0.08 * i)
+        d.rectangle([x, H * 0.18, x + W * 0.06, H * 0.36], fill=col, outline=(250, 246, 236), width=px(3))
+    d.rectangle([W * 0.76, H * 0.4, W * 0.96, H * 0.42], fill=(120, 90, 66))
+    for i in range(6):
+        d.rectangle([W * (0.77 + 0.03 * i), H * 0.33, W * (0.77 + 0.03 * i) + px(22), H * 0.4],
+                    fill=[(196, 52, 44), (38, 92, 170), (238, 190, 52)][i % 3])
+    # couch
+    d.rounded_rectangle([W * 0.2, H * 0.66, W * 0.8, H * 0.8], radius=px(30), fill=(110, 60, 90))
+    return np.array(img).astype(np.float32)
+
+
+def _stage(mood):
+    """Launch event: dark stage, spotlights, huge screen (use a "board" or "screen" on it)."""
+    img = Image.new("RGB", (W, H), (14, 10, 24))
+    d = ImageDraw.Draw(img, "RGBA")
+    d.rectangle([W * 0.2, H * 0.08, W * 0.8, H * 0.6], fill=(24, 18, 44), outline=NEON_PURPLE, width=px(8))
+    for i, x in enumerate((0.1, 0.35, 0.65, 0.9)):
+        col = (NEON_PINK, NEON_CYAN, NEON_CYAN, NEON_PINK)[i] + (40,)
+        d.polygon([(W * x, 0), (W * x - px(60), 0), (W * (0.5 + (x - 0.5) * 0.3) - px(150), H * 0.8),
+                   (W * (0.5 + (x - 0.5) * 0.3) + px(150), H * 0.8)], fill=col)
+    d.rectangle([0, H * 0.7, W, H], fill=(30, 22, 46))
+    d.line([(0, H * 0.7), (W, H * 0.7)], fill=NEON_CYAN, width=px(5))
+    return np.array(img.convert("RGB")).astype(np.float32)
+
+
 @lru_cache(maxsize=16)
 def background_layers(kind, mood, seed=3):
     """Returns (sky float32 HxWx3, [ (rgba layer, parallax factor) ])."""
@@ -278,6 +406,17 @@ def background_layers(kind, mood, seed=3):
         return _hall(mood), []
     if kind == "store":
         return _store(mood), []
+    if kind == "office":
+        return _office(mood), []
+    if kind == "gamer_room":
+        return _gamer_room(mood), []
+    if kind == "stage":
+        return _stage(mood), []
+    if kind == "neon":
+        return _neon_sky(), [(_neon_skyline(int(W * 1.5), seed), 0.5),
+                             (_traffic_layer(int(W * 2), "night", seed), 2.4)]
+    if kind == "neon_road":   # empty road: for car chases and characters
+        return _neon_sky(), [(_neon_skyline(int(W * 1.5), seed), 0.9)]
     if kind == "exchange":
         return _exchange(mood), []
     if kind == "city":
@@ -322,7 +461,7 @@ def _moon_stars(img, t, mood):
 def render_background(kind, mood, t, drift=1.0):
     sky, layers = background_layers(kind, mood)
     img = sky.copy()
-    if kind not in ("hall", "store", "exchange"):
+    if kind not in ("hall", "store", "exchange", "office", "gamer_room", "stage", "neon", "neon_road"):
         img = img.astype(np.uint8)
         _moon_stars(img, t, mood)
         img = img.astype(np.float32)
@@ -359,6 +498,18 @@ CHAR_STYLES = {
     "shopper_m": dict(coat=(46, 104, 150), hat="none", hair=(50, 36, 30), bag=(196, 52, 44)),
     "shopper_f": dict(coat=(190, 70, 110), skirt=(60, 60, 90), hair=(70, 44, 30), long_hair=True, bag=(238, 190, 52)),
     "worker": dict(coat=(150, 150, 150), vest=(38, 92, 170), hat="none", hair=(30, 24, 22), tag=True),
+    # game world (original characters, NOT any game's real characters)
+    "developer": dict(coat=(90, 96, 110), hat="none", hair=(40, 30, 26), glasses=True, beard=(40, 30, 26), tag=True),
+    "dev_f": dict(coat=(60, 140, 130), skirt=(40, 40, 60), hair=(30, 22, 20), long_hair=True, glasses=True, tag=True),
+    "gamer": dict(coat=(200, 50, 60), hat="headset", hair=(30, 24, 20)),
+    "gamer_f": dict(coat=(120, 70, 200), skirt=(30, 30, 50), hat="headset", hair=(90, 50, 30), long_hair=True),
+    "exec": dict(coat=(26, 34, 60), tie=(196, 52, 44), hat="none", hair=(170, 170, 170), glasses=True),
+    "hacker": dict(coat=(70, 74, 90), hat="hood"),
+    "fan_m": dict(coat=(38, 92, 170), hat="cap", hair=(30, 24, 20)),
+    "fan_f": dict(coat=(238, 120, 60), skirt=(40, 40, 60), hair=(40, 26, 20), long_hair=True),
+    # mystery silhouettes (for story characters we must not draw, e.g. a game's leads)
+    "shadow_m": dict(coat=(16, 14, 22), hat="none", hair=(16, 14, 22), silhouette=True),
+    "shadow_f": dict(coat=(16, 14, 22), skirt=(16, 14, 22), hair=(16, 14, 22), long_hair=True, silhouette=True),
 }
 
 
@@ -482,6 +633,16 @@ def character_sprite(kind, height=440, seed=0):
     elif hat == "cap":
         d.chord(P((-44, 34), (44, 100)), 180, 360, fill=(70, 60, 50))
         d.polygon(P((10, 64), (60, 70), (10, 74)), fill=(50, 42, 36))
+    elif hat == "headset":
+        d.chord(P((-46, 40), (46, 112)), 180, 360, fill=st.get("hair", (30, 24, 20)))
+        d.arc(P((-50, 36), (50, 120)), 180, 360, fill=(20, 20, 24), width=int(9 * s))
+        d.rounded_rectangle(P((-58, 82), (-40, 118)), radius=int(6 * s), fill=(220, 50, 70))
+        d.rounded_rectangle(P((40, 82), (58, 118)), radius=int(6 * s), fill=(220, 50, 70))
+        d.line(P((-48, 112), (-20, 132)), fill=(20, 20, 24), width=int(4 * s))
+    elif hat == "hood":
+        d.chord(P((-56, 30), (56, 150)), 160, 380, fill=(56, 60, 74))
+        d.polygon(P((-56, 92), (-44, 150), (-36, 92)), fill=(56, 60, 74))
+        d.polygon(P((56, 92), (44, 150), (36, 92)), fill=(56, 60, 74))
     elif hat == "tophat":
         d.ellipse(P((-58, 52), (58, 68)), fill=(20, 20, 24))
         d.rectangle(P((-36, -10), (36, 60)), fill=(24, 24, 28))
@@ -502,6 +663,12 @@ def character_sprite(kind, height=440, seed=0):
         d.polygon(P((-46, 96), (-30, 150), (-56, 150)), fill=st["scarf_head"])
     # drop shadow
     arr = np.array(img)
+    if st.get("silhouette"):  # pure dark shape with a neon rim: mystery character
+        arr[..., :3] = (16, 12, 24)
+        edge = cv2.dilate(arr[..., 3], np.ones((5, 5), np.uint8)) - arr[..., 3]
+        rim = np.zeros_like(arr)
+        rim[..., 0], rim[..., 1], rim[..., 2], rim[..., 3] = 255, 70, 160, edge
+        arr = np.where(edge[..., None] > 0, rim, arr)
     a = arr[..., 3].astype(np.float32)
     sh = cv2.GaussianBlur(a, (0, 0), 6 * s)
     out = np.zeros((Hc + int(20 * s), Wc + int(20 * s), 4), np.uint8)
@@ -555,6 +722,16 @@ def draw_character(img, c, t, p, dur):
         bob = math.sin(local * 2 + phase) * px(3)
     elif action == "fear":
         ang = math.sin(local * 20) * 1.5
+    elif action == "cheer":
+        bob = abs(math.sin(local * 7 + phase)) * px(34)
+        ang = math.sin(local * 7 + phase) * 4
+    elif action == "shock":
+        k = min(1.0, local / 0.25)
+        sy = 1 + 0.12 * (1 - k) * math.sin(local * 40)
+        ang = math.sin(local * 25) * 2 * (1 - k) - 3 * k
+    elif action == "type":
+        bob = abs(math.sin(local * 16 + phase)) * px(3)
+        ang = math.sin(local * 3 + phase) * 0.8
     else:
         sy = 1 + 0.006 * math.sin(local * 2.2 + phase)
         ang = math.sin(local * 1.1 + phase) * 1.0
@@ -708,13 +885,146 @@ def render_stage(scene, t, dur):
                       px(fl.get("w", 240)), fh, fl.get("colors", ["blue", "yellow"]))
     if scene.get("board"):
         draw_board(img, scene["board"], t, p, dur)
+    if scene.get("screen"):
+        draw_screen(img, scene["screen"], t, p, dur)
     chars = list(scene.get("chars", []))
     if scene.get("crowd"):
         chars += _crowd(scene["crowd"])
     for c in sorted(chars, key=lambda c: c.get("y", 0.86)):
         draw_character(img, c, t, p, dur)
+    if scene.get("chase"):
+        draw_chase(img, scene["chase"], t, p, dur)
     if "snow" in fx:
         fx_snow(img, t)
     if "embers" in fx:
         fx_embers(img, t)
+    if "confetti" in fx:
+        fx_confetti(img, t)
+    if "money" in fx:
+        fx_money(img, t)
+    if "glitch" in fx:
+        fx_glitch(img, t)
     return img
+
+
+# --------------------------------------------------------------------------
+# Game-theme elements
+# --------------------------------------------------------------------------
+@lru_cache(maxsize=16)
+def _car_sprite(body, police=False, w=420):
+    w = int(w * SCALE)
+    h = int(w * 0.62)
+    img = Image.new("RGBA", (w + px(20), h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    y = h - px(14)
+    _car(d, px(4), y, w, body, True)
+    if police:
+        d.rectangle([px(4) + w * 0.38, y - w * 0.32 * 1.7 - px(14), px(4) + w * 0.62, y - w * 0.32 * 1.7], fill=(30, 30, 34))
+        d.rectangle([px(4) + w * 0.05, y - w * 0.2, px(4) + w * 0.95, y - w * 0.12], fill=(250, 250, 250))
+    return pil_to_rgba(img)
+
+
+def draw_chase(img, ch, t, p, dur):
+    """Sports car chased by police cars across the screen, sirens flashing."""
+    at, until = ch.get("at", 0.0), ch.get("until", 1.0)
+    if p < at or p > until:
+        return
+    k = (p - at) / max(1e-6, until - at)
+    ground = H * ch.get("y", 0.95)
+    sp = ch.get("speed", 1.0)
+    lead = _car_sprite(tuple(color(ch.get("car", "red"))), False, ch.get("size", 420))
+    xs = lerp(-0.35, 1.25, k * sp)
+    bounce = math.sin(t * 30) * px(2)
+    alpha_blit(img, lead, W * xs - lead.shape[1] / 2, ground - lead.shape[0] + bounce)
+    for i in range(ch.get("police", 2)):
+        cop = _car_sprite((30, 30, 36), True, ch.get("size", 420))
+        x = W * (xs - 0.3 * (i + 1)) - cop.shape[1] / 2
+        alpha_blit(img, cop, x, ground - cop.shape[0] + math.sin(t * 28 + i) * px(2))
+        on = int(t * 8 + i) % 2 == 0
+        lx = int(x + cop.shape[1] * 0.45)
+        ly = int(ground - cop.shape[0] * 0.92)
+        cv2.circle(img, (lx, ly), px(16), (255, 40, 40) if on else (40, 80, 255), -1, cv2.LINE_AA)
+        cv2.circle(img, (lx + px(40), ly), px(16), (40, 80, 255) if on else (255, 40, 40), -1, cv2.LINE_AA)
+        glow = np.zeros_like(img)
+        cv2.circle(glow, (lx + px(20), ly), px(120), (255, 40, 40) if on else (40, 80, 255), -1, cv2.LINE_AA)
+        img[:] = np.clip(img.astype(np.int16) + (cv2.GaussianBlur(glow, (0, 0), px(40)) * 0.35).astype(np.int16), 0, 255).astype(np.uint8)
+
+
+def draw_screen(img, sc, t, p, dur):
+    """A phone / monitor / post card with typed text (leaks, tweets, headlines)."""
+    at = sc.get("at", 0.05)
+    if p < at:
+        return
+    local = (p - at) * dur
+    kind = sc.get("kind", "monitor")
+    cx, cy = W * sc.get("x", 0.5), H * sc.get("y", 0.4)
+    w = px(sc.get("w", 760 if kind != "phone" else 380))
+    h = int(w * (0.56 if kind != "phone" else 1.5))
+    pop = ease_out(min(1.0, local / 0.3))
+    w2, h2 = int(w * (0.8 + 0.2 * pop)), int(h * (0.8 + 0.2 * pop))
+    x0, y0 = int(cx - w2 / 2), int(cy - h2 / 2)
+    frame = (18, 18, 22)
+    cv2.rectangle(img, (x0 - px(14), y0 - px(14)), (x0 + w2 + px(14), y0 + h2 + px(14)), frame, -1, cv2.LINE_AA)
+    bg = tuple(color(sc.get("bg", "white"))) if sc.get("bg") else ((14, 18, 22) if kind == "monitor" else (250, 250, 250))
+    cv2.rectangle(img, (x0, y0), (x0 + w2, y0 + h2), bg, -1)
+    dark = sum(bg) < 300
+    head = sc.get("title")
+    yy = y0 + px(20)
+    from .common import text_sprite
+    if head:
+        cv2.rectangle(img, (x0, y0), (x0 + w2, y0 + px(70)), tuple(color(sc.get("title_color", "red"))), -1)
+        hs = text_sprite(head, 40, fnt="bold", fill="white", stroke=0)
+        alpha_blit(img, hs, x0 + px(20), y0 + px(35) - hs.shape[0] / 2)
+        yy = y0 + px(90)
+    txt = sc.get("text", "")
+    n = int(len(txt) * min(1.0, local / max(0.3, sc.get("type_time", 1.4))))
+    shown = txt[:n] + ("_" if int(t * 3) % 2 == 0 and n < len(txt) else "")
+    lines = shown.split("\n")
+    for ln in lines:
+        if not ln:
+            yy += px(30)
+            continue
+        ts = text_sprite(ln, sc.get("size", 46 if kind != "phone" else 32), fnt="bold", fill=("matrix" if sc.get("hacker") else "white") if dark else "ink",
+                         stroke=0, max_width=w2 - px(40))
+        alpha_blit(img, ts, x0 + px(24), yy)
+        yy += ts.shape[0] + px(10)
+
+
+def fx_glitch(img, t, strength=1.0):
+    k = int(t * 12)
+    rng = np.random.default_rng(k)
+    if rng.random() < 0.55:
+        sh = int(px(18) * strength * rng.uniform(0.3, 1))
+        img[..., 0] = np.roll(img[..., 0], sh, axis=1)
+        img[..., 2] = np.roll(img[..., 2], -sh, axis=1)
+        for _ in range(4):
+            y = int(rng.uniform(0, H - px(40)))
+            hh = int(rng.uniform(px(6), px(40)))
+            img[y:y + hh] = np.roll(img[y:y + hh], int(rng.uniform(-px(60), px(60))), axis=1)
+    img[::4] = (img[::4] * 0.82).astype(np.uint8)
+
+
+def fx_confetti(img, t, n=160, seed=6):
+    rng = np.random.default_rng(seed)
+    cols = [(255, 70, 160), (60, 230, 240), (238, 190, 52), (120, 230, 140), (250, 250, 250)]
+    for i in range(n):
+        x0, sp, ph = rng.uniform(0, W), rng.uniform(0.6, 1.4), rng.uniform(0, 10)
+        y = (rng.uniform(-H, 0) + t * px(260) * sp) % (H + px(40)) - px(20)
+        x = x0 + math.sin(t * 2 + ph) * px(30)
+        a = t * 5 + ph
+        dx, dy = math.cos(a) * px(10), math.sin(a) * px(5)
+        pts = np.array([(x - dx, y - dy), (x + dx, y - dy + px(4)), (x + dx, y + dy + px(8)), (x - dx, y + dy + px(4))], np.int32)
+        cv2.fillPoly(img, [pts], cols[i % len(cols)], cv2.LINE_AA)
+
+
+def fx_money(img, t, n=40, seed=8):
+    rng = np.random.default_rng(seed)
+    for i in range(n):
+        x0, sp, ph = rng.uniform(0, W), rng.uniform(0.5, 1.1), rng.uniform(0, 10)
+        y = (rng.uniform(-H, 0) + t * px(220) * sp) % (H + px(80)) - px(40)
+        x = x0 + math.sin(t * 1.5 + ph) * px(50)
+        w, h = px(70), px(34)
+        ang = math.sin(t * 2 + ph) * 35
+        box = cv2.boxPoints(((x, y), (w, h * abs(math.cos(t * 3 + ph)) + px(4)), ang)).astype(np.int32)
+        cv2.fillPoly(img, [box], (90, 170, 100), cv2.LINE_AA)
+        cv2.polylines(img, [box], True, (40, 110, 60), px(2), cv2.LINE_AA)

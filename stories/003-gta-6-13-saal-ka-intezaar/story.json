@@ -1,0 +1,2201 @@
+{
+ "slug": "003-gta-6-13-saal-ka-intezaar",
+ "title": "GTA 6: 13 Saal Ka Intezaar",
+ "voice": "hi-IN-MadhurNeural",
+ "music_mood": "synth",
+ "music_db": -20,
+ "subscribe_at": 0.5,
+ "thumbnail": {
+  "at": 0.5,
+  "text": "13 SAAL KA INTEZAAR",
+  "tag": "GTA 6 KI KAHANI",
+  "size": 150,
+  "visual": {
+   "type": "stage",
+   "bg": "neon_road",
+   "mood": "night",
+   "board": {
+    "label": "BEFORE LAUNCH",
+    "from": 0,
+    "to": 1000000000,
+    "at": 0.0,
+    "until": 0.2,
+    "x": 0.74,
+    "y": 0.22,
+    "color": "cyan",
+    "size": 120
+   },
+   "chase": {
+    "at": 0.0,
+    "until": 1.0,
+    "car": "pink",
+    "police": 2,
+    "size": 520
+   }
+  }
+ },
+ "youtube": {
+  "titles": [
+   "GTA 6: The $1 Billion Game Fans Waited 13 Years For | True Story & Facts",
+   "How a Bug Created GTA and Why GTA 6 Took 13 Years | Facts and Figures",
+   "GTA 6 Story: Leaks, Hackers, Delays and Billions | Full Story in Hindi"
+  ],
+  "description": "How did a video game make more than a billion dollars before it even launched? Why did fans wait 13 years for GTA 6? And is it now the biggest game in the world?\n\nThis is the full story of Grand Theft Auto, from a boring 1995 police game called Race 'n' Chase that was almost cancelled, to the bug that turned it into GTA, GTA V's record of $1 billion in 3 days, the long wait, the 2022 leak of 90 unfinished clips, the GTA VI trailer's 90 million views in 24 hours, two delays, the budget mystery, and the record launch on 19 November 2026.\n\nWhere numbers come from estimates and not from the company, we show you every version.\n\nShould a game cost $80? Have you played it? Tell us in the comments and subscribe to Infinite Uplift for more facts and true stories.\n\nThis is an independent facts video. Not affiliated with Rockstar Games or Take-Two Interactive.",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#GrandTheftAuto",
+   "#FactsAndFigures",
+   "#Gaming"
+  ],
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta 6 story",
+   "gta 6 facts",
+   "gta 6 sales",
+   "gta 6 record",
+   "grand theft auto 6",
+   "gta history",
+   "race n chase",
+   "gta bug",
+   "gta 5 1 billion 3 days",
+   "gta 6 leak",
+   "gta 6 trailer record",
+   "gta 6 delay",
+   "gta 6 budget",
+   "gta 6 in hindi",
+   "gaming facts",
+   "facts and figures",
+   "infinite uplift"
+  ]
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)",
+  "https://nowiknow.com/the-glitch-that-made-stealing-cars-fun/",
+  "https://www.techspot.com/trivia/111-before-grand-theft-auto-what-gta-originally-called/",
+  "https://guinnessworldrecords.com/world-records/108152-fastest-videogame-to-gross-1-billion",
+  "https://gamespot.com/articles/grand-theft-auto-v-sales-reach-1-billion-in-three-days/1100-6414762/",
+  "https://www.statista.com/chart/1501/most-successful-entertainment-products",
+  "https://www.redbull.com/us-en/gta-6-surprising-facts",
+  "https://www.ibtimes.co.uk/arion-kurtaj-gta-6-rockstar-hack-1832790",
+  "https://gamesradar.com/gta-6-leaker-reportedly-hacked-rockstar-from-a-hotel-room-while-on-bail-for-hacking",
+  "https://sportskeeda.com/gta/what-happened-gta-6-leaker-arion-kurtaj-everything-need-know",
+  "https://godisageek.com/2026/11/gta-6-hacker-arion-kurtaj-pleads-guilty/",
+  "https://www.guinnessworldrecords.com/world-records/758375-most-viewed-youtube-video-in-24-hours-non-music",
+  "https://insider-gaming.com/gta-6-trailer-world-record-broken",
+  "https://www.videogameschronicle.com/news/grand-theft-auto-6-has-been-delayed-again-to-the-end-of-2026/",
+  "https://www.tomsguide.com/gaming/rockstar-announces-grand-theft-auto-iv-delayed-to-november-2026",
+  "https://fandomwire.com/rockstar-addresses-gta-6-alleged-budget/",
+  "https://vandal.elespanol.com/en/grand-theft-auto-6/gta-6-cost-and-budget.html",
+  "https://www.keengamer.com/articles/news/gta-6-reportedly-becomes-the-most-pre-ordered-game-of-all-time-on-both-ps5-and-xbox/",
+  "https://www.ggrecon.com/articles/gta-6-17-million-sales-sensor-tower/",
+  "https://80.lv/articles/report-gta-6-generated-nearly-usd2b-in-sales-by-launch-day",
+  "https://techradar.com/gaming/the-level-of-pre-orders-is-unprecedented-take-two-reportedly-made-usd1-39-billion-in-sales-during-gta-6s-pre-order-period"
+ ],
+ "scenes": [
+  {
+   "type": "stage",
+   "bg": "neon_road",
+   "mood": "night",
+   "chapter": "Intro",
+   "music": "hype",
+   "tension": 0.6,
+   "chase": {
+    "at": 0.0,
+    "until": 1.0,
+    "car": "pink",
+    "police": 2
+   },
+   "sfx": "engine",
+   "lines": [
+    {
+     "say": "एक वीडियो गेम, जो अभी बाज़ार में आया भी नहीं था...",
+     "sub": "Ek video game, jo abhi bazaar mein aaya bhi nahi tha...",
+     "energy": "high",
+     "sfx": [
+      "siren"
+     ]
+    },
+    {
+     "say": "उसने एक बिलियन डॉलर कैसे कमा लिए?",
+     "sub": "Us ne ek billion dollar kaise kama liye?",
+     "energy": "hype",
+     "text": "$1 BILLION?",
+     "text_color": "red",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "cash",
+      {
+       "name": "coins",
+       "at": 0.3
+      }
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "night",
+      "fx": [
+       "money"
+      ],
+      "board": {
+       "label": "BEFORE LAUNCH",
+       "from": 0,
+       "to": 1000000000,
+       "at": 0.0,
+       "until": 0.8,
+       "y": 0.42,
+       "color": "cyan",
+       "size": 120
+      }
+     }
+    },
+    {
+     "say": "करोड़ों फ़ैन्स ने, तेरह साल इंतज़ार क्यों किया?",
+     "sub": "Croron fans ne, 13 saal intezaar kyun kiya?",
+     "energy": "high",
+     "text": "13 SAAL!",
+     "punch": [
+      "zoom",
+      "shake"
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "gamer_room",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "gamer",
+        "x": 0.42,
+        "y": 0.92,
+        "action": "shock"
+       },
+       {
+        "type": "gamer_f",
+        "x": 0.6,
+        "y": 0.92,
+        "flip": true,
+        "action": "shock"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और क्या ये अब, दुनिया का सबसे बड़ा गेम बन चुका है?",
+     "sub": "Aur kya yeh ab, dunya ka sab se bara game ban chuka hai?",
+     "energy": "hype",
+     "text": "NUMBER 1?",
+     "sfx": [
+      "crowd"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "night",
+      "fx": [
+       "confetti"
+      ],
+      "crowd": {
+       "type": [
+        "fan_m",
+        "fan_f"
+       ],
+       "n": 9,
+       "action": "cheer",
+       "height": 300,
+       "y": 0.98
+      }
+     }
+    },
+    {
+     "say": "आज की कहानी में है, एक बग, एक हैकर, और अरबों डॉलर का जुआ।",
+     "sub": "Aaj ki kahani mein hai, ek bug, ek hacker, aur arbon dollar ka jua.",
+     "energy": "high",
+     "text": "BUG + HACKER + BILLIONS",
+     "punch": [
+      "flash"
+     ],
+     "sfx": [
+      "glitch",
+      {
+       "name": "beep",
+       "at": 0.5
+      }
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "night",
+      "fx": [
+       "glitch"
+      ],
+      "chars": [
+       {
+        "type": "hacker",
+        "x": 0.5,
+        "y": 0.98,
+        "height": 500,
+        "action": "type"
+       }
+      ],
+      "screen": {
+       "kind": "monitor",
+       "title": "SYSTEM BREACH",
+       "text": "access granted...",
+       "hacker": true,
+       "y": 0.44,
+       "w": 640
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "13 SAAL KA INTEZAAR",
+   "kicker": "FACTS & FIGURES",
+   "sub": "Duniya ke sab se bare game ki kahani",
+   "bg": "neon",
+   "mood": "night",
+   "sfx": "boom",
+   "music": "synth",
+   "lines": [
+    {
+     "say": "चलिए, ये कहानी बिल्कुल शुरुआत से शुरू करते हैं।",
+     "sub": "Chaliye, yeh kahani bilkul shuruat se shuru karte hain.",
+     "energy": "high"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "chapter": "1995: A boring game and a lucky bug",
+   "music": "curious",
+   "tag": "SCOTLAND, 1995",
+   "view": [
+    -3,
+    55,
+    14
+   ],
+   "to": [
+    -3.8,
+    56.3,
+    7
+   ],
+   "highlight": [
+    {
+     "iso": "GBR",
+     "color": "purple",
+     "at": 0.05,
+     "alpha": 0.55
+    }
+   ],
+   "markers": [
+    {
+     "name": "Scotland",
+     "lon": -4.2,
+     "lat": 56.5,
+     "at": 0.3,
+     "kind": "star",
+     "color": "red"
+    }
+   ],
+   "lines": [
+    {
+     "say": "साल उन्नीस सौ पचानवे, स्कॉटलैंड। एक छोटी सी गेम कंपनी, डी एम ए डिज़ाइन, एक नए गेम पर काम शुरू करती है।",
+     "sub": "Saal 1995, Scotland. Ek chhoti si game company, DMA Design, ek naye game par kaam shuru karti hai.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "नाम था, रेस एन चेज़। प्लेयर पुलिस वाला बनकर, मुजरिमों का पीछा करता था।",
+     "sub": "Naam tha, Race 'n' Chase. Player police wala ban kar, mujrimon ka peecha karta tha.",
+     "text": "RACE 'N' CHASE",
+     "sfx": [
+      "siren"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "city",
+      "mood": "day",
+      "chase": {
+       "at": 0,
+       "until": 1,
+       "car": "blue",
+       "police": 1,
+       "speed": 0.9
+      }
+     }
+    },
+    {
+     "say": "प्लान था, अठारह महीने में गेम तैयार। लेकिन लग गए, पूरे तीस महीने।",
+     "sub": "Plan tha, 18 mahine mein game tayyar. Lekin lag gaye, poore 30 mahine.",
+     "text": "18 → 30 MAHINE",
+     "sfx": [
+      "thud"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "dusk",
+      "board": {
+       "label": "MONTHS",
+       "from": 18,
+       "to": 30,
+       "at": 0.1,
+       "until": 0.7,
+       "prefix": "",
+       "y": 0.42,
+       "color": "red",
+       "size": 110
+      },
+      "chars": [
+       {
+        "type": "developer",
+        "x": 0.35,
+        "y": 0.95,
+        "action": "type"
+       },
+       {
+        "type": "dev_f",
+        "x": 0.66,
+        "y": 0.95,
+        "flip": true,
+        "action": "type"
+       }
+      ]
+     }
+    },
+    {
+     "say": "लेकिन एक बड़ी प्रॉब्लम थी। गेम बोरिंग था। इतना बोरिंग, कि इसे लगभग बंद कर दिया गया।",
+     "sub": "Lekin ek bari problem thi. Game boring tha. Itna boring, ke ise taqreeban band kar diya gaya.",
+     "text": "BORING!",
+     "text_color": "blue",
+     "punch": [
+      "shake"
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "developer",
+        "x": 0.35,
+        "y": 0.95,
+        "action": "fear"
+       },
+       {
+        "type": "dev_f",
+        "x": 0.66,
+        "y": 0.95,
+        "flip": true,
+        "action": "talk"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और फिर... एक बग आया।",
+     "sub": "Aur phir... ek bug aaya.",
+     "energy": "high",
+     "text": "BUG!",
+     "punch": [
+      "zoom",
+      "flash"
+     ],
+     "sfx": [
+      "glitch"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "day",
+      "fx": [
+       "glitch"
+      ],
+      "chars": [
+       {
+        "type": "developer",
+        "x": 0.35,
+        "y": 0.95,
+        "action": "shock"
+       },
+       {
+        "type": "dev_f",
+        "x": 0.66,
+        "y": 0.95,
+        "flip": true,
+        "action": "shock"
+       }
+      ]
+     }
+    },
+    {
+     "say": "अचानक गेम की पुलिस पागल हो गई। वो प्लेयर को पकड़ने के बजाय, सीधे उसकी गाड़ी में टक्कर मारने लगी।",
+     "sub": "Achanak game ki police paagal ho gayi. Woh player ko pakarne ke bajaye, seedhe us ki gaari mein takkar maarne lagi.",
+     "energy": "hype",
+     "sfx": [
+      "siren",
+      {
+       "name": "screech",
+       "at": 0.45
+      },
+      {
+       "name": "glass",
+       "at": 0.7
+      }
+     ],
+     "punch": [
+      "shake"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "city",
+      "mood": "dusk",
+      "fx": [
+       "flash"
+      ],
+      "chase": {
+       "at": 0,
+       "until": 1,
+       "car": "blue",
+       "police": 3,
+       "speed": 1.2
+      }
+     }
+    },
+    {
+     "say": "टीम को ये बग इतना मज़ेदार लगा, कि उन्होंने पूरा गेम ही पलट दिया। अब प्लेयर पुलिस नहीं, मुजरिम था।",
+     "sub": "Team ko yeh bug itna mazedaar laga, ke unhon ne poora game hi palat diya. Ab player police nahi, mujrim tha.",
+     "text": "BUG = FEATURE",
+     "text_color": "yellow",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "developer",
+        "x": 0.35,
+        "y": 0.95,
+        "action": "cheer"
+       },
+       {
+        "type": "dev_f",
+        "x": 0.66,
+        "y": 0.95,
+        "flip": true,
+        "action": "cheer"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और उन्नीस सौ सत्तानवे में, ये गेम आया, एक नए नाम के साथ: ग्रैंड थेफ़्ट ऑटो।",
+     "sub": "Aur 1997 mein, yeh game aaya, ek naye naam ke saath: Grand Theft Auto.",
+     "energy": "high",
+     "punch": [
+      "zoom",
+      "boom"
+     ],
+     "visual": {
+      "type": "title",
+      "text": "GRAND THEFT AUTO",
+      "kicker": "1997",
+      "sub": "Ek bug se bana game",
+      "bg": "neon",
+      "mood": "night",
+      "color": "pink"
+     }
+    },
+    {
+     "say": "गेम के वायलेंस पर ब्रिटेन में ख़ूब हंगामा हुआ। लेकिन कंपनी के पी आर एडवाइज़र मैक्स क्लिफ़र्ड ने, इसी हंगामे को फ़्री प्रमोशन बना दिया।",
+     "sub": "Game ke violence par Britain mein khoob hungama hua. Lekin company ke PR adviser Max Clifford ne, isi hungame ko free promotion bana diya.",
+     "text": "CONTROVERSY = FREE ADS",
+     "sfx": [
+      "camera",
+      {
+       "name": "camera",
+       "at": 0.3
+      },
+      {
+       "name": "camera",
+       "at": 0.55
+      }
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "city",
+      "mood": "grey",
+      "crowd": {
+       "type": [
+        "reporter",
+        "reporter",
+        "politician"
+       ],
+       "n": 6,
+       "action": "talk",
+       "height": 330,
+       "y": 0.92
+      }
+     }
+    },
+    {
+     "say": "गेम को रिव्यूज़ में मिला-जुला रिस्पॉन्स मिला, लेकिन बिक्री में ज़बरदस्त हिट रहा। और यहीं से शुरू हुई, एक सीरीज़।",
+     "sub": "Game ko reviews mein mila jula response mila, lekin bikri mein zabardast hit raha. Aur yahin se shuru hui, ek series.",
+     "sfx": [
+      "cash"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "retro video game arcade",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "gamer_room",
+       "mood": "night"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "stage",
+   "mood": "night",
+   "chapter": "GTA V: $1 billion in 3 days",
+   "music": "hype",
+   "tension": 0.5,
+   "tag": "17 SEPTEMBER 2013",
+   "crowd": {
+    "type": [
+     "fan_m",
+     "fan_f"
+    ],
+    "n": 9,
+    "action": "cheer",
+    "height": 300,
+    "y": 0.98
+   },
+   "lines": [
+    {
+     "say": "फिर आया दो हज़ार तेरह। सत्रह सितंबर को रिलीज़ हुआ, जी टी ए फ़ाइव।",
+     "sub": "Phir aaya 2013. 17 September ko release hua, GTA V.",
+     "energy": "high",
+     "sfx": [
+      "crowd"
+     ]
+    },
+    {
+     "say": "पहले ही दिन, आठ सौ मिलियन डॉलर की सेल।",
+     "sub": "Pehle hi din, 800 million dollar ki sale.",
+     "energy": "hype",
+     "sfx": [
+      "cash"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "night",
+      "board": {
+       "label": "DAY 1",
+       "from": 0,
+       "to": 800000000,
+       "at": 0.0,
+       "until": 0.7,
+       "y": 0.42,
+       "color": "green",
+       "size": 120
+      },
+      "crowd": {
+       "type": [
+        "fan_m",
+        "fan_f"
+       ],
+       "n": 9,
+       "action": "cheer",
+       "height": 300,
+       "y": 0.98
+      }
+     }
+    },
+    {
+     "say": "सिर्फ़ नॉर्थ अमेरिका में, आठ हज़ार तीन सौ दुकानें आधी रात को खुलीं। और लंदन में, गेम बिकने के कुछ ही मिनट बाद, एक आदमी को चाकू मारकर उसकी कॉपी लूट ली गई।",
+     "sub": "Sirf North America mein, 8,300 dukanein aadhi raat ko khulin. Aur London mein, game bikne ke kuch hi minute baad, ek aadmi ko chaaku maar kar us ki copy loot li gayi.",
+     "energy": "high",
+     "text": "GAME KE LIYE CHAAKU!",
+     "text_color": "red",
+     "punch": [
+      "shake"
+     ],
+     "sfx": [
+      "crowd",
+      {
+       "name": "glass",
+       "at": 0.7
+      },
+      {
+       "name": "siren",
+       "at": 0.75
+      }
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "city",
+      "mood": "night",
+      "crowd": {
+       "type": [
+        "fan_m",
+        "fan_f",
+        "gamer"
+       ],
+       "n": 10,
+       "action": "march",
+       "dx": 0.3,
+       "height": 300,
+       "y": 0.9
+      }
+     }
+    },
+    {
+     "say": "और सिर्फ़ तीन दिन में, एक बिलियन डॉलर। इतनी तेज़ी से, दुनिया का कोई भी एंटरटेनमेंट प्रोडक्ट, इतना पैसा नहीं कमा सका था।",
+     "sub": "Aur sirf teen din mein, ek billion dollar. Itni tezi se, dunya ka koi bhi entertainment product, itna paisa nahi kama saka tha.",
+     "energy": "hype",
+     "text": "3 DIN = $1 BILLION",
+     "text_color": "yellow",
+     "punch": [
+      "zoom",
+      "boom"
+     ],
+     "sfx": [
+      {
+       "name": "coins",
+       "at": 0.2
+      }
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "neon",
+      "mood": "night",
+      "fx": [
+       "money"
+      ],
+      "chars": [
+       {
+        "type": "exec",
+        "x": 0.5,
+        "y": 0.92,
+        "action": "cheer"
+       }
+      ]
+     }
+    },
+    {
+     "say": "हॉलीवुड की मशहूर फ़िल्म, एवेंजर्स को, यही करने में उन्नीस दिन लगे थे।",
+     "sub": "Hollywood ki mashhoor film, Avengers ko, yahi karne mein 19 din lage the.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "3 DIN",
+        "small": "GTA V",
+        "color": "green"
+       },
+       {
+        "big": "19 DIN",
+        "small": "The Avengers (film)",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "गिनीज़ वर्ल्ड रिकॉर्ड्स के मुताबिक़, पहले दिन एक करोड़ बारह लाख कॉपीज़ बिकीं। लेकिन कंपनी ने कहा, वो इस नंबर को कन्फ़र्म नहीं कर सकती। उसने सिर्फ़ डॉलर वाले आँकड़े बताए।",
+     "sub": "Guinness World Records ke mutabiq, pehle din 1 crore 12 lakh copies bikin. Lekin company ne kaha, woh is number ko confirm nahi kar sakti. Us ne sirf dollar wale aankre bataye.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "11.21M",
+        "small": "copies, day 1 (Guinness)",
+        "color": "green"
+       },
+       {
+        "big": "?",
+        "small": "Take-Two: confirm nahi",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और ये गेम सस्ता भी नहीं था। अंदाज़न बजट, दो सौ पैंसठ मिलियन डॉलर, यानी हॉलीवुड की ज़्यादातर बड़ी फ़िल्मों से भी महँगा।",
+     "sub": "Aur yeh game sasta bhi nahi tha. Andazan budget, 265 million dollar, yani Hollywood ki zyadatar bari filmon se bhi mehnga.",
+     "text": "$265 MILLION BUDGET",
+     "sfx": [
+      "coins"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "film set camera crew",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "stage",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "और आज तक, ये गेम तेईस करोड़ से ज़्यादा कॉपीज़ बेच चुका है।",
+     "sub": "Aur aaj tak, yeh game 23 crore se zyada copies bech chuka hai.",
+     "text": "230 MILLION+",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "video game console controller",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "gamer_room",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "पूरी जी टी ए सीरीज़ मिलाकर, चार सौ पैंसठ मिलियन कॉपीज़। और जी टी ए फ़ाइव के आने के बाद से, इस सीरीज़ ने दस बिलियन डॉलर से ज़्यादा कमाए हैं।",
+     "sub": "Poori GTA series mila kar, 465 million copies. Aur GTA V ke aane ke baad se, is series ne 10 billion dollar se zyada kamaye hain.",
+     "energy": "high",
+     "sfx": [
+      "cash",
+      {
+       "name": "coins",
+       "at": 0.5
+      }
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "neon",
+      "mood": "night",
+      "fx": [
+       "money"
+      ],
+      "board": {
+       "label": "GTA SERIES REVENUE (SINCE 2013)",
+       "from": 0,
+       "to": 10380000000,
+       "at": 0.1,
+       "until": 0.7,
+       "y": 0.42,
+       "color": "green",
+       "size": 100
+      }
+     }
+    },
+    {
+     "say": "तो अब हर गेमर एक ही सवाल पूछ रहा था: अगला कब आएगा?",
+     "sub": "To ab har gamer ek hi sawal pooch raha tha: agla kab aayega?",
+     "text": "AGLA KAB?",
+     "punch": [
+      "zoom"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "gamer_room",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "gamer",
+        "x": 0.42,
+        "y": 0.92,
+        "action": "talk"
+       },
+       {
+        "type": "gamer_f",
+        "x": 0.6,
+        "y": 0.92,
+        "flip": true,
+        "action": "idle"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "gamer_room",
+   "mood": "night",
+   "chapter": "The long wait",
+   "music": "cool",
+   "tension": 0.2,
+   "board": {
+    "label": "INTEZAAR",
+    "from": 2013,
+    "to": 2022,
+    "at": 0.02,
+    "until": 0.4,
+    "prefix": "",
+    "y": 0.44,
+    "color": "cyan",
+    "size": 110
+   },
+   "chars": [
+    {
+     "type": "gamer",
+     "x": 0.42,
+     "y": 0.92,
+     "action": "idle"
+    },
+    {
+     "type": "gamer_f",
+     "x": 0.6,
+     "y": 0.92,
+     "flip": true,
+     "action": "idle"
+    }
+   ],
+   "lines": [
+    {
+     "say": "एक साल गुज़रा, दो साल, पाँच साल... कोई ख़बर नहीं।",
+     "sub": "Ek saal guzra, do saal, paanch saal... koi khabar nahi.",
+     "energy": "calm",
+     "sfx": [
+      "thud",
+      {
+       "name": "thud",
+       "at": 0.35
+      },
+      {
+       "name": "thud",
+       "at": 0.7
+      }
+     ]
+    },
+    {
+     "say": "वजह? जी टी ए फ़ाइव का ऑनलाइन मोड इतना पैसा कमा रहा था, कि कंपनी पर नया गेम लाने का कोई दबाव ही नहीं था।",
+     "sub": "Wajah? GTA V ka online mode itna paisa kama raha tha, ke company par naya game laane ka koi dabao hi nahi tha.",
+     "text": "ONLINE = PAISA",
+     "sfx": [
+      "cash"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "neon",
+      "mood": "night",
+      "fx": [
+       "money"
+      ],
+      "chars": [
+       {
+        "type": "exec",
+        "x": 0.5,
+        "y": 0.92,
+        "action": "talk"
+       }
+      ]
+     }
+    },
+    {
+     "say": "नया गेम बनना कब शुरू हुआ? यहाँ भी दो वर्ज़न हैं। कंपनी कहती है, असली काम दो हज़ार बीस में शुरू हुआ। जबकि एक मशहूर गेमिंग पत्रकार की रिपोर्ट कहती है, किसी न किसी रूप में, दो हज़ार चौदह से।",
+     "sub": "Naya game banna kab shuru hua? Yahan bhi do version hain. Company kehti hai, asli kaam 2020 mein shuru hua. Jab ke ek mashhoor gaming journalist ki report kehti hai, kisi na kisi roop mein, 2014 se.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "2020",
+        "small": "Take-Two: kaam 'in earnest' shuru",
+        "color": "blue"
+       },
+       {
+        "big": "2014?",
+        "small": "report: kisi na kisi roop mein",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "आख़िरकार, फ़रवरी दो हज़ार बाईस में, रॉकस्टार ने कन्फ़र्म किया: नया गेम बन रहा है।",
+     "sub": "Aakhirkaar, February 2022 mein, Rockstar ne confirm kiya: naya game ban raha hai.",
+     "energy": "high",
+     "sfx": [
+      "notify"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "gamer_room",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "gamer",
+        "x": 0.3,
+        "y": 0.92,
+        "action": "cheer"
+       },
+       {
+        "type": "gamer_f",
+        "x": 0.48,
+        "y": 0.92,
+        "flip": true,
+        "action": "cheer"
+       }
+      ],
+      "screen": {
+       "kind": "phone",
+       "title": "BREAKING",
+       "text": "Next GTA is officially\nin development!",
+       "x": 0.8,
+       "y": 0.58,
+       "w": 300
+      }
+     }
+    },
+    {
+     "say": "लेकिन सिर्फ़ सात महीने बाद, कुछ ऐसा हुआ, जिसने पूरी कंपनी को हिला दिया।",
+     "sub": "Lekin sirf saat mahine baad, kuch aisa hua, jis ne poori company ko hila diya.",
+     "energy": "calm",
+     "text": "PHIR...",
+     "punch": [
+      "flash"
+     ],
+     "sfx": [
+      "riser"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "chapter": "Welcome to Leonida",
+   "music": "synth",
+   "tag": "LEONIDA = FLORIDA JAISA",
+   "view": [
+    -88,
+    30,
+    20
+   ],
+   "to": [
+    -81,
+    27,
+    7
+   ],
+   "highlight": [
+    {
+     "iso": "USA",
+     "color": "purple",
+     "at": 0.02,
+     "alpha": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "name": "Miami (Vice City jaisa)",
+     "lon": -80.19,
+     "lat": 25.76,
+     "at": 0.4,
+     "kind": "star",
+     "color": "pink"
+    }
+   ],
+   "lines": [
+    {
+     "say": "पहले जान लीजिए, ये नया गेम है कहाँ का।",
+     "sub": "Pehle jaan lijiye, yeh naya game hai kahan ka.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "गेम की दुनिया का नाम है, लियोनिडा। एक काल्पनिक स्टेट, जो अमेरिका के फ़्लोरिडा से इंस्पायर्ड है।",
+     "sub": "Game ki dunya ka naam hai, Leonida. Ek kalpanik state, jo America ke Florida se inspired hai.",
+     "text": "LEONIDA",
+     "text_color": "pink",
+     "sfx": [
+      "whoosh"
+     ]
+    },
+    {
+     "say": "रिपोर्ट्स के मुताबिक़, शुरू में प्लान था, नॉर्थ और साउथ अमेरिका के बड़े हिस्से बनाने का। बाद में फ़ोकस छोटा करके, सिर्फ़ इस इलाक़े पर रखा गया।",
+     "sub": "Reports ke mutabiq, shuru mein plan tha, North aur South America ke bare hisse banane ka. Baad mein focus chhota kar ke, sirf is ilaqe par rakha gaya.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "और इसका सबसे बड़ा शहर? वाइस सिटी, जो मियामी से मिलता जुलता है।",
+     "sub": "Aur is ka sab se bara sheher? Vice City, jo Miami se milta julta hai.",
+     "energy": "high",
+     "sfx": [
+      "engine"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "neon",
+      "mood": "night",
+      "chase": {
+       "at": 0.1,
+       "until": 1.0,
+       "car": "cyan",
+       "police": 0,
+       "speed": 0.8
+      }
+     }
+    },
+    {
+     "say": "कहानी है दो किरदारों की, एक पूर्व क़ैदी लड़की, और एक पूर्व फ़ौजी। सालों बाद, इस सीरीज़ में एक महिला मेन कैरेक्टर।",
+     "sub": "Kahani hai do kirdaron ki, ek purani qaidi larki, aur ek purana fauji. Saalon baad, is series mein ek female main character.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "neon_road",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "shadow_f",
+        "x": 0.4,
+        "y": 0.9,
+        "action": "idle",
+        "height": 500
+       },
+       {
+        "type": "shadow_m",
+        "x": 0.6,
+        "y": 0.9,
+        "action": "idle",
+        "flip": true,
+        "height": 520
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "office",
+   "mood": "night",
+   "chapter": "The biggest leak in gaming",
+   "music": "tension",
+   "tension": 0.7,
+   "tag": "SEPTEMBER 2022",
+   "chars": [
+    {
+     "type": "hacker",
+     "x": 0.5,
+     "y": 0.98,
+     "height": 500,
+     "action": "type"
+    }
+   ],
+   "fx": [
+    "glitch"
+   ],
+   "screen": {
+    "kind": "monitor",
+    "title": "ROCKSTAR NETWORK",
+    "text": "connecting...\nlogin: ********\naccess granted",
+    "hacker": true,
+    "y": 0.44,
+    "w": 640
+   },
+   "lines": [
+    {
+     "say": "सितंबर दो हज़ार बाईस। एक टीनएज हैकर, रॉकस्टार के अंदरूनी सिस्टम में घुस गया।",
+     "sub": "September 2022. Ek teenage hacker, Rockstar ke andaruni system mein ghus gaya.",
+     "sfx": [
+      "type",
+      {
+       "name": "beep",
+       "at": 0.6
+      }
+     ]
+    },
+    {
+     "say": "और अठारह सितंबर को, उसने अधूरे गेम के, लगभग नब्बे वीडियो इंटरनेट पर डाल दिए।",
+     "sub": "Aur 18 September ko, us ne adhoore game ke, taqreeban 90 video internet par daal diye.",
+     "energy": "high",
+     "text": "90 VIDEOS LEAK!",
+     "text_color": "red",
+     "punch": [
+      "shake",
+      "flash"
+     ],
+     "sfx": [
+      "alarm",
+      {
+       "name": "glitch",
+       "at": 0.3
+      }
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "night",
+      "fx": [
+       "glitch"
+      ],
+      "chars": [
+       {
+        "type": "hacker",
+        "x": 0.5,
+        "y": 0.98,
+        "height": 500,
+        "action": "type"
+       }
+      ],
+      "screen": {
+       "kind": "monitor",
+       "title": "UPLOADING",
+       "text": "clip_001.mp4 ... clip_090.mp4\n90 / 90 uploaded",
+       "hacker": true,
+       "y": 0.44,
+       "w": 640
+      }
+     }
+    },
+    {
+     "say": "उसने गेम का सोर्स कोड भी चुराया, और धमकी दी कि उसे भी लीक कर देगा, ताकि कंपनी उससे बात करे।",
+     "sub": "Us ne game ka source code bhi churaya, aur dhamki di ke use bhi leak kar dega, taake company us se baat kare.",
+     "energy": "high",
+     "text": "SOURCE CODE CHORI",
+     "text_color": "red",
+     "sfx": [
+      "beep",
+      {
+       "name": "glitch",
+       "at": 0.5
+      }
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "night",
+      "fx": [
+       "glitch"
+      ],
+      "chars": [
+       {
+        "type": "hacker",
+        "x": 0.3,
+        "y": 0.98,
+        "height": 500,
+        "action": "type"
+       }
+      ],
+      "screen": {
+       "kind": "phone",
+       "title": "THREAT",
+       "title_color": "red",
+       "text": "Talk to me...\nor the source code\ngoes public.",
+       "x": 0.76,
+       "y": 0.58,
+       "w": 300
+      }
+     }
+    },
+    {
+     "say": "और इसी लीक ने, कंपनी का एक बड़ा राज़ वक़्त से पहले खोल दिया: गेम में एक महिला प्लेयेबल कैरेक्टर।",
+     "sub": "Aur isi leak ne, company ka ek bara raaz waqt se pehle khol diya: game mein ek female playable character.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "रिपोर्ट्स के मुताबिक़, ये हैक एक होटल के कमरे से हुआ, सिर्फ़ एक स्मार्टफ़ोन और एक फ़ायर टीवी स्टिक से।",
+     "sub": "Reports ke mutabiq, yeh hack ek hotel ke kamre se hua, sirf ek smartphone aur ek Fire TV stick se.",
+     "text": "SIRF PHONE + TV STICK",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "smartphone in hand dark",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "और इसके दो वर्ज़न हैं। कुछ रिपोर्ट्स कहती हैं, वो उस वक़्त ज़मानत पर था। कुछ कहती हैं, वो पुलिस की निगरानी में था।",
+     "sub": "Aur is ke do version hain. Kuch reports kehti hain, woh us waqt zamanat par tha. Kuch kehti hain, woh police ki nigrani mein tha.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "BAIL?",
+        "small": "Version 1",
+        "color": "blue"
+       },
+       {
+        "big": "POLICE CUSTODY?",
+        "small": "Version 2",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "रॉकस्टार ने माना, कि उनके नेटवर्क में घुसपैठ हुई है। कंपनी का नुक़सान, पचास लाख डॉलर से ज़्यादा।",
+     "sub": "Rockstar ne maana, ke un ke network mein ghuspaith hui hai. Company ka nuqsan, 5 million dollar se zyada.",
+     "text": "$5 MILLION LOSS",
+     "text_color": "red",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "glass"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "developer",
+        "x": 0.35,
+        "y": 0.95,
+        "action": "fear"
+       },
+       {
+        "type": "dev_f",
+        "x": 0.66,
+        "y": 0.95,
+        "flip": true,
+        "action": "fear"
+       }
+      ],
+      "fx": [
+       "flash"
+      ]
+     }
+    },
+    {
+     "say": "फिर भी रॉकस्टार की पैरेंट कंपनी ने भरोसा दिलाया, कि इस लीक से गेम के डेवलपमेंट पर कोई असर नहीं पड़ेगा।",
+     "sub": "Phir bhi Rockstar ki parent company ne bharosa dilaya, ke is leak se game ke development par koi asar nahi parega.",
+     "energy": "calm",
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "exec",
+        "x": 0.4,
+        "y": 0.92,
+        "action": "talk"
+       },
+       {
+        "type": "developer",
+        "x": 0.65,
+        "y": 0.95,
+        "action": "idle",
+        "flip": true
+       }
+      ]
+     }
+    },
+    {
+     "say": "और ट्विस्ट सुनिए। चार साल बाद, यानी गेम की रिलीज़ से सिर्फ़ तीन दिन पहले, उसने लंदन की अदालत में, छह के छह इल्ज़ाम क़बूल कर लिए।",
+     "sub": "Aur twist suniye. Chaar saal baad, yani game ki release se sirf teen din pehle, us ne London ki adalat mein, chhe ke chhe ilzaam qabool kar liye.",
+     "energy": "high",
+     "text": "16 NOV 2026: GUILTY",
+     "punch": [
+      "zoom",
+      "boom"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "grey",
+      "chars": [
+       {
+        "type": "hacker",
+        "x": 0.6,
+        "y": 0.9,
+        "height": 440,
+        "action": "idle"
+       },
+       {
+        "type": "diplomat",
+        "x": 0.35,
+        "action": "talk"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "stage",
+   "mood": "night",
+   "chapter": "90 million views in 24 hours",
+   "music": "synth",
+   "tension": 0.5,
+   "tag": "5 DECEMBER 2023",
+   "board": {
+    "label": "VIEWS IN 24 HOURS",
+    "from": 0,
+    "to": 90421491,
+    "at": 0.0,
+    "until": 0.5,
+    "prefix": "",
+    "y": 0.42,
+    "color": "cyan",
+    "size": 120
+   },
+   "crowd": {
+    "type": [
+     "fan_m",
+     "fan_f"
+    ],
+    "n": 9,
+    "action": "cheer",
+    "height": 300,
+    "y": 0.98
+   },
+   "lines": [
+    {
+     "say": "दिसंबर दो हज़ार तेईस। रॉकस्टार पहला ट्रेलर लाने वाला था।",
+     "sub": "December 2023. Rockstar pehla trailer laane wala tha.",
+     "sfx": [
+      "riser"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "neon",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "gamer",
+        "x": 0.4,
+        "y": 0.92,
+        "action": "talk"
+       },
+       {
+        "type": "gamer_f",
+        "x": 0.58,
+        "y": 0.92,
+        "flip": true,
+        "action": "idle"
+       }
+      ]
+     }
+    },
+    {
+     "say": "लेकिन ट्रेलर एक रात पहले ही लीक हो गया। मजबूरन, कंपनी को उसे वक़्त से पहले रिलीज़ करना पड़ा।",
+     "sub": "Lekin trailer ek raat pehle hi leak ho gaya. Majbooran, company ko use waqt se pehle release karna para.",
+     "text": "LEAK AGAIN!",
+     "text_color": "red",
+     "punch": [
+      "shake"
+     ],
+     "sfx": [
+      "glitch"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "gamer_room",
+      "mood": "night",
+      "fx": [
+       "glitch"
+      ],
+      "chars": [
+       {
+        "type": "gamer",
+        "x": 0.42,
+        "y": 0.92,
+        "action": "shock"
+       },
+       {
+        "type": "gamer_f",
+        "x": 0.6,
+        "y": 0.92,
+        "flip": true,
+        "action": "shock"
+       }
+      ]
+     }
+    },
+    {
+     "say": "नब्बे सेकंड का ट्रेलर, जिसकी शुरुआत होती है जेल के नारंगी कपड़ों में एक लड़की से।",
+     "sub": "90 second ka trailer, jis ki shuruat hoti hai jail ke narangi kapdon mein ek larki se.",
+     "sfx": [
+      "riser"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "neon_road",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "shadow_f",
+        "x": 0.5,
+        "y": 0.9,
+        "action": "idle",
+        "height": 520,
+        "enter": "left"
+       }
+      ]
+     }
+    },
+    {
+     "say": "फिर जो हुआ, उसने यूट्यूब का रिकॉर्ड तोड़ दिया। चौबीस घंटे में, नौ करोड़ से ज़्यादा व्यूज़।",
+     "sub": "Phir jo hua, us ne YouTube ka record tor diya. 24 ghante mein, 9 crore se zyada views.",
+     "energy": "hype",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "crowd",
+      {
+       "name": "ding",
+       "at": 0.6
+      }
+     ]
+    },
+    {
+     "say": "मिस्टर बीस्ट का उनसठ मिलियन का रिकॉर्ड, पीछे छूट गया।",
+     "sub": "MrBeast ka 59 million ka record, peeche chhoot gaya.",
+     "text": "RECORD TOOT GAYA",
+     "sfx": [
+      "glass"
+     ],
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "90.4M",
+        "small": "GTA VI trailer, 24 ghante",
+        "color": "green"
+       },
+       {
+        "big": "59.4M",
+        "small": "pichhla non-music record",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "पहले चौबीस घंटे में, नवासी लाख लाइक्स। किसी भी गेम ट्रेलर पर सबसे ज़्यादा।",
+     "sub": "Pehle 24 ghante mein, 89 lakh likes. Kisi bhi game trailer par sab se zyada.",
+     "energy": "high",
+     "text": "8.9M LIKES",
+     "sfx": [
+      "pop",
+      {
+       "name": "pop",
+       "at": 0.2
+      },
+      {
+       "name": "pop",
+       "at": 0.4
+      }
+     ]
+    },
+    {
+     "say": "लेकिन एक बात साफ़ कर दें। सबसे ज़्यादा व्यूज़ का ओवरऑल रिकॉर्ड, अब भी बी टी एस के गाने बटर के पास था, एक सौ आठ मिलियन।",
+     "sub": "Lekin ek baat saaf kar dein. Sab se zyada views ka overall record, ab bhi BTS ke gaane Butter ke paas tha, 108 million.",
+     "energy": "calm"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "gamer_room",
+   "mood": "night",
+   "chapter": "Delay after delay",
+   "music": "sad",
+   "tension": 0.3,
+   "chars": [
+    {
+     "type": "gamer",
+     "x": 0.42,
+     "y": 0.92,
+     "action": "idle"
+    },
+    {
+     "type": "gamer_f",
+     "x": 0.6,
+     "y": 0.92,
+     "flip": true,
+     "action": "idle"
+    }
+   ],
+   "lines": [
+    {
+     "say": "ट्रेलर में वादा था: दो हज़ार पच्चीस।",
+     "sub": "Trailer mein waada tha: 2025.",
+     "text": "2025",
+     "text_color": "green",
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "फिर मई दो हज़ार पच्चीस में पहला झटका। गेम लेट है। नई तारीख़, छब्बीस मई दो हज़ार छब्बीस।",
+     "sub": "Phir May 2025 mein pehla jhatka. Game late hai. Nayi tareekh, 26 May 2026.",
+     "energy": "calm",
+     "sfx": [
+      "notify",
+      {
+       "name": "thud",
+       "at": 0.4
+      }
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "gamer_room",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "gamer",
+        "x": 0.3,
+        "y": 0.92,
+        "action": "fear"
+       },
+       {
+        "type": "gamer_f",
+        "x": 0.48,
+        "y": 0.92,
+        "flip": true,
+        "action": "fear"
+       }
+      ],
+      "screen": {
+       "kind": "phone",
+       "title": "DELAY",
+       "title_color": "red",
+       "text": "New date:\n26 May 2026",
+       "x": 0.8,
+       "y": 0.58,
+       "w": 300
+      }
+     }
+    },
+    {
+     "say": "फ़ैन्स ने दिल थाम लिया। लेकिन नवंबर दो हज़ार पच्चीस में, एक और झटका।",
+     "sub": "Fans ne dil thaam liya. Lekin November 2025 mein, ek aur jhatka.",
+     "energy": "high",
+     "text": "PHIR DELAY!",
+     "text_color": "red",
+     "punch": [
+      "shake",
+      "flash"
+     ],
+     "sfx": [
+      "glass"
+     ]
+    },
+    {
+     "say": "रॉकस्टार ने लिखा, हमें अफ़सोस है। अब गेम आएगा, उन्नीस नवंबर दो हज़ार छब्बीस को।",
+     "sub": "Rockstar ne likha, humein afsos hai. Ab game aayega, 19 November 2026 ko.",
+     "energy": "sad",
+     "sfx": [
+      "notify"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "neon_road",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "gamer",
+        "x": 0.3,
+        "y": 0.92,
+        "action": "idle"
+       }
+      ],
+      "screen": {
+       "kind": "phone",
+       "title": "OFFICIAL",
+       "title_color": "black",
+       "text": "\"We are sorry...\"\nNew date:\n19 November 2026",
+       "x": 0.76,
+       "y": 0.58,
+       "w": 300
+      }
+     }
+    },
+    {
+     "say": "वजह? कंपनी के मुताबिक़, गेम को उस लेवल की पॉलिश चाहिए थी, जिसकी फ़ैन्स उम्मीद करते हैं।",
+     "sub": "Wajah? Company ke mutabiq, game ko us level ki polish chahiye thi, jis ki fans umeed karte hain.",
+     "text": "POLISH",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "developer",
+        "x": 0.35,
+        "y": 0.95,
+        "action": "type"
+       },
+       {
+        "type": "dev_f",
+        "x": 0.66,
+        "y": 0.95,
+        "flip": true,
+        "action": "type"
+       }
+      ]
+     }
+    },
+    {
+     "say": "कंपनी के बॉस ने कहा, कि जब कोई अधूरा गेम मार्केट में आ जाता है, तो बुरा होता है।",
+     "sub": "Company ke boss ne kaha, ke jab koi adhoora game market mein aa jata hai, to bura hota hai.",
+     "visual": {
+      "type": "quote",
+      "text": "Adhoora game launch karo, to bura hota hai",
+      "by": "Take-Two CEO (Rockstar ki parent company)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "chapter": "How much did it cost? Different versions",
+   "music": "mystery",
+   "tension": 0.3,
+   "items": [
+    {
+     "big": "$1B?",
+     "small": "kuch andaze",
+     "color": "blue"
+    },
+    {
+     "big": "$2B?",
+     "small": "purani reports",
+     "color": "red"
+    },
+    {
+     "big": "$3B?",
+     "small": "kuch analysts",
+     "color": "black"
+    }
+   ],
+   "lines": [
+    {
+     "say": "अब बड़ा सवाल। ये गेम बनाने में आख़िर कितना पैसा लगा?",
+     "sub": "Ab bara sawal. Yeh game banane mein aakhir kitna paisa laga?",
+     "energy": "high",
+     "punch": [
+      "zoom"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "exec",
+        "x": 0.5,
+        "y": 0.92,
+        "action": "talk"
+       }
+      ]
+     }
+    },
+    {
+     "say": "कुछ रिपोर्ट्स ने कहा, दो बिलियन डॉलर। कुछ एनालिस्ट्स ने कहा, तीन बिलियन तक।",
+     "sub": "Kuch reports ne kaha, 2 billion dollar. Kuch analysts ne kaha, 3 billion tak.",
+     "sfx": [
+      "coins"
+     ]
+    },
+    {
+     "say": "लेकिन रॉकस्टार की एक सीनियर एग्ज़िक्यूटिव ने, डेढ़ बिलियन वाली बात को ग़लत बताया, और असली रक़म आज तक नहीं बताई।",
+     "sub": "Lekin Rockstar ki ek senior executive ne, 1.5 billion wali baat ko ghalat bataya, aur asli raqam aaj tak nahi batayi.",
+     "text": "ASLI RAQAM? SECRET",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "exec",
+        "x": 0.5,
+        "y": 0.92,
+        "action": "idle"
+       }
+      ]
+     }
+    },
+    {
+     "say": "एक स्पैनिश गेमिंग वेबसाइट ने, ब्रिटेन की सरकारी फ़ाइलिंग्स में रॉकस्टार के ख़र्चे जोड़े, तो रक़म लगभग दो बिलियन डॉलर तक पहुँची। लेकिन इसमें कंपनी के दूसरे प्रोजेक्ट्स का ख़र्च भी शामिल है।",
+     "sub": "Ek Spanish gaming website ne, Britain ki sarkari filings mein Rockstar ke kharche jode, to raqam taqreeban 2 billion dollar tak pohnchi. Lekin is mein company ke doosre projects ka kharch bhi shamil hai.",
+     "visual": {
+      "type": "stock",
+      "query": "documents financial papers desk",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "मुक़ाबले के लिए, जी टी ए फ़ाइव का बजट, लगभग दो सौ पैंसठ मिलियन डॉलर बताया गया था।",
+     "sub": "Muqable ke liye, GTA V ka budget, taqreeban 265 million dollar bataya gaya tha.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "$265M",
+        "small": "GTA V ka andazan budget",
+        "color": "green"
+       },
+       {
+        "big": "???",
+        "small": "GTA VI: official nahi",
+        "color": "red"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "stage",
+   "mood": "night",
+   "chapter": "Launch day: 19 November 2026",
+   "music": "hype",
+   "tension": 0.6,
+   "tag": "19 NOVEMBER 2026",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "type": [
+     "fan_m",
+     "fan_f"
+    ],
+    "n": 9,
+    "action": "cheer",
+    "height": 300,
+    "y": 0.98
+   },
+   "sfx": "riser",
+   "lines": [
+    {
+     "say": "लॉन्च से पहले ही, गेम की क़ीमत सामने आ गई। स्टैंडर्ड एडिशन, उनासी डॉलर निन्यानवे सेंट।",
+     "sub": "Launch se pehle hi, game ki qeemat saamne aa gayi. Standard edition, 79 dollar 99 cent.",
+     "text": "$79.99",
+     "text_color": "yellow",
+     "sfx": [
+      "cash"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "store",
+      "mood": "day",
+      "crowd": {
+       "type": [
+        "fan_m",
+        "fan_f"
+       ],
+       "n": 6,
+       "action": "idle",
+       "height": 300,
+       "y": 0.92
+      }
+     }
+    },
+    {
+     "say": "अगस्त में, गेम का लंबा गेमप्ले लुक, पहले नेटफ़्लिक्स पर दिखाया गया, और फिर कुछ घंटे बाद यूट्यूब पर।",
+     "sub": "August mein, game ka lamba gameplay look, pehle Netflix par dikhaya gaya, aur phir kuch ghante baad YouTube par.",
+     "text": "NETFLIX PREMIERE",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "gamer_room",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "gamer",
+        "x": 0.42,
+        "y": 0.92,
+        "action": "cheer"
+       },
+       {
+        "type": "gamer_f",
+        "x": 0.6,
+        "y": 0.92,
+        "flip": true,
+        "action": "talk"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और मियामी के बीच पर तो, कुर्सियों और छतरियों पर भी, गेम की ब्रैंडिंग लगा दी गई।",
+     "sub": "Aur Miami ke beach par to, kursiyon aur chhatriyon par bhi, game ki branding laga di gayi.",
+     "visual": {
+      "type": "stock",
+      "query": "miami beach umbrellas chairs",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "neon",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "और प्री-ऑर्डर्स पर, कंपनी के बॉस ने ख़ुद कहा, ऐसा पहले कभी नहीं देखा।",
+     "sub": "Aur pre-orders par, company ke boss ne khud kaha, aisa pehle kabhi nahi dekha.",
+     "visual": {
+      "type": "quote",
+      "text": "Pre-orders: unprecedented and astonishing",
+      "by": "Take-Two CEO, 2026"
+     }
+    },
+    {
+     "say": "एनालिस्ट्स का अंदाज़ा था, कि पहले ही हफ़्ते में, सैंतीस से इक्यावन मिलियन कॉपीज़ बिक सकती हैं।",
+     "sub": "Analysts ka andaza tha, ke pehle hi hafte mein, 37 se 51 million copies bik sakti hain.",
+     "sfx": [
+      "coins"
+     ],
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "37-51M",
+        "small": "pehle hafte ka andaza (Newzoo)",
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और फिर, आया वो दिन। उन्नीस नवंबर, दो हज़ार छब्बीस।",
+     "sub": "Aur phir, aaya woh din. 19 November, 2026.",
+     "energy": "hype",
+     "punch": [
+      "zoom",
+      "boom"
+     ],
+     "sfx": [
+      "crowd"
+     ]
+    },
+    {
+     "say": "लॉन्च से पहले ही, सोनी और माइक्रोसॉफ़्ट दोनों ने कन्फ़र्म किया, कि ये उनके स्टोर्स पर, अब तक का सबसे ज़्यादा प्री-ऑर्डर होने वाला गेम है।",
+     "sub": "Launch se pehle hi, Sony aur Microsoft dono ne confirm kiya, ke yeh un ke stores par, ab tak ka sab se zyada pre-order hone wala game hai.",
+     "energy": "high",
+     "text": "PRE-ORDER RECORD",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "store",
+      "mood": "day",
+      "crowd": {
+       "type": [
+        "fan_m",
+        "fan_f",
+        "gamer"
+       ],
+       "n": 9,
+       "action": "march",
+       "dx": 0.25,
+       "height": 300,
+       "y": 0.92
+      }
+     }
+    },
+    {
+     "say": "सेंसर टावर के अंदाज़े के मुताबिक़, लॉन्च तक लगभग सत्रह मिलियन कॉपीज़, और एक दशमलव छह पाँच बिलियन डॉलर।",
+     "sub": "Sensor Tower ke andaze ke mutabiq, launch tak taqreeban 17 million copies, aur 1.65 billion dollar.",
+     "energy": "hype",
+     "sfx": [
+      "cash",
+      {
+       "name": "coins",
+       "at": 0.5
+      }
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "night",
+      "fx": [
+       "money"
+      ],
+      "board": {
+       "label": "ESTIMATE (SENSOR TOWER)",
+       "from": 0,
+       "to": 1650000000,
+       "at": 0.0,
+       "until": 0.7,
+       "y": 0.42,
+       "color": "green",
+       "size": 110
+      },
+      "crowd": {
+       "type": [
+        "fan_m",
+        "fan_f"
+       ],
+       "n": 9,
+       "action": "cheer",
+       "height": 300,
+       "y": 0.98
+      }
+     }
+    },
+    {
+     "say": "इनमें से लगभग हर चार में से तीन कॉपीज़, प्लेस्टेशन पर बिकीं।",
+     "sub": "In mein se taqreeban har chaar mein se teen copies, PlayStation par bikin.",
+     "text": "75% PLAYSTATION",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "75%",
+        "small": "PlayStation",
+        "color": "blue"
+       },
+       {
+        "big": "25%",
+        "small": "Xbox",
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और रिव्यूज़? मेटाक्रिटिक पर, सौ में से निन्यानवे।",
+     "sub": "Aur reviews? Metacritic par, 100 mein se 99.",
+     "energy": "high",
+     "text": "99 / 100",
+     "text_color": "green",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "और इस साल के गेम अवॉर्ड्स में, ये गेम ऑफ़ द ईयर के लिए भी नॉमिनेट हो चुका है।",
+     "sub": "Aur is saal ke Game Awards mein, yeh Game of the Year ke liye bhi nominate ho chuka hai.",
+     "text": "GAME OF THE YEAR?",
+     "sfx": [
+      "crowd"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "chapter": "Real numbers? Two versions",
+   "music": "cool",
+   "items": [
+    {
+     "big": "17.07M",
+     "small": "copies, $1.65B (Sensor Tower, 18 Nov)",
+     "color": "blue"
+    },
+    {
+     "big": "19.05M",
+     "small": "copies, $1.84B (launch morning report)",
+     "color": "red"
+    }
+   ],
+   "lines": [
+    {
+     "say": "लेकिन रुकिए। ये सारे आँकड़े, बाहर की कंपनियों के अंदाज़े हैं।",
+     "sub": "Lekin rukiye. Yeh saare aankre, bahar ki companiyon ke andaze hain.",
+     "energy": "calm",
+     "punch": [
+      "zoom"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "exec",
+        "x": 0.5,
+        "y": 0.92,
+        "action": "idle"
+       }
+      ]
+     }
+    },
+    {
+     "say": "एक अंदाज़ा कहता है सत्रह मिलियन कॉपीज़। दूसरा कहता है, लगभग उन्नीस मिलियन, और एक दशमलव आठ चार बिलियन डॉलर।",
+     "sub": "Ek andaza kehta hai 17 million copies. Doosra kehta hai, taqreeban 19 million, aur 1.84 billion dollar."
+    },
+    {
+     "say": "रॉकस्टार और उसकी पैरेंट कंपनी ने, अब तक कोई ऑफ़िशियल नंबर नहीं दिया।",
+     "sub": "Rockstar aur us ki parent company ne, ab tak koi official number nahi diya.",
+     "text": "OFFICIAL? NAHI",
+     "sfx": [
+      "thud"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "exec",
+        "x": 0.5,
+        "y": 0.92,
+        "action": "idle"
+       }
+      ]
+     }
+    },
+    {
+     "say": "कंपनी ने बस इतना कहा, कि लॉन्च के बाद, गेम की परफ़ॉर्मेंस पर और जानकारी देगी।",
+     "sub": "Company ne bas itna kaha, ke launch ke baad, game ki performance par aur jaankari degi.",
+     "energy": "calm"
+    },
+    {
+     "say": "फिर भी, इन अंदाज़ों की ख़बर आते ही, कंपनी के शेयर छह परसेंट से ज़्यादा ऊपर चले गए।",
+     "sub": "Phir bhi, in andazon ki khabar aate hi, company ke share 6 percent se zyada upar chale gaye.",
+     "energy": "high",
+     "text": "SHARES +6%",
+     "text_color": "green",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "exec",
+        "x": 0.5,
+        "y": 0.92,
+        "action": "cheer"
+       }
+      ],
+      "board": {
+       "label": "TAKE-TWO SHARES",
+       "from": 0,
+       "to": 6,
+       "at": 0.05,
+       "until": 0.6,
+       "prefix": "+",
+       "suffix": "%",
+       "y": 0.42,
+       "color": "green",
+       "size": 120
+      }
+     }
+    },
+    {
+     "say": "उनके बॉस का कहना है: हम जीत का ऐलान, जीत से पहले नहीं करते।",
+     "sub": "Un ke boss ka kehna hai: hum jeet ka elaan, jeet se pehle nahi karte.",
+     "visual": {
+      "type": "quote",
+      "text": "Jeet ka elaan, jeet se pehle nahi",
+      "by": "Take-Two CEO, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "neon",
+   "mood": "night",
+   "chapter": "The lesson",
+   "music": "hope",
+   "chars": [
+    {
+     "type": "gamer",
+     "x": 0.4,
+     "y": 0.92,
+     "action": "idle"
+    },
+    {
+     "type": "gamer_f",
+     "x": 0.58,
+     "y": 0.92,
+     "flip": true,
+     "action": "idle"
+    }
+   ],
+   "lines": [
+    {
+     "say": "एक बग से शुरू हुआ गेम, जिसे लगभग बंद कर दिया गया था, आज दुनिया की सबसे बड़ी एंटरटेनमेंट कहानियों में से एक है।",
+     "sub": "Ek bug se shuru hua game, jise taqreeban band kar diya gaya tha, aaj dunya ki sab se bari entertainment kahaniyon mein se ek hai.",
+     "energy": "calm"
+    },
+    {
+     "say": "सबक़? कभी-कभी आपकी सबसे बड़ी ग़लती ही, आपकी सबसे बड़ी ताक़त बन जाती है।",
+     "sub": "Sabaq? Kabhi kabhi aap ki sab se bari ghalti hi, aap ki sab se bari taaqat ban jati hai.",
+     "visual": {
+      "type": "quote",
+      "text": "Sab se bari ghalti, sab se bari taaqat",
+      "by": "GTA ki kahani ka sabaq"
+     }
+    },
+    {
+     "say": "और दूसरा सबक़? सब्र। रॉकस्टार ने दो बार डेट आगे बढ़ाई, फ़ैन्स नाराज़ हुए, लेकिन आख़िर में, क्वालिटी ने ही रिकॉर्ड बनाए।",
+     "sub": "Aur doosra sabaq? Sabr. Rockstar ne do baar date aage barhayi, fans naraz hue, lekin aakhir mein, quality ne hi record banaye.",
+     "energy": "calm"
+    },
+    {
+     "say": "अब आप बताइए। क्या किसी गेम की क़ीमत अस्सी डॉलर होनी चाहिए? और क्या आपने ये गेम खेला? कमेंट में ज़रूर लिखिए।",
+     "sub": "Ab aap bataiye. Kya kisi game ki qeemat 80 dollar honi chahiye? Aur kya aap ne yeh game khela? Comment mein zaroor likhiye.",
+     "text": "$80 SAHI HAI?",
+     "energy": "high",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "और ऐसी ही दिलचस्प कहानियों के लिए, चैनल को सब्सक्राइब कर लीजिए।",
+     "sub": "Aur aisi hi dilchasp kahaniyon ke liye, channel ko subscribe kar lijiye.",
+     "energy": "high",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

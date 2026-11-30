@@ -49,7 +49,8 @@ def build_timeline(story):
         lt = 0.12
         for li, line in enumerate(sc.get("lines", [])):
             print(f"  voice {si + 1}/{len(scenes)} line {li + 1}", flush=True)
-            a = audio.speak(line["say"], line.get("voice", voice), line.get("rate", rate), pitch)
+            lr, lp = line_voice(line, rate, pitch)
+            a = audio.speak(line["say"], line.get("voice", voice), lr, lp)
             d = len(a) / audio.SR
             voice_parts.append((t + lt, a))
             for c0, c1, txt in chunk_subs(line.get("sub", ""), d):
@@ -66,6 +67,21 @@ def build_timeline(story):
         i = int(st * audio.SR)
         v[i:i + len(a)] += a
     return scenes, total, v
+
+
+ENERGY = {  # narrator energy per line: (rate change in %, pitch change in Hz)
+    "hype": (12, 6), "high": (7, 3), "normal": (0, 0), "calm": (-8, -2), "sad": (-12, -4), "whisper": (-10, -6),
+}
+
+
+def line_voice(line, rate, pitch):
+    """Line rate/pitch from the story base + the line's "energy" (owner rule: voice follows the situation)."""
+    if line.get("rate"):
+        return line["rate"], line.get("pitch", pitch)
+    dr, dp = ENERGY.get(line.get("energy", "normal"), (0, 0))
+    r = int(str(rate).replace("%", "")) + dr
+    pz = int(str(pitch).replace("Hz", "")) + dp
+    return f"{r:+d}%", line.get("pitch", f"{pz:+d}Hz")
 
 
 def subscribe_time(story, total):
@@ -91,12 +107,29 @@ def build_audio(story, scenes, total, voice):
             add(sc["start"] - 0.25, audio.whoosh(i))
         elif s == "boom":
             add(sc["start"] - 0.1, audio.boom(i))
-        for wi, (w0, _, line) in enumerate(sc["windows"]):
+        elif s:
+            w = audio.make_sfx(s, i)
+            if w is not None:
+                add(sc["start"], w)
+        for wi, (w0, w1, line) in enumerate(sc["windows"]):
             fx = line.get("punch", [])
             if "boom" in fx:
                 add(sc["start"] + w0, audio.boom(i + 50) * 0.8)
             elif wi > 0 and (fx or line.get("visual")):
                 add(sc["start"] + w0 - 0.2, audio.whoosh(i + 100) * 0.6)
+            # owner rule: something new on screen = a sound. Pop text gets a pop unless the line names its own sfx.
+            named = line.get("sfx", [])
+            if isinstance(named, (str, dict)):
+                named = [named]
+            if line.get("text") and not named:
+                add(sc["start"] + w0 + 0.02, audio.sfx_pop(i * 10 + wi) * 0.9)
+            for k, nm in enumerate(named):
+                spec = nm if isinstance(nm, dict) else {"name": nm}
+                w = audio.make_sfx(spec["name"], i * 31 + wi * 7 + k)
+                if w is not None:
+                    at = spec.get("at", 0.0)
+                    off = at * (w1 - w0) if at <= 1.0 else at
+                    add(sc["start"] + w0 + off, w * spec.get("gain", 1.0))
     if not os.environ.get("STUDIO_LIMIT"):
         add(subscribe_time(story, total) + 1.9, audio.click())
     for sc in scenes:
