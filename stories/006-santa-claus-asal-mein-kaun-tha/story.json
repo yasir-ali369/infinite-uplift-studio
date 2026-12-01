@@ -270,8 +270,8 @@
    ],
    "lines": [
     {
-     "say": "आज के तुर्की के दक्षिण में, समंदर के किनारे एक शहर था, पतारा। रिवायत के मुताबिक़, यहाँ एक बच्चा पैदा हुआ: निकोलस।",
-     "sub": "Aaj ke Turkey ke junoob mein, samandar ke kinare ek shehar tha, Patara. Riwayat ke mutabiq, yahan ek bacha paida hua: Nicholas.",
+     "say": "आज के टर्की के साउथ में, समंदर के किनारे एक शहर था, पतारा। कहते हैं, यहाँ एक बच्चा पैदा हुआ: निकोलस।",
+     "sub": "Aaj ke Turkey ke south mein, samandar ke kinare ek shehar tha, Patara. Kehte hain, yahan ek bacha paida hua: Nicholas.",
      "sfx": [
       "pop"
      ]
@@ -292,8 +292,8 @@
      }
     },
     {
-     "say": "लेकिन निकोलस ने ये दौलत अपने ऊपर नहीं, ग़रीबों, बीमारों और ज़रूरतमंदों पर ख़र्च की।",
-     "sub": "Lekin Nicholas ne yeh daulat apne upar nahi, ghareebon, beemaron aur zaroorat mandon par kharch ki.",
+     "say": "लेकिन निकोलस ने ये पैसा अपने ऊपर नहीं, ग़रीबों, बीमारों और ज़रूरत वाले लोगों पर ख़र्च किया।",
+     "sub": "Lekin Nicholas ne yeh paisa apne upar nahi, ghareebon, beemaron aur zaroorat wale logon par kharch kiya.",
      "visual": {
       "type": "stage",
       "bg": "town",
@@ -352,8 +352,8 @@
      }
     },
     {
-     "say": "एक सच भी जान लीजिए। निकोलस की ज़िंदगी का कोई पक्का सरकारी रिकॉर्ड नहीं मिलता। ज़्यादातर बातें, सदियों पुरानी रिवायतें हैं।",
-     "sub": "Ek sach bhi jaan lijiye. Nicholas ki zindagi ka koi pakka sarkari record nahi milta. Zyada tar baatein, sadiyon purani riwayatein hain.",
+     "say": "एक सच भी जान लीजिए। निकोलस की लाइफ़ का कोई पक्का रिकॉर्ड नहीं मिलता। ज़्यादातर बातें, सदियों पुरानी कहानियाँ हैं।",
+     "sub": "Ek sach bhi jaan lijiye. Nicholas ki life ka koi pakka record nahi milta. Zyada tar baatein, sadiyon purani kahaniyan hain.",
      "energy": "calm",
      "visual": {
       "type": "stock",
@@ -398,8 +398,8 @@
    ],
    "lines": [
     {
-     "say": "सब से मशहूर रिवायत। एक ग़रीब आदमी की तीन बेटियाँ थीं। शादी के लिए दहेज के पैसे नहीं थे।",
-     "sub": "Sab se mashhoor riwayat. Ek ghareeb aadmi ki teen betiyan theen. Shadi ke liye jahez ke paise nahi the.",
+     "say": "सब से फ़ेमस कहानी। एक ग़रीब आदमी की तीन बेटियाँ थीं। शादी के लिए दहेज के पैसे नहीं थे।",
+     "sub": "Sab se famous kahani. Ek ghareeb aadmi ki teen betiyan theen. Shadi ke liye jahez ke paise nahi the.",
      "energy": "calm"
     },
     {
@@ -493,8 +493,8 @@
      }
     },
     {
-     "say": "कुछ कहानियों में थैली, सूखने के लिए रखे जूतों या मोज़ों में जा गिरी। इसी लिए आज भी बच्चे मोज़े लटकाते हैं। लेकिन ये एक रिवायत है, साबित तारीख़ नहीं।",
-     "sub": "Kuch kahaniyon mein theli, sookhne ke liye rakhe jooton ya mozon mein ja giri. Isi liye aaj bhi bachay moze latkate hain. Lekin yeh ek riwayat hai, saabit tareekh nahi.",
+     "say": "कुछ कहानियों में थैली, सूखने के लिए रखे जूतों या मोज़ों में जा गिरी। इसी लिए आज भी बच्चे मोज़े लटकाते हैं। लेकिन ये सिर्फ़ कहानी है, पक्की हिस्ट्री नहीं।",
+     "sub": "Kuch kahaniyon mein theli, sookhne ke liye rakhe jooton ya mozon mein ja giri. Isi liye aaj bhi bachay moze latkate hain. Lekin yeh sirf kahani hai, pakki history nahi.",
      "visual": {
       "type": "stock",
       "query": "christmas stockings hanging fireplace",
@@ -507,8 +507,8 @@
      }
     },
     {
-     "say": "निकोलस की मौत, रिवायत के मुताबिक़, छह दिसंबर को हुई। इसी लिए ये दिन, सेंट निकोलस का दिन बन गया।",
-     "sub": "Nicholas ki maut, riwayat ke mutabiq, 6 December ko hui. Isi liye yeh din, Saint Nicholas ka din ban gaya.",
+     "say": "कहते हैं, निकोलस की मौत छह दिसंबर को हुई। इसी लिए ये दिन, सेंट निकोलस का दिन बन गया।",
+     "sub": "Kehte hain, Nicholas ki maut 6 December ko hui. Isi liye yeh din, Saint Nicholas ka din ban gaya.",
      "visual": {
       "type": "fact",
       "items": [
@@ -519,7 +519,7 @@
        },
        {
         "big": "343?",
-        "small": "Riwayati saal (pakka nahi)",
+        "small": "Kaha jata hai (pakka nahi)",
         "color": "yellow"
        }
       ]
@@ -594,8 +594,8 @@
      }
     },
     {
-     "say": "सैलर्स ने मक़बरे पर पहरा देने वाले राहिबों से पूछा: बिशप का जिस्म कहाँ है? और फिर, उसकी हड्डियाँ उठाकर ले गए।",
-     "sub": "Sailors ne maqbare par pehra dene wale raahibon se poocha: bishop ka jism kahan hai? Aur phir, us ki haddiyan utha kar le gaye.",
+     "say": "सेलर्स ने क़ब्र की हिफ़ाज़त करने वालों से पूछा: बिशप की बॉडी कहाँ है? और फिर, उसकी हड्डियाँ उठा कर ले गए।",
+     "sub": "Sailors ne qabar ki hifazat karne walon se poocha: bishop ki body kahan hai? Aur phir, us ki haddiyan utha kar le gaye.",
      "energy": "high",
      "sfx": [
       "glass"
@@ -657,8 +657,8 @@
      }
     },
     {
-     "say": "नौ मई को, जहाज़ बारी पहुँचे। पूरा शहर बंदरगाह पर जमा हो गया।",
-     "sub": "9 May ko, jahaz Bari pahunche. Poora shehar bandargah par jama ho gaya.",
+     "say": "नौ मई को, जहाज़ बारी पहुँचे। पूरा शहर पोर्ट पर इकट्ठा हो गया।",
+     "sub": "9 May ko, jahaz Bari pahunche. Poora shehar port par ikattha ho gaya.",
      "sfx": [
       "crowd"
      ],
@@ -689,8 +689,8 @@
      }
     },
     {
-     "say": "और बारी में आज भी, हर साल इस चोरी की याद में, जुलूस निकलता है और आतिशबाज़ी होती है।",
-     "sub": "Aur Bari mein aaj bhi, har saal is chori ki yaad mein, juloos nikalta hai aur aatishbazi hoti hai.",
+     "say": "और बारी में आज भी, हर साल इस चोरी की याद में, परेड निकलती है और फ़ायरवर्क्स होते हैं।",
+     "sub": "Aur Bari mein aaj bhi, har saal is chori ki yaad mein, parade nikalti hai aur fireworks hote hain.",
      "sfx": [
       "crowd"
      ],
@@ -727,8 +727,8 @@
      ]
     },
     {
-     "say": "पच्चीस दिसंबर का पहला रिकॉर्ड मिलता है, रोम में, तीन सौ छत्तीस ईसवी में।",
-     "sub": "25 December ka pehla record milta hai, Rome mein, 336 eesvi mein.",
+     "say": "पच्चीस दिसंबर का पहला रिकॉर्ड मिलता है, रोम में, साल तीन सौ छत्तीस में।",
+     "sub": "25 December ka pehla record milta hai, Rome mein, saal 336 mein.",
      "text": "ROME, 336",
      "visual": {
       "type": "stock",
@@ -771,8 +771,8 @@
      }
     },
     {
-     "say": "दूसरा वर्ज़न: कुछ पुराने ईसाई आलिमों ने हिसाब लगाया। उनके मुताबिक़, ईसा का हमल पच्चीस मार्च को ठहरा। उसमें नौ महीने जोड़ें, तो बनता है पच्चीस दिसंबर।",
-     "sub": "Doosra version: kuch purane Isai aalimon ne hisaab lagaya. Un ke mutabiq, Isa ka hamal 25 March ko thehra. Us mein 9 mahine jorein, to banta hai 25 December.",
+     "say": "दूसरा वर्ज़न: कुछ पुराने क्रिश्चियन स्कॉलर्स ने हिसाब लगाया। उनके हिसाब से, ईसा पच्चीस मार्च को माँ के पेट में आए। उसमें नौ महीने जोड़ें, तो बनता है पच्चीस दिसंबर।",
+     "sub": "Doosra version: kuch purane Christian scholars ne hisaab lagaya. Un ke hisaab se, Isa 25 March ko maa ke pet mein aaye. Us mein 9 mahine jorein, to banta hai 25 December.",
      "visual": {
       "type": "fact",
       "items": [
@@ -848,8 +848,8 @@
      ]
     },
     {
-     "say": "फिर सोलहवीं सदी में, जर्मनी के मार्टिन लूथर ने संतों की पूजा का विरोध किया।",
-     "sub": "Phir 16vi sadi mein, Germany ke Martin Luther ne santon ki pooja ki mukhalifat ki.",
+     "say": "फिर पंद्रह सौ के दशक में, जर्मनी के मार्टिन लूथर ने, संतों की पूजा के ख़िलाफ़ आवाज़ उठाई।",
+     "sub": "Phir 1500s mein, Germany ke Martin Luther ne, santon ki pooja ke khilaf awaaz uthayi.",
      "visual": {
       "type": "stage",
       "bg": "hall",
@@ -921,8 +921,8 @@
      }
     },
     {
-     "say": "लेकिन कुछ इतिहासकार कहते हैं, लूथर को इसका मूजिद कहना साबित नहीं। ये तब्दीली धीरे धीरे आई।",
-     "sub": "Lekin kuch tareekhdaan kehte hain, Luther ko is ka mojid kehna saabit nahi. Yeh tabdeeli dheere dheere aayi.",
+     "say": "लेकिन कुछ हिस्टोरियंस कहते हैं, लूथर ने ही ये शुरू किया, इसका पक्का सबूत नहीं। ये चेंज धीरे धीरे आया।",
+     "sub": "Lekin kuch historians kehte hain, Luther ne hi yeh shuru kiya, is ka pakka saboot nahi. Yeh change dheere dheere aaya.",
      "visual": {
       "type": "stock",
       "query": "old german town christmas market",
@@ -935,8 +935,8 @@
      }
     },
     {
-     "say": "मगर एक मुल्क ने सेंट निकोलस को कभी नहीं छोड़ा। नीदरलैंड्स। वहाँ आज भी पाँच दिसंबर को, सिंटरक्लास आता है।",
-     "sub": "Magar ek mulk ne Saint Nicholas ko kabhi nahi chhora. Netherlands. Wahan aaj bhi 5 December ko, Sinterklaas aata hai.",
+     "say": "मगर एक देश ने सेंट निकोलस को कभी नहीं छोड़ा। नीदरलैंड्स। वहाँ आज भी पाँच दिसंबर को, सिंटरक्लास आता है।",
+     "sub": "Magar ek desh ne Saint Nicholas ko kabhi nahi chhora. Netherlands. Wahan aaj bhi 5 December ko, Sinterklaas aata hai.",
      "energy": "high",
      "sfx": [
       "ding"
@@ -1024,8 +1024,8 @@
      ]
     },
     {
-     "say": "अठारह सौ नौ में, लेखक वॉशिंगटन इरविंग ने एक मज़ाहिया किताब लिखी, जिसमें सेंट निकोलस आसमान में उड़ता है।",
-     "sub": "1809 mein, writer Washington Irving ne ek mazahiya kitaab likhi, jis mein Saint Nicholas aasman mein urta hai.",
+     "say": "अठारह सौ नौ में, राइटर वॉशिंगटन इरविंग ने एक फ़नी किताब लिखी, जिसमें सेंट निकोलस आसमान में उड़ता है।",
+     "sub": "1809 mein, writer Washington Irving ne ek funny kitaab likhi, jis mein Saint Nicholas aasman mein urta hai.",
      "visual": {
       "type": "stage",
       "bg": "office",
@@ -1049,8 +1049,8 @@
      }
     },
     {
-     "say": "फिर तेईस दिसंबर, अठारह सौ तेईस को, एक अख़बार में बिना नाम के एक नज़्म छपी।",
-     "sub": "Phir 23 December 1823 ko, ek akhbar mein bina naam ke ek nazm chhapi.",
+     "say": "फिर तेईस दिसंबर, अठारह सौ तेईस को, एक अख़बार में बिना नाम के एक पोएम छपी।",
+     "sub": "Phir 23 December 1823 ko, ek akhbar mein bina naam ke ek poem chhapi.",
      "text": "23 DEC 1823",
      "visual": {
       "type": "stock",
@@ -1064,8 +1064,8 @@
      }
     },
     {
-     "say": "इस नज़्म ने पहली बार दिखाया: उड़ने वाली स्लेज, आठ हिरन, उनके नाम, और चिमनी से अंदर आता सैंटा।",
-     "sub": "Is nazm ne pehli baar dikhaya: urne wali sleigh, aath hiran, un ke naam, aur chimney se andar aata Santa.",
+     "say": "इस पोएम ने पहली बार दिखाया: उड़ने वाली स्लेज, आठ हिरन, उनके नाम, और चिमनी से अंदर आता सैंटा।",
+     "sub": "Is poem ne pehli baar dikhaya: urne wali sleigh, aath hiran, un ke naam, aur chimney se andar aata Santa.",
      "energy": "high",
      "sfx": [
       "riser"
@@ -1111,8 +1111,8 @@
      }
     },
     {
-     "say": "दूसरा: हेनरी लिविंगस्टन। उनके बच्चे कहते थे, अब्बा ये नज़्म पहले से सुनाते थे। कंप्यूटर से किए गए एक टेक्स्ट एनालिसिस में भी, ये नज़्म लिविंगस्टन की शायरी से ज़्यादा मिलती है। फ़ैसला आज तक नहीं हुआ।",
-     "sub": "Doosra: Henry Livingston. Un ke bachay kehte the, abba yeh nazm pehle se sunate the. Computer se kiye gaye ek text analysis mein bhi, yeh nazm Livingston ki shayari se zyada milti hai. Faisla aaj tak nahi hua.",
+     "say": "दूसरा: हेनरी लिविंगस्टन। उनके बच्चे कहते थे, अब्बा ये पोएम पहले से सुनाते थे। कंप्यूटर वाले एक टेक्स्ट एनालिसिस में भी, ये पोएम लिविंगस्टन के स्टाइल से ज़्यादा मिलती है। फ़ैसला आज तक नहीं हुआ।",
+     "sub": "Doosra: Henry Livingston. Un ke bachay kehte the, abba yeh poem pehle se sunate the. Computer wale ek text analysis mein bhi, yeh poem Livingston ke style se zyada milti hai. Faisla aaj tak nahi hua.",
      "visual": {
       "type": "stage",
       "bg": "office",
@@ -1163,8 +1163,8 @@
      ]
     },
     {
-     "say": "तीन जनवरी, अठारह सौ तिरसठ। अमेरिका में ख़ाना जंगी चल रही थी। नास्ट ने एक मैगज़ीन में, सैंटा को फ़ौजियों के कैंप में तोहफ़े बाँटते दिखाया।",
-     "sub": "3 January 1863. America mein khana jangi chal rahi thi. Nast ne ek magazine mein, Santa ko faujiyon ke camp mein tohfe baant'te dikhaya.",
+     "say": "तीन जनवरी, अठारह सौ तिरसठ। अमेरिका में सिविल वॉर चल रही थी। नास्ट ने एक मैगज़ीन में, सैंटा को सोल्जर्स के कैंप में गिफ़्ट्स बाँटते दिखाया।",
+     "sub": "3 January 1863. America mein civil war chal rahi thi. Nast ne ek magazine mein, Santa ko soldiers ke camp mein gifts baant'te dikhaya.",
      "visual": {
       "type": "stage",
       "bg": "battle",
@@ -1204,8 +1204,8 @@
      }
     },
     {
-     "say": "नास्ट ने तेईस साल में, सैंटा की तैंतीस तस्वीरें बनाईं। मोटा, हँसता हुआ, और ख़ुश मिज़ाज।",
-     "sub": "Nast ne 23 saal mein, Santa ki 33 tasveerein banayin. Mota, hansta hua, aur khush mizaaj.",
+     "say": "नास्ट ने तेईस साल में, सैंटा की तैंतीस तस्वीरें बनाईं। मोटा, हँसता हुआ, और हैप्पी।",
+     "sub": "Nast ne 23 saal mein, Santa ki 33 tasveerein banayin. Mota, hansta hua, aur happy.",
      "sfx": [
       "camera"
      ],
@@ -1231,8 +1231,8 @@
      }
     },
     {
-     "say": "और सैंटा का घर, नॉर्थ पोल, भी शायद नास्ट का ही आइडिया था। उस वक़्त नॉर्थ पोल एक ख़तरनाक, रहस्यमय जगह थी, जहाँ कोई पहुँचा नहीं था।",
-     "sub": "Aur Santa ka ghar, North Pole, bhi shayad Nast ka hi idea tha. Us waqt North Pole ek khatarnak, pur-asrar jagah thi, jahan koi pahuncha nahi tha.",
+     "say": "और सैंटा का घर, नॉर्थ पोल, भी शायद नास्ट का ही आइडिया था। उस वक़्त नॉर्थ पोल एक ख़तरनाक, मिस्टीरियस जगह थी, जहाँ कोई पहुँचा नहीं था।",
+     "sub": "Aur Santa ka ghar, North Pole, bhi shayad Nast ka hi idea tha. Us waqt North Pole ek khatarnak, mysterious jagah thi, jahan koi pahuncha nahi tha.",
      "text": "NORTH POLE",
      "visual": {
       "type": "stock",
@@ -1531,8 +1531,8 @@
      }
     },
     {
-     "say": "लेकिन नंबर ग़लत था। फ़ोन जा पहुँचा, अमेरिकी फ़ौज के एक ख़ुफ़िया एयर डिफ़ेंस सेंटर में, कर्नल हैरी शूप की मेज़ पर।",
-     "sub": "Lekin number ghalat tha. Phone ja pahuncha, Amreeki fauj ke ek khufiya air defence center mein, Colonel Harry Shoup ki mez par.",
+     "say": "लेकिन नंबर ग़लत था। फ़ोन जा पहुँचा, अमेरिकन आर्मी के एक सीक्रेट एयर डिफ़ेंस सेंटर में, कर्नल हैरी शूप की टेबल पर।",
+     "sub": "Lekin number ghalat tha. Phone ja pahuncha, American army ke ek secret air defence center mein, Colonel Harry Shoup ki table par.",
      "energy": "high",
      "sfx": [
       "alarm"
@@ -1635,8 +1635,8 @@
      ]
     },
     {
-     "say": "संयुक्त राष्ट्र की पोस्टल एजेंसी के मुताबिक़, सैंटा और उसके जैसे किरदारों को, हर साल साठ लाख से ज़्यादा ख़त मिलते हैं।",
-     "sub": "United Nations ki postal agency ke mutabiq, Santa aur us jaise kirdaron ko, har saal 60 lakh se zyada khat milte hain.",
+     "say": "यूनाइटेड नेशंस की पोस्टल एजेंसी के मुताबिक़, सैंटा और उसके जैसे कैरेक्टर्स को, हर साल साठ लाख से ज़्यादा ख़त मिलते हैं।",
+     "sub": "United Nations ki postal agency ke mutabiq, Santa aur us jaise characters ko, har saal 60 lakh se zyada khat milte hain.",
      "energy": "high",
      "sfx": [
       "notify"
@@ -1694,8 +1694,8 @@
      }
     },
     {
-     "say": "वहाँ हर साल लगभग दस लाख ख़त आते हैं। और डाकख़ाने के हज़ारों मुलाज़िम, रज़ाकाराना तौर पर, हर ख़त का जवाब देते हैं।",
-     "sub": "Wahan har saal taqreeban 10 lakh khat aate hain. Aur daakkhane ke hazaron mulazim, razakarana taur par, har khat ka jawab dete hain.",
+     "say": "वहाँ हर साल लगभग दस लाख ख़त आते हैं। और पोस्ट ऑफ़िस के हज़ारों लोग, वॉलंटियर बन कर, हर ख़त का जवाब देते हैं।",
+     "sub": "Wahan har saal taqreeban 10 lakh khat aate hain. Aur post office ke hazaron log, volunteer ban kar, har khat ka jawab dete hain.",
      "visual": {
       "type": "stage",
       "bg": "office",
@@ -1732,8 +1732,8 @@
      }
     },
     {
-     "say": "और फ़िनलैंड में, आर्कटिक सर्कल पर, सैंटा क्लॉज़ का अपना डाकख़ाना है। वहाँ एक सौ अट्ठानवे मुल्कों से ख़त आ चुके हैं।",
-     "sub": "Aur Finland mein, Arctic Circle par, Santa Claus ka apna daakkhana hai. Wahan 198 mulkon se khat aa chuke hain.",
+     "say": "और फ़िनलैंड में, आर्कटिक सर्कल पर, सैंटा क्लॉज़ का अपना पोस्ट ऑफ़िस है। वहाँ एक सौ अट्ठानवे देशों से ख़त आ चुके हैं।",
+     "sub": "Aur Finland mein, Arctic Circle par, Santa Claus ka apna post office hai. Wahan 198 deshon se khat aa chuke hain.",
      "visual": {
       "type": "stock",
       "query": "lapland finland snow village",
@@ -1759,7 +1759,7 @@
       "items": [
        {
         "big": "198",
-        "small": "Mulk",
+        "small": "Desh",
         "color": "green"
        },
        {
@@ -1769,7 +1769,7 @@
        },
        {
         "big": "1985",
-        "small": "Daakkhana shuru",
+        "small": "Post office shuru",
         "color": "yellow"
        }
       ]
@@ -1825,8 +1825,8 @@
      "text": "KIS UMAR MEIN?"
     },
     {
-     "say": "ब्रिटेन की एक्सेटर यूनिवर्सिटी ने, दुनिया भर के बारह सौ लोगों से पूछा। जवाब: औसतन, आठ साल की उम्र में।",
-     "sub": "Britain ki Exeter University ne, duniya bhar ke 1200 logon se poocha. Jawab: ausatan, 8 saal ki umar mein.",
+     "say": "ब्रिटेन की एक्सेटर यूनिवर्सिटी ने, दुनिया भर के बारह सौ लोगों से पूछा। जवाब: एवरेज, आठ साल की उम्र में।",
+     "sub": "Britain ki Exeter University ne, duniya bhar ke 1200 logon se poocha. Jawab: average, 8 saal ki umar mein.",
      "energy": "high",
      "sfx": [
       "ding"
@@ -1911,7 +1911,7 @@
    "type": "stock",
    "query": "christmas lights city night",
    "look": "plain",
-   "chapter": "Ek chhupa hua daani, duniya ka sab se bada brand",
+   "chapter": "Chhup kar dene wala, duniya ka sab se bada brand",
    "music": "hype",
    "tension": 0.2,
    "fallback": {
@@ -1928,8 +1928,8 @@
      "energy": "calm"
     },
     {
-     "say": "आज वही आदमी, लाल कपड़ों में, दुनिया का सब से मशहूर किरदार है।",
-     "sub": "Aaj wohi aadmi, laal kapron mein, duniya ka sab se mashhoor kirdaar hai.",
+     "say": "आज वही आदमी, लाल कपड़ों में, दुनिया का सब से फ़ेमस कैरेक्टर है।",
+     "sub": "Aaj wohi aadmi, laal kapron mein, duniya ka sab se famous character hai.",
      "energy": "high",
      "sfx": [
       "boom"
@@ -1966,8 +1966,8 @@
      }
     },
     {
-     "say": "और शायद असली सबक़ यही है: तोहफ़ा वही बड़ा, जो बिना नाम के दिया जाए।",
-     "sub": "Aur shayad asli sabaq yahi hai: tohfa wohi bada, jo bina naam ke diya jaye.",
+     "say": "और शायद असली सीख यही है: तोहफ़ा वही बड़ा, जो बिना नाम के दिया जाए।",
+     "sub": "Aur shayad asli seekh yahi hai: tohfa wohi bada, jo bina naam ke diya jaye.",
      "energy": "calm",
      "visual": {
       "type": "stock",

@@ -1,0 +1,1886 @@
+{
+ "slug": "007-koh-i-noor-ki-kahani",
+ "title": "Koh-i-Noor Ki Kahani",
+ "voice": "hi-IN-MadhurNeural",
+ "music_mood": "mystery",
+ "music_db": -21,
+ "subscribe_at": 0.5,
+ "thumbnail": {
+  "at": 0.5,
+  "text": "KOH-I-NOOR KIS KA?",
+  "tag": "MANHOOS DIAMOND KI SACHI KAHANI",
+  "size": 140,
+  "visual": {
+   "type": "stage",
+   "bg": "palace",
+   "mood": "night",
+   "gem": {
+    "x": 0.62,
+    "y": 0.45,
+    "size": 420
+   },
+   "chars": [
+    {
+     "type": "boy_king",
+     "x": 0.2,
+     "height": 520
+    }
+   ]
+  }
+ },
+ "youtube": {
+  "titles": [
+   "Koh-i-Noor: The Diamond That Ruined Four Empires | Who Really Owns It?",
+   "Koh-i-Noor Ki Sachi Kahani: Mughal, Nadir Shah, Ranjit Singh aur Ek 10 Saal Ka Raja",
+   "Why India, Pakistan, Afghanistan and Iran All Claim the Koh-i-Noor Diamond"
+  ],
+  "description": "The Koh-i-Noor is the most famous diamond in the world. Mughals, Persians, Afghans and Sikhs all owned it, and legend says it brings bad luck to any man who wears it. Today it sits in the Tower of London, while India, Pakistan, Afghanistan and Iran all say it belongs to them.\n\nIn this video: where the diamond really came from (and why nobody is sure), the Peacock Throne of Shah Jahan, Nadir Shah's 1739 attack on Delhi and the turban-swap story, Ahmad Shah Abdali and the Afghan succession wars, Shah Shuja, Wafa Begum and Maharaja Ranjit Singh in Lahore, the 10-year-old Maharaja Duleep Singh and the Treaty of Lahore (1849), the voyage of HMS Medea, why London was disappointed in 1851, the 1852 recut from 186 to 105.6 carats, the 'curse', and every country's claim today.\n\nWhere sources disagree, we show you every version, and we leave the final judgement to you.\n\nWho do you think the Koh-i-Noor belongs to? Tell us in the comments and subscribe to Infinite Uplift for more history and true stories.",
+  "hashtags": [
+   "#KohINoor",
+   "#Kohinoor",
+   "#History",
+   "#Mughal",
+   "#RanjitSingh"
+  ],
+  "tags": [
+   "koh i noor",
+   "kohinoor diamond",
+   "kohinoor history",
+   "kohinoor story in hindi",
+   "kohinoor story in urdu",
+   "kohinoor curse",
+   "who owns kohinoor",
+   "nadir shah delhi 1739",
+   "peacock throne",
+   "takht e taus",
+   "maharaja ranjit singh",
+   "duleep singh",
+   "treaty of lahore 1849",
+   "ahmad shah abdali",
+   "shah shuja",
+   "tower of london",
+   "history",
+   "infinite uplift"
+  ]
+ },
+ "sources": [
+  "https://www.worldhistory.org/Koh-i-Noor/",
+  "https://www.worldhistory.org/timeline/Koh-i-Noor/",
+  "https://en.wikipedia.org/wiki/Koh-i-Noor",
+  "https://en.wikipedia.org/wiki/Koh-i-Noor:_The_History_of_the_World%27s_Most_Infamous_Diamond",
+  "https://www.britannica.com/topic/Koh-i-noor",
+  "https://iranicaonline.org/articles/koh-i-noor",
+  "https://www.thenationalnews.com/lifestyle/luxury/william-dalrymple-reveals-the-dark-secrets-of-the-koh-i-noor-diamond-1.720061",
+  "https://www.jckonline.com/editorial-article/koh-i-noor-diamond-book/",
+  "https://www.spectator.co.uk/?p=184446",
+  "https://4cs.gia.edu/en-us/blog/famous-diamonds-kohinoor/",
+  "https://sothebys.com/en/articles/the-a-z-of-jewelry-k-is-for-koh-i-noor-diamond",
+  "https://scroll.in/article/824559/scroll_in",
+  "https://qz.com/india/867776/the-globetrotting-adventures-of-the-kohinoor-indias-most-famous-diamond",
+  "https://www.dawn.com/news/amp/1256662",
+  "https://www.dawn.com/news/562551",
+  "https://tribuneindia.com/1999/99jun27/sunday/head4.htm",
+  "https://www.hrp.org.uk/media/1374/teach059_symbolsofpower_keycharacters.pdf",
+  "https://www.hrp.org.uk/media/1372/teach061_symbolsofpower_chronology.pdf",
+  "https://www.hrp.org.uk/tower-of-london/history-and-stories/duleep-singh/",
+  "https://theconversation.com/no-ordinary-diamond-how-the-koh-i-noor-became-an-imperial-possession-200473",
+  "https://www.smithsonianmag.com/history/true-story-koh-i-noor-diamondand-why-british-wont-give-it-back-180964660",
+  "https://www.victorianweb.org/victorian/history/empire/india/kohinoor.html",
+  "https://www.indianculture.gov.in/stories/koh-i-noor",
+  "https://www.vam.ac.uk/blog/caring-for-our-collections/henry-cole-and-the-koh-i-noor-diamond",
+  "https://www.rct.uk/collection/403843/the-maharaja-duleep-singh-1838-93",
+  "https://rct.uk/collection/31734/the-koh-i-nucircr-armlet",
+  "https://www.thefridaytimes.com/2023/03/17/the-toshakhana-and-the-curious-case-of-the-missing-koh-e-noor-diamond/",
+  "https://www.dawn.com/news/amp/1253472",
+  "https://nvli.in/stories/koh-i-noor",
+  "https://wnyc.org/story/why-the-koh-i-noor-diamond-wont-make-an-appearance-at-king-charles-iiis-coronation/",
+  "https://www.khaleejtimes.com/world/europe/kohinoor-diamond-claimed-by-indians-to-be-cast-as-symbol-of-conquest-in-new-tower-of-london-displ",
+  "https://www.biography.com/royalty/a43804430/queen-camilla-coronation-crown-diamond-controversy",
+  "https://www.gia.edu/koh-i-noor-diamond-reading-list",
+  "https://www.nationalgeographic.com/history/history-magazine/article/queen-victoria-crown-jewel-koh-i-noor-diamond",
+  "https://scroll.in/article/806882/scroll_in",
+  "https://tribune.com.pk/story/1107794/entertainment"
+ ],
+ "scenes": [
+  {
+   "type": "stock",
+   "query": "diamond sparkling close up black background",
+   "look": "plain",
+   "chapter": "Intro",
+   "music": "mystery",
+   "tension": 0.5,
+   "fallback": {
+    "bg": "hall",
+    "mood": "night"
+   },
+   "lines": [
+    {
+     "say": "दुनिया का सब से फ़ेमस डायमंड। और कहते हैं, जो भी आदमी इसे पहनता है, उसका राज चला जाता है।",
+     "sub": "Duniya ka sab se famous diamond. Aur kehte hain, jo bhi aadmi isay pehenta hai, us ka raaj chala jata hai.",
+     "energy": "high",
+     "text": "MANHOOS DIAMOND?",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "riser"
+     ]
+    },
+    {
+     "say": "मुग़ल, पर्शियन, अफ़ग़ान और सिख। चार बड़े राज। चारों के पास ये डायमंड आया, और चारों का अंत बुरा हुआ।",
+     "sub": "Mughal, Persian, Afghan aur Sikh. Chaar bade raaj. Chaaron ke paas yeh diamond aaya, aur chaaron ka end bura hua.",
+     "energy": "high",
+     "sfx": [
+      "thud"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "ancient fort ruins india",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "एक दस साल के बच्चे से, ये डायमंड साइन करवा के क्यों लिया गया?",
+     "sub": "Ek 10 saal ke bache se, yeh diamond sign karwa ke kyun liya gaya?",
+     "text": "10 SAAL KA KING?",
+     "text_color": "red",
+     "sfx": [
+      "glass"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "old paper document quill ink",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "और आज ये लंदन में है। लेकिन इंडिया, पाकिस्तान, अफ़ग़ानिस्तान और ईरान, चारों कहते हैं: ये हमारा है।",
+     "sub": "Aur aaj yeh London mein hai. Lekin India, Pakistan, Afghanistan aur Iran, chaaron kehte hain: yeh hamara hai.",
+     "energy": "high",
+     "sfx": [
+      "boom"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "tower of london castle",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "तो सच क्या है? आज की कहानी, कोहिनूर की।",
+     "sub": "To sach kya hai? Aaj ki kahani, Koh-i-Noor ki.",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "old wooden treasure chest opening",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KOH-I-NOOR",
+   "kicker": "SACHI KAHANI",
+   "sub": "Ek diamond, chaar raaj, aur aaj ka jhagra",
+   "bg": "palace",
+   "mood": "night",
+   "sfx": "boom",
+   "music": "mystery",
+   "lines": [
+    {
+     "say": "शुरू करते हैं, बिल्कुल शुरुआत से।",
+     "sub": "Shuru karte hain, bilkul shuruaat se.",
+     "energy": "high"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "view": [
+    80,
+    22,
+    30
+   ],
+   "to": [
+    79,
+    18,
+    12
+   ],
+   "chapter": "Diamond kahan se aaya?",
+   "music": "mystery",
+   "tag": "SOUTH INDIA",
+   "markers": [
+    {
+     "name": "Golconda",
+     "lon": 78.4,
+     "lat": 17.38,
+     "at": 0.5,
+     "kind": "star",
+     "color": "red"
+    }
+   ],
+   "lines": [
+    {
+     "say": "सब से पहला सवाल: ये डायमंड मिला कहाँ? ज़्यादातर लोग मानते हैं, साउथ इंडिया की गोलकोंडा वाली खानों में।",
+     "sub": "Sab se pehla sawal: yeh diamond mila kahan? Zyada tar log maante hain, South India ki Golconda wali khaanon mein.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "लेकिन कब? यहाँ भी अलग अलग वर्ज़न हैं। एक कहता है, ग्यारह सौ से तेरह सौ के बीच। दूसरा कहता है, सोलह सौ के आस पास।",
+     "sub": "Lekin kab? Yahan bhi alag alag version hain. Ek kehta hai, 1100 se 1300 ke beech. Doosra kehta hai, 1600 ke aas paas.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "1100-1300",
+        "small": "Version 1",
+        "color": "yellow"
+       },
+       {
+        "big": "1600s",
+        "small": "Version 2",
+        "color": "green"
+       },
+       {
+        "big": "PAKKA NAHI",
+        "small": "Asli tareekh",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "असली दिक़्क़त ये है, कि सत्रह सौ चालीस से पहले का, इस डायमंड का कोई पक्का रिकॉर्ड है ही नहीं।",
+     "sub": "Asli dikkat yeh hai, ke 1740 se pehle ka, is diamond ka koi pakka record hai hi nahi.",
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "old book pages turning",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "कुछ लोग इसे पुराने हिंदू किताबों के स्यामंतक मणि से भी जोड़ते हैं। लेकिन इस डायमंड पर किताब लिखने वाले, विलियम डैलरिम्पल और अनीता आनंद कहते हैं, इसका कोई सबूत नहीं मिलता।",
+     "sub": "Kuch log isay purane Hindu books ke Syamantaka mani se bhi jodte hain. Lekin is diamond par kitaab likhne wale, William Dalrymple aur Anita Anand kehte hain, is ka koi saboot nahi milta.",
+     "visual": {
+      "type": "stock",
+      "query": "ancient temple stone carvings",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "बहुत से लोग कहते हैं, मुग़ल बादशाह बाबर ने जिस बड़े डायमंड के बारे में लिखा, वही कोहिनूर था। लेकिन इतिहासकार इस पर भी पक्का नहीं हैं।",
+     "sub": "Bohat se log kehte hain, Mughal badshah Babur ne jis bade diamond ke baare mein likha, wohi Koh-i-Noor tha. Lekin historians is par bhi pakke nahi hain.",
+     "visual": {
+      "type": "stage",
+      "bg": "palace",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "mughal",
+        "x": 0.3,
+        "action": "talk"
+       }
+      ],
+      "gem": {
+       "x": 0.66,
+       "y": 0.45,
+       "size": 240,
+       "cut": "old"
+      }
+     }
+    },
+    {
+     "say": "जो बात पक्की है, वो ये कि ये डायमंड मुग़लों के ख़ज़ाने में था। और शाहजहाँ के मशहूर मोर वाले तख़्त, तख़्त-ए-ताउस में लगा था।",
+     "sub": "Jo baat pakki hai, woh yeh ke yeh diamond Mughalon ke khazane mein tha. Aur Shah Jahan ke mashhoor mor wale takht, Takht-e-Taus mein laga tha.",
+     "text": "TAKHT-E-TAUS",
+     "visual": {
+      "type": "stage",
+      "bg": "palace",
+      "mood": "dusk",
+      "gem": {
+       "x": 0.5,
+       "y": 0.36,
+       "size": 180,
+       "cut": "old"
+      },
+      "namecard": {
+       "text": "PEACOCK THRONE",
+       "bg": "#1f6f6a",
+       "w": 640,
+       "size": 70,
+       "y": 0.62
+      }
+     }
+    },
+    {
+     "say": "वही शाहजहाँ, जिसने ताज महल बनवाया।",
+     "sub": "Wohi Shah Jahan, jis ne Taj Mahal banwaya.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "taj mahal agra sunrise",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "palace",
+       "mood": "day"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "view": [
+    68,
+    31,
+    30
+   ],
+   "chapter": "1739: Nadir Shah aur 'Koh-i-Noor'",
+   "music": "tension",
+   "tension": 0.6,
+   "markers": [
+    {
+     "name": "Persia (Iran)",
+     "lon": 59.6,
+     "lat": 36.3,
+     "at": 0.05
+    },
+    {
+     "name": "Delhi",
+     "lon": 77.21,
+     "lat": 28.61,
+     "at": 0.55,
+     "kind": "star",
+     "color": "red"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      59.6,
+      36.3
+     ],
+     "to": [
+      77.21,
+      28.61
+     ],
+     "at": 0.15,
+     "dur": 0.45,
+     "color": "red",
+     "bend": 0.1
+    }
+   ],
+   "lines": [
+    {
+     "say": "साल सत्रह सौ उनतालीस। पर्शिया, यानी आज के ईरान का राजा, नादिर शाह, अपनी आर्मी लेकर दिल्ली पहुँच गया।",
+     "sub": "Saal 1739. Persia, yani aaj ke Iran ka raja, Nadir Shah, apni army le kar Delhi pahunch gaya.",
+     "energy": "high",
+     "sfx": [
+      "boom"
+     ]
+    },
+    {
+     "say": "उस वक़्त मुग़ल बादशाह था, मुहम्मद शाह। उसकी आर्मी जंग हार गई।",
+     "sub": "Us waqt Mughal badshah tha, Muhammad Shah. Us ki army jang haar gayi.",
+     "energy": "high",
+     "visual": {
+      "type": "stock",
+      "query": "horse riders desert dust",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "battle",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "फिर दिल्ली में भयानक मार काट हुई। हज़ारों लोग मारे गए, और मुग़लों का पूरा ख़ज़ाना लूट लिया गया।",
+     "sub": "Phir Delhi mein bhayanak maar kaat hui. Hazaron log maare gaye, aur Mughalon ka poora khazana loot liya gaya.",
+     "energy": "sad",
+     "sfx": [
+      "thud"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "palace",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "nadir",
+        "x": 0.35,
+        "action": "talk"
+       },
+       {
+        "type": "mughal",
+        "x": 0.7,
+        "action": "shock",
+        "flip": true
+       }
+      ],
+      "items": {
+       "kind": "coin",
+       "n": 7,
+       "from": [
+        0.72,
+        0.55
+       ],
+       "to": [
+        0.3,
+        0.85
+       ],
+       "at": 0.2,
+       "until": 0.9,
+       "size": 60,
+       "spread": 0.06
+      }
+     }
+    },
+    {
+     "say": "तख़्त-ए-ताउस भी गया, और उसके साथ, ये डायमंड भी।",
+     "sub": "Takht-e-Taus bhi gaya, aur us ke saath, yeh diamond bhi.",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "camel caravan desert",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "और कोहिनूर अकेला नहीं गया। उसके साथ दरिया-ए-नूर नाम का एक और बड़ा डायमंड भी गया, जो आज भी ईरान के शाही ख़ज़ाने में है।",
+     "sub": "Aur Koh-i-Noor akela nahi gaya. Us ke saath Daria-i-Noor naam ka ek aur bada diamond bhi gaya, jo aaj bhi Iran ke shahi khazane mein hai.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "persian palace architecture iran",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "एक मशहूर कहानी है। कहते हैं डायमंड, मुग़ल बादशाह की पगड़ी में छुपा था। नादिर शाह ने दोस्ती के नाम पर, पगड़ियाँ बदलने को कहा।",
+     "sub": "Ek mashhoor kahani hai. Kehte hain diamond, Mughal badshah ki pagri mein chhupa tha. Nadir Shah ne dosti ke naam par, pagriyan badalne ko kaha.",
+     "visual": {
+      "type": "stage",
+      "bg": "palace",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "nadir",
+        "x": 0.38,
+        "action": "talk"
+       },
+       {
+        "type": "mughal",
+        "x": 0.62,
+        "flip": true
+       }
+      ],
+      "namecard": {
+       "text": "PAGRI BADLO?",
+       "bg": "#7a2e3a",
+       "w": 560,
+       "size": 70,
+       "y": 0.3
+      }
+     }
+    },
+    {
+     "say": "अपने टेंट में जाकर पगड़ी खोली, डायमंड देखा, और बोला: कोहिनूर! यानी, रोशनी का पहाड़।",
+     "sub": "Apne tent mein ja kar pagri kholi, diamond dekha, aur bola: Koh-i-Noor! Yani, roshni ka pahaad.",
+     "energy": "hype",
+     "text": "KOH-I-NOOR = ROSHNI KA PAHAAD",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "nadir",
+        "x": 0.3,
+        "action": "cheer"
+       }
+      ],
+      "gem": {
+       "x": 0.62,
+       "y": 0.45,
+       "size": 300,
+       "cut": "old"
+      }
+     }
+    },
+    {
+     "say": "लेकिन ध्यान रहे, ये पगड़ी वाली बात सिर्फ़ एक कहानी है। इसका कोई पक्का सबूत नहीं। पक्का रिकॉर्ड बस इतना है, कि नादिर शाह के इतिहासकार ने, ये डायमंड तख़्त-ए-ताउस में लगा देखा।",
+     "sub": "Lekin dhyaan rahe, yeh pagri wali baat sirf ek kahani hai. Is ka koi pakka saboot nahi. Pakka record bas itna hai, ke Nadir Shah ke historian ne, yeh diamond Takht-e-Taus mein laga dekha.",
+     "energy": "calm",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "KAHANI",
+        "small": "Pagri badalna",
+        "color": "yellow"
+       },
+       {
+        "big": "PAKKA RECORD",
+        "small": "1740s, Nadir ka historian",
+        "color": "green"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "view": [
+    66,
+    33,
+    20
+   ],
+   "chapter": "Afghanistan: bhai, bhai ke dushman",
+   "music": "tension",
+   "tension": 0.4,
+   "markers": [
+    {
+     "name": "Persia",
+     "lon": 59.6,
+     "lat": 36.3,
+     "at": 0.05
+    },
+    {
+     "name": "Kandahar",
+     "lon": 65.7,
+     "lat": 31.6,
+     "at": 0.5,
+     "kind": "star",
+     "color": "red"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      59.6,
+      36.3
+     ],
+     "to": [
+      65.7,
+      31.6
+     ],
+     "at": 0.15,
+     "dur": 0.35,
+     "color": "red"
+    }
+   ],
+   "lines": [
+    {
+     "say": "आठ साल बाद, सत्रह सौ सैंतालीस में, नादिर शाह को उसी के लोगों ने मार दिया।",
+     "sub": "Aath saal baad, 1747 mein, Nadir Shah ko usi ke logon ne maar diya.",
+     "energy": "high",
+     "sfx": [
+      "thud"
+     ],
+     "text": "1747"
+    },
+    {
+     "say": "और डायमंड पहुँचा अफ़ग़ानिस्तान। उसके जनरल अहमद शाह अब्दाली के पास, जिसे आज अफ़ग़ानिस्तान का फ़ाउंडर माना जाता है।",
+     "sub": "Aur diamond pahuncha Afghanistan. Us ke general Ahmad Shah Abdali ke paas, jisay aaj Afghanistan ka founder maana jata hai.",
+     "visual": {
+      "type": "stage",
+      "bg": "mountains",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "afghan_king",
+        "x": 0.4,
+        "action": "cheer"
+       }
+      ],
+      "gem": {
+       "x": 0.68,
+       "y": 0.42,
+       "size": 200,
+       "cut": "old"
+      }
+     }
+    },
+    {
+     "say": "इसकी क़ीमत के बारे में एक मशहूर बात कही गई: अगर एक ताक़तवर आदमी चारों तरफ़ और ऊपर पत्थर फेंके, और बीच की सारी जगह सोने से भर दो, तब भी वो कोहिनूर के बराबर नहीं होगा।",
+     "sub": "Is ki keemat ke baare mein ek mashhoor baat kahi gayi: agar ek taaqatwar aadmi chaaron taraf aur upar patthar phenke, aur beech ki saari jagah sone se bhar do, tab bhi woh Koh-i-Noor ke barabar nahi hoga.",
+     "energy": "high",
+     "sfx": [
+      "coins"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "pile of gold coins",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "exchange",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "फिर उसके परिवार में, गद्दी के लिए लड़ाई शुरू हो गई। एक राजा के चौबीस बेटे थे, और सब आपस में लड़ पड़े।",
+     "sub": "Phir us ke parivaar mein, gaddi ke liye ladai shuru ho gayi. Ek raja ke 24 bete the, aur sab aapas mein lad pade.",
+     "sfx": [
+      "glass"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "grey",
+      "crowd": {
+       "type": [
+        "afghan_king",
+        "shuja",
+        "soldier_hu"
+       ],
+       "n": 8,
+       "y": 0.96,
+       "height": 320,
+       "action": "shock"
+      },
+      "namecard": {
+       "text": "24 BETE, 1 GADDI",
+       "bg": "#3d4f2e",
+       "w": 620,
+       "size": 70,
+       "y": 0.3
+      }
+     }
+    },
+    {
+     "say": "आख़िर में डायमंड आया शाह शुजा के पास। लेकिन उसकी भी गद्दी छिन गई, और वो अपने अंधे भाई शाह ज़मान के साथ, डायमंड लेकर जगह जगह भागता रहा।",
+     "sub": "Aakhir mein diamond aaya Shah Shuja ke paas. Lekin us ki bhi gaddi chhin gayi, aur woh apne andhe bhai Shah Zaman ke saath, diamond le kar jagah jagah bhagta raha.",
+     "visual": {
+      "type": "stock",
+      "query": "afghanistan mountains road",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "फिर कश्मीर में उसे क़ैद कर लिया गया।",
+     "sub": "Phir Kashmir mein usay qaid kar liya gaya.",
+     "energy": "sad",
+     "visual": {
+      "type": "stock",
+      "query": "kashmir snow mountains valley",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "dusk",
+       "fx": [
+        "snow"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "palace",
+   "mood": "night",
+   "chapter": "1813: Lahore aur Ranjit Singh",
+   "music": "curious",
+   "chars": [
+    {
+     "type": "begum",
+     "x": 0.35,
+     "action": "talk"
+    },
+    {
+     "type": "sikh_king",
+     "x": 0.65,
+     "flip": true
+    }
+   ],
+   "tag": "LAHORE",
+   "lines": [
+    {
+     "say": "अब कहानी आती है लाहौर। शाह शुजा की बीवी, वफ़ा बेगम, लाहौर पहुँचीं, और पंजाब के राजा, महाराजा रणजीत सिंह से एक डील की।",
+     "sub": "Ab kahani aati hai Lahore. Shah Shuja ki biwi, Wafa Begum, Lahore pahunchin, aur Punjab ke raja, Maharaja Ranjit Singh se ek deal ki.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "डील ये थी: मेरे पति को छुड़ा लाओ, कोहिनूर तुम्हारा।",
+     "sub": "Deal yeh thi: mere pati ko chhuda lao, Koh-i-Noor tumhara.",
+     "energy": "high",
+     "text": "DEAL!",
+     "visual": {
+      "type": "stage",
+      "bg": "palace",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "begum",
+        "x": 0.3,
+        "action": "talk"
+       }
+      ],
+      "gem": {
+       "x": 0.66,
+       "y": 0.42,
+       "size": 200,
+       "cut": "old"
+      },
+      "namecard": {
+       "text": "SHUJA = KOH-I-NOOR",
+       "bg": "#5a3e6e",
+       "w": 640,
+       "size": 60,
+       "x": 0.66,
+       "y": 0.7
+      }
+     }
+    },
+    {
+     "say": "रणजीत सिंह ने शुजा को छुड़ा लिया। और यहाँ फिर से, दो वर्ज़न हैं।",
+     "sub": "Ranjit Singh ne Shuja ko chhuda liya. Aur yahan phir se, do version hain.",
+     "visual": {
+      "type": "stock",
+      "query": "lahore fort",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "palace",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "पहला: शुजा ने डायमंड देने में टाल मटोल की। तो उस पर दबाव डाला गया, यहाँ तक कि उसे पिंजरे में रखने की बात भी लिखी है।",
+     "sub": "Pehla: Shuja ne diamond dene mein taal matol ki. To us par dabaav daala gaya, yahan tak ke usay pinjre mein rakhne ki baat bhi likhi hai.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "shuja",
+        "x": 0.4,
+        "action": "shock"
+       },
+       {
+        "type": "sikh_king",
+        "x": 0.7,
+        "action": "talk",
+        "flip": true
+       }
+      ],
+      "namecard": {
+       "text": "VERSION 1: DABAAV",
+       "bg": "#7a2e3a",
+       "w": 640,
+       "size": 66,
+       "y": 0.3
+      }
+     }
+    },
+    {
+     "say": "दूसरा: एक जून अठारह सौ तेरह को, शुजा और वफ़ा बेगम ने, ख़ुद अपने घर पर, डायमंड रणजीत सिंह को दिया।",
+     "sub": "Doosra: 1 June 1813 ko, Shuja aur Wafa Begum ne, khud apne ghar par, diamond Ranjit Singh ko diya.",
+     "visual": {
+      "type": "stage",
+      "bg": "palace",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "shuja",
+        "x": 0.3,
+        "action": "talk"
+       },
+       {
+        "type": "begum",
+        "x": 0.42
+       },
+       {
+        "type": "sikh_king",
+        "x": 0.75,
+        "action": "cheer",
+        "flip": true
+       }
+      ],
+      "items": {
+       "kind": "diamond",
+       "n": 1,
+       "from": [
+        0.36,
+        0.55
+       ],
+       "to": [
+        0.68,
+        0.55
+       ],
+       "at": 0.3,
+       "until": 0.7,
+       "size": 110
+      },
+      "namecard": {
+       "text": "VERSION 2: KHUD DIYA",
+       "bg": "#2e5a4f",
+       "w": 640,
+       "size": 66,
+       "y": 0.3
+      }
+     }
+    },
+    {
+     "say": "रणजीत सिंह इसे बाज़ू पर बाँध कर पहनते थे। छत्तीस साल तक, ये डायमंड सिख राज की शान रहा।",
+     "sub": "Ranjit Singh isay baazu par baandh kar pehente the. 36 saal tak, yeh diamond Sikh raaj ki shaan raha.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "1813",
+        "small": "Lahore aaya",
+        "color": "yellow"
+       },
+       {
+        "big": "36 SAAL",
+        "small": "Sikh raaj ke paas",
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "say": "लेकिन उन्हें इसकी चोरी का बहुत डर रहता था। क्योंकि एक बार नशे की हालत में, उनका एक और क़ीमती जवाहरात चोरी हो चुका था।",
+     "sub": "Lekin unhein is ki chori ka bohat darr rehta tha. Kyunki ek baar nashe ki haalat mein, un ka ek aur keemti jawahar chori ho chuka tha.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "sikh_king",
+        "x": 0.3,
+        "action": "shock"
+       },
+       {
+        "type": "soldier_hu",
+        "x": 0.6,
+        "flip": true
+       },
+       {
+        "type": "soldier_hu",
+        "x": 0.72,
+        "flip": true
+       }
+      ],
+      "gem": {
+       "x": 0.86,
+       "y": 0.4,
+       "size": 150,
+       "cut": "old"
+      }
+     }
+    },
+    {
+     "say": "कहते हैं, मरते वक़्त रणजीत सिंह इसे ओडिशा के जगन्नाथ मंदिर को देना चाहते थे। लेकिन ऐसा कभी हुआ नहीं।",
+     "sub": "Kehte hain, marte waqt Ranjit Singh isay Odisha ke Jagannath mandir ko dena chahte the. Lekin aisa kabhi hua nahi.",
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "old indian temple architecture",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "palace",
+       "mood": "dusk"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "palace",
+   "mood": "grey",
+   "chapter": "1849: Das saal ka king",
+   "music": "sad",
+   "tension": 0.3,
+   "chars": [
+    {
+     "type": "boy_king",
+     "x": 0.5,
+     "height": 300
+    }
+   ],
+   "lines": [
+    {
+     "say": "अठारह सौ उनतालीस में रणजीत सिंह गुज़र गए। उनके बाद, एक के बाद एक, फ़ैमिली के कई लोग मारे गए।",
+     "sub": "1839 mein Ranjit Singh guzar gaye. Un ke baad, ek ke baad ek, family ke kai log maare gaye.",
+     "energy": "sad"
+    },
+    {
+     "say": "आख़िर में राजा बना उनका सब से छोटा बेटा, दलीप सिंह। सिर्फ़ पाँच साल का।",
+     "sub": "Aakhir mein raja bana un ka sab se chhota beta, Duleep Singh. Sirf 5 saal ka.",
+     "text": "5 SAAL KA RAJA",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "boy_king",
+        "x": 0.5,
+        "height": 280,
+        "action": "cheer"
+       }
+      ],
+      "gem": {
+       "x": 0.5,
+       "y": 0.3,
+       "size": 140,
+       "cut": "old"
+      }
+     }
+    },
+    {
+     "say": "फिर ब्रिटिश ईस्ट इंडिया कंपनी से दो जंगें हुईं, और सिख आर्मी हार गई।",
+     "sub": "Phir British East India Company se do jangein huin, aur Sikh army haar gayi.",
+     "energy": "high",
+     "sfx": [
+      "boom"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "cannon firing smoke",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "battle",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "उनतीस मार्च, अठारह सौ उनचास। लाहौर का क़िला। दस साल के दलीप सिंह के सामने, एक ट्रीटी रखी गई।",
+     "sub": "29 March 1849. Lahore ka qila. 10 saal ke Duleep Singh ke saamne, ek treaty rakhi gayi.",
+     "energy": "calm",
+     "text": "29 MARCH 1849",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "boy_king",
+        "x": 0.4,
+        "height": 280
+       },
+       {
+        "type": "company_man",
+        "x": 0.68,
+        "action": "talk",
+        "flip": true
+       },
+       {
+        "type": "redcoat",
+        "x": 0.84,
+        "flip": true
+       }
+      ]
+     }
+    },
+    {
+     "say": "उसकी तीसरी शर्त में साफ़ लिखा था: कोहिनूर नाम का डायमंड, इंग्लैंड की क्वीन को दिया जाएगा।",
+     "sub": "Us ki teesri shart mein saaf likha tha: Koh-i-Noor naam ka diamond, England ki Queen ko diya jayega.",
+     "energy": "high",
+     "sfx": [
+      "thud"
+     ],
+     "visual": {
+      "type": "quote",
+      "text": "The gem called the Koh-i-Noor... shall be surrendered... to the Queen of England.",
+      "by": "Treaty of Lahore, Article III (1849)"
+     }
+    },
+    {
+     "say": "उम्र को लेकर भी दो रिकॉर्ड हैं। ज़्यादातर कहते हैं, दस साल। कुछ कहते हैं, ग्यारह।",
+     "sub": "Umar ko le kar bhi do record hain. Zyada tar kehte hain, 10 saal. Kuch kehte hain, 11.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "10 SAAL",
+        "small": "Zyada tar records",
+        "color": "yellow"
+       },
+       {
+        "big": "11 SAAL",
+        "small": "Kuch records",
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "say": "उसकी माँ, रानी जिंदन, को उससे अलग कर दिया गया। और बच्चे को राज के बदले, बस एक पेंशन मिली।",
+     "sub": "Us ki maa, Rani Jindan, ko us se alag kar diya gaya. Aur bache ko raaj ke badle, bas ek pension mili.",
+     "energy": "sad",
+     "visual": {
+      "type": "stock",
+      "query": "child looking out window sad",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "grey"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "view": [
+    30,
+    20,
+    120
+   ],
+   "chapter": "1850: Samandar ka mushkil safar",
+   "music": "tension",
+   "tension": 0.5,
+   "markers": [
+    {
+     "name": "Bombay",
+     "lon": 72.88,
+     "lat": 19.07,
+     "at": 0.05
+    },
+    {
+     "name": "Mauritius",
+     "lon": 57.5,
+     "lat": -20.2,
+     "at": 0.35
+    },
+    {
+     "name": "England",
+     "lon": -0.12,
+     "lat": 51.5,
+     "at": 0.75,
+     "kind": "star",
+     "color": "red"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      72.88,
+      19.07
+     ],
+     "to": [
+      57.5,
+      -20.2
+     ],
+     "at": 0.1,
+     "dur": 0.25,
+     "color": "red"
+    },
+    {
+     "from": [
+      57.5,
+      -20.2
+     ],
+     "to": [
+      -5,
+      50
+     ],
+     "at": 0.4,
+     "dur": 0.4,
+     "color": "red",
+     "bend": -0.35
+    }
+   ],
+   "lines": [
+    {
+     "say": "पहले लॉर्ड डलहौज़ी, यानी ब्रिटिश गवर्नर जनरल, ख़ुद इसे लाहौर से बॉम्बे ले गए। उनके मुताबिक़, पूरे रास्ते उन्होंने इसे एक पल के लिए भी अपने से अलग नहीं किया।",
+     "sub": "Pehle Lord Dalhousie, yani British Governor General, khud isay Lahore se Bombay le gaye. Un ke mutabiq, poore raaste unhon ne isay ek pal ke liye bhi apne se alag nahi kiya.",
+     "sfx": [
+      "whoosh"
+     ]
+    },
+    {
+     "say": "डायमंड को एक छोटे से बॉक्स में बंद करके, बॉम्बे से, मीडिया नाम के जहाज़ में इंग्लैंड भेजा गया।",
+     "sub": "Diamond ko ek chhote se box mein band kar ke, Bombay se, Medea naam ke jahaz mein England bheja gaya.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "old sailing ship harbor",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "और रास्ते में? जहाज़ पर कॉलरा फैल गया। फिर एक बड़ा तूफ़ान आया।",
+     "sub": "Aur raaste mein? Jahaz par cholera phail gaya. Phir ek bada toofan aaya.",
+     "energy": "high",
+     "sfx": [
+      "thud"
+     ],
+     "punch": [
+      "shake"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "ship in storm waves",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "मॉरीशस पहुँचे, तो वहाँ के लोग बीमार जहाज़ को रुकने देने से भी डर रहे थे।",
+     "sub": "Mauritius pahunche, to wahan ke log beemar jahaz ko rukne dene se bhi darr rahe the.",
+     "visual": {
+      "type": "stock",
+      "query": "tropical island coast aerial",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "लोगों ने कहा, ये कोहिनूर का श्राप है। लेकिन ये सिर्फ़ लोगों की बात थी।",
+     "sub": "Logon ne kaha, yeh Koh-i-Noor ka curse hai. Lekin yeh sirf logon ki baat thi.",
+     "energy": "calm",
+     "text": "CURSE?",
+     "visual": {
+      "type": "stock",
+      "query": "dark clouds lightning sea",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "आख़िर जून अठारह सौ पचास में जहाज़ इंग्लैंड पहुँचा। और तीन जुलाई को, डायमंड क्वीन विक्टोरिया को दे दिया गया।",
+     "sub": "Aakhir June 1850 mein jahaz England pahuncha. Aur 3 July ko, diamond Queen Victoria ko de diya gaya.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "queen",
+        "x": 0.62,
+        "action": "cheer",
+        "flip": true
+       },
+       {
+        "type": "company_man",
+        "x": 0.34,
+        "action": "talk"
+       }
+      ],
+      "items": {
+       "kind": "diamond",
+       "n": 1,
+       "from": [
+        0.36,
+        0.55
+       ],
+       "to": [
+        0.6,
+        0.5
+       ],
+       "at": 0.3,
+       "until": 0.7,
+       "size": 110
+      }
+     }
+    },
+    {
+     "say": "वहाँ से एक स्पेशल ट्रेन में, डायमंड सीधा लंदन पहुँचाया गया।",
+     "sub": "Wahan se ek special train mein, diamond seedha London pahunchaya gaya.",
+     "sfx": [
+      "engine"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "vintage steam train",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "grey"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "london victorian building glass",
+   "look": "sepia",
+   "chapter": "London: logon ko pasand kyun nahi aaya?",
+   "music": "curious",
+   "tag": "LONDON, 1851",
+   "fallback": {
+    "bg": "town",
+    "mood": "grey"
+   },
+   "lines": [
+    {
+     "say": "अठारह सौ इक्यावन में, लंदन की एक बड़ी एग्ज़िबिशन में, कोहिनूर पब्लिक के सामने रखा गया।",
+     "sub": "1851 mein, London ki ek badi exhibition mein, Koh-i-Noor public ke saamne rakha gaya.",
+     "sfx": [
+      "crowd"
+     ]
+    },
+    {
+     "say": "लंबी लाइनें लगीं। लेकिन लोग निराश हो गए। उन्हें लगा, ये तो चमकता ही नहीं। बस एक मामूली सा पत्थर।",
+     "sub": "Lambi lines lagin. Lekin log niraash ho gaye. Unhein laga, yeh to chamakta hi nahi. Bas ek maamooli sa patthar.",
+     "energy": "high",
+     "sfx": [
+      "glass"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "day",
+      "crowd": {
+       "type": [
+        "company_man",
+        "queen",
+        "redcoat",
+        "jeweller"
+       ],
+       "n": 9,
+       "y": 0.98,
+       "height": 300,
+       "action": "shock"
+      },
+      "gem": {
+       "x": 0.5,
+       "y": 0.36,
+       "size": 170,
+       "cut": "old",
+       "glow": false
+      }
+     }
+    },
+    {
+     "say": "एक मैगज़ीन ने तो मज़ाक़ में इसे, 'अँधेरे का पहाड़' कह दिया।",
+     "sub": "Ek magazine ne to mazaaq mein isay, 'andhere ka pahaad' keh diya.",
+     "text": "'MOUNTAIN OF DARKNESS'",
+     "text_color": "red",
+     "visual": {
+      "type": "stock",
+      "query": "vintage newspaper pile",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "फिर भी बाज़ार में, इसके नक़ली मॉडल बिकने लगे। लोग कोहिनूर की कॉपी घर ले जाते थे।",
+     "sub": "Phir bhi bazaar mein, is ke naqli model bikne lage. Log Koh-i-Noor ki copy ghar le jate the.",
+     "visual": {
+      "type": "stock",
+      "query": "glass crystals shop display",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "store",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "तो क्वीन के पति, प्रिंस अल्बर्ट ने, इसे दोबारा कटवाने का फ़ैसला किया।",
+     "sub": "To Queen ke pati, Prince Albert ne, isay dobara katwane ka faisla kiya.",
+     "visual": {
+      "type": "stock",
+      "query": "jeweler working magnifier",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "अठारह सौ बावन में, लगभग साढ़े चार सौ घंटे की कटिंग हुई। और डायमंड एक सौ छियासी कैरेट से घट कर, एक सौ पाँच पॉइंट छह कैरेट रह गया।",
+     "sub": "1852 mein, taqreeban saadhe 450 ghante ki cutting hui. Aur diamond 186 carat se ghat kar, 105.6 carat reh gaya.",
+     "energy": "high",
+     "sfx": [
+      "glass"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "jeweller",
+        "x": 0.25,
+        "action": "type"
+       }
+      ],
+      "gem": {
+       "x": 0.62,
+       "y": 0.45,
+       "size": 300,
+       "cut": "old",
+       "recut": true,
+       "shrink_to": 0.66,
+       "shrink_at": 0.35
+      },
+      "board": {
+       "label": "CARAT",
+       "from": 186,
+       "to": 105.6,
+       "prefix": "",
+       "decimals": 1,
+       "x": 0.62,
+       "y": 0.78
+      }
+     }
+    },
+    {
+     "say": "यानी लगभग चालीस परसेंट डायमंड, कटिंग में चला गया।",
+     "sub": "Yani taqreeban 40 percent diamond, cutting mein chala gaya.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "186",
+        "small": "Pehle (carat)",
+        "color": "yellow"
+       },
+       {
+        "big": "105.6",
+        "small": "Baad mein (carat)",
+        "color": "green"
+       },
+       {
+        "big": "~43%",
+        "small": "Kat gaya",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और अठारह सौ चौवन में, एक बहुत अजीब पल आया। दलीप सिंह, अब पंद्रह साल के, लंदन में थे। क्वीन ने नया कटा हुआ कोहिनूर, उनके हाथ में दिया।",
+     "sub": "Aur 1854 mein, ek bohat ajeeb pal aaya. Duleep Singh, ab 15 saal ke, London mein the. Queen ne naya kata hua Koh-i-Noor, un ke haath mein diya.",
+     "energy": "calm",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "grey",
+      "chars": [
+       {
+        "type": "boy_king",
+        "x": 0.35,
+        "height": 360
+       },
+       {
+        "type": "queen",
+        "x": 0.68,
+        "flip": true
+       }
+      ],
+      "items": {
+       "kind": "diamond",
+       "n": 1,
+       "from": [
+        0.64,
+        0.55
+       ],
+       "to": [
+        0.4,
+        0.58
+       ],
+       "at": 0.4,
+       "until": 0.8,
+       "size": 100
+      }
+     }
+    },
+    {
+     "say": "क्वीन ने अपनी डायरी में लिखा: दलीप सिंह ने डायमंड वापस किया, और कहा, ये तोहफ़ा ख़ुद देकर मुझे ख़ुशी हुई। अब उनके दिल में क्या था, ये कोई नहीं जानता।",
+     "sub": "Queen ne apni diary mein likha: Duleep Singh ne diamond wapas kiya, aur kaha, yeh tohfa khud de kar mujhe khushi hui. Ab un ke dil mein kya tha, yeh koi nahi janta.",
+     "energy": "sad",
+     "visual": {
+      "type": "quote",
+      "text": "Yeh tohfa khud de kar mujhe khushi hui.",
+      "by": "Queen Victoria ki diary ke mutabiq, Duleep Singh, 1854"
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "royal crown jewels gold",
+   "look": "plain",
+   "chapter": "Sirf queens hi kyun pehenti hain?",
+   "music": "mystery",
+   "fallback": {
+    "bg": "palace",
+    "mood": "night"
+   },
+   "lines": [
+    {
+     "say": "और अब, सब से मशहूर बात। ब्रिटेन में ये डायमंड, सिर्फ़ क्वीन्स ने पहना है, किसी किंग ने नहीं।",
+     "sub": "Aur ab, sab se mashhoor baat. Britain mein yeh diamond, sirf Queens ne pehna hai, kisi King ne nahi.",
+     "text": "SIRF QUEENS?",
+     "sfx": [
+      "riser"
+     ]
+    },
+    {
+     "say": "वजह? वही पुरानी कहानी, कि ये आदमियों के लिए मनहूस है।",
+     "sub": "Wajah? Wohi purani kahani, ke yeh aadmiyon ke liye manhoos hai.",
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "queen",
+        "x": 0.3,
+        "action": "talk"
+       }
+      ],
+      "gem": {
+       "x": 0.66,
+       "y": 0.42,
+       "size": 220
+      },
+      "namecard": {
+       "text": "SIRF AURATEIN?",
+       "bg": "#5a3e6e",
+       "w": 560,
+       "size": 66,
+       "x": 0.66,
+       "y": 0.72
+      }
+     }
+    },
+    {
+     "say": "उन्नीस सौ सैंतीस से, ये डायमंड क्वीन मदर के ताज में लगा है।",
+     "sub": "1937 se, yeh diamond Queen Mother ke taaj mein laga hai.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "1902",
+        "small": "Queen Alexandra",
+        "color": "yellow"
+       },
+       {
+        "big": "1911",
+        "small": "Queen Mary",
+        "color": "yellow"
+       },
+       {
+        "big": "1937",
+        "small": "Queen Mother ka taaj",
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और रणजीत सिंह के ख़ानदान के लिए भी लोग यही कहते हैं: उनके किसी पोते पोती की, आगे कोई औलाद नहीं हुई।",
+     "sub": "Aur Ranjit Singh ke khandaan ke liye bhi log yahi kehte hain: un ke kisi pote poti ki, aage koi aulaad nahi hui.",
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "old family portrait photos",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "लेकिन याद रखिए: श्राप का कोई सबूत नहीं है। ये सब, कोइंसिडेंस और कहानियाँ हैं।",
+     "sub": "Lekin yaad rakhiye: curse ka koi saboot nahi hai. Yeh sab, coincidence aur kahaniyan hain.",
+     "energy": "high",
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "day",
+      "namecard": [
+       {
+        "text": "CURSE",
+        "bg": "#7a2e3a",
+        "w": 380,
+        "size": 80,
+        "x": 0.3,
+        "y": 0.42,
+        "strike": true,
+        "strike_at": 0.4
+       },
+       {
+        "text": "SIRF KAHANI",
+        "bg": "#2e5a4f",
+        "w": 480,
+        "size": 70,
+        "x": 0.7,
+        "y": 0.42,
+        "at": 0.45
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "london tower bridge evening",
+   "look": "plain",
+   "chapter": "Aaj ka jhagra: Koh-i-Noor kis ka?",
+   "music": "tension",
+   "tension": 0.4,
+   "fallback": {
+    "bg": "town",
+    "mood": "dusk"
+   },
+   "lines": [
+    {
+     "say": "आज कोहिनूर लंदन के टॉवर ऑफ़ लंदन में रखा है। और यहीं से शुरू होता है आज का झगड़ा।",
+     "sub": "Aaj Koh-i-Noor London ke Tower of London mein rakha hai. Aur yahin se shuru hota hai aaj ka jhagra.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "ये साउथ एशिया के टूरिस्ट्स की फ़ेवरेट जगह है। अनीता आनंद मज़ाक़ में कहती हैं, जब भी वो इंडिया या पाकिस्तान से किसी को यहाँ लाती हैं, लोग डायमंड के सामने ग़ुस्से में बड़बड़ाने लगते हैं।",
+     "sub": "Yeh South Asia ke tourists ki favourite jagah hai. Anita Anand mazaaq mein kehti hain, jab bhi woh India ya Pakistan se kisi ko yahan laati hain, log diamond ke saamne ghusse mein badbadane lagte hain.",
+     "energy": "high",
+     "visual": {
+      "type": "stock",
+      "query": "tourists queue london",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "इंडिया कहता है: ये गोलकोंडा से निकला, ये हमारा है। उन्नीस सौ सैंतालीस के बाद से, इसे वापस माँगा जाता रहा है।",
+     "sub": "India kehta hai: yeh Golconda se nikla, yeh hamara hai. 1947 ke baad se, isay wapas maanga jata raha hai.",
+     "visual": {
+      "type": "stage",
+      "bg": "lot",
+      "mood": "day",
+      "studios": [
+       {
+        "name": "INDIA",
+        "color": "#e07b1a",
+        "x": 0.5,
+        "w": 520,
+        "h": 360,
+        "glow": true
+       }
+      ]
+     }
+    },
+    {
+     "say": "पाकिस्तान कहता है: ये आख़िरी बार लाहौर से गया। उन्नीस सौ छिहत्तर में, प्राइम मिनिस्टर ज़ुल्फ़िक़ार अली भुट्टो ने, ब्रिटेन को चिट्ठी लिख कर इसे वापस माँगा। बाद में लाहौर हाई कोर्ट में पिटीशन भी डाली गई।",
+     "sub": "Pakistan kehta hai: yeh aakhri baar Lahore se gaya. 1976 mein, Prime Minister Zulfikar Ali Bhutto ne, Britain ko chitthi likh kar isay wapas maanga. Baad mein Lahore High Court mein petition bhi daali gayi.",
+     "visual": {
+      "type": "stage",
+      "bg": "lot",
+      "mood": "dusk",
+      "studios": [
+       {
+        "name": "PAKISTAN",
+        "color": "#1f6f3a",
+        "x": 0.5,
+        "w": 560,
+        "h": 360,
+        "glow": true
+       }
+      ]
+     }
+    },
+    {
+     "say": "अफ़ग़ानिस्तान कहता है: ये अहमद शाह अब्दाली का था। सन दो हज़ार में, तालिबान ने भी इस पर दावा किया।",
+     "sub": "Afghanistan kehta hai: yeh Ahmad Shah Abdali ka tha. San 2000 mein, Taliban ne bhi is par daawa kiya.",
+     "visual": {
+      "type": "stage",
+      "bg": "lot",
+      "mood": "grey",
+      "studios": [
+       {
+        "name": "AFGHANISTAN",
+        "color": "#5a5f6b",
+        "x": 0.5,
+        "w": 600,
+        "h": 360,
+        "glow": true
+       }
+      ]
+     }
+    },
+    {
+     "say": "और ईरान कहता है: नादिर शाह इसे पर्शिया ले गया था। सिखों की एक बड़ी ऑर्गनाइज़ेशन, एस जी पी सी, भी कहती है, ये महाराजा रणजीत सिंह का था।",
+     "sub": "Aur Iran kehta hai: Nadir Shah isay Persia le gaya tha. Sikhon ki ek badi organization, SGPC, bhi kehti hai, yeh Maharaja Ranjit Singh ka tha.",
+     "visual": {
+      "type": "stage",
+      "bg": "lot",
+      "mood": "night",
+      "studios": [
+       {
+        "name": "IRAN",
+        "color": "#8a2e2e",
+        "x": 0.32,
+        "w": 400,
+        "h": 340,
+        "glow": true
+       },
+       {
+        "name": "SIKH SGPC",
+        "color": "#c07a1e",
+        "x": 0.72,
+        "w": 400,
+        "h": 340,
+        "at": 0.4,
+        "glow": true
+       }
+      ]
+     }
+    },
+    {
+     "say": "और ब्रिटेन? उसका कहना है, ये ट्रीटी के अंडर लीगली मिला। और इतने सारे दावे हैं, तो किसे दें?",
+     "sub": "Aur Britain? Us ka kehna hai, yeh treaty ke under legally mila. Aur itne saare daawe hain, to kisay dein?",
+     "visual": {
+      "type": "stock",
+      "query": "british parliament big ben",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "दो हज़ार सोलह में तो इंडिया में भी दो बातें आईं। पहले सरकार के वकील ने कोर्ट में कहा, ये गिफ़्ट था, चोरी नहीं। फिर सरकार ने कहा, नहीं, ये ज़बरदस्ती लिया गया था।",
+     "sub": "2016 mein to India mein bhi do baatein aayin. Pehle sarkar ke wakeel ne court mein kaha, yeh gift tha, chori nahi. Phir sarkar ne kaha, nahi, yeh zabardasti liya gaya tha.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "VERSION 1",
+        "small": "\"Gift tha\"",
+        "color": "yellow"
+       },
+       {
+        "big": "VERSION 2",
+        "small": "\"Zabardasti liya gaya\"",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "दो हज़ार तेईस में, किंग चार्ल्स की कोरोनेशन में, कोहिनूर इस्तेमाल नहीं हुआ। और टॉवर ऑफ़ लंदन में, अब इसे 'जीत की निशानी' बता कर दिखाया जाता है।",
+     "sub": "2023 mein, King Charles ki coronation mein, Koh-i-Noor istemal nahi hua. Aur Tower of London mein, ab isay 'jeet ki nishani' bata kar dikhaya jata hai.",
+     "text": "'SYMBOL OF CONQUEST'",
+     "visual": {
+      "type": "stock",
+      "query": "museum visitors looking at display",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "diamond rotating light reflections",
+   "look": "plain",
+   "chapter": "Aap ke hisaab se Koh-i-Noor kis ka hai?",
+   "music": "hype",
+   "tension": 0.2,
+   "fallback": {
+    "bg": "palace",
+    "mood": "night"
+   },
+   "lines": [
+    {
+     "say": "तो सोचिए। एक पत्थर, जो दिल्ली, ईरान, अफ़ग़ानिस्तान, लाहौर और लंदन, सब जगह घूम आया।",
+     "sub": "To sochiye. Ek patthar, jo Delhi, Iran, Afghanistan, Lahore aur London, sab jagah ghoom aaya.",
+     "energy": "calm"
+    },
+    {
+     "say": "राजा आए, राजा गए। लेकिन कोहिनूर वहीं का वहीं, चमकता रहा।",
+     "sub": "Raja aaye, raja gaye. Lekin Koh-i-Noor wahin ka wahin, chamakta raha.",
+     "energy": "high",
+     "sfx": [
+      "boom"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "palace",
+      "mood": "night",
+      "gem": {
+       "x": 0.5,
+       "y": 0.4,
+       "size": 260
+      },
+      "crowd": {
+       "type": [
+        "mughal",
+        "nadir",
+        "afghan_king",
+        "sikh_king",
+        "queen"
+       ],
+       "n": 5,
+       "x0": 0.1,
+       "x1": 0.9,
+       "y": 0.98,
+       "height": 340
+      }
+     }
+    },
+    {
+     "say": "अब आप बताइए: आपके हिसाब से कोहिनूर किस का है? इंडिया, पाकिस्तान, अफ़ग़ानिस्तान, ईरान, या ब्रिटेन? कमेंट्स में ज़रूर लिखिए।",
+     "sub": "Ab aap bataiye: aap ke hisaab se Koh-i-Noor kis ka hai? India, Pakistan, Afghanistan, Iran, ya Britain? Comments mein zaroor likhiye.",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "gamer_room",
+      "mood": "night",
+      "screen": {
+       "kind": "phone",
+       "title": "AAP KA VOTE?",
+       "title_color": "purple",
+       "x": 0.5,
+       "y": 0.56,
+       "w": 320,
+       "text": "India?\nPakistan?\nAfghanistan?\nIran?\nBritain?",
+       "size": 36
+      }
+     }
+    },
+    {
+     "say": "और ऐसी ही सच्ची कहानियों के लिए, चैनल को सब्सक्राइब कर लीजिए।",
+     "sub": "Aur aisi hi sachi kahaniyon ke liye, channel ko subscribe kar lijiye.",
+     "energy": "high",
+     "pause": 1.0,
+     "visual": {
+      "type": "stock",
+      "query": "night sky stars timelapse",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "night"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

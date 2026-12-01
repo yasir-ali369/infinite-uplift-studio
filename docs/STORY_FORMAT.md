@@ -38,7 +38,7 @@ At 1.25x, ~170-180 spoken words = 1 minute. Keep the video between 4 and 10 minu
 `labels` = `[{text, lon, lat, at, size, style}]`, `markers` = `[{name, lon, lat, at, kind: dot|star|burst, color, dx}]`,
 `arrows` = `[{from:[lon,lat], to:[lon,lat], at, dur, color, bend, width}]`. All `at` values are fractions (0-1) of the scene.
 
-**`stage`**: `bg` = `mountains|town|battle|field|hall|city|store|exchange|neon|neon_road|office|gamer_room|stage|lot|cinema|xmas_room`, `mood` = `day|dusk|night|battle|grey`, `fx` = `snow|smoke|flash|embers`,
+**`stage`**: `bg` = `mountains|town|battle|field|hall|city|store|exchange|neon|neon_road|office|gamer_room|stage|lot|cinema|xmas_room|palace`, `mood` = `day|dusk|night|battle|grey`, `fx` = `snow|smoke|flash|embers`,
 `flag` = `{x, at, colors, w, h}`, `chars` = `[{type, x, y, at, until, action: idle|talk|march|fear, x2, enter: left|right|up, flip, seed}]`.
 Character types: `priest, politician, soldier_hu, officer_hu, sich, student, villager_m, villager_f, soviet, diplomat`,
 `financier, fisk, president, broker` (1869 New York), `police_us, reporter, shopper_m, shopper_f, worker` (1960s/today).
@@ -85,3 +85,9 @@ Colors: `red, blue, yellow, green, teal, grey, white, black, ink, hungary, czech
 - `items`: one or a list of `{kind: bag|gift|letter|coin, n, from:[x,y], to:[x,y], at, until, size, spread, arc}` objects flying in one by one.
 - Characters: `santa`, `santa_tan` (old brown-coat Santa), `bishop` (St Nicholas), `sailor`, `poor_father`, `daughter`,
   `child_m`, `child_f` (use `height` ~260-280), `roman`, `reformer`, `poet`, `colonel`, `postal`, `soldier_union`.
+
+### History elements (Koh-i-Noor)
+- `gem`: `{x, y, size, cut: old|new, at, glow, recut, shrink_to, shrink_at}` glowing paper diamond (recut = old shape turns into oval while shrinking).
+- `items` kind `diamond` for a small flying diamond.
+- Background `palace` (paper Mughal-style hall). Characters: `mughal`, `nadir`, `afghan_king`, `shuja`, `begum`, `sikh_king`,
+  `boy_king`, `queen`, `redcoat`, `company_man`, `jeweller` (hats: `turban` with `turban` colour + `jewel`, `kulah`, `tiara`, `shako`).

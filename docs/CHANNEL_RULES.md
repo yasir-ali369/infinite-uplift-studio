@@ -73,6 +73,11 @@ question to the audience. Titles use curiosity ("Why...", "The day...", "Downfal
 
 ## Language and voice
 - Narration: **easy, modern Hindustani** (simple Hindi/Urdu that everyone understands).
+- **Casual everyday words + common English (owner, 2026-12-01, ALL videos):** write like people talk at home today.
+  Use common English words instead of hard Hindi/Urdu: south/north (not dakshin/junoob/uttar), history, war,
+  civil war, army, soldiers, record, deal, poem, scholars, volunteer, post office, average, famous, secret, etc.
+  No heavy words like riwayat, mukhalifat, razakarana, khana jangi, mojid, tareekhdaan, ausatan, pur-asrar.
+  Before every render, re-read the script once only for hard words and replace them.
   Replace any difficult Hindi or Urdu word with the common English word people actually use
   (e.g. "plan", "deal", "border", "army", "president", "attack"). No bookish words like
   "ख़ुदमुख़्तार", "मुनज़्ज़म", "तस्दीक़", "संगठित", "घोषित". Written in Devanagari in `say` so the voice

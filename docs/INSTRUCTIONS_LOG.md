@@ -57,3 +57,5 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 ## 2026-12-01
 - Next video 006: Santa Claus asal mein kaun tha (upload 25 Dec). Santa must look like Santa (red suit, white beard): public-domain folk figure, but no copy of Coca-Cola ads, no Rudolph design.
 - Add questions: why 25 December, why gifts, kids' letters to Santa, age kids stop believing.
+- Language for ALL videos: casual everyday Hindi/Urdu with common English words (south not dakshin/junoob, etc.). Easy script, no hard words. Santa (006) script simplified and re-rendered.
+- Next video 007: Koh-i-Noor (history), all claimant countries shown equally.

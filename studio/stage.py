@@ -418,6 +418,8 @@ def background_layers(kind, mood, seed=3):
         return _cinema(mood), []
     if kind == "xmas_room":
         return _xmas_room(mood), []
+    if kind == "palace":
+        return _palace(mood), []
     if kind == "neon":
         return _neon_sky(), [(_neon_skyline(int(W * 1.5), seed), 0.5),
                              (_traffic_layer(int(W * 2), "night", seed), 2.4)]
@@ -467,7 +469,7 @@ def _moon_stars(img, t, mood):
 def render_background(kind, mood, t, drift=1.0):
     sky, layers = background_layers(kind, mood)
     img = sky.copy()
-    if kind not in ("hall", "store", "exchange", "office", "gamer_room", "stage", "neon", "neon_road", "cinema", "xmas_room"):
+    if kind not in ("hall", "store", "exchange", "office", "gamer_room", "stage", "neon", "neon_road", "cinema", "xmas_room", "palace"):
         img = img.astype(np.uint8)
         _moon_stars(img, t, mood)
         img = img.astype(np.float32)
@@ -547,6 +549,18 @@ CHAR_STYLES = {
     "soldier_union": dict(coat=(44, 56, 104), hat="peaked", belt=(40, 34, 30)),
     "colonel": dict(coat=(64, 84, 120), tie=(30, 30, 36), hat="police", badge=True),
     "postal": dict(coat=(40, 80, 160), tie=(240, 240, 240), hat="cap", hair=(60, 40, 30), bag=(120, 80, 50)),
+    # Koh-i-Noor story (paper kings, generic looks)
+    "mughal": dict(coat=(236, 226, 196), long=True, hat="turban", turban=(250, 246, 236), jewel=True, beard=(40, 30, 26), belt=(200, 160, 60), collar=(200, 160, 60)),
+    "nadir": dict(coat=(150, 40, 40), long=True, hat="kulah", beard=(30, 24, 22), belt=(200, 160, 60), sword=True),
+    "afghan_king": dict(coat=(40, 90, 70), long=True, hat="turban", turban=(236, 226, 206), beard=(30, 24, 22), belt=(200, 160, 60)),
+    "shuja": dict(coat=(70, 60, 90), long=True, hat="turban", turban=(200, 190, 210), beard=(50, 40, 34)),
+    "begum": dict(coat=(140, 50, 90), skirt=(110, 40, 70), hair=(30, 24, 22), long_hair=True, collar=(200, 160, 60)),
+    "sikh_king": dict(coat=(236, 200, 80), long=True, hat="turban", turban=(240, 150, 40), jewel=True, beard=(236, 236, 230), belt=(150, 40, 40)),
+    "boy_king": dict(coat=(240, 236, 220), hat="turban", turban=(230, 130, 40), jewel=True, belt=(200, 160, 60)),
+    "queen": dict(coat=(40, 40, 60), skirt=(30, 30, 48), hair=(80, 60, 44), long_hair=True, hat="tiara", collar=(240, 240, 240)),
+    "redcoat": dict(coat=(180, 30, 36), hat="shako", belt=(240, 240, 240)),
+    "company_man": dict(coat=(40, 40, 48), vest=(220, 210, 190), hat="tophat", hair=(120, 100, 80), beard=(120, 100, 80)),
+    "jeweller": dict(coat=(90, 80, 70), vest=(200, 190, 170), hat="none", hair=(120, 110, 100), glasses=True),
     # ORIGINAL paper superheroes (owner rule: never a real company's hero)
     "hero_a": dict(coat=(20, 140, 140), hat="none", hair=(30, 24, 20), cape=(232, 122, 40), mask=(232, 122, 40), belt=(238, 190, 52)),
     "hero_b": dict(coat=(110, 60, 150), hat="none", hair=(60, 40, 30), cape=(236, 186, 52), mask=(236, 186, 52), belt=(60, 40, 90)),
@@ -717,6 +731,23 @@ def character_sprite(kind, height=440, seed=0):
         d.rectangle(P((-50, 66), (50, 80)), fill=(150, 130, 100))
         d.rounded_rectangle(P((-58, 74), (-40, 120)), radius=int(6 * s), fill=(150, 130, 100))
         d.rounded_rectangle(P((40, 74), (58, 120)), radius=int(6 * s), fill=(150, 130, 100))
+    elif hat == "turban":
+        tc = st.get("turban", (236, 226, 206))
+        d.ellipse(P((-56, 22), (56, 96)), fill=tc, outline=_outline(tc), width=lw)
+        for k in range(3):
+            d.arc(P((-52, 30 + k * 12), (52, 92 + k * 6)), 200, 340, fill=_outline(tc), width=int(3 * s))
+        if st.get("jewel"):
+            d.ellipse(P((-12, 36), (12, 60)), fill=(230, 240, 255), outline=(200, 160, 60), width=int(4 * s))
+            d.line(P((0, 36), (8, 4)), fill=(250, 250, 250), width=int(5 * s))
+    elif hat == "kulah":
+        d.polygon(P((-44, 70), (44, 70), (30, -10), (0, -30), (-30, -10)), fill=(40, 30, 30), outline=(200, 160, 60), width=lw)
+        d.rounded_rectangle(P((-50, 58), (50, 78)), radius=int(8 * s), fill=(200, 160, 60))
+    elif hat == "tiara":
+        d.polygon(P((-36, 54), (36, 54), (30, 30), (16, 44), (0, 22), (-16, 44), (-30, 30)), fill=(230, 200, 80), outline=(160, 120, 30))
+    elif hat == "shako":
+        d.rectangle(P((-36, 6), (36, 64)), fill=(24, 24, 30))
+        d.rectangle(P((-42, 58), (42, 70)), fill=(24, 24, 30))
+        d.ellipse(P((-8, 14), (8, 30)), fill=(230, 200, 80))
     elif hat == "pagri":
         d.ellipse(P((-52, 34), (52, 92)), fill=(230, 220, 200))
         for k in range(3):
@@ -998,6 +1029,8 @@ def render_stage(scene, t, dur):
         draw_namecards(img, scene["namecard"], t, p, dur)
     if scene.get("sleigh"):
         draw_sleigh(img, scene["sleigh"], t, p, dur)
+    if scene.get("gem"):
+        draw_gem(img, scene["gem"], t, p, dur)
     if scene.get("items"):
         for it in (scene["items"] if isinstance(scene["items"], list) else [scene["items"]]):
             draw_items(img, it, t, p, dur)
@@ -1474,6 +1507,9 @@ def _item_sprite(kind, size):
         d.rectangle([s * 0.05, s * 0.25, s * 0.95, s * 0.8], fill=(250, 246, 236), outline=(120, 110, 100), width=max(1, s // 30))
         d.line([(s * 0.05, s * 0.25), (s * 0.5, s * 0.55), (s * 0.95, s * 0.25)], fill=(120, 110, 100), width=max(1, s // 30))
         d.rectangle([s * 0.72, s * 0.3, s * 0.88, s * 0.46], fill=(200, 40, 40))
+    elif kind == "diamond":
+        d.polygon([(s * 0.2, s * 0.35), (s * 0.35, s * 0.2), (s * 0.65, s * 0.2), (s * 0.8, s * 0.35), (s * 0.5, s * 0.85)], fill=(214, 232, 250), outline=(120, 150, 190))
+        d.line([(s * 0.2, s * 0.35), (s * 0.8, s * 0.35)], fill=(160, 190, 225), width=max(1, s // 30))
     else:  # coin
         d.ellipse([s * 0.1, s * 0.1, s * 0.9, s * 0.9], fill=(240, 196, 60), outline=(170, 130, 30), width=max(1, s // 16))
     return pil_to_rgba(img)
@@ -1496,3 +1532,88 @@ def draw_items(img, it, t, p, dur):
         y = lerp(y0, y1 + offs[i, 1], k) - math.sin(math.pi * k) * it.get("arc", 0.1)
         spr = _item_sprite(it.get("kind", "gift"), it.get("size", 110) + (i % 4 if it.get("kind") == "gift" else 0))
         alpha_blit(img, spr, W * x - spr.shape[1] / 2, H * y - spr.shape[0] / 2)
+
+
+# --------------------------------------------------------------------------
+# Gem (Koh-i-Noor video): a glowing paper diamond that can shrink (recut).
+# --------------------------------------------------------------------------
+@lru_cache(maxsize=8)
+def _gem_sprite(size, cut):
+    s = px(size)
+    img = Image.new("RGBA", (s, s), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    if cut == "old":   # rough, flat, uneven (pre-1852)
+        pts = [(0.18, 0.38), (0.4, 0.2), (0.72, 0.22), (0.86, 0.42), (0.78, 0.74), (0.5, 0.86), (0.24, 0.72)]
+    else:              # oval brilliant
+        pts = [(0.5 + 0.36 * math.cos(a), 0.5 + 0.28 * math.sin(a)) for a in np.linspace(0, 2 * math.pi, 18, endpoint=False)]
+    P2 = [(x * s, y * s) for x, y in pts]
+    d.polygon(P2, fill=(214, 232, 250), outline=(120, 150, 190))
+    c = (s * 0.5, s * 0.5)
+    for i, p in enumerate(P2):
+        d.line([c, p], fill=(160, 190, 225), width=max(1, s // 90))
+        if i % 2 == 0:
+            q = P2[(i + 1) % len(P2)]
+            d.polygon([c, p, q], fill=(236, 246, 255))
+    d.ellipse([s * 0.4, s * 0.4, s * 0.6, s * 0.6], fill=(255, 255, 255))
+    return pil_to_rgba(img)
+
+
+def draw_gem(img, g, t, p, dur):
+    """{"x": .5, "y": .55, "size": 300, "cut": "old|new", "at": 0, "shrink_to": .6, "shrink_at": .4, "glow": true}"""
+    at = g.get("at", 0.0)
+    if p < at:
+        return
+    local = (p - at) * dur
+    k = ease_out(min(1.0, local / 0.4))
+    sc = 1.0
+    if g.get("shrink_to") and p > g.get("shrink_at", 0.5):
+        sc = lerp(1.0, g["shrink_to"], min(1.0, (p - g.get("shrink_at", 0.5)) * dur / 1.2))
+    cut = g.get("cut", "new")
+    if g.get("recut") and p > g.get("shrink_at", 0.5) + 0.05:
+        cut = "new"
+    spr = _gem_sprite(int(g.get("size", 300)), cut)
+    size = max(4, int(spr.shape[1] * sc * (0.5 + 0.5 * k)))
+    spr = cv2.resize(spr, (size, size))
+    cx, cy = W * g.get("x", 0.5), H * g.get("y", 0.55) + math.sin(t * 2) * px(6)
+    if g.get("glow", True):
+        glow = np.zeros_like(img)
+        pulse = 0.6 + 0.4 * math.sin(t * 4)
+        cv2.circle(glow, (int(cx), int(cy)), int(size * 0.55), (180, 220, 255), -1)
+        img[:] = np.clip(img.astype(np.int16) + (cv2.GaussianBlur(glow, (0, 0), size * 0.25 + 1) * 0.55 * pulse).astype(np.int16), 0, 255).astype(np.uint8)
+    alpha_blit(img, spr, cx - size / 2, cy - size / 2)
+    for i in range(4):   # twinkles
+        a = t * 1.3 + i * 1.6
+        r = size * 0.45
+        tx, ty = cx + math.cos(a) * r, cy + math.sin(a * 1.3) * r * 0.7
+        L = px(14) * (0.5 + 0.5 * math.sin(t * 6 + i))
+        cv2.line(img, (int(tx - L), int(ty)), (int(tx + L), int(ty)), (255, 255, 255), max(1, px(3)), cv2.LINE_AA)
+        cv2.line(img, (int(tx), int(ty - L)), (int(tx), int(ty + L)), (255, 255, 255), max(1, px(3)), cv2.LINE_AA)
+
+
+def _palace(mood):
+    """Paper Mughal-style hall: marble wall, scalloped arches, carpet, raised throne under a canopy."""
+    night = mood in ("night", "dusk", "grey")
+    wall = (196, 180, 156) if night else (236, 226, 206)
+    img = Image.new("RGB", (W, H), wall)
+    d = ImageDraw.Draw(img, "RGBA")
+    shade = tuple(int(c * 0.72) for c in wall)
+    for k in range(6):
+        x0 = W * (0.02 + k * 0.165)
+        x1 = x0 + W * 0.13
+        d.rectangle([x0, H * 0.24, x1, H * 0.72], fill=shade)
+        r = (x1 - x0) / 2
+        for j in range(5):   # scalloped top
+            cx = x0 + (j + 0.5) * (x1 - x0) / 5
+            d.ellipse([cx - r / 5, H * 0.24 - r / 5, cx + r / 5, H * 0.24 + r / 5], fill=shade)
+        d.pieslice([x0, H * 0.24 - r, x1, H * 0.24 + r], 180, 360, fill=shade)
+        d.rectangle([x0 + px(8), H * 0.24, x1 - px(8), H * 0.72], outline=(200, 160, 60), width=px(3))
+    d.rectangle([0, H * 0.72, W, H], fill=(140, 34, 40) if not night else (100, 24, 30))
+    for x in range(0, W, px(120)):
+        d.polygon([(x, H * 0.86), (x + px(60), H * 0.8), (x + px(120), H * 0.86), (x + px(60), H * 0.92)], outline=(220, 180, 70), fill=None)
+    d.rectangle([0, H * 0.71, W, H * 0.735], fill=(200, 160, 60))
+    if night:
+        for k in range(8):
+            x = W * (0.06 + k * 0.125)
+            d.ellipse([x - px(40), H * 0.12 - px(40), x + px(40), H * 0.12 + px(40)], fill=(255, 210, 120, 60))
+            d.polygon([(x - px(10), H * 0.12), (x + px(10), H * 0.12), (x, H * 0.09)], fill=(255, 220, 140))
+    return np.array(img.convert("RGB")).astype(np.float32)

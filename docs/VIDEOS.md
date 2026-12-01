@@ -11,7 +11,8 @@ Every video has its own folder in `stories/` (script + visuals in `story.json`).
 | 004 | `stories/004-galwan-valley-ki-raat` | Galwan Valley clash 2020 (film Maatrubhumi, 4 Dec 2026) | History | Rendered (52% stock) |
 | 005 | `stories/005-marvel-diwaliya-se-billions` | Marvel: bankruptcy (1996) to $4B, Avengers: Doomsday | Facts and Figures | Rendered (43% stock) |
 | 006 | `stories/006-santa-claus-asal-mein-kaun-tha` | Santa Claus: St Nicholas, Bari 1087, 25 Dec, Coca-Cola myth, letters | Facts and Figures | Rendered (46% stock) |
+| 007 | `stories/007-koh-i-noor-ki-kahani` | Koh-i-Noor: Mughals, Nadir Shah, Ranjit Singh, Duleep Singh, claims today | History | Rendered (46% stock) |
 
-**Upload schedule (Fridays):** 4 Dec: 003 GTA 6 · 11 Dec: 004 Galwan · 18 Dec: 005 Marvel · 25 Dec: 006 Santa Claus
+**Upload schedule (Fridays):** 4 Dec: 003 GTA 6 · 11 Dec: 004 Galwan · 18 Dec: 005 Marvel · 25 Dec: 006 Santa Claus · next free Friday (1 Jan): 007 Koh-i-Noor
 
 Update this table with every new video.
