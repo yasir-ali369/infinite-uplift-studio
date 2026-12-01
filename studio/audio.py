@@ -38,14 +38,14 @@ def speak(text, voice, rate="+0%", pitch="+0Hz"):
     path = os.path.join(CACHE, key + ".mp3")
     if not (os.path.exists(path) and os.path.getsize(path) > 0):
         last = None
-        for attempt in range(5):
+        for attempt in range(8):
             try:
                 asyncio.run(_tts(text, voice, rate, pitch, path))
                 if os.path.getsize(path) > 0:
                     break
             except Exception as e:  # network hiccups happen; retry
                 last = e
-                time.sleep(2 + attempt * 3)
+                time.sleep(3 + attempt * 5)
         else:
             raise RuntimeError(f"TTS failed for line: {text[:60]}... ({last})")
     a = decode(path)

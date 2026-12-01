@@ -326,7 +326,7 @@
      }
     },
     {
-     "say": "जो बात पक्की है, वो ये कि ये डायमंड मुग़लों के ख़ज़ाने में था। और शाहजहाँ के मशहूर मोर वाले तख़्त, तख़्त-ए-ताउस में लगा था।",
+     "say": "जो बात पक्की है, वो ये कि ये डायमंड मुग़लों के ख़ज़ाने में था। और शाहजहाँ के मशहूर मोर वाले तख़्त, तख़्ते ताउस में लगा था।",
      "sub": "Jo baat pakki hai, woh yeh ke yeh diamond Mughalon ke khazane mein tha. Aur Shah Jahan ke mashhoor mor wale takht, Takht-e-Taus mein laga tha.",
      "text": "TAKHT-E-TAUS",
      "visual": {
@@ -476,7 +476,7 @@
      }
     },
     {
-     "say": "तख़्त-ए-ताउस भी गया, और उसके साथ, ये डायमंड भी।",
+     "say": "तख़्ते ताउस भी गया, और उसके साथ, ये डायमंड भी।",
      "sub": "Takht-e-Taus bhi gaya, aur us ke saath, yeh diamond bhi.",
      "sfx": [
       "whoosh"
@@ -493,7 +493,7 @@
      }
     },
     {
-     "say": "और कोहिनूर अकेला नहीं गया। उसके साथ दरिया-ए-नूर नाम का एक और बड़ा डायमंड भी गया, जो आज भी ईरान के शाही ख़ज़ाने में है।",
+     "say": "और कोहिनूर अकेला नहीं गया। उसके साथ दरिया ए नूर नाम का एक और बड़ा डायमंड भी गया, जो आज भी ईरान के शाही ख़ज़ाने में है।",
      "sub": "Aur Koh-i-Noor akela nahi gaya. Us ke saath Daria-i-Noor naam ka ek aur bada diamond bhi gaya, jo aaj bhi Iran ke shahi khazane mein hai.",
      "sfx": [
       "ding"
@@ -565,7 +565,7 @@
      }
     },
     {
-     "say": "लेकिन ध्यान रहे, ये पगड़ी वाली बात सिर्फ़ एक कहानी है। इसका कोई पक्का सबूत नहीं। पक्का रिकॉर्ड बस इतना है, कि नादिर शाह के इतिहासकार ने, ये डायमंड तख़्त-ए-ताउस में लगा देखा।",
+     "say": "लेकिन ध्यान रहे, ये पगड़ी वाली बात सिर्फ़ एक कहानी है। इसका कोई पक्का सबूत नहीं। पक्का रिकॉर्ड बस इतना है, कि नादिर शाह के इतिहासकार ने, ये डायमंड तख़्ते ताउस में लगा देखा।",
      "sub": "Lekin dhyaan rahe, yeh pagri wali baat sirf ek kahani hai. Is ka koi pakka saboot nahi. Pakka record bas itna hai, ke Nadir Shah ke historian ne, yeh diamond Takht-e-Taus mein laga dekha.",
      "energy": "calm",
      "visual": {
