@@ -35,6 +35,13 @@ jobs:
           python-version: "3.12"
           cache: pip
 
+      - name: Restore voice cache (saves TTS calls on re-runs)
+        uses: actions/cache@v4
+        with:
+          path: .cache/tts
+          key: tts-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: tts-
+
       - name: Install ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
@@ -70,18 +77,22 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
+          failed=""
           for s in ${{ steps.pick.outputs.list }}; do
             echo "::group::Render $s"
-            python -m studio.render "stories/$s"
+            python -m studio.render "stories/$s" || { failed="$failed $s"; rm -rf "output/$s"; }
             echo "::endgroup::"
           done
+          echo "failed=$failed" >> "$GITHUB_ENV"
+          if [ -n "$failed" ]; then echo "::warning::Render failed for:$failed (others are still published)"; fi
 
       - name: Publish to Videos (Releases)
-        if: steps.pick.outputs.list != ''
+        if: always() && steps.pick.outputs.list != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           for d in output/*/; do
+            [ -f "$d$(basename "$d").mp4" ] || continue
             s=$(basename "$d")
             tag="video-$s-$(date -u +%Y%m%d-%H%M)"
             gh release create "$tag" "$d$s.mp4" "$d/thumbnail.jpg" "$d/subtitles.srt" "$d/upload.txt" \
@@ -92,7 +103,7 @@ jobs:
           done
 
       - name: Delete oldest videos beyond limit
-        if: steps.pick.outputs.list != ''
+        if: always() && steps.pick.outputs.list != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -102,3 +113,8 @@ jobs:
             echo "Deleting old video $tag"
             gh release delete "$tag" --yes --cleanup-tag
           done
+
+      - name: Fail the run if any story failed
+        if: always()
+        run: |
+          if [ -n "${failed:-}" ]; then echo "Failed:$failed"; exit 1; fi

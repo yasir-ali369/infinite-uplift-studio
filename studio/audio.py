@@ -42,10 +42,11 @@ def speak(text, voice, rate="+0%", pitch="+0Hz"):
             try:
                 asyncio.run(_tts(text, voice, rate, pitch, path))
                 if os.path.getsize(path) > 0:
+                    time.sleep(0.8)   # be gentle with the TTS service (it drops connections when rushed)
                     break
             except Exception as e:  # network hiccups happen; retry
                 last = e
-                time.sleep(3 + attempt * 5)
+                time.sleep(5 + attempt * 10)
         else:
             raise RuntimeError(f"TTS failed for line: {text[:60]}... ({last})")
     a = decode(path)
