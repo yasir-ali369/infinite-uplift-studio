@@ -800,7 +800,7 @@
      "energy": "calm",
      "visual": {
       "type": "stock",
-      "query": "winter sunrise snow field",
+      "query": "sunrise over snowy mountains",
       "kind": "video",
       "look": "plain",
       "fallback": {
@@ -1054,7 +1054,7 @@
      "text": "23 DEC 1823",
      "visual": {
       "type": "stock",
-      "query": "vintage newspaper printing",
+      "query": "old printing press machine",
       "kind": "video",
       "look": "plain",
       "fallback": {
