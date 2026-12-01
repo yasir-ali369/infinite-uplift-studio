@@ -53,3 +53,7 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - Next video 005: Marvel, bankruptcy to billions, before Avengers: Doomsday (India 17 Dec, worldwide 18 Dec).
 - No logos: write the company/hero NAME big on a plain colour background instead. No lookalike heroes, no actor photos.
 - Upload schedule (one video every Friday): 4 Dec = GTA 6 (003), 11 Dec = Galwan (004), 18 Dec = Marvel (005).
+
+## 2026-12-01
+- Next video 006: Santa Claus asal mein kaun tha (upload 25 Dec). Santa must look like Santa (red suit, white beard): public-domain folk figure, but no copy of Coca-Cola ads, no Rudolph design.
+- Add questions: why 25 December, why gifts, kids' letters to Santa, age kids stop believing.

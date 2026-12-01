@@ -117,6 +117,9 @@ question to the audience. Titles use curiosity ("Why...", "The day...", "Downfal
   Instead: the NAME in big text on a plain colour card (`namecard`), paper studio buildings with the name
   (`studios`), name cards moving between studios (`transfer`), original paper heroes (`hero_a/b/c`) and
   silhouettes with a name label (`shadow_gold`). Never a costume pattern (e.g. red + web) behind a name.
+- **Public-domain figures look like themselves (owner, 2026-12-01):** folk/historical figures (Santa, St Nicholas,
+  Sinterklaas) must look like the real thing (classic red suit, white beard, bishop robes). Still never copy a
+  company's version of them (e.g. Coca-Cola Santa ads, Rudolph's trademark design).
 
 ## Visual variety rules (owner, 2026-11-30, after video 003)
 - **Every sentence (line) gets a NEW visual**: a new animation setup OR a new stock clip. Never keep the same

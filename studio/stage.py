@@ -416,6 +416,8 @@ def background_layers(kind, mood, seed=3):
         return _lot(mood), []
     if kind == "cinema":
         return _cinema(mood), []
+    if kind == "xmas_room":
+        return _xmas_room(mood), []
     if kind == "neon":
         return _neon_sky(), [(_neon_skyline(int(W * 1.5), seed), 0.5),
                              (_traffic_layer(int(W * 2), "night", seed), 2.4)]
@@ -465,7 +467,7 @@ def _moon_stars(img, t, mood):
 def render_background(kind, mood, t, drift=1.0):
     sky, layers = background_layers(kind, mood)
     img = sky.copy()
-    if kind not in ("hall", "store", "exchange", "office", "gamer_room", "stage", "neon", "neon_road", "cinema"):
+    if kind not in ("hall", "store", "exchange", "office", "gamer_room", "stage", "neon", "neon_road", "cinema", "xmas_room"):
         img = img.astype(np.uint8)
         _moon_stars(img, t, mood)
         img = img.astype(np.float32)
@@ -530,6 +532,21 @@ CHAR_STYLES = {
     "film_boss": dict(coat=(26, 34, 60), tie=(40, 40, 40), hat="none", hair=(200, 200, 200), glasses=True),
     "tech_ceo": dict(coat=(18, 18, 20), hat="none", hair=(120, 110, 100), glasses=True),
     "capper": dict(coat=(50, 50, 56), hat="cap", hair=(40, 30, 26), glasses=True),
+    # Christmas / Santa story (public-domain folk figures, own paper style)
+    "santa": dict(coat=(196, 36, 40), hat="santa", beard=(250, 250, 248), big_beard=True, belt=(24, 22, 26), fur=(250, 250, 248), boots=True),
+    "santa_tan": dict(coat=(140, 100, 64), hat="furcap", beard=(250, 250, 248), big_beard=True, belt=(60, 40, 30), fur=(236, 226, 206), boots=True),
+    "bishop": dict(coat=(168, 36, 44), long=True, hat="mitre", beard=(240, 240, 236), big_beard=True, collar=(240, 226, 170), staff=True),
+    "sailor": dict(coat=(40, 58, 104), hat="sailor", beard=(60, 44, 34), hair=(60, 44, 34)),
+    "poor_father": dict(coat=(116, 100, 80), long=True, hat="none", hair=(150, 146, 140), beard=(150, 146, 140)),
+    "daughter": dict(coat=(150, 120, 160), skirt=(110, 84, 120), hair=(60, 40, 30), long_hair=True),
+    "child_m": dict(coat=(40, 120, 180), hat="none", hair=(50, 36, 28)),
+    "child_f": dict(coat=(220, 110, 140), skirt=(170, 70, 100), hair=(70, 46, 30), long_hair=True),
+    "roman": dict(coat=(236, 230, 214), long=True, hat="none", hair=(60, 50, 40), collar=(160, 40, 40)),
+    "reformer": dict(coat=(28, 26, 30), long=True, hat="beret", hair=(70, 50, 40), collar=(240, 240, 240)),
+    "poet": dict(coat=(50, 70, 60), tie=(240, 240, 236), hat="none", hair=(150, 146, 140)),
+    "soldier_union": dict(coat=(44, 56, 104), hat="peaked", belt=(40, 34, 30)),
+    "colonel": dict(coat=(64, 84, 120), tie=(30, 30, 36), hat="police", badge=True),
+    "postal": dict(coat=(40, 80, 160), tie=(240, 240, 240), hat="cap", hair=(60, 40, 30), bag=(120, 80, 50)),
     # ORIGINAL paper superheroes (owner rule: never a real company's hero)
     "hero_a": dict(coat=(20, 140, 140), hat="none", hair=(30, 24, 20), cape=(232, 122, 40), mask=(232, 122, 40), belt=(238, 190, 52)),
     "hero_b": dict(coat=(110, 60, 150), hat="none", hair=(60, 40, 30), cape=(236, 186, 52), mask=(236, 186, 52), belt=(60, 40, 90)),
@@ -614,6 +631,18 @@ def character_sprite(kind, height=440, seed=0):
         b = st["bag"]
         d.arc(P((62, 270), (96, 320)), 180, 360, fill=_outline(b), width=int(5 * s))
         d.rectangle(P((56, 296), (104, 360)), fill=b, outline=_outline(b), width=lw)
+    if st.get("fur"):
+        fc = st["fur"]
+        d.rectangle(P((-62, 300), (62, 318)), fill=fc)
+        d.rectangle(P((-8, 152), (8, 300)), fill=fc)
+        d.ellipse(P((-94, 280), (-64, 296)), fill=fc)
+        d.ellipse(P((64, 280), (94, 296)), fill=fc)
+    if st.get("boots"):
+        d.rounded_rectangle(P((-50, 430), (-6, 462)), radius=int(8 * s), fill=(24, 22, 26))
+        d.rounded_rectangle(P((6, 430), (50, 462)), radius=int(8 * s), fill=(24, 22, 26))
+    if st.get("staff"):
+        d.line(P((-100, 300), (-100, 20)), fill=(200, 160, 60), width=int(9 * s))
+        d.arc(P((-130, 0), (-80, 50)), 180, 360, fill=(200, 160, 60), width=int(9 * s))
     if st.get("badge"):
         d.polygon(P((-36, 180), (-22, 180), (-22, 196), (-29, 204), (-36, 196)), fill=(238, 190, 52))
     if st.get("tag"):
@@ -641,6 +670,11 @@ def character_sprite(kind, height=440, seed=0):
         d.ellipse(P((-12, 112), (12, 122)), fill=(150, 90, 80))
     else:
         d.line(P((-10, 120), (10, 120)), fill=(150, 80, 70), width=int(4 * s))
+    if st.get("big_beard"):
+        bc = st["beard"]
+        d.polygon(P((-46, 96), (46, 96), (44, 160), (20, 205), (0, 214), (-20, 205), (-44, 160)), fill=bc, outline=_outline(bc), width=lw)
+        d.polygon(P((-26, 108), (0, 102), (26, 108), (14, 118), (-14, 118)), fill=bc)
+        d.ellipse(P((-10, 112), (10, 122)), fill=(170, 80, 80))
     if st.get("mustache"):
         d.polygon(P((-20, 108), (20, 108), (14, 116), (-14, 116)), fill=(60, 44, 36))
     if st.get("hair") and st.get("hat", "none") == "none":
@@ -699,6 +733,23 @@ def character_sprite(kind, height=440, seed=0):
         d.rectangle(P((-40, 46), (40, 66)), fill=(24, 24, 30))
         d.chord(P((-32, 58), (32, 80)), 0, 180, fill=(14, 14, 16))
         d.ellipse(P((-7, 40), (7, 54)), fill=(238, 190, 52))
+    elif hat == "santa":
+        d.polygon(P((-46, 66), (46, 66), (20, 10), (70, 30), (84, 52)), fill=(196, 36, 40), outline=_outline((196, 36, 40)), width=lw)
+        d.rounded_rectangle(P((-52, 56), (52, 80)), radius=int(10 * s), fill=(250, 250, 248))
+        d.ellipse(P((74, 40), (100, 66)), fill=(250, 250, 248))
+    elif hat == "furcap":
+        d.chord(P((-48, 26), (48, 100)), 180, 360, fill=(110, 76, 50))
+        d.rounded_rectangle(P((-52, 56), (52, 76)), radius=int(10 * s), fill=(236, 226, 206))
+    elif hat == "mitre":
+        d.polygon(P((-38, 70), (38, 70), (34, 10), (0, -34), (-34, 10)), fill=(244, 238, 224), outline=(200, 160, 60), width=lw)
+        d.line(P((0, -30), (0, 68)), fill=(200, 160, 60), width=int(7 * s))
+        d.line(P((-30, 30), (30, 30)), fill=(200, 160, 60), width=int(7 * s))
+    elif hat == "sailor":
+        d.ellipse(P((-48, 46), (48, 70)), fill=(240, 240, 240))
+        d.rectangle(P((-36, 40), (36, 62)), fill=(240, 240, 240))
+        d.rectangle(P((-36, 56), (36, 64)), fill=(30, 40, 80))
+    elif hat == "beret":
+        d.ellipse(P((-52, 34), (52, 70)), fill=(24, 22, 26))
     elif hat == "pilotka":
         d.polygon(P((-44, 66), (44, 66), (30, 40), (-30, 40)), fill=(110, 100, 70))
         d.ellipse(P((-6, 46), (6, 58)), fill=(200, 40, 40))
@@ -945,6 +996,11 @@ def render_stage(scene, t, dur):
         draw_chase(img, scene["chase"], t, p, dur)
     if scene.get("namecard"):
         draw_namecards(img, scene["namecard"], t, p, dur)
+    if scene.get("sleigh"):
+        draw_sleigh(img, scene["sleigh"], t, p, dur)
+    if scene.get("items"):
+        for it in (scene["items"] if isinstance(scene["items"], list) else [scene["items"]]):
+            draw_items(img, it, t, p, dur)
     if scene.get("transfer"):
         draw_transfers(img, scene["transfer"], t, p, dur)
     if "snow" in fx:
@@ -1300,3 +1356,143 @@ def draw_book(img, b, t, p, dur):
     M = cv2.getRotationMatrix2D((spr.shape[1] / 2, spr.shape[0] / 2), ang, 0.5 + 0.5 * k)
     spr = cv2.warpAffine(spr, M, (spr.shape[1], spr.shape[0]))
     alpha_blit(img, spr, W * b.get("x", 0.5) - spr.shape[1] / 2, H * b.get("y", 0.56) - spr.shape[0] / 2)
+
+
+# --------------------------------------------------------------------------
+# Christmas elements (Santa video): cosy room, flying sleigh, flying items.
+# Generic designs only (no film/ad character, plain brown reindeer).
+# --------------------------------------------------------------------------
+def _xmas_room(mood):
+    """Living room: wall, window with snow, fireplace with fire glow, stockings, tree."""
+    night = mood in ("night", "dusk", "grey")
+    wall = (120, 58, 52) if night else (176, 96, 80)
+    img = Image.new("RGB", (W, H), wall)
+    d = ImageDraw.Draw(img, "RGBA")
+    for x in range(0, W, px(90)):
+        d.rectangle([x, 0, x + px(45), H * 0.78], fill=tuple(max(0, c - 10) for c in wall))
+    d.rectangle([0, H * 0.78, W, H], fill=(96, 66, 44))
+    for x in range(0, W, px(160)):
+        d.line([(x, H * 0.78), (x - px(80), H)], fill=(80, 54, 36), width=px(4))
+    # window
+    wx0, wy0, wx1, wy1 = W * 0.06, H * 0.14, W * 0.26, H * 0.5
+    d.rectangle([wx0, wy0, wx1, wy1], fill=(24, 34, 64) if night else (150, 190, 230), outline=(240, 232, 214), width=px(14))
+    d.line([((wx0 + wx1) / 2, wy0), ((wx0 + wx1) / 2, wy1)], fill=(240, 232, 214), width=px(8))
+    d.line([(wx0, (wy0 + wy1) / 2), (wx1, (wy0 + wy1) / 2)], fill=(240, 232, 214), width=px(8))
+    # fireplace
+    fx0, fx1 = W * 0.38, W * 0.62
+    d.rectangle([fx0 - px(30), H * 0.36, fx1 + px(30), H * 0.42], fill=(240, 232, 214))
+    d.rectangle([fx0, H * 0.42, fx1, H * 0.78], fill=(150, 80, 60))
+    for r in range(8):
+        for c in range(6):
+            x = fx0 + (fx1 - fx0) * c / 6 + (r % 2) * px(30)
+            d.rectangle([x, H * (0.42 + r * 0.045), x + (fx1 - fx0) / 6 - px(4), H * (0.42 + r * 0.045) + px(40)], outline=(120, 60, 46), width=px(2))
+    d.rectangle([W * 0.43, H * 0.56, W * 0.57, H * 0.78], fill=(30, 20, 18))
+    d.polygon([(W * 0.45, H * 0.78), (W * 0.48, H * 0.62), (W * 0.5, H * 0.7), (W * 0.52, H * 0.6), (W * 0.55, H * 0.78)], fill=(250, 160, 40))
+    d.polygon([(W * 0.47, H * 0.78), (W * 0.5, H * 0.66), (W * 0.53, H * 0.78)], fill=(255, 220, 90))
+    # stockings on the mantel
+    for k, col in enumerate([(200, 40, 40), (40, 130, 80), (200, 40, 40)]):
+        x = W * (0.42 + k * 0.08)
+        d.rectangle([x, H * 0.42, x + px(40), H * 0.52], fill=col)
+        d.ellipse([x - px(10), H * 0.5, x + px(55), H * 0.56], fill=col)
+        d.rectangle([x - px(4), H * 0.42, x + px(44), H * 0.445], fill=(250, 250, 248))
+    # tree
+    tx = W * 0.84
+    for i, (w, y) in enumerate([(0.13, 0.74), (0.105, 0.6), (0.08, 0.47), (0.055, 0.35)]):
+        d.polygon([(tx - W * w, H * y), (tx + W * w, H * y), (tx, H * (y - 0.2))], fill=(34, 110, 60), outline=(20, 70, 40))
+    d.rectangle([tx - px(26), H * 0.74, tx + px(26), H * 0.8], fill=(100, 60, 40))
+    d.polygon([(tx, H * 0.1), (tx + px(18), H * 0.15), (tx, H * 0.2), (tx - px(18), H * 0.15)], fill=(250, 210, 60))
+    return np.array(img.convert("RGB")).astype(np.float32)
+
+
+@lru_cache(maxsize=4)
+def _sleigh_sprite(n, size):
+    w = px(size * (1.0 + 0.55 * n))
+    h = px(size * 0.7)
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    u = px(size) / 100.0
+    # sleigh (left/back)
+    d.polygon([(10 * u, 20 * u), (90 * u, 20 * u), (96 * u, 50 * u), (14 * u, 50 * u)], fill=(170, 30, 36), outline=(90, 16, 20))
+    d.rectangle([20 * u, 8 * u, 50 * u, 22 * u], fill=(120, 80, 50))
+    d.ellipse([30 * u, 0, 56 * u, 16 * u], fill=(196, 36, 40))
+    d.arc([0, 44 * u, 110 * u, 66 * u], 0, 180, fill=(220, 180, 60), width=max(2, int(4 * u)))
+    # reindeer (generic brown, no glowing nose)
+    for k in range(n):
+        x = (110 + k * 55) * u
+        d.ellipse([x, 22 * u, x + 42 * u, 40 * u], fill=(130, 90, 56))
+        for lx in (6, 14, 28, 36):
+            d.line([(x + lx * u, 36 * u), (x + (lx - 4) * u, 52 * u)], fill=(90, 60, 36), width=max(2, int(4 * u)))
+        d.line([(x + 36 * u, 26 * u), (x + 46 * u, 12 * u)], fill=(130, 90, 56), width=max(2, int(7 * u)))
+        d.ellipse([x + 40 * u, 4 * u, x + 56 * u, 18 * u], fill=(130, 90, 56))
+        d.line([(x + 46 * u, 6 * u), (x + 40 * u, -6 * u)], fill=(200, 170, 120), width=max(2, int(3 * u)))
+        d.line([(x + 50 * u, 6 * u), (x + 58 * u, -6 * u)], fill=(200, 170, 120), width=max(2, int(3 * u)))
+        d.line([(x - 14 * u if k else 92 * u, 32 * u), (x + 4 * u, 30 * u)], fill=(60, 40, 30), width=max(1, int(2 * u)))
+    return pil_to_rgba(img)
+
+
+def draw_sleigh(img, sl, t, p, dur):
+    """Flying sleigh with plain reindeer. {"at": 0, "until": 1, "y": .25, "size": 120, "n": 4, "dir": 1}"""
+    at, until = sl.get("at", 0.0), sl.get("until", 1.0)
+    if p < at or p > until:
+        return
+    k = (p - at) / max(1e-6, until - at)
+    spr = _sleigh_sprite(sl.get("n", 4), sl.get("size", 120))
+    if sl.get("dir", 1) < 0:
+        spr = spr[:, ::-1].copy()
+        x = W * 1.05 - (W * 1.1 + spr.shape[1]) * k
+    else:
+        x = -spr.shape[1] + (W * 1.1 + spr.shape[1]) * k
+    y = H * sl.get("y", 0.3) - math.sin(k * math.pi) * H * sl.get("arc", 0.08) + math.sin(t * 6) * px(6)
+    # sparkle trail
+    for j in range(10):
+        tx = x + (spr.shape[1] if sl.get("dir", 1) < 0 else 0) - j * px(28) * sl.get("dir", 1)
+        cv2.circle(img, (int(tx), int(y + spr.shape[0] * 0.7 + math.sin(j + t * 8) * px(6))), max(1, px(5 - j * 0.4)),
+                   (255, 236, 160), -1, cv2.LINE_AA)
+    alpha_blit(img, spr, x, y)
+
+
+@lru_cache(maxsize=16)
+def _item_sprite(kind, size):
+    s = px(size)
+    img = Image.new("RGBA", (s, s), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    if kind == "bag":
+        d.ellipse([s * 0.15, s * 0.3, s * 0.85, s * 0.98], fill=(150, 110, 60), outline=(90, 60, 30), width=max(1, s // 24))
+        d.rectangle([s * 0.38, s * 0.18, s * 0.62, s * 0.34], fill=(150, 110, 60))
+        d.line([(s * 0.34, s * 0.32), (s * 0.66, s * 0.32)], fill=(240, 200, 60), width=max(1, s // 14))
+        for cx, cy in ((0.42, 0.62), (0.58, 0.68), (0.5, 0.8)):
+            d.ellipse([s * (cx - 0.08), s * (cy - 0.08), s * (cx + 0.08), s * (cy + 0.08)], fill=(240, 200, 60), outline=(170, 130, 30))
+    elif kind == "gift":
+        cols = [(200, 40, 40), (40, 120, 200), (40, 140, 80), (150, 80, 200)]
+        c = cols[size % len(cols)]
+        d.rectangle([s * 0.1, s * 0.3, s * 0.9, s * 0.95], fill=c, outline=_outline(c), width=max(1, s // 24))
+        d.rectangle([s * 0.44, s * 0.3, s * 0.56, s * 0.95], fill=(250, 210, 60))
+        d.rectangle([s * 0.1, s * 0.5, s * 0.9, s * 0.6], fill=(250, 210, 60))
+        d.ellipse([s * 0.26, s * 0.12, s * 0.5, s * 0.32], outline=(250, 210, 60), width=max(2, s // 14))
+        d.ellipse([s * 0.5, s * 0.12, s * 0.74, s * 0.32], outline=(250, 210, 60), width=max(2, s // 14))
+    elif kind == "letter":
+        d.rectangle([s * 0.05, s * 0.25, s * 0.95, s * 0.8], fill=(250, 246, 236), outline=(120, 110, 100), width=max(1, s // 30))
+        d.line([(s * 0.05, s * 0.25), (s * 0.5, s * 0.55), (s * 0.95, s * 0.25)], fill=(120, 110, 100), width=max(1, s // 30))
+        d.rectangle([s * 0.72, s * 0.3, s * 0.88, s * 0.46], fill=(200, 40, 40))
+    else:  # coin
+        d.ellipse([s * 0.1, s * 0.1, s * 0.9, s * 0.9], fill=(240, 196, 60), outline=(170, 130, 30), width=max(1, s // 16))
+    return pil_to_rgba(img)
+
+
+def draw_items(img, it, t, p, dur):
+    """Objects flying from A to B one after another.
+    {"kind": "bag|gift|letter|coin", "n": 3, "from": [x, y], "to": [x, y], "at": .1, "until": .8, "size": 110, "spread": .05, "pile": false}"""
+    at, until, n = it.get("at", 0.1), it.get("until", 0.8), it.get("n", 3)
+    (x0, y0), (x1, y1) = it.get("from", [0.5, -0.1]), it.get("to", [0.5, 0.7])
+    rnd = np.random.default_rng(it.get("seed", 3))
+    offs = rnd.uniform(-1, 1, (n, 2)) * it.get("spread", 0.05)
+    step = (until - at) / max(1, n)
+    for i in range(n):
+        s0 = at + i * step
+        if p < s0:
+            continue
+        k = ease(min(1.0, (p - s0) / max(1e-6, step * 1.6)))
+        x = lerp(x0, x1 + offs[i, 0], k)
+        y = lerp(y0, y1 + offs[i, 1], k) - math.sin(math.pi * k) * it.get("arc", 0.1)
+        spr = _item_sprite(it.get("kind", "gift"), it.get("size", 110) + (i % 4 if it.get("kind") == "gift" else 0))
+        alpha_blit(img, spr, W * x - spr.shape[1] / 2, H * y - spr.shape[0] / 2)

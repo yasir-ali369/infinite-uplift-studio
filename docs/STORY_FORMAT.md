@@ -38,7 +38,7 @@ At 1.25x, ~170-180 spoken words = 1 minute. Keep the video between 4 and 10 minu
 `labels` = `[{text, lon, lat, at, size, style}]`, `markers` = `[{name, lon, lat, at, kind: dot|star|burst, color, dx}]`,
 `arrows` = `[{from:[lon,lat], to:[lon,lat], at, dur, color, bend, width}]`. All `at` values are fractions (0-1) of the scene.
 
-**`stage`**: `bg` = `mountains|town|battle|field|hall|city|store|exchange|neon|neon_road|office|gamer_room|stage|lot|cinema`, `mood` = `day|dusk|night|battle|grey`, `fx` = `snow|smoke|flash|embers`,
+**`stage`**: `bg` = `mountains|town|battle|field|hall|city|store|exchange|neon|neon_road|office|gamer_room|stage|lot|cinema|xmas_room`, `mood` = `day|dusk|night|battle|grey`, `fx` = `snow|smoke|flash|embers`,
 `flag` = `{x, at, colors, w, h}`, `chars` = `[{type, x, y, at, until, action: idle|talk|march|fear, x2, enter: left|right|up, flip, seed}]`.
 Character types: `priest, politician, soldier_hu, officer_hu, sich, student, villager_m, villager_f, soviet, diplomat`,
 `financier, fisk, president, broker` (1869 New York), `police_us, reporter, shopper_m, shopper_f, worker` (1960s/today).
@@ -79,3 +79,9 @@ Colors: `red, blue, yellow, green, teal, grey, white, black, ink, hungary, czech
 - `book`: generic comic book `{title, sub, price, color, x, y, w}` (no real cover art).
 - Characters: `hero_a`, `hero_b`, `hero_c` (original caped heroes), `shadow_gold` (silhouette, gold rim), `publisher`,
   `artist`, `lawyer`, `banker`, `producer`, `fixer`, `film_boss`, `tech_ceo`, `capper`.
+
+### Christmas elements (stage scenes)
+- `sleigh`: `{at, until, y, size, n, dir, arc}` flying sleigh with plain brown reindeer.
+- `items`: one or a list of `{kind: bag|gift|letter|coin, n, from:[x,y], to:[x,y], at, until, size, spread, arc}` objects flying in one by one.
+- Characters: `santa`, `santa_tan` (old brown-coat Santa), `bishop` (St Nicholas), `sailor`, `poor_father`, `daughter`,
+  `child_m`, `child_f` (use `height` ~260-280), `roman`, `reformer`, `poet`, `colonel`, `postal`, `soldier_union`.

@@ -1,0 +1,2024 @@
+{
+ "slug": "006-santa-claus-asal-mein-kaun-tha",
+ "title": "Santa Claus Asal Mein Kaun Tha?",
+ "voice": "hi-IN-MadhurNeural",
+ "music_mood": "curious",
+ "music_db": -21,
+ "subscribe_at": 0.5,
+ "thumbnail": {
+  "at": 0.5,
+  "text": "ASLI SANTA KAUN THA?",
+  "tag": "SACHI KAHANI",
+  "size": 140,
+  "visual": {
+   "type": "stage",
+   "bg": "town",
+   "mood": "night",
+   "fx": [
+    "snow"
+   ],
+   "chars": [
+    {
+     "type": "bishop",
+     "x": 0.25,
+     "height": 560
+    },
+    {
+     "type": "santa",
+     "x": 0.78,
+     "height": 560,
+     "flip": true
+    }
+   ],
+   "namecard": {
+    "text": "?",
+    "bg": "#c42428",
+    "w": 220,
+    "size": 140,
+    "x": 0.52,
+    "y": 0.6
+   }
+  }
+ },
+ "youtube": {
+  "titles": [
+   "Who Was the Real Santa Claus? The Bishop Whose Bones Were Stolen | Christmas Facts",
+   "Santa Claus Asal Mein Kaun Tha? Coca-Cola, Rudolph aur 1700 Saal Purani Kahani",
+   "The True Story of Santa Claus: From a Bishop in Turkey to the North Pole"
+  ],
+  "description": "Every year on 25 December millions of children wait for a jolly man in a red suit. But the real Santa Claus was not from the North Pole, was not fat and did not wear red. He was Nicholas, a 4th-century bishop of Myra in today's Turkey, famous for secretly helping the poor.\n\nIn this video: the legend of the three daughters and the bags of gold, why sailors from Bari stole his bones in 1087, why Christmas is on 25 December (both theories), how gifts moved from 6 December to Christmas, Sinterklaas in the Netherlands, the 1823 poem and its disputed author, Thomas Nast's Santa, the truth about Coca-Cola and the red suit, how a department store created Rudolph, the wrong phone number that started the Santa tracker, where children's letters to Santa go, and the age when most children stop believing.\n\nWhere sources disagree, we show you every version.\n\nWhat happens in your home at Christmas or New Year? Tell us in the comments and subscribe to Infinite Uplift for more facts and true stories.\n\nIndependent facts video. Not affiliated with any company or brand mentioned.",
+  "hashtags": [
+   "#SantaClaus",
+   "#Christmas",
+   "#ChristmasFacts",
+   "#FactsAndFigures",
+   "#TrueStory"
+  ],
+  "tags": [
+   "santa claus",
+   "real santa claus",
+   "who was santa claus",
+   "saint nicholas",
+   "santa claus history",
+   "christmas history",
+   "why christmas on 25 december",
+   "santa claus story in hindi",
+   "santa claus story in urdu",
+   "coca cola santa myth",
+   "rudolph history",
+   "norad santa tracker",
+   "sinterklaas",
+   "christmas facts",
+   "facts and figures",
+   "infinite uplift"
+  ]
+ },
+ "sources": [
+  "https://www.britannica.com/biography/Saint-Nicholas",
+  "https://en.wikipedia.org/wiki/Saint_Nicholas",
+  "https://www.vaticannews.va/en/saints/12/06/saint-nicholas-of-bari--bishop-of-myra.html",
+  "https://www.livius.org/articles/person/nicholas-of-myra/",
+  "https://faith.nd.edu/saint/st-nicholas/",
+  "https://undergradjournal.history.ucsb.edu/wp-content/uploads/2026/05/DIngillo.2026.pdf",
+  "https://www.stnicholascenter.org/pages/saint-in-bari/",
+  "https://uk.news.yahoo.com/relics-saint-inspired-legend-father-123922368.html",
+  "https://www.historytoday.com/archive/months-past/first-christmas-celebration",
+  "https://www.livescience.com/why-christmas-celebrated-december-25",
+  "https://www.britannica.com/story/why-is-christmas-in-december",
+  "https://www.nationalgeographic.com/history/article/christmas-jesus-birthday-ancient-rome-saturnalia-sol-invictus",
+  "https://www.uni-hamburg.de/en/newsroom/im-fokus/2025/1217-christkind.html",
+  "https://www.smithsonianmag.com/history/a-brief-history-of-christmas-markets-180981308/",
+  "https://www.britannica.com/print/article/414051",
+  "https://magazine.columbia.edu/article/story-behind-most-famous-christmas-poem-all",
+  "https://www.nationalgeographic.com/history/article/twas-the-night-before-christmas-poem",
+  "https://britannica.com/topic/A-Visit-from-St-Nicholas",
+  "https://www.history.com/this-day-in-history/december-23/a-visit-from-st-nicholas-poem-first-published",
+  "https://www.smithsonianmag.com/history/civil-war-cartoonist-created-modern-image-santa-claus-180971074/",
+  "https://hyperallergic.com/701971/a-very-american-santa-claus/",
+  "https://www.battlefields.org/learn/articles/head-tilting-history/man-behind-merry-old-santa-claus",
+  "https://www.coca-colacompany.com/company/history/five-things-you-never-knew-about-santa-claus-and-coca-cola",
+  "https://www.coca-cola.ca/faqs/coca-cola-faqs-history/did-coca-cola-invent-santa-claus",
+  "https://theferret.scot/fact-check-coca-cola-red-santa-claus-christmas/",
+  "https://interestingliterature.com/2014/12/the-advent-calendar-of-literature-day-9/",
+  "https://si.edu/stories/where-did-rudolph-get-his-shiny-nose",
+  "https://www.encyclopedia.com/media/encyclopedias-almanacs-transcripts-and-maps/rudolph-red-nosed-reindeer",
+  "https://airandspace.si.edu/stories/editorial/why-norad-tracks-santa",
+  "https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport",
+  "https://news.un.org/en/story/2007/12/244052",
+  "https://www.canada.ca/en/news/archive/2014/11/santa-post-office-getting-busier.html",
+  "https://prd10.wsl.canadapost.ca/cpc/en/our-company/news-and-media/corporate-news/news-release/2011-11-23-canada-post-dispatches-9000-volunteers-to-help-santa-with-his-mailits-been-snowing-letters-says-santa",
+  "https://en.wikipedia.com/wiki/Santa_Claus%27_Main_Post_Office",
+  "https://www.nationalgeographic.com/travel/destinations/europe/finland/things-to-do-lapland-santa-village/",
+  "https://www.stnicholascenter.org/around-the-world/customs/netherlands",
+  "https://www.pressreader.com/philippines/the-philippine-star/20171225/281505046587225",
+  "https://content.time.com/time/specials/packages/article/0,28804,1988719_1988728_1988686,00.html",
+  "https://news-archive.exeter.ac.uk/2018/december/title_697103_en.html",
+  "https://www.eurekalert.org/news-releases/714614"
+ ],
+ "scenes": [
+  {
+   "type": "stock",
+   "query": "santa claus costume christmas",
+   "look": "plain",
+   "chapter": "Intro",
+   "music": "curious",
+   "tension": 0.3,
+   "fallback": {
+    "bg": "town",
+    "mood": "night",
+    "fx": [
+     "snow"
+    ]
+   },
+   "lines": [
+    {
+     "say": "हर साल पच्चीस दिसंबर को, दुनिया भर के करोड़ों बच्चे, लाल कपड़ों वाले एक मोटे बूढ़े का इंतज़ार करते हैं।",
+     "sub": "Har saal 25 December ko, duniya bhar ke croron bachay, laal kapron wale ek motay boorhay ka intezaar karte hain.",
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "लेकिन क्या आप जानते हैं? असली सैंटा न नॉर्थ पोल से था, न मोटा था, और न लाल कपड़े पहनता था।",
+     "sub": "Lekin kya aap jante hain? Asli Santa na North Pole se tha, na mota tha, aur na laal kapre pehenta tha.",
+     "energy": "high",
+     "text": "ASLI SANTA KAUN?",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "snowy arctic landscape aurora",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "night",
+       "fx": [
+        "snow"
+       ]
+      }
+     }
+    },
+    {
+     "say": "उसकी हड्डियाँ, नौ सौ साल पहले, चोरी क्यों कर ली गईं?",
+     "sub": "Us ki haddiyan, 900 saal pehle, chori kyun kar li gayin?",
+     "energy": "high",
+     "text": "HADDIYON KI CHORI?",
+     "text_color": "red",
+     "sfx": [
+      "thud"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "old stone church dark candles",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "क्या सैंटा को लाल कपड़े, सच में एक कोल्ड ड्रिंक कंपनी ने पहनाए?",
+     "sub": "Kya Santa ko laal kapre, sach mein ek cold drink company ne pehnaye?",
+     "sfx": [
+      "riser"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "red christmas ornaments close up",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "xmas_room",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "और बच्चों को तोहफ़े, सैंटा के नाम पर ही क्यों मिलते हैं? आज की कहानी, सैंटा क्लॉज़ की।",
+     "sub": "Aur bachon ko tohfe, Santa ke naam par hi kyun milte hain? Aaj ki kahani, Santa Claus ki.",
+     "energy": "high",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "children opening christmas presents",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "xmas_room",
+       "mood": "night"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SANTA CLAUS ASAL MEIN KAUN THA?",
+   "kicker": "SACHI KAHANI",
+   "sub": "Turkey ke ek bishop se North Pole tak",
+   "bg": "neon_road",
+   "mood": "night",
+   "sfx": "boom",
+   "music": "mystery",
+   "lines": [
+    {
+     "say": "ये कहानी शुरू होती है, सत्रह सौ साल पहले।",
+     "sub": "Yeh kahani shuru hoti hai, 1700 saal pehle.",
+     "energy": "high"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "view": [
+    22,
+    38,
+    40
+   ],
+   "to": [
+    30,
+    37,
+    9
+   ],
+   "chapter": "Asli Santa: Myra ka bishop",
+   "music": "mystery",
+   "tag": "TEESRI-CHOTHI SADI",
+   "markers": [
+    {
+     "name": "Patara",
+     "lon": 29.32,
+     "lat": 36.26,
+     "at": 0.35
+    },
+    {
+     "name": "Myra (aaj Demre)",
+     "lon": 29.98,
+     "lat": 36.26,
+     "at": 0.55,
+     "kind": "star",
+     "color": "red"
+    }
+   ],
+   "lines": [
+    {
+     "say": "आज के तुर्की के दक्षिण में, समंदर के किनारे एक शहर था, पतारा। रिवायत के मुताबिक़, यहाँ एक बच्चा पैदा हुआ: निकोलस।",
+     "sub": "Aaj ke Turkey ke junoob mein, samandar ke kinare ek shehar tha, Patara. Riwayat ke mutabiq, yahan ek bacha paida hua: Nicholas.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "बचपन में ही उसके माँ-बाप गुज़र गए, और उसके लिए बहुत सी दौलत छोड़ गए।",
+     "sub": "Bachpan mein hi us ke maa baap guzar gaye, aur us ke liye bohat si daulat chhor gaye.",
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "ancient ruins turkey coast",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "लेकिन निकोलस ने ये दौलत अपने ऊपर नहीं, ग़रीबों, बीमारों और ज़रूरतमंदों पर ख़र्च की।",
+     "sub": "Lekin Nicholas ne yeh daulat apne upar nahi, ghareebon, beemaron aur zaroorat mandon par kharch ki.",
+     "visual": {
+      "type": "stage",
+      "bg": "town",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "bishop",
+        "x": 0.3,
+        "action": "talk"
+       },
+       {
+        "type": "poor_father",
+        "x": 0.62,
+        "flip": true
+       },
+       {
+        "type": "child_m",
+        "x": 0.75,
+        "height": 270,
+        "flip": true
+       }
+      ],
+      "items": {
+       "kind": "coin",
+       "n": 5,
+       "from": [
+        0.32,
+        0.55
+       ],
+       "to": [
+        0.68,
+        0.8
+       ],
+       "at": 0.2,
+       "until": 0.8,
+       "size": 60,
+       "spread": 0.06
+      }
+     }
+    },
+    {
+     "say": "बाद में वो पास के शहर मायरा का बिशप बना। आज उस शहर का नाम है, डेमरे।",
+     "sub": "Baad mein woh paas ke shehar Myra ka bishop bana. Aaj us shehar ka naam hai, Demre.",
+     "text": "MYRA = DEMRE, TURKEY",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "bishop",
+        "x": 0.5,
+        "action": "talk"
+       }
+      ]
+     }
+    },
+    {
+     "say": "एक सच भी जान लीजिए। निकोलस की ज़िंदगी का कोई पक्का सरकारी रिकॉर्ड नहीं मिलता। ज़्यादातर बातें, सदियों पुरानी रिवायतें हैं।",
+     "sub": "Ek sach bhi jaan lijiye. Nicholas ki zindagi ka koi pakka sarkari record nahi milta. Zyada tar baatein, sadiyon purani riwayatein hain.",
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "old manuscript pages candle",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "town",
+   "mood": "night",
+   "chapter": "Teen betiyan aur sone ki theliyan",
+   "music": "calm",
+   "chars": [
+    {
+     "type": "poor_father",
+     "x": 0.4,
+     "action": "talk"
+    },
+    {
+     "type": "daughter",
+     "x": 0.55,
+     "height": 360
+    },
+    {
+     "type": "daughter",
+     "x": 0.66,
+     "height": 340
+    },
+    {
+     "type": "daughter",
+     "x": 0.76,
+     "height": 320
+    }
+   ],
+   "lines": [
+    {
+     "say": "सब से मशहूर रिवायत। एक ग़रीब आदमी की तीन बेटियाँ थीं। शादी के लिए दहेज के पैसे नहीं थे।",
+     "sub": "Sab se mashhoor riwayat. Ek ghareeb aadmi ki teen betiyan theen. Shadi ke liye jahez ke paise nahi the.",
+     "energy": "calm"
+    },
+    {
+     "say": "निकोलस को पता चला। वो रात के अँधेरे में आया, और खिड़की से सोने की एक थैली अंदर फेंक दी।",
+     "sub": "Nicholas ko pata chala. Woh raat ke andhere mein aaya, aur khirki se sone ki ek theli andar phenk di.",
+     "sfx": [
+      "coins"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "town",
+      "mood": "grey",
+      "chars": [
+       {
+        "type": "bishop",
+        "x": 0.25,
+        "action": "walk"
+       }
+      ],
+      "items": {
+       "kind": "bag",
+       "n": 1,
+       "from": [
+        0.3,
+        0.55
+       ],
+       "to": [
+        0.66,
+        0.66
+       ],
+       "at": 0.45,
+       "until": 0.75,
+       "size": 120
+      }
+     }
+    },
+    {
+     "say": "फिर दूसरी बेटी के लिए दूसरी थैली। और तीसरी बार, बाप ने उसे पकड़ लिया।",
+     "sub": "Phir doosri beti ke liye doosri theli. Aur teesri baar, baap ne usay pakar liya.",
+     "sfx": [
+      "thud"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "town",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "bishop",
+        "x": 0.35,
+        "action": "shock"
+       },
+       {
+        "type": "poor_father",
+        "x": 0.6,
+        "action": "talk",
+        "flip": true
+       }
+      ],
+      "items": {
+       "kind": "bag",
+       "n": 2,
+       "from": [
+        0.36,
+        0.5
+       ],
+       "to": [
+        0.5,
+        0.86
+       ],
+       "at": 0.05,
+       "until": 0.4,
+       "size": 110
+      }
+     }
+    },
+    {
+     "say": "निकोलस ने कहा: किसी को मत बताना। यानी, छुपकर तोहफ़ा देना। यहीं से सैंटा की असली पहचान शुरू होती है।",
+     "sub": "Nicholas ne kaha: kisi ko mat batana. Yani, chhup kar tohfa dena. Yahin se Santa ki asli pehchan shuru hoti hai.",
+     "energy": "high",
+     "text": "CHHUP KAR TOHFA",
+     "visual": {
+      "type": "stock",
+      "query": "hands giving small gift box",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "xmas_room",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "कुछ कहानियों में थैली, सूखने के लिए रखे जूतों या मोज़ों में जा गिरी। इसी लिए आज भी बच्चे मोज़े लटकाते हैं। लेकिन ये एक रिवायत है, साबित तारीख़ नहीं।",
+     "sub": "Kuch kahaniyon mein theli, sookhne ke liye rakhe jooton ya mozon mein ja giri. Isi liye aaj bhi bachay moze latkate hain. Lekin yeh ek riwayat hai, saabit tareekh nahi.",
+     "visual": {
+      "type": "stock",
+      "query": "christmas stockings hanging fireplace",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "xmas_room",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "निकोलस की मौत, रिवायत के मुताबिक़, छह दिसंबर को हुई। इसी लिए ये दिन, सेंट निकोलस का दिन बन गया।",
+     "sub": "Nicholas ki maut, riwayat ke mutabiq, 6 December ko hui. Isi liye yeh din, Saint Nicholas ka din ban gaya.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "6 DECEMBER",
+        "small": "Saint Nicholas Day",
+        "color": "red"
+       },
+       {
+        "big": "343?",
+        "small": "Riwayati saal (pakka nahi)",
+        "color": "yellow"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "view": [
+    23,
+    39,
+    34
+   ],
+   "chapter": "1087: Haddiyon ki chori",
+   "music": "tension",
+   "tension": 0.5,
+   "markers": [
+    {
+     "name": "Myra",
+     "lon": 29.98,
+     "lat": 36.26,
+     "at": 0.05,
+     "kind": "star",
+     "color": "red"
+    },
+    {
+     "name": "Bari, Italy",
+     "lon": 16.87,
+     "lat": 41.12,
+     "at": 0.6
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      29.98,
+      36.26
+     ],
+     "to": [
+      16.87,
+      41.12
+     ],
+     "at": 0.15,
+     "dur": 0.45,
+     "color": "red",
+     "bend": -0.2
+    }
+   ],
+   "lines": [
+    {
+     "say": "अब आते हैं सब से अजीब हिस्से पर। निकोलस की मौत के सदियों बाद भी, मायरा में उसकी क़ब्र पर दूर दूर से लोग आते थे।",
+     "sub": "Ab aate hain sab se ajeeb hisse par. Nicholas ki maut ke sadiyon baad bhi, Myra mein us ki qabar par door door se log aate the.",
+     "sfx": [
+      "whoosh"
+     ]
+    },
+    {
+     "say": "साल एक हज़ार सत्तासी। इटली के शहर बारी से, तीन जहाज़ आए।",
+     "sub": "Saal 1087. Italy ke shehar Bari se, teen jahaz aaye.",
+     "energy": "high",
+     "text": "1087",
+     "visual": {
+      "type": "stock",
+      "query": "old wooden sailing ship sea",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "सैलर्स ने मक़बरे पर पहरा देने वाले राहिबों से पूछा: बिशप का जिस्म कहाँ है? और फिर, उसकी हड्डियाँ उठाकर ले गए।",
+     "sub": "Sailors ne maqbare par pehra dene wale raahibon se poocha: bishop ka jism kahan hai? Aur phir, us ki haddiyan utha kar le gaye.",
+     "energy": "high",
+     "sfx": [
+      "glass"
+     ],
+     "punch": [
+      "shake"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "sailor",
+        "x": 0.3,
+        "action": "walk"
+       },
+       {
+        "type": "sailor",
+        "x": 0.42,
+        "action": "walk"
+       },
+       {
+        "type": "priest",
+        "x": 0.7,
+        "action": "shock",
+        "flip": true
+       }
+      ]
+     }
+    },
+    {
+     "say": "एक रिसर्च के मुताबिक़, इस काम में सैंतालीस सैलर्स शामिल थे।",
+     "sub": "Ek research ke mutabiq, is kaam mein 47 sailors shamil the.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "field",
+      "mood": "dusk",
+      "crowd": {
+       "type": [
+        "sailor"
+       ],
+       "n": 9,
+       "y": 0.96,
+       "height": 300,
+       "action": "walk",
+       "dx": 0.05
+      },
+      "namecard": {
+       "text": "47 SAILORS",
+       "bg": "#28406b",
+       "w": 600,
+       "size": 90,
+       "y": 0.4
+      }
+     }
+    },
+    {
+     "say": "नौ मई को, जहाज़ बारी पहुँचे। पूरा शहर बंदरगाह पर जमा हो गया।",
+     "sub": "9 May ko, jahaz Bari pahunche. Poora shehar bandargah par jama ho gaya.",
+     "sfx": [
+      "crowd"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "italian harbor old town boats",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "और आज तक, सैंटा क्लॉज़ के असली निकोलस की हड्डियाँ, बारी के एक चर्च में रखी हैं।",
+     "sub": "Aur aaj tak, Santa Claus ke asli Nicholas ki haddiyan, Bari ke ek church mein rakhi hain.",
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "bari italy basilica",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "और बारी में आज भी, हर साल इस चोरी की याद में, जुलूस निकलता है और आतिशबाज़ी होती है।",
+     "sub": "Aur Bari mein aaj bhi, har saal is chori ki yaad mein, juloos nikalta hai aur aatishbazi hoti hai.",
+     "sfx": [
+      "crowd"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "religious street procession italy",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "dusk"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "bible open candle light",
+   "look": "plain",
+   "chapter": "Christmas 25 December ko kyun?",
+   "music": "mystery",
+   "fallback": {
+    "bg": "hall",
+    "mood": "night"
+   },
+   "lines": [
+    {
+     "say": "अब एक बड़ा सवाल। क्रिसमस, यानी हज़रत ईसा की पैदाइश का दिन, पच्चीस दिसंबर ही क्यों? बाइबिल में तो कोई तारीख़ लिखी ही नहीं।",
+     "sub": "Ab ek bada sawal. Christmas, yani Hazrat Isa ki paidaish ka din, 25 December hi kyun? Bible mein to koi tareekh likhi hi nahi.",
+     "text": "25 DECEMBER HI KYUN?",
+     "sfx": [
+      "riser"
+     ]
+    },
+    {
+     "say": "पच्चीस दिसंबर का पहला रिकॉर्ड मिलता है, रोम में, तीन सौ छत्तीस ईसवी में।",
+     "sub": "25 December ka pehla record milta hai, Rome mein, 336 eesvi mein.",
+     "text": "ROME, 336",
+     "visual": {
+      "type": "stock",
+      "query": "ancient rome ruins colosseum",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "पहला वर्ज़न: रोम में इसी दिन सूरज देवता का त्योहार, सोल इन्विक्टस, मनाया जाता था। दिन फिर से लंबे होने लगते थे। शायद क्रिसमस ने उसकी जगह ले ली।",
+     "sub": "Pehla version: Rome mein isi din sooraj devta ka tehwar, Sol Invictus, manaya jata tha. Din phir se lambe hone lagte the. Shayad Christmas ne us ki jagah le li.",
+     "visual": {
+      "type": "stage",
+      "bg": "field",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "roman",
+        "x": 0.3,
+        "action": "cheer"
+       },
+       {
+        "type": "roman",
+        "x": 0.7,
+        "action": "cheer",
+        "flip": true
+       }
+      ],
+      "namecard": {
+       "text": "VERSION 1: SOL INVICTUS",
+       "bg": "#c07a1e",
+       "w": 900,
+       "size": 66,
+       "y": 0.3
+      }
+     }
+    },
+    {
+     "say": "दूसरा वर्ज़न: कुछ पुराने ईसाई आलिमों ने हिसाब लगाया। उनके मुताबिक़, ईसा का हमल पच्चीस मार्च को ठहरा। उसमें नौ महीने जोड़ें, तो बनता है पच्चीस दिसंबर।",
+     "sub": "Doosra version: kuch purane Isai aalimon ne hisaab lagaya. Un ke mutabiq, Isa ka hamal 25 March ko thehra. Us mein 9 mahine jorein, to banta hai 25 December.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "25 MARCH",
+        "small": "Version 2: shuruaat",
+        "color": "yellow"
+       },
+       {
+        "big": "+ 9 MAHINE",
+        "small": "hisaab",
+        "color": "green"
+       },
+       {
+        "big": "25 DECEMBER",
+        "small": "Christmas",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "कई एक्सपर्ट्स कहते हैं, शायद दोनों बातें सही हैं। सच ये है, कि असली तारीख़ कोई नहीं जानता।",
+     "sub": "Kai experts kehte hain, shayad dono baatein sahi hain. Sach yeh hai, ke asli tareekh koi nahi janta.",
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "winter sunrise snow field",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "dusk"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "xmas_room",
+   "mood": "day",
+   "chapter": "Tohfe 25 December ko kaise aaye?",
+   "music": "calm",
+   "chars": [
+    {
+     "type": "child_f",
+     "x": 0.62,
+     "height": 260,
+     "action": "cheer"
+    },
+    {
+     "type": "child_m",
+     "x": 0.72,
+     "height": 280,
+     "action": "cheer"
+    }
+   ],
+   "namecard": {
+    "text": "6 DECEMBER",
+    "bg": "#b03030",
+    "w": 520,
+    "size": 90,
+    "x": 0.3,
+    "y": 0.3
+   },
+   "lines": [
+    {
+     "say": "एक और बात। सदियों तक, यूरोप में बच्चों को तोहफ़े पच्चीस दिसंबर को नहीं, छह दिसंबर को मिलते थे। सेंट निकोलस के दिन।",
+     "sub": "Ek aur baat. Sadiyon tak, Europe mein bachon ko tohfe 25 December ko nahi, 6 December ko milte the. Saint Nicholas ke din.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "फिर सोलहवीं सदी में, जर्मनी के मार्टिन लूथर ने संतों की पूजा का विरोध किया।",
+     "sub": "Phir 16vi sadi mein, Germany ke Martin Luther ne santon ki pooja ki mukhalifat ki.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "grey",
+      "chars": [
+       {
+        "type": "reformer",
+        "x": 0.45,
+        "action": "talk"
+       }
+      ],
+      "namecard": {
+       "text": "GERMANY, 1500s",
+       "bg": "#28406b",
+       "w": 560,
+       "size": 66,
+       "x": 0.72,
+       "y": 0.42
+      }
+     }
+    },
+    {
+     "say": "कहा जाता है, उन्होंने तोहफ़ों का दिन, छह दिसंबर से हटाकर, क्रिसमस की रात पर कर दिया। और तोहफ़े लाने वाला बना, क्राइस्टकिंड, यानी बाल ईसा।",
+     "sub": "Kaha jata hai, unhon ne tohfon ka din, 6 December se hata kar, Christmas ki raat par kar diya. Aur tohfe laane wala bana, Christkind, yani baal Isa.",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "xmas_room",
+      "mood": "night",
+      "items": {
+       "kind": "gift",
+       "n": 6,
+       "from": [
+        0.5,
+        0.1
+       ],
+       "to": [
+        0.82,
+        0.84
+       ],
+       "at": 0.1,
+       "until": 0.8,
+       "size": 100,
+       "spread": 0.07
+      },
+      "namecard": [
+       {
+        "text": "6 DEC",
+        "bg": "#777777",
+        "w": 300,
+        "size": 70,
+        "x": 0.25,
+        "y": 0.3,
+        "strike": true,
+        "strike_at": 0.3
+       },
+       {
+        "text": "24-25 DEC",
+        "bg": "#2e7d4f",
+        "w": 420,
+        "size": 70,
+        "x": 0.25,
+        "y": 0.44,
+        "at": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "say": "लेकिन कुछ इतिहासकार कहते हैं, लूथर को इसका मूजिद कहना साबित नहीं। ये तब्दीली धीरे धीरे आई।",
+     "sub": "Lekin kuch tareekhdaan kehte hain, Luther ko is ka mojid kehna saabit nahi. Yeh tabdeeli dheere dheere aayi.",
+     "visual": {
+      "type": "stock",
+      "query": "old german town christmas market",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "मगर एक मुल्क ने सेंट निकोलस को कभी नहीं छोड़ा। नीदरलैंड्स। वहाँ आज भी पाँच दिसंबर को, सिंटरक्लास आता है।",
+     "sub": "Magar ek mulk ne Saint Nicholas ko kabhi nahi chhora. Netherlands. Wahan aaj bhi 5 December ko, Sinterklaas aata hai.",
+     "energy": "high",
+     "sfx": [
+      "ding"
+     ],
+     "text": "SINTERKLAAS",
+     "visual": {
+      "type": "stock",
+      "query": "amsterdam canal houses winter",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "वहाँ सिंटरक्लास, बिशप के लिबास में, लंबी सफ़ेद दाढ़ी के साथ, सफ़ेद घोड़े पर आता है। बच्चे जूतों में गाजर रखते हैं, घोड़े के लिए।",
+     "sub": "Wahan Sinterklaas, bishop ke libaas mein, lambi safed daarhi ke saath, safed ghode par aata hai. Bachay jooton mein gajar rakhte hain, ghode ke liye.",
+     "visual": {
+      "type": "stock",
+      "query": "white horse walking street",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "day"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "view": [
+    -30,
+    45,
+    60
+   ],
+   "to": [
+    -70,
+    41,
+    25
+   ],
+   "chapter": "America ka Santa: 1809 aur 1823",
+   "music": "curious",
+   "markers": [
+    {
+     "name": "Amsterdam",
+     "lon": 4.9,
+     "lat": 52.37,
+     "at": 0.05
+    },
+    {
+     "name": "New York",
+     "lon": -74.0,
+     "lat": 40.7,
+     "at": 0.55,
+     "kind": "star",
+     "color": "red"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      4.9,
+      52.37
+     ],
+     "to": [
+      -74.0,
+      40.7
+     ],
+     "at": 0.1,
+     "dur": 0.45,
+     "color": "yellow",
+     "bend": 0.15
+    }
+   ],
+   "lines": [
+    {
+     "say": "डच लोग अमेरिका गए, और न्यूयॉर्क बसाया। उस वक़्त उसका नाम था, न्यू एम्स्टर्डम।",
+     "sub": "Dutch log America gaye, aur New York basaya. Us waqt us ka naam tha, New Amsterdam.",
+     "sfx": [
+      "whoosh"
+     ]
+    },
+    {
+     "say": "अठारह सौ नौ में, लेखक वॉशिंगटन इरविंग ने एक मज़ाहिया किताब लिखी, जिसमें सेंट निकोलस आसमान में उड़ता है।",
+     "sub": "1809 mein, writer Washington Irving ne ek mazahiya kitaab likhi, jis mein Saint Nicholas aasman mein urta hai.",
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "financier",
+        "x": 0.3,
+        "action": "type"
+       }
+      ],
+      "book": {
+       "title": "NEW YORK",
+       "sub": "1809",
+       "price": "",
+       "color": "#6a4a2a",
+       "x": 0.66,
+       "y": 0.52,
+       "w": 280
+      }
+     }
+    },
+    {
+     "say": "फिर तेईस दिसंबर, अठारह सौ तेईस को, एक अख़बार में बिना नाम के एक नज़्म छपी।",
+     "sub": "Phir 23 December 1823 ko, ek akhbar mein bina naam ke ek nazm chhapi.",
+     "text": "23 DEC 1823",
+     "visual": {
+      "type": "stock",
+      "query": "vintage newspaper printing",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "इस नज़्म ने पहली बार दिखाया: उड़ने वाली स्लेज, आठ हिरन, उनके नाम, और चिमनी से अंदर आता सैंटा।",
+     "sub": "Is nazm ne pehli baar dikhaya: urne wali sleigh, aath hiran, un ke naam, aur chimney se andar aata Santa.",
+     "energy": "high",
+     "sfx": [
+      "riser"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "town",
+      "mood": "night",
+      "fx": [
+       "snow"
+      ],
+      "sleigh": {
+       "at": 0.0,
+       "until": 1.0,
+       "y": 0.24,
+       "size": 170,
+       "n": 8
+      }
+     }
+    },
+    {
+     "say": "लेकिन इसे लिखा किस ने? पहला वर्ज़न: प्रोफ़ेसर क्लेमेंट क्लार्क मूर, जिन्होंने बरसों बाद इसका दावा किया।",
+     "sub": "Lekin isay likha kis ne? Pehla version: professor Clement Clarke Moore, jinhon ne barson baad is ka daawa kiya.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "poet",
+        "x": 0.3,
+        "action": "talk"
+       }
+      ],
+      "namecard": {
+       "text": "VERSION 1: MOORE",
+       "bg": "#28406b",
+       "w": 700,
+       "size": 70,
+       "x": 0.65,
+       "y": 0.42
+      }
+     }
+    },
+    {
+     "say": "दूसरा: हेनरी लिविंगस्टन। उनके बच्चे कहते थे, अब्बा ये नज़्म पहले से सुनाते थे। कंप्यूटर से किए गए एक टेक्स्ट एनालिसिस में भी, ये नज़्म लिविंगस्टन की शायरी से ज़्यादा मिलती है। फ़ैसला आज तक नहीं हुआ।",
+     "sub": "Doosra: Henry Livingston. Un ke bachay kehte the, abba yeh nazm pehle se sunate the. Computer se kiye gaye ek text analysis mein bhi, yeh nazm Livingston ki shayari se zyada milti hai. Faisla aaj tak nahi hua.",
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "poor_father",
+        "x": 0.25,
+        "action": "talk"
+       },
+       {
+        "type": "child_m",
+        "x": 0.38,
+        "height": 270,
+        "flip": true
+       }
+      ],
+      "screen": {
+       "kind": "monitor",
+       "title": "TEXT ANALYSIS",
+       "x": 0.7,
+       "y": 0.44,
+       "w": 560,
+       "text": "MOORE: kam milti hai\nLIVINGSTON: zyada\n\nFaisla: ???",
+       "size": 38
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "vintage illustration engraving printing",
+   "look": "sepia",
+   "chapter": "Thomas Nast ne Santa ka chehra banaya",
+   "music": "curious",
+   "tag": "AMERICA, 1863",
+   "fallback": {
+    "bg": "office",
+    "mood": "day"
+   },
+   "lines": [
+    {
+     "say": "सैंटा का चेहरा किस ने बनाया? एक कार्टूनिस्ट ने: थॉमस नास्ट।",
+     "sub": "Santa ka chehra kis ne banaya? Ek cartoonist ne: Thomas Nast.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "तीन जनवरी, अठारह सौ तिरसठ। अमेरिका में ख़ाना जंगी चल रही थी। नास्ट ने एक मैगज़ीन में, सैंटा को फ़ौजियों के कैंप में तोहफ़े बाँटते दिखाया।",
+     "sub": "3 January 1863. America mein khana jangi chal rahi thi. Nast ne ek magazine mein, Santa ko faujiyon ke camp mein tohfe baant'te dikhaya.",
+     "visual": {
+      "type": "stage",
+      "bg": "battle",
+      "mood": "grey",
+      "chars": [
+       {
+        "type": "santa_tan",
+        "x": 0.35,
+        "action": "talk"
+       },
+       {
+        "type": "soldier_union",
+        "x": 0.6,
+        "flip": true
+       },
+       {
+        "type": "soldier_union",
+        "x": 0.72,
+        "flip": true
+       }
+      ],
+      "items": {
+       "kind": "gift",
+       "n": 3,
+       "from": [
+        0.38,
+        0.6
+       ],
+       "to": [
+        0.66,
+        0.86
+       ],
+       "at": 0.3,
+       "until": 0.8,
+       "size": 90
+      }
+     }
+    },
+    {
+     "say": "नास्ट ने तेईस साल में, सैंटा की तैंतीस तस्वीरें बनाईं। मोटा, हँसता हुआ, और ख़ुश मिज़ाज।",
+     "sub": "Nast ne 23 saal mein, Santa ki 33 tasveerein banayin. Mota, hansta hua, aur khush mizaaj.",
+     "sfx": [
+      "camera"
+     ],
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "1863",
+        "small": "Pehli tasveer",
+        "color": "yellow"
+       },
+       {
+        "big": "33",
+        "small": "Christmas tasveerein",
+        "color": "green"
+       },
+       {
+        "big": "1886",
+        "small": "Aakhri",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और सैंटा का घर, नॉर्थ पोल, भी शायद नास्ट का ही आइडिया था। उस वक़्त नॉर्थ पोल एक ख़तरनाक, रहस्यमय जगह थी, जहाँ कोई पहुँचा नहीं था।",
+     "sub": "Aur Santa ka ghar, North Pole, bhi shayad Nast ka hi idea tha. Us waqt North Pole ek khatarnak, pur-asrar jagah thi, jahan koi pahuncha nahi tha.",
+     "text": "NORTH POLE",
+     "visual": {
+      "type": "stock",
+      "query": "arctic ice polar landscape",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "grey",
+       "fx": [
+        "snow"
+       ]
+      }
+     }
+    },
+    {
+     "say": "और रंग? नास्ट के सैंटा का कोट, पहले भूरा था। बाद में, धीरे धीरे लाल हो गया।",
+     "sub": "Aur rang? Nast ke Santa ka coat, pehle bhoora tha. Baad mein, dheere dheere laal ho gaya.",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "santa_tan",
+        "x": 0.3,
+        "action": "talk"
+       },
+       {
+        "type": "santa",
+        "x": 0.7,
+        "action": "cheer",
+        "flip": true
+       }
+      ],
+      "namecard": [
+       {
+        "text": "BHOORA",
+        "bg": "#8c6440",
+        "w": 360,
+        "size": 70,
+        "x": 0.3,
+        "y": 0.32
+       },
+       {
+        "text": "LAAL",
+        "bg": "#c42428",
+        "w": 300,
+        "size": 70,
+        "x": 0.7,
+        "y": 0.32,
+        "at": 0.4
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "exchange",
+   "mood": "day",
+   "chapter": "Kya laal Santa Coca-Cola ne banaya?",
+   "music": "synth",
+   "tension": 0.3,
+   "namecard": {
+    "text": "MYTH?",
+    "bg": "#c42428",
+    "w": 420,
+    "size": 110,
+    "y": 0.42
+   },
+   "lines": [
+    {
+     "say": "अब सब से मशहूर मिथ। कहते हैं, सैंटा को लाल कपड़े कोका-कोला ने पहनाए, क्योंकि उनका रंग लाल है।",
+     "sub": "Ab sab se mashhoor myth. Kehte hain, Santa ko laal kapre Coca-Cola ne pehnaye, kyunki un ka rang laal hai.",
+     "sfx": [
+      "riser"
+     ],
+     "text": "SACH YA JHOOT?"
+    },
+    {
+     "say": "सच ये है: उन्नीस सौ इकतीस में, कोका-कोला ने आर्टिस्ट हैडन सनब्लॉम से, सैंटा के ऐड्स बनवाए। ये ऐड्स, उन्नीस सौ चौंसठ तक चले।",
+     "sub": "Sach yeh hai: 1931 mein, Coca-Cola ne artist Haddon Sundblom se, Santa ke ads banwaye. Yeh ads, 1964 tak chale.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "1931",
+        "small": "Pehla ad",
+        "color": "red"
+       },
+       {
+        "big": "1964",
+        "small": "Aakhri tasveer",
+        "color": "red"
+       },
+       {
+        "big": "33 SAAL",
+        "small": "Ads chale",
+        "color": "yellow"
+       }
+      ]
+     }
+    },
+    {
+     "say": "लेकिन लाल सैंटा, उससे पहले भी मौजूद था। अठारह सौ अड़सठ की एक मिठाई के ऐड में, और कई मैगज़ीन के कवर पर।",
+     "sub": "Lekin laal Santa, us se pehle bhi maujood tha. 1868 ki ek mithai ke ad mein, aur kai magazine ke cover par.",
+     "energy": "high",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "vintage magazines stack old",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "बल्कि उन्नीस सौ पंद्रह से, एक और ड्रिंक कंपनी, व्हाइट रॉक, लाल सैंटा के ऐड चला रही थी।",
+     "sub": "Balke 1915 se, ek aur drink company, White Rock, laal Santa ke ad chala rahi thi.",
+     "visual": {
+      "type": "stage",
+      "bg": "town",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "santa",
+        "x": 0.25,
+        "action": "talk"
+       }
+      ],
+      "namecard": {
+       "text": "WHITE ROCK, 1915",
+       "bg": "#28406b",
+       "w": 700,
+       "size": 70,
+       "x": 0.64,
+       "y": 0.4
+      }
+     }
+    },
+    {
+     "say": "और मज़े की बात, कोका-कोला ख़ुद अपनी वेबसाइट पर मानती है: सैंटा, उनसे पहले भी लाल कपड़ों में आ चुका था।",
+     "sub": "Aur mazay ki baat, Coca-Cola khud apni website par maanti hai: Santa, un se pehle bhi laal kapron mein aa chuka tha.",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "day",
+      "screen": {
+       "kind": "monitor",
+       "title": "COMPANY KHUD KEHTI HAI",
+       "x": 0.5,
+       "y": 0.46,
+       "w": 820,
+       "text": "Santa red coat mein\nSundblom se PEHLE bhi\nnazar aa chuka tha.",
+       "size": 44
+      }
+     }
+    },
+    {
+     "say": "तो फ़ैसला? कोका-कोला ने लाल सैंटा बनाया नहीं। लेकिन उसे पूरी दुनिया में मशहूर, ज़रूर कर दिया।",
+     "sub": "To faisla? Coca-Cola ne laal Santa banaya nahi. Lekin usay poori duniya mein mashhoor, zaroor kar diya.",
+     "energy": "high",
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "santa",
+        "x": 0.5,
+        "action": "cheer"
+       }
+      ],
+      "fx": [
+       "confetti"
+      ],
+      "namecard": [
+       {
+        "text": "BANAYA: NAHI",
+        "bg": "#c42428",
+        "w": 460,
+        "size": 60,
+        "x": 0.22,
+        "y": 0.42
+       },
+       {
+        "text": "MASHHOOR KIYA: HAAN",
+        "bg": "#2e7d4f",
+        "w": 560,
+        "size": 60,
+        "x": 0.78,
+        "y": 0.42,
+        "at": 0.4
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "reindeer in snow forest",
+   "look": "plain",
+   "chapter": "Rudolph aur Santa tracker",
+   "music": "curious",
+   "fallback": {
+    "bg": "mountains",
+    "mood": "day",
+    "fx": [
+     "snow"
+    ]
+   },
+   "lines": [
+    {
+     "say": "और वो लाल नाक वाला हिरन, रूडॉल्फ़? उसे किसी लोक कहानी ने नहीं, एक दुकान ने बनाया।",
+     "sub": "Aur woh laal naak wala hiran, Rudolph? Usay kisi lok kahani ne nahi, ek dukaan ne banaya.",
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "उन्नीस सौ उनतालीस में, शिकागो के एक डिपार्टमेंट स्टोर ने अपने राइटर रॉबर्ट मे से कहा: बच्चों के लिए एक फ़्री किताब लिखो, ताकि लोग दुकान आएँ।",
+     "sub": "1939 mein, Chicago ke ek department store ne apne writer Robert May se kaha: bachon ke liye ek free kitaab likho, taake log dukaan aayein.",
+     "visual": {
+      "type": "stock",
+      "query": "vintage department store shopping",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "store",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "पहले ही साल, ये किताब लगभग चौबीस लाख बाँटी गई। कुछ रिकॉर्ड साढ़े बाईस लाख कहते हैं।",
+     "sub": "Pehle hi saal, yeh kitaab taqreeban 24 lakh baanti gayi. Kuch record saadhe 22 lakh kehte hain.",
+     "sfx": [
+      "cash"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "exchange",
+      "mood": "grey",
+      "items": {
+       "kind": "letter",
+       "n": 8,
+       "from": [
+        0.5,
+        0.3
+       ],
+       "to": [
+        0.5,
+        0.82
+       ],
+       "at": 0.05,
+       "until": 0.7,
+       "size": 90,
+       "spread": 0.3
+      },
+      "board": {
+       "label": "FREE KITAAB, PEHLA SAAL",
+       "from": 0,
+       "to": 2400000,
+       "prefix": "",
+       "y": 0.42
+      }
+     }
+    },
+    {
+     "say": "उन्नीस सौ पचपन। अमेरिका में, एक अख़बार में ऐड छपा: बच्चो, सैंटा को इस नंबर पर फ़ोन करो।",
+     "sub": "1955. America mein, ek akhbar mein ad chhapa: bachon, Santa ko is number par phone karo.",
+     "text": "1955",
+     "visual": {
+      "type": "stock",
+      "query": "vintage rotary telephone ringing",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "लेकिन नंबर ग़लत था। फ़ोन जा पहुँचा, अमेरिकी फ़ौज के एक ख़ुफ़िया एयर डिफ़ेंस सेंटर में, कर्नल हैरी शूप की मेज़ पर।",
+     "sub": "Lekin number ghalat tha. Phone ja pahuncha, Amreeki fauj ke ek khufiya air defence center mein, Colonel Harry Shoup ki mez par.",
+     "energy": "high",
+     "sfx": [
+      "alarm"
+     ],
+     "punch": [
+      "shake"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "colonel",
+        "x": 0.35,
+        "action": "shock"
+       }
+      ],
+      "screen": {
+       "kind": "phone",
+       "title": "HOTLINE",
+       "title_color": "red",
+       "x": 0.72,
+       "y": 0.56,
+       "w": 320,
+       "text": "Hello...\nKya aap\nSanta hain?",
+       "size": 38
+      }
+     }
+    },
+    {
+     "say": "यहाँ भी दो वर्ज़न हैं। एक: अख़बार में नंबर ही ग़लत छपा। दूसरा: एक बच्चे ने ग़लत नंबर मिला दिया।",
+     "sub": "Yahan bhi do version hain. Ek: akhbar mein number hi ghalat chhapa. Doosra: ek bache ne ghalat number mila diya.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "VERSION 1",
+        "small": "Ad mein number ghalat chhapa",
+        "color": "red"
+       },
+       {
+        "big": "VERSION 2",
+        "small": "Bache ne ghalat number milaya",
+        "color": "yellow"
+       }
+      ]
+     }
+    },
+    {
+     "say": "कर्नल ने ग़ुस्सा नहीं किया। सैंटा बनकर बात की। और क्रिसमस की रात, रडार बोर्ड पर, सैंटा की स्लेज भी बना दी।",
+     "sub": "Colonel ne ghussa nahi kiya. Santa ban kar baat ki. Aur Christmas ki raat, radar board par, Santa ki sleigh bhi bana di.",
+     "energy": "high",
+     "visual": {
+      "type": "stage",
+      "bg": "neon_road",
+      "mood": "night",
+      "sleigh": {
+       "at": 0.25,
+       "until": 1.0,
+       "y": 0.3,
+       "size": 150,
+       "n": 4,
+       "dir": -1
+      }
+     }
+    },
+    {
+     "say": "वहीं से शुरू हुआ, सैंटा ट्रैकर। आज भी हर साल, लाखों बच्चे क्रिसमस की रात सैंटा को 'ट्रैक' करते हैं।",
+     "sub": "Wahin se shuru hua, Santa tracker. Aaj bhi har saal, lakhon bachay Christmas ki raat Santa ko 'track' karte hain.",
+     "visual": {
+      "type": "stock",
+      "query": "radar screen control room",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "night"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "child writing letter to santa",
+   "look": "plain",
+   "chapter": "Santa ko bachon ki chitthiyan",
+   "music": "calm",
+   "fallback": {
+    "bg": "xmas_room",
+    "mood": "dusk"
+   },
+   "lines": [
+    {
+     "say": "और बच्चों की चिट्ठियाँ? वो कहाँ जाती हैं?",
+     "sub": "Aur bachon ki chitthiyan? Woh kahan jati hain?",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "संयुक्त राष्ट्र की पोस्टल एजेंसी के मुताबिक़, सैंटा और उसके जैसे किरदारों को, हर साल साठ लाख से ज़्यादा ख़त मिलते हैं।",
+     "sub": "United Nations ki postal agency ke mutabiq, Santa aur us jaise kirdaron ko, har saal 60 lakh se zyada khat milte hain.",
+     "energy": "high",
+     "sfx": [
+      "notify"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "day",
+      "items": {
+       "kind": "letter",
+       "n": 12,
+       "from": [
+        0.5,
+        -0.1
+       ],
+       "to": [
+        0.5,
+        0.6
+       ],
+       "at": 0.0,
+       "until": 0.8,
+       "size": 100,
+       "spread": 0.35
+      },
+      "board": {
+       "label": "SAALANA KHAT",
+       "from": 0,
+       "to": 6000000,
+       "prefix": "",
+       "suffix": "+",
+       "y": 0.45
+      }
+     }
+    },
+    {
+     "say": "कनाडा में तो सैंटा का अपना पोस्टल कोड है: एच ओ एच, ओ एच ओ। यानी, हो हो हो।",
+     "sub": "Canada mein to Santa ka apna postal code hai: H0H 0H0. Yani, Ho Ho Ho!",
+     "energy": "high",
+     "text": "H0H 0H0",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "red mailbox snow",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "day",
+       "fx": [
+        "snow"
+       ]
+      }
+     }
+    },
+    {
+     "say": "वहाँ हर साल लगभग दस लाख ख़त आते हैं। और डाकख़ाने के हज़ारों मुलाज़िम, रज़ाकाराना तौर पर, हर ख़त का जवाब देते हैं।",
+     "sub": "Wahan har saal taqreeban 10 lakh khat aate hain. Aur daakkhane ke hazaron mulazim, razakarana taur par, har khat ka jawab dete hain.",
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "postal",
+        "x": 0.3,
+        "action": "type"
+       },
+       {
+        "type": "postal",
+        "x": 0.55,
+        "action": "type",
+        "flip": true
+       }
+      ],
+      "items": {
+       "kind": "letter",
+       "n": 6,
+       "from": [
+        0.9,
+        0.2
+       ],
+       "to": [
+        0.42,
+        0.7
+       ],
+       "at": 0.1,
+       "until": 0.8,
+       "size": 90,
+       "spread": 0.08
+      }
+     }
+    },
+    {
+     "say": "और फ़िनलैंड में, आर्कटिक सर्कल पर, सैंटा क्लॉज़ का अपना डाकख़ाना है। वहाँ एक सौ अट्ठानवे मुल्कों से ख़त आ चुके हैं।",
+     "sub": "Aur Finland mein, Arctic Circle par, Santa Claus ka apna daakkhana hai. Wahan 198 mulkon se khat aa chuke hain.",
+     "visual": {
+      "type": "stock",
+      "query": "lapland finland snow village",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "dusk",
+       "fx": [
+        "snow"
+       ]
+      }
+     }
+    },
+    {
+     "say": "क्रिसमस से पहले वहाँ एक दिन में, बत्तीस हज़ार तक ख़त पहुँचते हैं।",
+     "sub": "Christmas se pehle wahan ek din mein, 32 hazaar tak khat pahunchte hain.",
+     "sfx": [
+      "coins"
+     ],
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "198",
+        "small": "Mulk",
+        "color": "green"
+       },
+       {
+        "big": "32,000",
+        "small": "Ek din mein khat",
+        "color": "red"
+       },
+       {
+        "big": "1985",
+        "small": "Daakkhana shuru",
+        "color": "yellow"
+       }
+      ]
+     }
+    },
+    {
+     "say": "दो हज़ार दस में, फ़िनलैंड के शहर रोवानिएमी को, सैंटा का ऑफ़िशियल होमटाउन कहा गया। अब वहाँ हर साल, पाँच लाख से ज़्यादा लोग सैंटा से मिलने जाते हैं।",
+     "sub": "2010 mein, Finland ke shehar Rovaniemi ko, Santa ka official hometown kaha gaya. Ab wahan har saal, 5 lakh se zyada log Santa se milne jate hain.",
+     "visual": {
+      "type": "stock",
+      "query": "reindeer sleigh ride lapland",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "day",
+       "fx": [
+        "snow"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "xmas_room",
+   "mood": "night",
+   "chapter": "Bachay kis umar mein Santa ka sach jaan lete hain?",
+   "music": "calm",
+   "chars": [
+    {
+     "type": "child_m",
+     "x": 0.45,
+     "height": 280,
+     "action": "shock"
+    },
+    {
+     "type": "child_f",
+     "x": 0.58,
+     "height": 260,
+     "action": "talk",
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "say": "आख़िरी सवाल। बच्चे किस उम्र में जान जाते हैं, कि सैंटा असल में मम्मी पापा हैं?",
+     "sub": "Aakhri sawal. Bachay kis umar mein jaan jate hain, ke Santa asal mein mummy papa hain?",
+     "sfx": [
+      "riser"
+     ],
+     "text": "KIS UMAR MEIN?"
+    },
+    {
+     "say": "ब्रिटेन की एक्सेटर यूनिवर्सिटी ने, दुनिया भर के बारह सौ लोगों से पूछा। जवाब: औसतन, आठ साल की उम्र में।",
+     "sub": "Britain ki Exeter University ne, duniya bhar ke 1200 logon se poocha. Jawab: ausatan, 8 saal ki umar mein.",
+     "energy": "high",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "1,200",
+        "small": "Logon ka survey",
+        "color": "yellow"
+       },
+       {
+        "big": "8 SAAL",
+        "small": "Ausat umar",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और पता कैसे चलता है? ज़्यादातर, मम्मी पापा की ग़लतियों से। किसी को अलमारी में छुपे तोहफ़े मिल गए। किसी ने देखा, सैंटा और अब्बा की लिखाई एक जैसी है।",
+     "sub": "Aur pata kaise chalta hai? Zyada tar, mummy papa ki ghaltiyon se. Kisi ko almari mein chhupe tohfe mil gaye. Kisi ne dekha, Santa aur abba ki likhai ek jaisi hai.",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "parents wrapping gifts secretly",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "xmas_room",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "और मज़ेदार बात। पैंसठ परसेंट लोगों ने माना, उन्हें सच पता था, फिर भी बचपन में अनजान बने रहे। शायद, तोहफ़े मिलते रहें।",
+     "sub": "Aur mazedaar baat. 65 percent logon ne maana, unhein sach pata tha, phir bhi bachpan mein anjaan bane rahe. Shayad, tohfe milte rahein.",
+     "energy": "high",
+     "visual": {
+      "type": "stage",
+      "bg": "xmas_room",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "child_m",
+        "x": 0.4,
+        "height": 280,
+        "action": "cheer"
+       }
+      ],
+      "items": {
+       "kind": "gift",
+       "n": 4,
+       "from": [
+        0.84,
+        0.5
+       ],
+       "to": [
+        0.5,
+        0.86
+       ],
+       "at": 0.2,
+       "until": 0.8,
+       "size": 90
+      },
+      "board": {
+       "label": "SACH PATA THA, PHIR BHI CHUP",
+       "from": 0,
+       "to": 65,
+       "prefix": "",
+       "suffix": "%",
+       "y": 0.3
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "christmas lights city night",
+   "look": "plain",
+   "chapter": "Ek chhupa hua daani, duniya ka sab se bada brand",
+   "music": "hype",
+   "tension": 0.2,
+   "fallback": {
+    "bg": "town",
+    "mood": "night",
+    "fx": [
+     "snow"
+    ]
+   },
+   "lines": [
+    {
+     "say": "तो सोचिए। सत्रह सौ साल पहले, एक आदमी रात के अँधेरे में, छुपकर ग़रीबों की मदद करता था।",
+     "sub": "To sochiye. 1700 saal pehle, ek aadmi raat ke andhere mein, chhup kar ghareebon ki madad karta tha.",
+     "energy": "calm"
+    },
+    {
+     "say": "आज वही आदमी, लाल कपड़ों में, दुनिया का सब से मशहूर किरदार है।",
+     "sub": "Aaj wohi aadmi, laal kapron mein, duniya ka sab se mashhoor kirdaar hai.",
+     "energy": "high",
+     "sfx": [
+      "boom"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "mountains",
+      "mood": "night",
+      "fx": [
+       "snow"
+      ],
+      "chars": [
+       {
+        "type": "bishop",
+        "x": 0.2
+       },
+       {
+        "type": "santa_tan",
+        "x": 0.5
+       },
+       {
+        "type": "santa",
+        "x": 0.8,
+        "action": "cheer"
+       }
+      ],
+      "sleigh": {
+       "at": 0.3,
+       "until": 1.0,
+       "y": 0.18,
+       "size": 140,
+       "n": 4
+      }
+     }
+    },
+    {
+     "say": "और शायद असली सबक़ यही है: तोहफ़ा वही बड़ा, जो बिना नाम के दिया जाए।",
+     "sub": "Aur shayad asli sabaq yahi hai: tohfa wohi bada, jo bina naam ke diya jaye.",
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "hands holding small candle light",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "आपके घर में, क्रिसमस या नए साल पर, क्या होता है? और आपको सैंटा का सच, किस उम्र में पता चला? कमेंट्स में ज़रूर बताइए।",
+     "sub": "Aap ke ghar mein, Christmas ya naye saal par, kya hota hai? Aur aap ko Santa ka sach, kis umar mein pata chala? Comments mein zaroor bataiye.",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "gamer_room",
+      "mood": "night",
+      "screen": {
+       "kind": "phone",
+       "title": "COMMENTS",
+       "title_color": "red",
+       "x": 0.5,
+       "y": 0.56,
+       "w": 320,
+       "text": "Mujhe 7 saal mein\npata chala!\n\nAap ko?",
+       "size": 36
+      }
+     }
+    },
+    {
+     "say": "और ऐसी ही सच्ची कहानियों के लिए, चैनल को सब्सक्राइब कर लीजिए।",
+     "sub": "Aur aisi hi sachi kahaniyon ke liye, channel ko subscribe kar lijiye.",
+     "energy": "high",
+     "pause": 1.0,
+     "visual": {
+      "type": "stock",
+      "query": "fireworks new year night",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "night"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
