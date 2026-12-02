@@ -76,6 +76,8 @@ question to the audience. Titles use curiosity ("Why...", "The day...", "Downfal
   the company name...), even small, as our own animation. Then fast visual changes in the first 30 s.
 - **Hook = big, curious questions,** not simple ones: surprising facts and mysteries that make people need the answer.
 - **Two videos a week:** Tuesday + Friday.
+- **GitHub space (owner, 2026-12-02):** Claude may delete old story folders / old videos itself whenever space
+  becomes a problem. The workflow keeps the newest 20 videos and removes older copies of the same story automatically.
 
 ## Language and voice
 - Narration: **easy, modern Hindustani** (simple Hindi/Urdu that everyone understands).

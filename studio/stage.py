@@ -561,6 +561,13 @@ CHAR_STYLES = {
     "redcoat": dict(coat=(180, 30, 36), hat="shako", belt=(240, 240, 240)),
     "company_man": dict(coat=(40, 40, 48), vest=(220, 210, 190), hat="tophat", hair=(120, 100, 80), beard=(120, 100, 80)),
     "jeweller": dict(coat=(90, 80, 70), vest=(200, 190, 170), hat="none", hair=(120, 110, 100), glasses=True),
+    # Calendar story
+    "caesar": dict(coat=(240, 236, 226), long=True, hat="laurel", hair=(60, 50, 40), collar=(160, 30, 40), belt=(160, 30, 40)),
+    "pope": dict(coat=(246, 244, 238), long=True, hat="zucchetto", hair=(200, 200, 200), collar=(200, 160, 60), belt=(200, 160, 60)),
+    "astronomer": dict(coat=(30, 30, 36), long=True, hat="none", hair=(120, 110, 100), beard=(120, 110, 100), glasses=True),
+    "georgian": dict(coat=(70, 40, 60), vest=(230, 220, 190), hat="tricorn", hair=(240, 240, 240)),
+    "georgian_f": dict(coat=(110, 130, 170), skirt=(90, 110, 150), hair=(150, 110, 70), long_hair=True),
+    "office_worker": dict(coat=(70, 90, 120), tie=(160, 40, 40), hat="none", hair=(40, 30, 26)),
     # ORIGINAL paper superheroes (owner rule: never a real company's hero)
     "hero_a": dict(coat=(20, 140, 140), hat="none", hair=(30, 24, 20), cape=(232, 122, 40), mask=(232, 122, 40), belt=(238, 190, 52)),
     "hero_b": dict(coat=(110, 60, 150), hat="none", hair=(60, 40, 30), cape=(236, 186, 52), mask=(236, 186, 52), belt=(60, 40, 90)),
@@ -731,6 +738,15 @@ def character_sprite(kind, height=440, seed=0):
         d.rectangle(P((-50, 66), (50, 80)), fill=(150, 130, 100))
         d.rounded_rectangle(P((-58, 74), (-40, 120)), radius=int(6 * s), fill=(150, 130, 100))
         d.rounded_rectangle(P((40, 74), (58, 120)), radius=int(6 * s), fill=(150, 130, 100))
+    elif hat == "laurel":
+        for k in range(9):
+            a = math.radians(195 + k * 150 / 8)
+            lx, ly = 50 * math.cos(a), 66 + 34 * math.sin(a)
+            d.ellipse(P((lx - 11, ly - 7), (lx + 11, ly + 7)), fill=(80, 140, 60), outline=(50, 100, 40))
+    elif hat == "zucchetto":
+        d.chord(P((-34, 34), (34, 74)), 180, 360, fill=(250, 250, 250), outline=(200, 200, 200))
+    elif hat == "tricorn":
+        d.polygon(P((-60, 58), (60, 58), (40, 24), (0, 36), (-40, 24)), fill=(30, 26, 30))
     elif hat == "turban":
         tc = st.get("turban", (236, 226, 206))
         d.ellipse(P((-56, 22), (56, 96)), fill=tc, outline=_outline(tc), width=lw)
@@ -1031,6 +1047,9 @@ def render_stage(scene, t, dur):
         draw_sleigh(img, scene["sleigh"], t, p, dur)
     if scene.get("gem"):
         draw_gem(img, scene["gem"], t, p, dur)
+    if scene.get("calendar"):
+        for c in (scene["calendar"] if isinstance(scene["calendar"], list) else [scene["calendar"]]):
+            draw_calendar(img, c, t, p, dur)
     if scene.get("items"):
         for it in (scene["items"] if isinstance(scene["items"], list) else [scene["items"]]):
             draw_items(img, it, t, p, dur)
@@ -1617,3 +1636,65 @@ def _palace(mood):
             d.ellipse([x - px(40), H * 0.12 - px(40), x + px(40), H * 0.12 + px(40)], fill=(255, 210, 120, 60))
             d.polygon([(x - px(10), H * 0.12), (x + px(10), H * 0.12), (x, H * 0.09)], fill=(255, 220, 140))
     return np.array(img.convert("RGB")).astype(np.float32)
+
+
+# --------------------------------------------------------------------------
+# Calendar (New Year video): a big paper tear-off calendar page that flips.
+# --------------------------------------------------------------------------
+@lru_cache(maxsize=64)
+def _cal_page(top, big, bottom, col, w):
+    w = px(w)
+    h = int(w * 1.15)
+    img = Image.new("RGBA", (w + px(14), h + px(14)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    col = tuple(col)
+    d.rounded_rectangle([px(12), px(12), w + px(12), h + px(12)], radius=px(18), fill=(0, 0, 0, 90))
+    d.rounded_rectangle([0, 0, w, h], radius=px(18), fill=(250, 246, 236), outline=(60, 50, 44), width=px(4))
+    d.rounded_rectangle([0, 0, w, h * 0.24], radius=px(18), fill=col)
+    d.rectangle([0, h * 0.14, w, h * 0.24], fill=col)
+    for k in range(5):
+        x = w * (0.15 + k * 0.175)
+        d.ellipse([x - px(10), -px(4), x + px(10), px(16)], fill=(60, 50, 44))
+    f1 = _fit_font(top, "title", 80, w * 0.86)
+    tw = d.textlength(top, font=f1); bb = d.textbbox((0, 0), top, font=f1)
+    d.text(((w - tw) / 2, h * 0.12 - (bb[3] - bb[1]) / 2 - bb[1]), top, font=f1, fill=(255, 255, 255))
+    f2 = _fit_font(big, "title", 300, w * 0.8)
+    tw = d.textlength(big, font=f2); bb = d.textbbox((0, 0), big, font=f2)
+    d.text(((w - tw) / 2, h * 0.58 - (bb[3] - bb[1]) / 2 - bb[1]), big, font=f2, fill=(40, 34, 30))
+    if bottom:
+        f3 = _fit_font(bottom, "bold", 60, w * 0.86)
+        tw = d.textlength(bottom, font=f3)
+        d.text(((w - tw) / 2, h * 0.86), bottom, font=f3, fill=(120, 100, 90))
+    return pil_to_rgba(img)
+
+
+def draw_calendar(img, c, t, p, dur):
+    """{"pages": [["OCTOBER", "4", "1582"], ["OCTOBER", "15", "1582"]], "at": 0, "until": .6, "x": .5, "y": .55,
+        "w": 420, "color": "red", "stamp": "10 DIN GAYAB!", "stamp_at": .7}
+    Pages flip one after another between at and until (top page tears away upward)."""
+    pages = c.get("pages", [["JANUARY", "1", ""]])
+    at, until = c.get("at", 0.0), c.get("until", 0.6)
+    n = len(pages)
+    pos = 0.0 if n == 1 else min(1.0, max(0.0, (p - at) / max(1e-6, until - at))) * (n - 1)
+    i = min(n - 1, int(pos))
+    frac = pos - i
+    col = tuple(color(c.get("color", "red")))
+    cx, cy = W * c.get("x", 0.5), H * c.get("y", 0.55)
+    w = c.get("w", 420)
+    nxt = _cal_page(*[str(v) for v in pages[min(n - 1, i + 1)]], col, w)
+    cur = _cal_page(*[str(v) for v in pages[i]], col, w)
+    if frac > 0 and i + 1 < n:
+        alpha_blit(img, nxt, cx - nxt.shape[1] / 2, cy - nxt.shape[0] / 2)
+        k = ease(frac)
+        M = cv2.getRotationMatrix2D((cur.shape[1] / 2, 0), -25 * k, 1.0)
+        spr = cv2.warpAffine(cur, M, (cur.shape[1], cur.shape[0]))
+        alpha_blit(img, spr, cx - spr.shape[1] / 2 + k * px(60), cy - spr.shape[0] / 2 - k * H * 0.9, 1.0 - 0.6 * k)
+    else:
+        alpha_blit(img, cur, cx - cur.shape[1] / 2, cy - cur.shape[0] / 2)
+    if c.get("stamp") and p >= c.get("stamp_at", 0.7):
+        from .common import text_sprite
+        k = min(1.0, (p - c.get("stamp_at", 0.7)) * dur / 0.25)
+        st = text_sprite(c["stamp"], int(c.get("stamp_size", 70) * (2.0 - k)), fnt="title", fill="red", stroke=6, stroke_fill="white")
+        M = cv2.getRotationMatrix2D((st.shape[1] / 2, st.shape[0] / 2), 12, 1.0)
+        st = cv2.warpAffine(st, M, (st.shape[1], st.shape[0]))
+        alpha_blit(img, st, cx - st.shape[1] / 2, cy - st.shape[0] / 2 + px(40))

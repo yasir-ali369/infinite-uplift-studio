@@ -1,0 +1,1818 @@
+{
+ "slug": "008-1-january-hi-naya-saal-kyun",
+ "title": "1 January Hi Naya Saal Kyun?",
+ "voice": "hi-IN-MadhurNeural",
+ "music_mood": "curious",
+ "music_db": -21,
+ "subscribe_at": 0.5,
+ "thumbnail": {
+  "at": 0.5,
+  "text": "10 DIN GAYAB!",
+  "tag": "1 JANUARY HI NAYA SAAL KYUN?",
+  "size": 140,
+  "visual": {
+   "type": "stage",
+   "bg": "hall",
+   "mood": "night",
+   "calendar": {
+    "pages": [
+     [
+      "OCTOBER",
+      "15",
+      "1582"
+     ]
+    ],
+    "x": 0.68,
+    "y": 0.52,
+    "w": 460,
+    "color": "red",
+    "stamp": "4 → 15?",
+    "stamp_at": 0.0
+   },
+   "chars": [
+    {
+     "type": "pope",
+     "x": 0.25,
+     "height": 540
+    }
+   ]
+  }
+ },
+ "youtube": {
+  "titles": [
+   "Why Does the New Year Start on 1 January? The 10 Days That Vanished From History",
+   "1 January Hi Naya Saal Kyun? 445 Din Ka Saal, Gayab Din aur 30 February",
+   "The Strange History of Our Calendar: Julius Caesar, the Pope and February 30"
+  ],
+  "description": "Every year at midnight the whole world shouts Happy New Year. But why does the year start on 1 January? Once, people went to sleep on 4 October and woke up on 15 October. September means 'seventh', so why is it the ninth month? Why did Julius Caesar make a year 445 days long? And how did one country get a 30 February?\n\nIn this video: the old Roman calendar that started in March and had only 10 months, Julius Caesar's reform and the 'Year of Confusion' (46 BC), the first New Year on 1 January (45 BC), the small error that pushed the calendar 10 days off, Pope Gregory XIII's 1582 reform, Britain's lost 11 days in 1752 and the 'Give us our eleven days' story (both versions), Sweden's 30 February 1712, Russia, Greece and Saudi Arabia's switches, the four countries that still use other calendars, and our own new years: Hijri, India's Saka calendar, Baisakhi and Nowruz.\n\nWhere sources disagree, we show you every version.\n\nWhen is the new year celebrated in your home? Tell us in the comments and subscribe to Infinite Uplift for more history and facts. Happy New Year!",
+  "hashtags": [
+   "#NewYear",
+   "#History",
+   "#Calendar",
+   "#FactsAndFigures",
+   "#HappyNewYear"
+  ],
+  "tags": [
+   "why new year on january 1",
+   "new year history",
+   "calendar history",
+   "gregorian calendar",
+   "julian calendar",
+   "julius caesar calendar",
+   "year of confusion 445 days",
+   "10 days missing 1582",
+   "britain lost 11 days 1752",
+   "february 30 sweden",
+   "september seventh month",
+   "hijri calendar",
+   "saka calendar",
+   "new year history in hindi",
+   "new year history in urdu",
+   "history",
+   "infinite uplift"
+  ]
+ },
+ "sources": [
+  "https://britannica.com/topic/Gregorian-calendar",
+  "https://www.britannica.com/story/ten-days-that-vanished-the-switch-to-the-gregorian-calendar",
+  "https://www.wikipedia.org/wiki/Gregorian_year",
+  "https://www.wikiwand.com/en/articles/Adoption_of_the_Gregorian_calendar",
+  "https://blog.oup.com/2011/10/gregorian-calendar/",
+  "https://encyclopediavirginia.org/entries/the-gregorian-calendar/",
+  "https://familypedia.fandom.com/wiki/Gregorian_calendar",
+  "https://www.catholic.com/magazine/online-edition/the-day-the-church-altered-time",
+  "https://www.wikipedia.org/wiki/46_BC",
+  "https://www.amusingplanet.com/2021/07/46-bc-445-day-year.html",
+  "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+  "https://www.snopes.com/articles/387886/julius-caesar-new-years-day/",
+  "https://historyfacts.com/?p=1670",
+  "https://grunge.com/240148/why-46-bc-was-the-longest-year-ever",
+  "https://engines.egr.uh.edu/episode/2364",
+  "https://www.livescience.com/45650-calendar-history.html",
+  "https://www.mentalfloss.com/history/5-dates-you-wont-find-your-calendar",
+  "https://www.Britannica.Com/story/did-a-calendar-change-cause-riots-in-england",
+  "https://historic-uk.com/HistoryUK/HistoryofBritain/Give-us-our-eleven-days",
+  "https://daily.jstor.org/never-mind-that-extra-second-what-happened-to-those-11-days",
+  "https://www.historytoday.com/node/53213",
+  "https://www.tes.com/magazine/archive/how-shall-we-count-days",
+  "https://www.mentalfloss.com/history/early-time-travel-why-britain-lost-11-days-1752",
+  "https://insight.cumbria.ac.uk/id/eprint/684",
+  "https://www.timeanddate.com/date/february-30.html",
+  "https://www.snopes.com/fact-check/feb-30-real-date-on-calendar/",
+  "https://tondering.dk/article/en/calendar/60-30feb.php",
+  "https://en.wikipedia.org/wiki/List_of_adoption_dates_of_the_Gregorian_calendar_by_country",
+  "https://webexhibits.org/calendars/year-countries.html",
+  "https://listverse.com/?p=393089",
+  "https://en.wikipedia.org/wiki/Civil_calendar",
+  "https://knowindia.india.gov.in/national-identity-elements/national-calendar.php",
+  "https://www.wikipedia.org/wiki/Saka_calendar",
+  "https://www.ebsco.com/research-starters/history/gregory-xiii-reforms-calendar",
+  "https://www.amusingplanet.com/2020/08/why-britain-lost-11-days-in-september.html",
+  "https://www.wikipedia.com/wiki/Adoption_of_Gregorian_calendar",
+  "https://www.google.com.au/amp/s/www.history.com/.amp/this-day-in-history/new-years-day"
+ ],
+ "scenes": [
+  {
+   "type": "stage",
+   "bg": "stage",
+   "mood": "night",
+   "chapter": "Intro",
+   "music": "mystery",
+   "tension": 0.5,
+   "calendar": {
+    "pages": [
+     [
+      "DECEMBER",
+      "29",
+      ""
+     ],
+     [
+      "DECEMBER",
+      "30",
+      ""
+     ],
+     [
+      "DECEMBER",
+      "31",
+      ""
+     ],
+     [
+      "JANUARY",
+      "1",
+      "HAPPY NEW YEAR"
+     ]
+    ],
+    "at": 0.0,
+    "until": 0.6,
+    "x": 0.5,
+    "y": 0.62,
+    "w": 360,
+    "color": "red"
+   },
+   "lines": [
+    {
+     "say": "हर साल, रात बारह बजे, पूरी दुनिया एक साथ चिल्लाती है: हैप्पी न्यू ईयर! लेकिन कभी सोचा, नया साल एक जनवरी को ही क्यों?",
+     "sub": "Har saal, raat 12 baje, poori duniya ek saath chillati hai: Happy New Year! Lekin kabhi socha, naya saal 1 January ko hi kyun?",
+     "energy": "high",
+     "sfx": [
+      "riser"
+     ],
+     "text": "1 JANUARY HI KYUN?"
+    },
+    {
+     "say": "एक रात लोग चार अक्टूबर को सोए, और सुबह उठे तो पंद्रह अक्टूबर थी। बीच के दस दिन कहाँ गए?",
+     "sub": "Ek raat log 4 October ko soye, aur subah uthe to 15 October thi. Beech ke 10 din kahan gaye?",
+     "energy": "high",
+     "text": "10 DIN GAYAB?",
+     "text_color": "red",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "glass"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "person sleeping bed night alarm clock",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "सितंबर का मतलब है 'सातवाँ'। तो ये नौवाँ महीना कैसे बन गया?",
+     "sub": "September ka matlab hai 'saatwan'. To yeh nauwan mahina kaise ban gaya?",
+     "sfx": [
+      "pop"
+     ],
+     "text": "SEPTEMBER = 7?",
+     "visual": {
+      "type": "stock",
+      "query": "autumn leaves falling",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "एक लीडर ने एक साल, चार सौ पैंतालीस दिन का क्यों बना दिया?",
+     "sub": "Ek leader ne ek saal, 445 din ka kyun bana diya?",
+     "energy": "high",
+     "sfx": [
+      "thud"
+     ],
+     "text": "445 DIN KA SAAL?",
+     "visual": {
+      "type": "stock",
+      "query": "ancient roman statue marble",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "और एक देश में, सच में, तीस फ़रवरी भी आई थी। कैसे?",
+     "sub": "Aur ek desh mein, sach mein, 30 February bhi aayi thi. Kaise?",
+     "sfx": [
+      "ding"
+     ],
+     "text": "30 FEBRUARY?!",
+     "visual": {
+      "type": "stock",
+      "query": "snowy village winter scandinavia",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "day",
+       "fx": [
+        "snow"
+       ]
+      }
+     }
+    },
+    {
+     "say": "और आज भी दुनिया के चार देश, आपकी एक जनवरी को अपना कैलेंडर मानते ही नहीं। कौन से?",
+     "sub": "Aur aaj bhi duniya ke 4 desh, aap ki 1 January ko apna calendar maante hi nahi. Kaun se?",
+     "energy": "high",
+     "sfx": [
+      "riser"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "world globe spinning",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "आज की कहानी, कैलेंडर के उन राज़ों की, जो शायद किसी ने आपको नहीं बताए।",
+     "sub": "Aaj ki kahani, calendar ke un raazon ki, jo shayad kisi ne aap ko nahi bataye.",
+     "energy": "high",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "clock gears turning close up",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "night"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "1 JANUARY HI NAYA SAAL KYUN?",
+   "kicker": "CALENDAR KE RAAZ",
+   "sub": "Gayab din, 445 din ka saal aur 30 February",
+   "bg": "neon_road",
+   "mood": "night",
+   "sfx": "boom",
+   "music": "curious",
+   "lines": [
+    {
+     "say": "कहानी शुरू होती है, लगभग तीन हज़ार साल पहले, रोम में।",
+     "sub": "Kahani shuru hoti hai, taqreeban 3000 saal pehle, Rome mein.",
+     "energy": "high"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "view": [
+    12,
+    42,
+    14
+   ],
+   "to": [
+    12.5,
+    41.9,
+    5
+   ],
+   "chapter": "Pehle naya saal March mein tha",
+   "music": "curious",
+   "tag": "ROME",
+   "markers": [
+    {
+     "name": "Rome",
+     "lon": 12.5,
+     "lat": 41.9,
+     "at": 0.4,
+     "kind": "star",
+     "color": "red"
+    }
+   ],
+   "lines": [
+    {
+     "say": "पुराने रोम में, नया साल जनवरी में नहीं, मार्च में शुरू होता था।",
+     "sub": "Purane Rome mein, naya saal January mein nahi, March mein shuru hota tha.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "और उनके कैलेंडर में बारह नहीं, सिर्फ़ दस महीने थे। मार्च से दिसंबर तक।",
+     "sub": "Aur un ke calendar mein 12 nahi, sirf 10 mahine the. March se December tak.",
+     "energy": "high",
+     "text": "SIRF 10 MAHINE",
+     "visual": {
+      "type": "stage",
+      "bg": "field",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "roman",
+        "x": 0.15,
+        "action": "talk"
+       }
+      ],
+      "calendar": {
+       "pages": [
+        [
+         "MARCH",
+         "1",
+         "NAYA SAAL"
+        ]
+       ],
+       "at": 0.15,
+       "until": 0.55,
+       "x": 0.55,
+       "y": 0.55,
+       "w": 360,
+       "color": "red"
+      }
+     }
+    },
+    {
+     "say": "अब देखिए। सितंबर आता है लैटिन के 'सेप्टेम' से, यानी सात। अक्टूबर, आठ। नवंबर, नौ। और दिसंबर, दस।",
+     "sub": "Ab dekhiye. September aata hai Latin ke 'septem' se, yani saat. October, aath. November, nau. Aur December, das.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "SEPTEMBER",
+        "small": "7 (septem)",
+        "color": "yellow"
+       },
+       {
+        "big": "OCTOBER",
+        "small": "8 (octo)",
+        "color": "yellow"
+       },
+       {
+        "big": "NOVEMBER",
+        "small": "9 (novem)",
+        "color": "yellow"
+       },
+       {
+        "big": "DECEMBER",
+        "small": "10 (decem)",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "यानी जब ये नाम रखे गए, सितंबर सच में सातवाँ महीना था। नाम वही रह गए, लेकिन जगह बदल गई।",
+     "sub": "Yani jab yeh naam rakhe gaye, September sach mein saatwan mahina tha. Naam wohi reh gaye, lekin jagah badal gayi.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "day",
+      "calendar": [
+       {
+        "pages": [
+         [
+          "SEPTEMBER",
+          "7?",
+          ""
+         ]
+        ],
+        "at": 0.15,
+        "until": 0.55,
+        "x": 0.3,
+        "y": 0.55,
+        "w": 320,
+        "color": "red"
+       },
+       {
+        "pages": [
+         [
+          "SEPTEMBER",
+          "9",
+          "AAJ"
+         ]
+        ],
+        "at": 0.15,
+        "until": 0.55,
+        "x": 0.7,
+        "y": 0.55,
+        "w": 320,
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और सर्दियों के कुछ हफ़्ते? उनका कोई नाम ही नहीं था। जैसे वो दिन गिने ही नहीं जाते थे।",
+     "sub": "Aur sardiyon ke kuch hafte? Un ka koi naam hi nahi tha. Jaise woh din gine hi nahi jate the.",
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "frozen winter field fog",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "grey",
+       "fx": [
+        "snow"
+       ]
+      }
+     }
+    },
+    {
+     "say": "बाद में दो नए महीने जोड़े गए: जनवरी और फ़रवरी। जनवरी का नाम आया जेनस से, जो रोमन लोगों के हिसाब से, शुरुआत का देवता था।",
+     "sub": "Baad mein do naye mahine jode gaye: January aur February. January ka naam aaya Janus se, jo Roman logon ke hisaab se, shuruaat ka devta tha.",
+     "visual": {
+      "type": "stock",
+      "query": "ancient roman temple columns",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "कहते हैं, ये बदलाव रोम के एक पुराने राजा, नूमा पोम्पिलियस, के ज़माने में हुआ। लेकिन फिर भी, नया साल लंबे वक़्त तक मार्च में ही रहा।",
+     "sub": "Kehte hain, yeh badlaav Rome ke ek purane raja, Numa Pompilius, ke zamane mein hua. Lekin phir bhi, naya saal lambe waqt tak March mein hi raha.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "roman",
+        "x": 0.35,
+        "action": "talk"
+       }
+      ],
+      "namecard": {
+       "text": "+ JANUARY + FEBRUARY",
+       "bg": "#2e5a4f",
+       "w": 700,
+       "size": 66,
+       "x": 0.66,
+       "y": 0.4
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "palace",
+   "mood": "day",
+   "chapter": "Julius Caesar aur 445 din ka saal",
+   "music": "tension",
+   "tension": 0.4,
+   "chars": [
+    {
+     "type": "caesar",
+     "x": 0.5,
+     "action": "talk"
+    }
+   ],
+   "lines": [
+    {
+     "say": "लेकिन रोमन कैलेंडर एक पूरा मेस था। कई साल पुजारी अपनी मर्ज़ी से महीने छोटे बड़े कर देते थे।",
+     "sub": "Lekin Roman calendar ek poora mess tha. Kai saal pujari apni marzi se mahine chhote bade kar dete the.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "नतीजा? मौसम और कैलेंडर में लगभग तीन महीने का फ़र्क़ आ गया। कैलेंडर कहता गर्मी, बाहर सर्दी।",
+     "sub": "Nateeja? Mausam aur calendar mein taqreeban 3 mahine ka farq aa gaya. Calendar kehta garmi, bahar sardi.",
+     "energy": "high",
+     "sfx": [
+      "glass"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "field",
+      "mood": "grey",
+      "fx": [
+       "snow"
+      ],
+      "chars": [
+       {
+        "type": "roman",
+        "x": 0.3,
+        "action": "shock"
+       }
+      ],
+      "calendar": {
+       "pages": [
+        [
+         "JULY",
+         "15",
+         "GARMI?"
+        ]
+       ],
+       "at": 0.15,
+       "until": 0.55,
+       "x": 0.66,
+       "y": 0.55,
+       "w": 340,
+       "color": "red"
+      }
+     }
+    },
+    {
+     "say": "फिर आए जूलियस सीज़र। उन्होंने कहा: बस, अब नया कैलेंडर बनेगा, सूरज के हिसाब से। तीन सौ पैंसठ दिन, और हर चौथे साल एक दिन ज़्यादा।",
+     "sub": "Phir aaye Julius Caesar. Unhon ne kaha: bas, ab naya calendar banega, sooraj ke hisaab se. 365 din, aur har chauthe saal ek din zyada.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "caesar",
+        "x": 0.3,
+        "action": "talk"
+       },
+       {
+        "type": "astronomer",
+        "x": 0.7,
+        "flip": true
+       }
+      ],
+      "namecard": {
+       "text": "365 + LEAP YEAR",
+       "bg": "#8a2e2e",
+       "w": 620,
+       "size": 70,
+       "x": 0.5,
+       "y": 0.3
+      }
+     }
+    },
+    {
+     "say": "इस काम में उनकी मदद की, मिस्र के शहर एलेक्ज़ेंड्रिया के एक ग्रीक एस्ट्रोनॉमर ने: सोसिजेनीज़।",
+     "sub": "Is kaam mein un ki madad ki, Egypt ke shehar Alexandria ke ek Greek astronomer ne: Sosigenes.",
+     "visual": {
+      "type": "map",
+      "view": [
+       22,
+       37,
+       24
+      ],
+      "markers": [
+       {
+        "name": "Alexandria",
+        "lon": 29.9,
+        "lat": 31.2,
+        "at": 0.1,
+        "kind": "star",
+        "color": "red"
+       },
+       {
+        "name": "Rome",
+        "lon": 12.5,
+        "lat": 41.9,
+        "at": 0.5
+       }
+      ],
+      "arrows": [
+       {
+        "from": [
+         29.9,
+         31.2
+        ],
+        "to": [
+         12.5,
+         41.9
+        ],
+        "at": 0.15,
+        "dur": 0.4,
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "लेकिन पुराने कैलेंडर को मौसम से मिलाने के लिए, छियालीस बी सी में, सड़सठ दिन और जोड़ दिए गए। और वो साल, चार सौ पैंतालीस दिन का बन गया।",
+     "sub": "Lekin purane calendar ko mausam se milane ke liye, 46 BC mein, 67 din aur jod diye gaye. Aur woh saal, 445 din ka ban gaya.",
+     "energy": "hype",
+     "sfx": [
+      "cash"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "exchange",
+      "mood": "day",
+      "board": {
+       "label": "46 BC: SAAL KE DIN",
+       "from": 365,
+       "to": 445,
+       "prefix": "",
+       "y": 0.44
+      }
+     }
+    },
+    {
+     "say": "इतिहास का सब से लंबा साल। लोग इसे कहते थे: कन्फ़्यूज़न का साल।",
+     "sub": "History ka sab se lamba saal. Log isay kehte the: confusion ka saal.",
+     "text": "YEAR OF CONFUSION",
+     "visual": {
+      "type": "stock",
+      "query": "confused people crowd",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "और एक जनवरी, पैंतालीस बी सी। पहली बार, नया साल एक जनवरी को मना।",
+     "sub": "Aur 1 January, 45 BC. Pehli baar, naya saal 1 January ko mana.",
+     "energy": "high",
+     "sfx": [
+      "boom"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "palace",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "caesar",
+        "x": 0.2,
+        "action": "cheer"
+       }
+      ],
+      "fx": [
+       "confetti"
+      ],
+      "calendar": {
+       "pages": [
+        [
+         "JANUARY",
+         "1",
+         "45 BC"
+        ]
+       ],
+       "at": 0.15,
+       "until": 0.55,
+       "x": 0.58,
+       "y": 0.55,
+       "w": 380,
+       "color": "red"
+      }
+     }
+    },
+    {
+     "say": "सीज़र के नाम पर एक महीने का नाम भी बदला। क्विंटिलिस, बन गया जुलाई।",
+     "sub": "Caesar ke naam par ek mahine ka naam bhi badla. Quintilis, ban gaya July.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "palace",
+      "mood": "dusk",
+      "namecard": [
+       {
+        "text": "QUINTILIS",
+        "bg": "#777777",
+        "w": 480,
+        "size": 80,
+        "x": 0.3,
+        "y": 0.42,
+        "strike": true,
+        "strike_at": 0.3
+       },
+       {
+        "text": "JULY",
+        "bg": "#8a2e2e",
+        "w": 380,
+        "size": 90,
+        "x": 0.72,
+        "y": 0.42,
+        "at": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "say": "उस वक़्त के एक बड़े लेखक, सिसरो, ने मज़ाक़ किया: अब तो ये आदमी तारों को भी अपने हुक्म से चलाना चाहता है।",
+     "sub": "Us waqt ke ek bade writer, Cicero, ne mazaaq kiya: ab to yeh aadmi taaron ko bhi apne hukm se chalana chahta hai.",
+     "visual": {
+      "type": "stock",
+      "query": "starry night sky timelapse",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "और सीज़र? नया कैलेंडर आने के बस एक साल बाद, उनका क़त्ल हो गया।",
+     "sub": "Aur Caesar? Naya calendar aane ke bas ek saal baad, un ka qatl ho gaya.",
+     "energy": "sad",
+     "sfx": [
+      "thud"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "ancient ruins dark dramatic sky",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "लेकिन उनका कैलेंडर बचा रहा। नाम पड़ा, जूलियन कैलेंडर। और ये लगभग सोलह सौ साल तक चला।",
+     "sub": "Lekin un ka calendar bacha raha. Naam pada, Julian calendar. Aur yeh taqreeban 1600 saal tak chala.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "JULIAN",
+        "small": "Caesar ka calendar",
+        "color": "yellow"
+       },
+       {
+        "big": "46 BC - 1582",
+        "small": "Taqreeban 1600 saal",
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "say": "मज़े की बात, बीच के सदियों में, यूरोप के कई हिस्सों ने एक जनवरी को नया साल मनाना फिर छोड़ दिया। कहीं पच्चीस मार्च, कहीं पच्चीस दिसंबर।",
+     "sub": "Mazay ki baat, beech ki sadiyon mein, Europe ke kai hisson ne 1 January ko naya saal manana phir chhor diya. Kahin 25 March, kahin 25 December.",
+     "visual": {
+      "type": "stock",
+      "query": "medieval castle europe",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "dusk"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "old church interior candles",
+   "look": "plain",
+   "chapter": "1582: Jab 10 din gayab hue",
+   "music": "mystery",
+   "tension": 0.4,
+   "fallback": {
+    "bg": "hall",
+    "mood": "night"
+   },
+   "lines": [
+    {
+     "say": "लेकिन सीज़र के कैलेंडर में भी, एक छोटी सी ग़लती थी। उसमें साल तीन सौ पैंसठ पॉइंट दो पाँच दिन का माना गया। असल साल, उससे थोड़ा छोटा है।",
+     "sub": "Lekin Caesar ke calendar mein bhi, ek chhoti si ghalti thi. Us mein saal 365.25 din ka maana gaya. Asal saal, us se thoda chhota hai.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "हर साल ये फ़र्क़ बहुत छोटा था। लेकिन सदियों में जुड़ते जुड़ते, पंद्रह सौ के दशक तक, कैलेंडर मौसम से दस दिन आगे निकल गया।",
+     "sub": "Har saal yeh farq bohat chhota tha. Lekin sadiyon mein judte judte, 1500s tak, calendar mausam se 10 din aage nikal gaya.",
+     "energy": "high",
+     "visual": {
+      "type": "stock",
+      "query": "hourglass sand time",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "चर्च के लिए ये बड़ी प्रॉब्लम थी, क्योंकि ईस्टर की तारीख़ इसी हिसाब से निकलती थी।",
+     "sub": "Church ke liye yeh badi problem thi, kyunki Easter ki tareekh isi hisaab se nikalti thi.",
+     "visual": {
+      "type": "stock",
+      "query": "cathedral exterior europe",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "तो पोप ग्रेगरी तेरहवें ने, एस्ट्रोनॉमर्स की एक टीम बिठाई। इनमें एक मैथ्स के एक्सपर्ट थे, क्रिस्टोफ़र क्लेवियस।",
+     "sub": "To Pope Gregory XIII ne, astronomers ki ek team bithayi. In mein ek maths ke expert the, Christopher Clavius.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "pope",
+        "x": 0.3,
+        "action": "talk"
+       },
+       {
+        "type": "astronomer",
+        "x": 0.62,
+        "flip": true
+       },
+       {
+        "type": "astronomer",
+        "x": 0.76,
+        "flip": true
+       }
+      ]
+     }
+    },
+    {
+     "say": "असल आइडिया, इटली के एक डॉक्टर, अलॉयसियस लिलियस का था। लेकिन वो ये बदलाव देखने से पहले ही गुज़र गए।",
+     "sub": "Asal idea, Italy ke ek doctor, Aloysius Lilius, ka tha. Lekin woh yeh badlaav dekhne se pehle hi guzar gaye.",
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "old books desk candle writing",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "फ़रवरी पंद्रह सौ बयासी में, पोप ने ऑर्डर निकाला: कैलेंडर से दस दिन हटा दो।",
+     "sub": "February 1582 mein, Pope ne order nikala: calendar se 10 din hata do.",
+     "energy": "high",
+     "text": "10 DIN DELETE!",
+     "visual": {
+      "type": "stage",
+      "bg": "palace",
+      "mood": "grey",
+      "chars": [
+       {
+        "type": "pope",
+        "x": 0.25,
+        "action": "talk"
+       }
+      ],
+      "namecard": {
+       "text": "ORDER: -10 DIN",
+       "bg": "#8a2e2e",
+       "w": 600,
+       "size": 72,
+       "x": 0.64,
+       "y": 0.42
+      }
+     }
+    },
+    {
+     "say": "और गुरुवार, चार अक्टूबर, पंद्रह सौ बयासी के बाद, अगला दिन था, शुक्रवार, पंद्रह अक्टूबर।",
+     "sub": "Aur Thursday, 4 October 1582 ke baad, agla din tha, Friday, 15 October.",
+     "energy": "hype",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "dusk",
+      "calendar": {
+       "pages": [
+        [
+         "OCTOBER",
+         "4",
+         "THURSDAY"
+        ],
+        [
+         "OCTOBER",
+         "15",
+         "FRIDAY"
+        ]
+       ],
+       "at": 0.3,
+       "until": 0.6,
+       "x": 0.5,
+       "y": 0.55,
+       "w": 400,
+       "color": "red",
+       "stamp": "10 DIN GAYAB!",
+       "stamp_at": 0.7
+      }
+     }
+    },
+    {
+     "say": "मज़े की बात: हफ़्ते के दिन नहीं बदले। गुरुवार के बाद शुक्रवार ही आया। सिर्फ़ तारीख़ ने छलांग लगाई।",
+     "sub": "Mazay ki baat: hafte ke din nahi badle. Thursday ke baad Friday hi aaya. Sirf tareekh ne chhalaang lagayi.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "THURSDAY",
+        "small": "4 October",
+        "color": "yellow"
+       },
+       {
+        "big": "FRIDAY",
+        "small": "15 October",
+        "color": "green"
+       },
+       {
+        "big": "5-14",
+        "small": "Kabhi aaye hi nahi",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "स्पेन और पुर्तगाल की दूर दराज़ कॉलोनीज़ में, ये ख़बर देर से पहुँची। इसलिए वहाँ ये बदलाव, कुछ बाद में हुआ।",
+     "sub": "Spain aur Portugal ki door daraaz colonies mein, yeh khabar der se pahunchi. Isliye wahan yeh badlaav, kuch baad mein hua.",
+     "energy": "high",
+     "visual": {
+      "type": "stock",
+      "query": "old sailing ship ocean",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "और अक्टूबर इसलिए चुना गया, ताकि कोई बड़ा धार्मिक त्योहार बीच में न छूटे।",
+     "sub": "Aur October isliye chuna gaya, taake koi bada mazhabi tehwar beech mein na chhoote.",
+     "visual": {
+      "type": "stock",
+      "query": "candles church festival",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "साथ में लीप ईयर का नया रूल भी आया। सोलह सौ और दो हज़ार लीप ईयर, लेकिन सत्रह सौ, अठारह सौ और उन्नीस सौ नहीं।",
+     "sub": "Saath mein leap year ka naya rule bhi aaya. 1600 aur 2000 leap year, lekin 1700, 1800 aur 1900 nahi.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "1600",
+        "small": "Leap year",
+        "color": "green"
+       },
+       {
+        "big": "1700, 1800, 1900",
+        "small": "Leap year NAHI",
+        "color": "red"
+       },
+       {
+        "big": "2000",
+        "small": "Leap year",
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "say": "लेकिन उसी दिन, ये बदलाव सिर्फ़ चार देशों ने किया: स्पेन, पुर्तगाल, इटली और पोलैंड।",
+     "sub": "Lekin usi din, yeh badlaav sirf 4 deshon ne kiya: Spain, Portugal, Italy aur Poland.",
+     "visual": {
+      "type": "map",
+      "view": [
+       8,
+       45,
+       34
+      ],
+      "markers": [
+       {
+        "name": "Spain",
+        "lon": -3.7,
+        "lat": 40.4,
+        "at": 0.1
+       },
+       {
+        "name": "Portugal",
+        "lon": -9.1,
+        "lat": 38.7,
+        "at": 0.25
+       },
+       {
+        "name": "Italy",
+        "lon": 12.5,
+        "lat": 41.9,
+        "at": 0.4
+       },
+       {
+        "name": "Poland",
+        "lon": 21.0,
+        "lat": 52.2,
+        "at": 0.55
+       }
+      ]
+     }
+    },
+    {
+     "say": "फ़्रांस ने दिसंबर में बदला। वहाँ नौ दिसंबर के बाद, सीधा बीस दिसंबर आया। यानी उस साल, क्रिसमस बस पाँच दिन दूर था।",
+     "sub": "France ne December mein badla. Wahan 9 December ke baad, seedha 20 December aaya. Yani us saal, Christmas bas 5 din door tha.",
+     "energy": "high",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "xmas_room",
+      "mood": "night",
+      "calendar": {
+       "pages": [
+        [
+         "DECEMBER",
+         "9",
+         "1582"
+        ],
+        [
+         "DECEMBER",
+         "20",
+         "1582"
+        ]
+       ],
+       "at": 0.3,
+       "until": 0.6,
+       "x": 0.5,
+       "y": 0.55,
+       "w": 360,
+       "color": "#2a5ea8"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "town",
+   "mood": "grey",
+   "chapter": "1752: Britain ke 11 din",
+   "music": "curious",
+   "chars": [
+    {
+     "type": "georgian",
+     "x": 0.3,
+     "action": "talk"
+    },
+    {
+     "type": "georgian_f",
+     "x": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "say": "प्रोटेस्टेंट देशों ने कहा: हम पोप का ऑर्डर क्यों मानें? और उन्होंने ये बदलाव करने से इनकार कर दिया।",
+     "sub": "Protestant deshon ne kaha: hum Pope ka order kyun maanein? Aur unhon ne yeh badlaav karne se inkaar kar diya.",
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "उन्हें डर था, कि ये नया कैलेंडर, कैथोलिक चर्च की कोई चाल है।",
+     "sub": "Unhein darr tha, ke yeh naya calendar, Catholic church ki koi chaal hai.",
+     "energy": "calm",
+     "visual": {
+      "type": "stock",
+      "query": "old protestant church england",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "ब्रिटेन ने एक सौ सत्तर साल इंतज़ार किया। फिर सत्रह सौ बावन में, दो सितंबर के बाद, सीधा चौदह सितंबर। इस बार ग्यारह दिन गायब।",
+     "sub": "Britain ne 170 saal intezaar kiya. Phir 1752 mein, 2 September ke baad, seedha 14 September. Is baar 11 din gayab.",
+     "energy": "high",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "town",
+      "mood": "day",
+      "calendar": {
+       "pages": [
+        [
+         "SEPTEMBER",
+         "2",
+         "1752"
+        ],
+        [
+         "SEPTEMBER",
+         "14",
+         "1752"
+        ]
+       ],
+       "at": 0.3,
+       "until": 0.6,
+       "x": 0.5,
+       "y": 0.55,
+       "w": 400,
+       "color": "#2a5ea8",
+       "stamp": "11 DIN GAYAB!",
+       "stamp_at": 0.7
+      }
+     }
+    },
+    {
+     "say": "और ये बदलाव सिर्फ़ ब्रिटेन में नहीं, उसकी सारी कॉलोनीज़ में हुआ। अमेरिका, कनाडा, ऑस्ट्रेलिया, सब में।",
+     "sub": "Aur yeh badlaav sirf Britain mein nahi, us ki saari colonies mein hua. America, Canada, Australia, sab mein.",
+     "visual": {
+      "type": "map",
+      "view": [
+       -30,
+       40,
+       120
+      ],
+      "markers": [
+       {
+        "name": "Britain",
+        "lon": -0.1,
+        "lat": 51.5,
+        "at": 0.05,
+        "kind": "star",
+        "color": "red"
+       },
+       {
+        "name": "America",
+        "lon": -74,
+        "lat": 40.7,
+        "at": 0.3
+       },
+       {
+        "name": "Canada",
+        "lon": -75.7,
+        "lat": 45.4,
+        "at": 0.45
+       }
+      ]
+     }
+    },
+    {
+     "say": "और सुनिए। ब्रिटेन में तब तक नया साल, एक जनवरी को नहीं, पच्चीस मार्च को शुरू होता था। सत्रह सौ बावन से उसे एक जनवरी किया गया।",
+     "sub": "Aur suniye. Britain mein tab tak naya saal, 1 January ko nahi, 25 March ko shuru hota tha. 1752 se usay 1 January kiya gaya.",
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "day",
+      "calendar": [
+       {
+        "pages": [
+         [
+          "MARCH",
+          "25",
+          "PURANA"
+         ]
+        ],
+        "at": 0.15,
+        "until": 0.55,
+        "x": 0.3,
+        "y": 0.55,
+        "w": 320,
+        "color": "#2a5ea8"
+       },
+       {
+        "pages": [
+         [
+          "JANUARY",
+          "1",
+          "NAYA"
+         ]
+        ],
+        "at": 0.15,
+        "until": 0.55,
+        "x": 0.7,
+        "y": 0.55,
+        "w": 320,
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और सत्रह सौ बावन में, ब्रिटेन में तीन से तेरह सितंबर के बीच, एक भी बच्चा पैदा नहीं हुआ। क्योंकि वो तारीख़ें थीं ही नहीं।",
+     "sub": "Aur 1752 mein, Britain mein 3 se 13 September ke beech, ek bhi bacha paida nahi hua. Kyunki woh tareekhein thin hi nahi.",
+     "energy": "high",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "newborn baby hands close up",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "बेंजामिन फ़्रैंकलिन ने मज़ाक़ में लिखा: एक बूढ़े आदमी के लिए कितना अच्छा है, कि दो सितंबर को सोए, और चौदह को उठे।",
+     "sub": "Benjamin Franklin ne mazaaq mein likha: ek boodhe aadmi ke liye kitna achha hai, ke 2 September ko soye, aur 14 ko uthe.",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "quote",
+      "text": "It is pleasant for an old man to be able to go to bed on September 2, and not have to get up until September 14.",
+      "by": "Benjamin Franklin"
+     }
+    },
+    {
+     "say": "फिर एक मशहूर कहानी बनी। कहते हैं लोग सड़कों पर उतर आए, और चिल्लाए: हमारे ग्यारह दिन वापस दो!",
+     "sub": "Phir ek mashhoor kahani bani. Kehte hain log sadkon par utar aaye, aur chillaye: hamare 11 din wapas do!",
+     "energy": "high",
+     "sfx": [
+      "crowd"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "town",
+      "mood": "dusk",
+      "crowd": {
+       "type": [
+        "georgian",
+        "georgian_f",
+        "worker"
+       ],
+       "n": 10,
+       "y": 0.98,
+       "height": 330,
+       "action": "shock"
+      },
+      "namecard": {
+       "text": "GIVE US OUR ELEVEN DAYS!",
+       "bg": "#2b2f3a",
+       "w": 900,
+       "size": 66,
+       "y": 0.36
+      }
+     }
+    },
+    {
+     "say": "पहला वर्ज़न: लंदन और ब्रिस्टल जैसे शहरों में, ग़ुस्से में भीड़ जमा हुई।",
+     "sub": "Pehla version: London aur Bristol jaise shehron mein, ghusse mein bheed jama hui.",
+     "visual": {
+      "type": "stock",
+      "query": "old london street historic",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "दूसरा वर्ज़न, जो आज ज़्यादातर हिस्टोरियंस मानते हैं: ऐसे दंगे हुए ही नहीं। ये कहानी, उस वक़्त की एक पेंटिंग से फैली, जिसमें एक पॉलिटिकल बैनर पर यही नारा लिखा था।",
+     "sub": "Doosra version, jo aaj zyada tar historians maante hain: aise dange hue hi nahi. Yeh kahani, us waqt ki ek painting se phaili, jis mein ek political banner par yahi naara likha tha.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "VERSION 1",
+        "small": "Shehron mein bheed aur dange",
+        "color": "yellow"
+       },
+       {
+        "big": "VERSION 2",
+        "small": "Dange hue hi nahi, sirf ek painting",
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "say": "लेकिन कुछ गाँव वाले, कई साल तक, पुराने हिसाब से, पाँच जनवरी को 'पुराना क्रिसमस' मनाते रहे।",
+     "sub": "Lekin kuch gaon wale, kai saal tak, purane hisaab se, 5 January ko 'purana Christmas' manate rahe.",
+     "visual": {
+      "type": "stock",
+      "query": "countryside village england winter",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "grey",
+       "fx": [
+        "snow"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "stockholm old town winter",
+   "look": "plain",
+   "chapter": "30 February aur doosre ajeeb din",
+   "music": "curious",
+   "fallback": {
+    "bg": "town",
+    "mood": "day",
+    "fx": [
+     "snow"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अब सब से अजीब कहानी: स्वीडन। सत्रह सौ में स्वीडन ने सोचा, हम धीरे धीरे बदलेंगे। हर लीप डे छोड़ते जाएँगे।",
+     "sub": "Ab sab se ajeeb kahani: Sweden. 1700 mein Sweden ne socha, hum dheere dheere badlenge. Har leap day chhorte jayenge.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "लेकिन प्लान गड़बड़ा गया। वो न पुराने कैलेंडर पर रहे, न नए पर।",
+     "sub": "Lekin plan gadbada gaya. Woh na purane calendar par rahe, na naye par.",
+     "energy": "high",
+     "sfx": [
+      "glass"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "confused man looking at paper",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "तो सत्रह सौ बारह में, वापस पुराने कैलेंडर पर जाने के लिए, उन्होंने फ़रवरी में दो दिन जोड़े। और इतिहास में पहली बार, आई तीस फ़रवरी।",
+     "sub": "To 1712 mein, wapas purane calendar par jane ke liye, unhon ne February mein do din jode. Aur history mein pehli baar, aayi 30 February.",
+     "energy": "hype",
+     "sfx": [
+      "boom"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "mountains",
+      "mood": "day",
+      "fx": [
+       "snow"
+      ],
+      "calendar": {
+       "pages": [
+        [
+         "FEBRUARY",
+         "28",
+         "1712"
+        ],
+        [
+         "FEBRUARY",
+         "29",
+         "1712"
+        ],
+        [
+         "FEBRUARY",
+         "30",
+         "1712"
+        ]
+       ],
+       "at": 0.2,
+       "until": 0.7,
+       "x": 0.5,
+       "y": 0.55,
+       "w": 400,
+       "color": "#2a5ea8",
+       "stamp": "SACH MEIN!",
+       "stamp_at": 0.8
+      }
+     }
+    },
+    {
+     "say": "उस दिन की एक शादी का रिकॉर्ड भी मिलता है। आख़िर सत्रह सौ तिरपन में, स्वीडन ने भी नया कैलेंडर अपना लिया।",
+     "sub": "Us din ki ek shadi ka record bhi milta hai. Aakhir 1753 mein, Sweden ne bhi naya calendar apna liya.",
+     "visual": {
+      "type": "stock",
+      "query": "old church wedding vintage",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "रूस ने ये बदलाव उन्नीस सौ अठारह में किया। इकतीस जनवरी के बाद, सीधा चौदह फ़रवरी।",
+     "sub": "Russia ne yeh badlaav 1918 mein kiya. 31 January ke baad, seedha 14 February.",
+     "sfx": [
+      "whoosh"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "town",
+      "mood": "night",
+      "fx": [
+       "snow"
+      ],
+      "calendar": {
+       "pages": [
+        [
+         "JANUARY",
+         "31",
+         "1918"
+        ],
+        [
+         "FEBRUARY",
+         "14",
+         "1918"
+        ]
+       ],
+       "at": 0.3,
+       "until": 0.6,
+       "x": 0.5,
+       "y": 0.55,
+       "w": 400,
+       "color": "#6a48a8",
+       "stamp": "13 DIN GAYAB!",
+       "stamp_at": 0.7
+      }
+     }
+    },
+    {
+     "say": "और रूस में तीस फ़रवरी फिर आई! उन्नीस सौ तीस और इकतीस में, सोवियत यूनियन ने हर महीना तीस दिन का करने की कोशिश की।",
+     "sub": "Aur Russia mein 30 February phir aayi! 1930 aur 1931 mein, Soviet Union ne har mahina 30 din ka karne ki koshish ki.",
+     "sfx": [
+      "ding"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "exchange",
+      "mood": "grey",
+      "calendar": {
+       "pages": [
+        [
+         "FEBRUARY",
+         "30",
+         "1930"
+        ]
+       ],
+       "at": 0.15,
+       "until": 0.55,
+       "x": 0.5,
+       "y": 0.55,
+       "w": 360,
+       "color": "#6a48a8",
+       "stamp": "PHIR SE!",
+       "stamp_at": 0.5
+      }
+     }
+    },
+    {
+     "say": "और जब अमेरिका ने अठारह सौ सड़सठ में, रूस से अलास्का ख़रीदा, तो वहाँ के लोगों के लिए, कैलेंडर भी रातों रात बदल गया। सात अक्टूबर के बाद, अठारह अक्टूबर।",
+     "sub": "Aur jab America ne 1867 mein, Russia se Alaska khareeda, to wahan ke logon ke liye, calendar bhi raaton raat badal gaya. 7 October ke baad, 18 October.",
+     "visual": {
+      "type": "stock",
+      "query": "alaska snowy mountains",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "day",
+       "fx": [
+        "snow"
+       ]
+      }
+     }
+    },
+    {
+     "say": "और यूरोप में सब से आख़िर में, ग्रीस ने, उन्नीस सौ तेईस में।",
+     "sub": "Aur Europe mein sab se aakhir mein, Greece ne, 1923 mein.",
+     "visual": {
+      "type": "stock",
+      "query": "greece old town white houses",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "एशिया में जापान ने, अठारह सौ तिहत्तर में ये कैलेंडर अपनाया। और तुर्की ने, उन्नीस सौ छब्बीस में।",
+     "sub": "Asia mein Japan ne, 1873 mein yeh calendar apnaya. Aur Turkey ne, 1926 mein.",
+     "visual": {
+      "type": "stock",
+      "query": "istanbul skyline mosque",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "रिपोर्ट्स के मुताबिक़, सऊदी अरब ने दो हज़ार सोलह में, सरकारी तनख़्वाहों के लिए ये कैलेंडर अपनाया। और सरकारी मुलाज़िमों के ग्यारह दिन की सैलरी कम हो गई।",
+     "sub": "Reports ke mutabiq, Saudi Arabia ne 2016 mein, sarkari salaries ke liye yeh calendar apnaya. Aur sarkari employees ki 11 din ki salary kam ho gayi.",
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "office_worker",
+        "x": 0.3,
+        "action": "shock"
+       }
+      ],
+      "board": {
+       "label": "SALARY KAM",
+       "from": 0,
+       "to": 11,
+       "prefix": "",
+       "suffix": " DIN",
+       "y": 0.42,
+       "x": 0.66
+      }
+     }
+    },
+    {
+     "say": "और आज भी चार देश, इस कैलेंडर को सरकारी तौर पर इस्तेमाल नहीं करते: इथियोपिया, नेपाल, ईरान और अफ़ग़ानिस्तान।",
+     "sub": "Aur aaj bhi 4 desh, is calendar ko sarkari taur par istemal nahi karte: Ethiopia, Nepal, Iran aur Afghanistan.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "ETHIOPIA",
+        "small": "Ethiopian calendar",
+        "color": "yellow"
+       },
+       {
+        "big": "NEPAL",
+        "small": "Vikram Samvat",
+        "color": "green"
+       },
+       {
+        "big": "IRAN + AFGHANISTAN",
+        "small": "Solar Hijri",
+        "color": "red"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "crescent moon night sky",
+   "look": "plain",
+   "chapter": "Hamare apne naye saal",
+   "music": "calm",
+   "fallback": {
+    "bg": "mountains",
+    "mood": "night"
+   },
+   "lines": [
+    {
+     "say": "और हमारे यहाँ? पाकिस्तान में, इस कैलेंडर के साथ साथ, इस्लामी हिजरी कैलेंडर भी चलता है। ये चाँद के हिसाब से है, और हिजरी नया साल, मुहर्रम से शुरू होता है।",
+     "sub": "Aur hamare yahan? Pakistan mein, is calendar ke saath saath, Islami Hijri calendar bhi chalta hai. Yeh chaand ke hisaab se hai, aur Hijri naya saal, Muharram se shuru hota hai.",
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "हिजरी साल लगभग तीन सौ चौवन दिन का होता है। इसलिए ईद और रमज़ान, हर साल लगभग ग्यारह दिन पहले आ जाते हैं।",
+     "sub": "Hijri saal taqreeban 354 din ka hota hai. Isliye Eid aur Ramzan, har saal taqreeban 11 din pehle aa jate hain.",
+     "energy": "high",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "354",
+        "small": "Hijri saal (din)",
+        "color": "green"
+       },
+       {
+        "big": "365",
+        "small": "Gregorian saal (din)",
+        "color": "yellow"
+       },
+       {
+        "big": "~11 DIN",
+        "small": "Har saal ka farq",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "इंडिया का भी अपना एक ऑफ़िशियल नेशनल कैलेंडर है: शक कैलेंडर। बाईस मार्च, उन्नीस सौ सत्तावन से, इसमें नया साल बाईस मार्च को होता है।",
+     "sub": "India ka bhi apna ek official national calendar hai: Saka calendar. 22 March 1957 se, is mein naya saal 22 March ko hota hai.",
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "grey",
+      "calendar": {
+       "pages": [
+        [
+         "CHAITRA",
+         "1",
+         "= 22 MARCH"
+        ]
+       ],
+       "at": 0.15,
+       "until": 0.55,
+       "x": 0.5,
+       "y": 0.55,
+       "w": 380,
+       "color": "#d9822b"
+      }
+     }
+    },
+    {
+     "say": "गैज़ेट ऑफ़ इंडिया जैसे सरकारी काग़ज़ों पर, आज भी इसकी तारीख़, ग्रेगोरियन तारीख़ के साथ लिखी जाती है।",
+     "sub": "Gazette of India jaise sarkari kaghazon par, aaj bhi is ki tareekh, Gregorian tareekh ke saath likhi jati hai.",
+     "visual": {
+      "type": "stock",
+      "query": "official documents stamp desk",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "और पंजाब में बैसाखी, ईरान और अफ़ग़ानिस्तान में नौरोज़। हमारे इलाक़े में तो साल में कई नए साल आते हैं।",
+     "sub": "Aur Punjab mein Baisakhi, Iran aur Afghanistan mein Nowruz. Hamare ilaqe mein to saal mein kai naye saal aate hain.",
+     "sfx": [
+      "cheer"
+     ],
+     "visual": {
+      "type": "stock",
+      "query": "colorful festival celebration dance",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "day"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "new year fireworks city midnight",
+   "look": "plain",
+   "chapter": "Agli baar Happy New Year bolein, to yaad rakhiye",
+   "music": "hype",
+   "tension": 0.2,
+   "fallback": {
+    "bg": "town",
+    "mood": "night"
+   },
+   "lines": [
+    {
+     "say": "तो अगली बार जब रात बारह बजे आप हैप्पी न्यू ईयर कहें, तो याद रखिए। इस तारीख़ के पीछे, सीज़र है, पोप है, चार सौ पैंतालीस दिन का साल है, और गायब हुए दिन हैं।",
+     "sub": "To agli baar jab raat 12 baje aap Happy New Year kahein, to yaad rakhiye. Is tareekh ke peeche, Caesar hai, Pope hai, 445 din ka saal hai, aur gayab hue din hain.",
+     "energy": "high"
+    },
+    {
+     "say": "एक जनवरी कोई क़ुदरती तारीख़ नहीं। इंसानों ने इसे चुना, और फिर पूरी दुनिया ने अपना लिया।",
+     "sub": "1 January koi qudrati tareekh nahi. Insaanon ne isay chuna, aur phir poori duniya ne apna liya.",
+     "energy": "calm",
+     "visual": {
+      "type": "stage",
+      "bg": "neon_road",
+      "mood": "night",
+      "fx": [
+       "confetti"
+      ],
+      "calendar": {
+       "pages": [
+        [
+         "DECEMBER",
+         "31",
+         "11:59"
+        ],
+        [
+         "JANUARY",
+         "1",
+         "2027"
+        ]
+       ],
+       "at": 0.2,
+       "until": 0.5,
+       "x": 0.5,
+       "y": 0.55,
+       "w": 420,
+       "color": "red"
+      }
+     }
+    },
+    {
+     "say": "आपके घर में नया साल कब मनाया जाता है? एक जनवरी, मुहर्रम, बैसाखी, या नौरोज़? कमेंट्स में ज़रूर बताइए।",
+     "sub": "Aap ke ghar mein naya saal kab manaya jata hai? 1 January, Muharram, Baisakhi, ya Nowruz? Comments mein zaroor bataiye.",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "gamer_room",
+      "mood": "night",
+      "screen": {
+       "kind": "phone",
+       "title": "AAP KA NAYA SAAL?",
+       "title_color": "green",
+       "x": 0.5,
+       "y": 0.56,
+       "w": 320,
+       "text": "1 January?\nMuharram?\nBaisakhi?\nNowruz?",
+       "size": 38
+      }
+     }
+    },
+    {
+     "say": "और ऐसी ही दिलचस्प कहानियों के लिए, चैनल को सब्सक्राइब कर लीजिए। हैप्पी न्यू ईयर!",
+     "sub": "Aur aisi hi dilchasp kahaniyon ke liye, channel ko subscribe kar lijiye. Happy New Year!",
+     "energy": "high",
+     "pause": 1.0,
+     "visual": {
+      "type": "stock",
+      "query": "people celebrating new year sparklers",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "night"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -102,6 +102,23 @@ jobs:
             echo "===== END NOTES ====="
           done
 
+      - name: Delete older copies of the same story (keep only the newest per story)
+        if: always() && steps.pick.outputs.list != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list --limit 200 --json tagName,createdAt \
+            --jq 'map(select(.tagName | startswith("video-"))) | sort_by(.createdAt) | reverse | .[].tagName' |
+          while read -r tag; do
+            story=$(echo "$tag" | sed -E 's/^video-(.*)-[0-9]{8}-[0-9]{4}$/\1/')
+            if echo " $seen " | grep -q " $story "; then
+              echo "Deleting older copy $tag"
+              gh release delete "$tag" --yes --cleanup-tag
+            else
+              seen="$seen $story"
+            fi
+          done
+
       - name: Delete oldest videos beyond limit
         if: always() && steps.pick.outputs.list != ''
         env:

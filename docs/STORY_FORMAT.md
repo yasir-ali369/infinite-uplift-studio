@@ -91,3 +91,7 @@ Colors: `red, blue, yellow, green, teal, grey, white, black, ink, hungary, czech
 - `items` kind `diamond` for a small flying diamond.
 - Background `palace` (paper Mughal-style hall). Characters: `mughal`, `nadir`, `afghan_king`, `shuja`, `begum`, `sikh_king`,
   `boy_king`, `queen`, `redcoat`, `company_man`, `jeweller` (hats: `turban` with `turban` colour + `jewel`, `kulah`, `tiara`, `shako`).
+
+### Calendar element
+- `calendar`: one or a list of `{pages: [[top, big, bottom], ...], at, until, x, y, w, color, stamp, stamp_at}` paper tear-off
+  calendar; pages flip one by one between `at` and `until`. Characters: `caesar`, `pope`, `astronomer`, `georgian`, `georgian_f`, `office_worker`.

@@ -64,3 +64,5 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - Two videos per week now: Tuesday + Friday. Koh-i-Noor (007) goes Tuesday 29 Dec.
 - Every video must open on the visual the story is about (e.g. the diamond), even small; many visual changes at start.
 - Hook questions must be big and curious, not simple.
+- Owner: when GitHub space is needed, Claude can delete old stories/videos itself. Already-made videos stay as they are (no rework of 007).
+- Next video 008: "1 January hi naya saal kyun?" for Friday 1 Jan.
