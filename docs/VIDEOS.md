@@ -13,6 +13,6 @@ Every video has its own folder in `stories/` (script + visuals in `story.json`).
 | 006 | `stories/006-santa-claus-asal-mein-kaun-tha` | Santa Claus: St Nicholas, Bari 1087, 25 Dec, Coca-Cola myth, letters | Facts and Figures | Rendered (46% stock) |
 | 007 | `stories/007-koh-i-noor-ki-kahani` | Koh-i-Noor: Mughals, Nadir Shah, Ranjit Singh, Duleep Singh, claims today | History | Rendered (46% stock) |
 
-**Upload schedule (Fridays):** 4 Dec: 003 GTA 6 · 11 Dec: 004 Galwan · 18 Dec: 005 Marvel · 25 Dec: 006 Santa Claus · next free Friday (1 Jan): 007 Koh-i-Noor
+**Upload schedule (Fridays):** 4 Dec: 003 GTA 6 · 11 Dec: 004 Galwan · 18 Dec: 005 Marvel · 25 Dec: 006 Santa Claus · Tue 29 Dec: 007 Koh-i-Noor · Fri 1 Jan: 008 (next). From now: Tuesday + Friday
 
 Update this table with every new video.

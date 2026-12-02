@@ -71,6 +71,12 @@ question to the audience. Titles use curiosity ("Why...", "The day...", "Downfal
     `"subscribe": true` on the line) the same animation appears **in the centre of the frame**.
 - Roman Urdu subtitles burned in; subtitles.srt also exported.
 
+## Opening + schedule (owner, 2026-12-02)
+- **Open on the main subject:** the very first frame shows the thing the story is about (the diamond, Santa,
+  the company name...), even small, as our own animation. Then fast visual changes in the first 30 s.
+- **Hook = big, curious questions,** not simple ones: surprising facts and mysteries that make people need the answer.
+- **Two videos a week:** Tuesday + Friday.
+
 ## Language and voice
 - Narration: **easy, modern Hindustani** (simple Hindi/Urdu that everyone understands).
 - **Casual everyday words + common English (owner, 2026-12-01, ALL videos):** write like people talk at home today.
