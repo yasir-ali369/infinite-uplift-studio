@@ -74,3 +74,4 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - (after 009) Owner, again: use modern language with English words, not traditional Hindi/Urdu (e.g. 009 said
   धरती, झुकाव, दशमलव, सुरंग, ईसवी...). Do NOT change video 009; apply from the next video. Added LANGUAGE RULE #1,
   `studio/language.py` word list, and a FAIL in `studio/check.py` for every hard word.
+- Owner: video 009 (longest night) uploads Fri 11 Dec. Galwan moves to Tue 8 Dec, Santa to Tue 22 Dec. Open slots: Tue 15, Fri 25 Dec.
