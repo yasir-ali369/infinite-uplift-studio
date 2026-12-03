@@ -146,7 +146,7 @@ def build_audio(story, scenes, total, voice):
     if music is None:
         seed = sum(ord(c) * (i + 1) for i, c in enumerate(story.get("slug", "x")))
         music = audio.score(segments, total + 1, seed)
-    return audio.mix(voice, music, sfx, story.get("music_db", -18))
+    return audio.mix(voice, music, sfx, story.get("music_db", -18), story.get("duck_db", -6))
 
 
 def make_renderer(spec, dur):

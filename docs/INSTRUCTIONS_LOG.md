@@ -75,3 +75,6 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
   धरती, झुकाव, दशमलव, सुरंग, ईसवी...). Do NOT change video 009; apply from the next video. Added LANGUAGE RULE #1,
   `studio/language.py` word list, and a FAIL in `studio/check.py` for every hard word.
 - Owner: video 009 (longest night) uploads Fri 11 Dec. Galwan moves to Tue 8 Dec, Santa to Tue 22 Dec. Open slots: Tue 15, Fri 25 Dec.
+- Marvel (005) moves to Tue 15 Dec. New video 010 "Pakistani drame India mein famous kyun?" for Fri 18 Dec.
+- Owner: background music must play continuously and be audible (also under the voice) -> duck_db -10 -> -6.
+  Again: modern language with English words, easy language.

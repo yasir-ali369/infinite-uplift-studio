@@ -66,6 +66,8 @@
 - **Background music level (owner, 2026-12-03):** a little louder than before, all through the video:
   `music_db` default is now **-18** (was -21). Only slightly: the voice must always stay clear on top. Sound
   effects stay as they are.
+- **Music must be heard continuously, also under the voice (owner, 2026-12-03, video 010):** ducking under the
+  voice is softer now: `duck_db` default **-6** (was -10), so the music never disappears while the narrator speaks.
 
 ## Movement
 - Nothing static: maps move, paper scenes get a slow push-in/pan, characters animate,

@@ -571,6 +571,13 @@ CHAR_STYLES = {
     "georgian": dict(coat=(70, 40, 60), vest=(230, 220, 190), hat="tricorn", hair=(240, 240, 240)),
     "georgian_f": dict(coat=(110, 130, 170), skirt=(90, 110, 150), hair=(150, 110, 70), long_hair=True),
     "office_worker": dict(coat=(70, 90, 120), tie=(160, 40, 40), hat="none", hair=(40, 30, 26)),
+    # Drama-fans story (video 010): everyday South Asian viewers, generic looks
+    "viewer_m": dict(coat=(236, 230, 214), long=True, hat="none", hair=(30, 24, 20), mustache=(30, 24, 20)),
+    "viewer_f": dict(coat=(170, 50, 80), skirt=(150, 40, 70), hair=(26, 20, 18), long_hair=True, scarf=(240, 200, 90)),
+    "aunty": dict(coat=(60, 120, 110), skirt=(50, 100, 95), hair=(60, 54, 50), long_hair=True, scarf_head=(236, 226, 206), glasses=True),
+    "uncle": dict(coat=(120, 100, 80), long=True, hat="none", hair=(200, 200, 196), mustache=(200, 200, 196), glasses=True),
+    "youth_m": dict(coat=(40, 60, 90), hat="none", hair=(24, 20, 18)),
+    "youth_f": dict(coat=(240, 200, 90), skirt=(60, 80, 120), hair=(30, 24, 20), long_hair=True),
     # ORIGINAL paper superheroes (owner rule: never a real company's hero)
     "hero_a": dict(coat=(20, 140, 140), hat="none", hair=(30, 24, 20), cape=(232, 122, 40), mask=(232, 122, 40), belt=(238, 190, 52)),
     "hero_b": dict(coat=(110, 60, 150), hat="none", hair=(60, 40, 30), cape=(236, 186, 52), mask=(236, 186, 52), belt=(60, 40, 90)),
@@ -1065,6 +1072,12 @@ def render_stage(scene, t, dur):
             sky.draw_dayclock(img, scene["dayclock"], t, p, dur)
         if scene.get("openbook"):
             sky.draw_openbook(img, scene["openbook"], t, p, dur)
+    if scene.get("tv") or scene.get("tapes"):
+        from . import media
+        for tv in (scene["tv"] if isinstance(scene.get("tv"), list) else ([scene["tv"]] if scene.get("tv") else [])):
+            media.draw_tv(img, tv, t, p, dur)
+        if scene.get("tapes"):
+            media.draw_tapes(img, scene["tapes"], t, p, dur)
     if scene.get("calendar"):
         for c in (scene["calendar"] if isinstance(scene["calendar"], list) else [scene["calendar"]]):
             draw_calendar(img, c, t, p, dur)

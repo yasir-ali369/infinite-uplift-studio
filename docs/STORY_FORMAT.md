@@ -11,6 +11,7 @@ One folder per video: `stories/<slug>/story.json`. Pushing it to `main` renders 
 | `rate` | speaking speed, default `"+25%"` (1.25x house rule) |
 | `music_mood` | default mood for calm scenes: `mystery`, `curious`, `epic`, `sad`, `hope` |
 | `music_db` | music level under voice, default `-18` (owner 2026-12-03: a little louder than the old -21) |
+| `duck_db` | how much the music dips while the narrator talks, default `-6` (owner: music must stay audible) |
 | `youtube` | ENGLISH: `titles` (3 options), `description` (SEO, keywords in first 2 lines), `tags`, `hashtags` |
 | `subscribe_at` | mid-video corner popup time as fraction of length (default 0.5 = exact middle) |
 | `thumbnail` | `scene` (index) or `visual` (any scene spec), `at` (0-1), `text`, `tag`, `size` |
@@ -105,3 +106,8 @@ Colors: `red, blue, yellow, green, teal, grey, white, black, ink, hungary, czech
 - `sunpath`: `{arcs: [{kind: summer|equinox|winter, color, label, at}], sun_on, at, until, ground}` sun arcs over the horizon (east left).
 - `dayclock`: `{day_h, big, small, left, right, compare_h, x, y, r, at}` 24-hour ring: day (yellow) vs night (navy).
 - `openbook`: `{title, w, x, y, at, glow}` an old poetry book lying open (no real page art).
+
+### TV / home-video elements (video 010)
+- `tv`: one or a list of `{kind: crt|flat, title, sub, color, x, y, w, at, static, glow}` paper TV showing a title card (no real footage).
+- `tapes`: `{labels: [...], x, y, w, at, until}` VHS cassettes with handwritten labels sliding in one by one.
+- Characters: `viewer_m`, `viewer_f`, `aunty`, `uncle`, `youth_m`, `youth_f` (everyday South Asian viewers).

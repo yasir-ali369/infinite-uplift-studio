@@ -1,0 +1,1452 @@
+{
+ "slug": "010-pakistani-drame-india-mein-famous-kyun",
+ "title": "Pakistani Drame India Mein Famous Kyun?",
+ "voice": "hi-IN-MadhurNeural",
+ "music_mood": "curious",
+ "music_db": -18,
+ "duck_db": -6,
+ "subscribe_at": 0.5,
+ "thumbnail": {
+  "at": 0.5,
+  "text": "BAN, PHIR BHI HIT?",
+  "tag": "PAKISTANI DRAMAS IN INDIA",
+  "size": 130,
+  "visual": {
+   "type": "stage",
+   "bg": "stage",
+   "mood": "night",
+   "tv": {
+    "kind": "flat",
+    "title": "PAKISTANI DRAMA",
+    "w": 760,
+    "x": 0.66,
+    "y": 0.45,
+    "color": "#3a2050"
+   }
+  }
+ },
+ "youtube": {
+  "titles": [
+   "Why Are Pakistani Dramas So Popular in India? From VHS Tapes to the Netflix Ban",
+   "Pakistani Drame India Mein Itne Famous Kyun? Ban Ke Bawajood Hit!",
+   "Banned but Loved: The Story of Pakistani Dramas in India (Dhoop Kinare to Dar-e-Nijaat)"
+  ],
+  "description": "Pakistani dramas are banned in India, yet fans hold watch parties in Delhi, Bengaluru and Hyderabad. Why are Pakistani dramas so popular in India? From 1980s VHS tapes of Dhoop Kinare and Tanhaiyan to Zee's Zindagi channel, Tere Bin's 5 billion YouTube views, Dar-e-Nijaat and Netflix's first Pakistani original, this is the full story.\n\nIn this video: how PTV dramas crossed the border on VHS cassettes, the 1988 India Today report, the Zindagi channel (2014) and the stars it made in India, the 2016 Uri attack and the bans that followed on both sides, Pakistan's 43-year ban on Indian films (1965-2008) and the 2019 ban, the 2025 digital ban in India, the 2026 Netflix controversy over Jo Bachay Hain Sang Samait Lo, both views on the bans, and the four reasons fans give for loving these dramas.\n\nWe show every side's view and take no side.\n\nWhat is your favourite Pakistani drama, and your favourite Indian film? Tell us in the comments and subscribe to Infinite Uplift for more stories and facts.",
+  "hashtags": [
+   "#PakistaniDrama",
+   "#DarENijaat",
+   "#TereBin",
+   "#IndiaPakistan",
+   "#FactsAndFigures"
+  ],
+  "tags": [
+   "pakistani dramas in india",
+   "why pakistani dramas are popular in india",
+   "pakistani drama ban india",
+   "dar e nijaat",
+   "tere bin 5 billion views",
+   "jo bachay hain sang samait lo netflix",
+   "zindagi channel pakistani dramas",
+   "dhoop kinare",
+   "tanhaiyan",
+   "humsafar",
+   "zindagi gulzar hai",
+   "fawad khan mahira khan bollywood",
+   "indian films ban in pakistan",
+   "pakistani drama vs indian serial",
+   "ptv dramas vhs",
+   "pakistani drama history in hindi",
+   "pakistani drama history in urdu",
+   "infinite uplift"
+  ]
+ },
+ "sources": [
+  "https://thefederal.com/category/entertainment/pakistani-content-series-drama-netflix-original-ban-fawad-khan-mahira-khan-sanam-saeed-jo-bacchae-hain-sang-samait-lo-264394",
+  "https://homegrown.co.in/amp/story/homegrown-voices/an-ode-to-pakistani-tv-serials-and-fawad-khan",
+  "https://www.arabnews.com/node/355029",
+  "https://www.dawn.com/news/1131514",
+  "https://gulfnews.com/entertainment/from-dhoop-kinare-to-ankahi-5-pakistani-ptv-dramas-that-reached-uae-homes-on-vhs-1.500632760",
+  "https://images.dawn.com/news/1192211",
+  "https://www.dawn.com/news/1122357",
+  "https://www.dawn.com/news/1114018/spotlight-a-lifeline-called-zindagi",
+  "https://wordpress.indiantelevision.com/tag/zindagi-gulzar-hai",
+  "https://www.deccanherald.com/amp/story/india%2Fchannel-stops-pak-dramas-artistes-2088579",
+  "https://www.outlookindia.com/art-entertainment/before-jo-bachay-hain-sang-samet-lo-all-the-pakistani-films-and-dramas-pulled-from-indian-screens",
+  "https://tribune.com.pk/story/1190906/entertainment",
+  "https://www.business-standard.com/article/pti-stories/indian-film-body-bans-pak-actors-116092901259_1.html",
+  "https://www.dawn.com/news/1302898",
+  "https://www.aljazeera.com/amp/news/2016/12/18/pakistani-cinemas-end-ban-on-bollywood-films",
+  "https://en.wikipedia.org/wiki/List_of_films_banned_in_Pakistan",
+  "https://images.dawn.com/news/1193572",
+  "https://www.dawn.com/news/1907281/india-blocks-16-pakistani-youtube-channels",
+  "https://tribune.com.pk/story/2543370/india-blocks-access-to-pakistani-entertainment-channels-on-youtube",
+  "https://www.siasat.com/govt-advises-ott-platforms-to-stop-streaming-pakistan-origin-content-3218203/amp/",
+  "https://www.thestatesman.com/world/pakistani-social-media-accounts-banned-again-in-india-after-brief-respite-1503452881.html",
+  "https://www.yahoo.com/news/indian-government-orders-ban-pakistani-133652527.html",
+  "https://dailytimes.com.pk/1499487/tere-bin-makes-history-to-hit-five-billion-views-on-youtube/",
+  "https://theprint.in/feature/dar-e-nijaat-pakistani-drama-india-bangladesh-watch-parties/3107961/",
+  "https://arynews.tv/dar-e-nijaat-ost-claims-top-spot-on-major-spotify-playlist",
+  "https://www.businesstoday.in/trending/entertainment/story/netflix-blocks-india-release-of-fawad-khan-mahira-khans-jo-bachay-hain-sang-samait-lo-570153-2026-11-29",
+  "https://americanbazaaronline.com/?p=493329",
+  "https://www.khaleejtimes.com/netflix-jo-bachay-hain-sang-samait-lo-pakistan-india",
+  "https://www.filmibeat.com/ott/jo-bachay-hain-sang-samait-lo-controversy-centre-directs-netflix-to-block-pakistani-web-series-from-539347.html",
+  "https://www.newsbytesapp.com/news/entertainment/netflix-halts-release-of-pakistani-series-in-india/story",
+  "https://www.outlookindia.com/art-entertainment/fwice-writes-a-letter-to-ib-ministry-seeks-ban-on-70-pakistani-shows-across-9-youtube-channels",
+  "https://www.aol.com/tense-relations-india-pakistani-tv-151734707.html",
+  "https://m.csmonitor.com/World/Asia-South-Central/2014/0730/Why-do-Indians-like-Pakistani-soap-operas-so-much",
+  "https://tribune.com.pk/story/901849/entertainment",
+  "https://www.pinkvilla.com/tv/news/opinion-what-attracts-indian-viewers-to-pakistani-dramas-1290309",
+  "https://thewire.in/film/watching-pakistani-television-in-india",
+  "https://www.smartprix.com/bytes/best-pakistani-dramas-streaming-in-india-for-free/",
+  "https://www.asiapacific.ca/blog/bollywood-diplomacy-how-indo-pakistani-tensions-over-kashmir"
+ ],
+ "scenes": [
+  {
+   "type": "stage",
+   "bg": "stage",
+   "mood": "night",
+   "chapter": "Intro",
+   "music": "mystery",
+   "tension": 0.5,
+   "tv": {
+    "kind": "flat",
+    "title": "PAKISTANI DRAMA",
+    "sub": "Watch party, New Delhi",
+    "w": 860,
+    "y": 0.42,
+    "color": "#3a2050"
+   },
+   "crowd": {
+    "type": [
+     "fan_m",
+     "fan_f",
+     "youth_m",
+     "youth_f"
+    ],
+    "n": 8,
+    "action": "cheer",
+    "x0": 0.05,
+    "x1": 0.95,
+    "y": 0.97,
+    "height": 290
+   },
+   "lines": [
+    {
+     "say": "इंडिया में बैन है। फिर भी दिल्ली के एक कैफ़े में, लोग इकट्ठे हो कर, एक पाकिस्तानी ड्रामा देख रहे हैं। आख़िर क्यों?",
+     "sub": "India mein ban hai. Phir bhi Delhi ke ek cafe mein, log ikatthe ho kar, ek Pakistani drama dekh rahe hain. Aakhir kyun?",
+     "energy": "high",
+     "sfx": [
+      "riser"
+     ],
+     "text": "BAN, PHIR BHI?"
+    },
+    {
+     "say": "चालीस साल पहले, इंडिया की वीडियो शॉप्स पर, पाकिस्तानी ड्रामों की कैसेट के लिए वेटिंग लिस्ट क्यों लगती थी?",
+     "sub": "40 saal pehle, India ki video shops par, Pakistani dramon ki cassette ke liye waiting list kyun lagti thi?",
+     "visual": {
+      "type": "stock",
+      "query": "vhs tapes shelf video store",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "night"
+      }
+     },
+     "energy": "high",
+     "text": "WAITING LIST?",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "एक इंडियन टीवी चैनल, सिर्फ़ पाकिस्तानी ड्रामे दिखा कर हिट हुआ। फिर अचानक, सब बंद क्यों हो गया?",
+     "sub": "Ek Indian TV channel, sirf Pakistani drame dikha kar hit hua. Phir achanak, sab band kyun ho gaya?",
+     "visual": {
+      "type": "stock",
+      "query": "old television static noise",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     },
+     "text": "ACHANAK BAND!",
+     "text_color": "red",
+     "punch": [
+      "shake"
+     ],
+     "sfx": [
+      "glitch"
+     ]
+    },
+    {
+     "say": "नेटफ़्लिक्स का पहला पाकिस्तानी शो, पूरी दुनिया में रिलीज़। लेकिन इंडिया में नहीं। ऐसा क्यों?",
+     "sub": "Netflix ka pehla Pakistani show, poori duniya mein release. Lekin India mein nahi. Aisa kyun?",
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "night",
+      "namecard": [
+       {
+        "text": "NETFLIX",
+        "bg": "black",
+        "x": 0.5,
+        "y": 0.42,
+        "w": 640,
+        "at": 0.05,
+        "sub": "Pehla Pakistani original"
+       },
+       {
+        "text": "INDIA: NO",
+        "bg": "red",
+        "x": 0.5,
+        "y": 0.78,
+        "w": 420,
+        "at": 0.55
+       }
+      ]
+     },
+     "energy": "high",
+     "punch": [
+      "flash"
+     ],
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "और जिस पाकिस्तान में इंडियन फ़िल्में इतनी पसंद की जाती हैं, वहाँ तैंतालीस साल तक, सिनेमा में इंडियन फ़िल्में बैन क्यों रहीं?",
+     "sub": "Aur jis Pakistan mein Indian filmein itni pasand ki jati hain, wahan 43 saal tak, cinema mein Indian filmein ban kyun rahin?",
+     "visual": {
+      "type": "stock",
+      "query": "empty cinema hall red seats",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "cinema",
+       "mood": "night"
+      }
+     },
+     "energy": "high",
+     "text": "43 SAAL BAN?",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PAKISTANI DRAME INDIA MEIN FAMOUS KYUN?",
+   "kicker": "BORDER KE PAAR KI KAHANI",
+   "sub": "VHS se Netflix tak",
+   "bg": "neon_road",
+   "mood": "night",
+   "sfx": "boom",
+   "music": "curious",
+   "lines": [
+    {
+     "say": "तो चलिए, ये कहानी शुरू से देखते हैं। और दोनों तरफ़ की बात सुनते हैं।",
+     "sub": "To chaliye, yeh kahani shuru se dekhte hain. Aur dono taraf ki baat sunte hain.",
+     "energy": "high"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "hall",
+   "mood": "night",
+   "chapter": "1980s: VHS ka daur",
+   "music": "curious",
+   "tension": 0.3,
+   "tag": "1980s",
+   "tv": {
+    "kind": "crt",
+    "title": "PTV",
+    "sub": "1980s",
+    "w": 620,
+    "x": 0.5,
+    "y": 0.5,
+    "static": true
+   },
+   "chars": [
+    {
+     "type": "uncle",
+     "x": 0.14,
+     "action": "talk"
+    },
+    {
+     "type": "aunty",
+     "x": 0.86,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "say": "कहानी शुरू होती है, उन्नीस सौ अस्सी के आस-पास, पाकिस्तान के पीटीवी चैनल से।",
+     "sub": "Kahani shuru hoti hai, 1980 ke aas paas, Pakistan ke PTV channel se.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "और उस वक़्त के कुछ ड्रामे, आज भी याद किए जाते हैं: अनकही, तन्हाइयाँ, और धूप किनारे।",
+     "sub": "Aur us waqt ke kuch drame, aaj bhi yaad kiye jate hain: Ankahi, Tanhaiyan, aur Dhoop Kinare.",
+     "visual": {
+      "type": "stage",
+      "bg": "town",
+      "mood": "dusk",
+      "namecard": [
+       {
+        "text": "ANKAHI",
+        "bg": "teal",
+        "x": 0.2,
+        "y": 0.45,
+        "w": 420,
+        "at": 0.05,
+        "sub": "1982"
+       },
+       {
+        "text": "TANHAIYAN",
+        "bg": "blue",
+        "x": 0.5,
+        "y": 0.45,
+        "w": 460,
+        "at": 0.3,
+        "sub": "1985"
+       },
+       {
+        "text": "DHOOP KINARE",
+        "bg": "red",
+        "x": 0.8,
+        "y": 0.45,
+        "w": 480,
+        "at": 0.55,
+        "sub": "1987"
+       }
+      ]
+     },
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "तीनों की राइटर एक ही थीं: हसीना मोईन।",
+     "sub": "Teeno ki writer ek hi theen: Haseena Moin.",
+     "visual": {
+      "type": "stock",
+      "query": "woman writing with pen paper desk",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     },
+     "text": "WRITER: HASEENA MOIN"
+    },
+    {
+     "say": "उस वक़्त न सैटेलाइट था, न इंटरनेट। तो ये ड्रामे बॉर्डर पार कैसे करते थे? वीएचएस कैसेट में।",
+     "sub": "Us waqt na satellite tha, na internet. To yeh drame border paar kaise karte the? VHS cassette mein.",
+     "visual": {
+      "type": "stage",
+      "bg": "store",
+      "mood": "night",
+      "tapes": {
+       "labels": [
+        "ANKAHI 1982",
+        "TANHAIYAN 1985",
+        "DHOOP KINARE 1987"
+       ],
+       "at": 0.1,
+       "until": 0.7,
+       "y": 0.62,
+       "w": 560
+      }
+     },
+     "energy": "high",
+     "sfx": [
+      "whoosh"
+     ]
+    },
+    {
+     "say": "गल्फ़ कंट्रीज़ में काम करने वाले लोग, ये कैसेट्स ख़रीदते, और छुट्टियों में घर ले आते। एक आदमी तो सऊदी अरब से, लगभग अड़तालीस टेप्स मुंबई ले गया था, क्योंकि वहाँ इनकी बहुत डिमांड थी।",
+     "sub": "Gulf countries mein kaam karne wale log, yeh cassettes khareedte, aur chhuttiyon mein ghar le aate. Ek aadmi to Saudi Arabia se, taqreeban 48 tapes Mumbai le gaya tha, kyunki wahan in ki bohat demand thi.",
+     "visual": {
+      "type": "stock",
+      "query": "airport arrival luggage family",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "city",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "उन्नीस सौ अठासी में, इंडिया टुडे की एक रिपोर्ट ने लिखा: पाकिस्तानी सीरियल्स, अमिताभ बच्चन की नई फ़िल्म जितने पॉपुलर हैं।",
+     "sub": "1988 mein, India Today ki ek report ne likha: Pakistani serials, Amitabh Bachchan ki nayi film jitne popular hain.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "day",
+      "namecard": [
+       {
+        "text": "INDIA TODAY, 1988",
+        "bg": "red",
+        "x": 0.5,
+        "y": 0.4,
+        "w": 760,
+        "at": 0.05,
+        "sub": "\"Naye Bachchan film jitne popular\""
+       }
+      ]
+     },
+     "energy": "high",
+     "sfx": [
+      "camera"
+     ]
+    },
+    {
+     "say": "रिपोर्ट के हिसाब से, मुंबई की तीन हज़ार से ज़्यादा वीडियो लाइब्रेरीज़ इन्हें रखती थीं। और दिल्ली में, हिंदी फ़िल्मों की कैसेट्स का सर्कुलेशन आधा रह गया।",
+     "sub": "Report ke hisaab se, Mumbai ki 3000 se zyada video libraries inhein rakhti theen. Aur Delhi mein, Hindi filmon ki cassettes ka circulation aadha reh gaya.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "3000+",
+        "small": "Mumbai video libraries",
+        "color": "yellow"
+       },
+       {
+        "big": "50%",
+        "small": "Hindi film cassettes ka circulation kam",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "यंग लोग, वीडियो पार्लर पर अपना नाम वेटिंग लिस्ट में लिखवाते, ताकि अगला एपिसोड उन्हें मिल जाए।",
+     "sub": "Young log, video parlour par apna naam waiting list mein likhwate, taake agla episode unhein mil jaye.",
+     "visual": {
+      "type": "stock",
+      "query": "rewinding cassette tape close up",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     },
+     "sfx": [
+      "type"
+     ]
+    },
+    {
+     "say": "और धूप किनारे के कितने एपिसोड थे? सिर्फ़ तेरह।",
+     "sub": "Aur Dhoop Kinare ke kitne episode the? Sirf 13.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "13",
+        "small": "Episodes, bas!",
+        "color": "green"
+       }
+      ]
+     },
+     "text": "SIRF 13 EPISODES",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "lot",
+   "mood": "day",
+   "chapter": "Zindagi channel: hit aur phir band",
+   "music": "hope",
+   "tension": 0.3,
+   "tag": "23 JUNE 2014",
+   "studios": [
+    {
+     "name": "ZINDAGI",
+     "color": "teal",
+     "x": 0.5,
+     "w": 520,
+     "h": 380,
+     "at": 0.1,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "say": "अब आते हैं दो हज़ार चौदह में। तेईस जून को, इंडिया के ज़ी नेटवर्क ने एक नया चैनल लॉन्च किया: ज़िंदगी।",
+     "sub": "Ab aate hain 2014 mein. 23 June ko, India ke Zee network ne ek naya channel launch kiya: Zindagi.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "और इस पर दिखाए गए, पाकिस्तानी ड्रामे। चैनल ने लगभग दो सौ ड्रामों के राइट्स ख़रीदे।",
+     "sub": "Aur is par dikhaye gaye, Pakistani drame. Channel ne taqreeban 200 dramon ke rights khareede.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "~200",
+        "small": "Pakistani dramon ke rights",
+        "color": "yellow"
+       }
+      ]
+     },
+     "energy": "high",
+     "sfx": [
+      "cash"
+     ]
+    },
+    {
+     "say": "पहला शो, औन ज़ारा, बीस दिन में ख़त्म हो गया। इंडियन ऑडियंस हैरान थी, क्योंकि यहाँ सीरियल्स, दो-दो हज़ार एपिसोड तक चलते थे।",
+     "sub": "Pehla show, Aunn Zara, 20 din mein khatam ho gaya. Indian audience hairan thi, kyunki yahan serials, do do hazar episode tak chalte the.",
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "day",
+      "board": {
+       "label": "EPISODES",
+       "from": 20,
+       "to": 2000,
+       "at": 0.3,
+       "until": 0.9,
+       "x": 0.5,
+       "y": 0.42,
+       "size": 140,
+       "color": "red"
+      },
+      "chars": [
+       {
+        "type": "viewer_f",
+        "x": 0.15,
+        "action": "shock"
+       }
+      ]
+     }
+    },
+    {
+     "say": "फिर आए ज़िंदगी गुलज़ार है, और हमसफ़र। और रातों-रात, फ़वाद ख़ान, माहिरा ख़ान और सनम सईद, इंडिया में भी स्टार्स बन गए।",
+     "sub": "Phir aaye Zindagi Gulzar Hai, aur Humsafar. Aur raaton raat, Fawad Khan, Mahira Khan aur Sanam Saeed, India mein bhi stars ban gaye.",
+     "visual": {
+      "type": "stage",
+      "bg": "cinema",
+      "mood": "night",
+      "namecard": [
+       {
+        "text": "FAWAD KHAN",
+        "bg": "blue",
+        "x": 0.2,
+        "y": 0.5,
+        "w": 440,
+        "at": 0.3
+       },
+       {
+        "text": "MAHIRA KHAN",
+        "bg": "red",
+        "x": 0.5,
+        "y": 0.5,
+        "w": 440,
+        "at": 0.45
+       },
+       {
+        "text": "SANAM SAEED",
+        "bg": "teal",
+        "x": 0.8,
+        "y": 0.5,
+        "w": 440,
+        "at": 0.6
+       }
+      ],
+      "fx": [
+       "confetti"
+      ]
+     },
+     "energy": "high",
+     "sfx": [
+      "cheer"
+     ]
+    },
+    {
+     "say": "फ़वाद ख़ान ने खूबसूरत और कपूर एंड सन्स से बॉलीवुड में जगह बनाई। और माहिरा ख़ान को शाहरुख़ ख़ान की रईस में लीड रोल मिला।",
+     "sub": "Fawad Khan ne Khoobsurat aur Kapoor & Sons se Bollywood mein jagah banai. Aur Mahira Khan ko Shah Rukh Khan ki Raees mein lead role mila.",
+     "visual": {
+      "type": "stock",
+      "query": "film set clapperboard camera",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "lot",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "लेकिन फिर आया सितंबर, दो हज़ार सोलह। उड़ी में अटैक हुआ, और सब कुछ बदल गया।",
+     "sub": "Lekin phir aaya September, 2016. Uri mein attack hua, aur sab kuch badal gaya.",
+     "visual": {
+      "type": "stock",
+      "query": "dark storm clouds timelapse",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "grey"
+      }
+     },
+     "energy": "high",
+     "text": "SEPTEMBER 2016",
+     "text_color": "red",
+     "sfx": [
+      "boom"
+     ]
+    },
+    {
+     "say": "ज़ी ने ज़िंदगी चैनल से, सारे पाकिस्तानी ड्रामे हटा दिए। चेयरमैन सुभाष चंद्रा ने इसे, टेररिज़्म के ख़िलाफ़ एक सिम्बॉलिक प्रोटेस्ट कहा।",
+     "sub": "Zee ne Zindagi channel se, saare Pakistani drame hata diye. Chairman Subhash Chandra ne ise, terrorism ke khilaf ek symbolic protest kaha.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "tv": {
+       "kind": "flat",
+       "title": "OFF AIR",
+       "sub": "Pakistani drame hata diye gaye",
+       "color": "#5a1a1a",
+       "w": 800,
+       "y": 0.45
+      }
+     },
+     "sfx": [
+      "glitch"
+     ]
+    },
+    {
+     "say": "इंडियन मोशन पिक्चर प्रोड्यूसर्स एसोसिएशन ने भी, पाकिस्तानी आर्टिस्ट्स के इंडिया में काम करने पर बैन लगा दिया, जब तक सिचुएशन नॉर्मल न हो।",
+     "sub": "Indian Motion Picture Producers Association ne bhi, Pakistani artists ke India mein kaam karne par ban laga diya, jab tak situation normal na ho.",
+     "visual": {
+      "type": "stock",
+      "query": "film producers meeting conference table",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "night"
+      }
+     },
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "और बॉर्डर के उस पार? तीस सितंबर को, पाकिस्तान के सिनेमा ओनर्स ने भी, इंडियन फ़िल्में दिखाना बंद कर दिया। ये बैन, उन्नीस दिसंबर को हटा।",
+     "sub": "Aur border ke us paar? 30 September ko, Pakistan ke cinema owners ne bhi, Indian filmein dikhana band kar diya. Yeh ban, 19 December ko hata.",
+     "visual": {
+      "type": "stock",
+      "query": "cinema projector light beam dark",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "cinema",
+       "mood": "dusk"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "view": [
+    74,
+    28,
+    22
+   ],
+   "to": [
+    72,
+    29,
+    16
+   ],
+   "chapter": "Dono taraf ke ban",
+   "music": "tension",
+   "tension": 0.5,
+   "tag": "INDIA + PAKISTAN",
+   "highlight": [
+    {
+     "iso": "IND",
+     "color": "yellow",
+     "at": 0.1
+    },
+    {
+     "iso": "PAK",
+     "color": "green",
+     "at": 0.1
+    }
+   ],
+   "lines": [
+    {
+     "say": "यहाँ एक बात समझना ज़रूरी है: ये बैन सिर्फ़ एक तरफ़ से नहीं लगे।",
+     "sub": "Yahan ek baat samajhna zaroori hai: yeh ban sirf ek taraf se nahi lage.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "उन्नीस सौ पैंसठ की वॉर के बाद, पाकिस्तान में इंडियन फ़िल्मों पर बैन लगा। ये बैन तैंतालीस साल चला, और दो हज़ार आठ में हटा।",
+     "sub": "1965 ki war ke baad, Pakistan mein Indian filmon par ban laga. Yeh ban 43 saal chala, aur 2008 mein hata.",
+     "visual": {
+      "type": "stage",
+      "bg": "cinema",
+      "mood": "night",
+      "calendar": {
+       "pages": [
+        [
+         "BAN",
+         "1965",
+         "PAKISTAN"
+        ],
+        [
+         "BAN KHATAM",
+         "2008",
+         "43 SAAL BAAD"
+        ]
+       ],
+       "at": 0.1,
+       "until": 0.7,
+       "x": 0.5,
+       "y": 0.5,
+       "w": 360,
+       "color": "green"
+      }
+     },
+     "energy": "high",
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "फ़रवरी दो हज़ार उन्नीस से, पाकिस्तान में इंडियन फ़िल्मों की स्क्रीनिंग, फिर से पूरी तरह बंद है।",
+     "sub": "February 2019 se, Pakistan mein Indian filmon ki screening, phir se poori tarah band hai.",
+     "visual": {
+      "type": "stock",
+      "query": "closed cinema building night",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "city",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "और इंडिया में, बाईस अप्रैल दो हज़ार पच्चीस के पहलगाम अटैक के बाद, सबसे बड़ा डिजिटल बैन आया।",
+     "sub": "Aur India mein, 22 April 2025 ke Pahalgam attack ke baad, sab se bara digital ban aaya.",
+     "visual": {
+      "type": "stock",
+      "query": "smartphone screen blocked error",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "night"
+      }
+     },
+     "energy": "high",
+     "text": "2025: DIGITAL BAN",
+     "text_color": "red",
+     "sfx": [
+      "alarm"
+     ]
+    },
+    {
+     "say": "पहले सोलह पाकिस्तानी यूट्यूब चैनल्स ब्लॉक हुए। फिर हम टीवी, एआरवाई डिजिटल और हर पल जियो के चैनल्स भी, इंडिया में यूट्यूब पर दिखना बंद हो गए।",
+     "sub": "Pehle 16 Pakistani YouTube channels block hue. Phir Hum TV, ARY Digital aur Har Pal Geo ke channels bhi, India mein YouTube par dikhna band ho gaye.",
+     "visual": {
+      "type": "stage",
+      "bg": "gamer_room",
+      "mood": "night",
+      "namecard": [
+       {
+        "text": "HUM TV",
+        "bg": "grey",
+        "x": 0.22,
+        "y": 0.5,
+        "w": 400,
+        "at": 0.3,
+        "strike": true,
+        "strike_at": 0.7
+       },
+       {
+        "text": "ARY DIGITAL",
+        "bg": "grey",
+        "x": 0.5,
+        "y": 0.5,
+        "w": 420,
+        "at": 0.4,
+        "strike": true,
+        "strike_at": 0.75
+       },
+       {
+        "text": "HAR PAL GEO",
+        "bg": "grey",
+        "x": 0.78,
+        "y": 0.5,
+        "w": 420,
+        "at": 0.5,
+        "strike": true,
+        "strike_at": 0.8
+       }
+      ]
+     },
+     "sfx": [
+      "glass"
+     ]
+    },
+    {
+     "say": "आठ मई को, इंडियन गवर्नमेंट ने सारे ओटीटी प्लेटफ़ॉर्म्स से कहा: पाकिस्तान से आने वाला हर कंटेंट हटाओ। वजह बताई गई, नेशनल सिक्योरिटी।",
+     "sub": "8 May ko, Indian government ne saare OTT platforms se kaha: Pakistan se aane wala har content hatao. Wajah batai gayi, national security.",
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "night",
+      "screen": {
+       "kind": "monitor",
+       "title": "ADVISORY: 8 MAY 2025",
+       "title_color": "red",
+       "text": "OTT platforms:\nPakistan-origin content hatayein\nWajah: national security",
+       "x": 0.5,
+       "y": 0.45,
+       "w": 900,
+       "size": 40
+      }
+     },
+     "sfx": [
+      "type"
+     ]
+    },
+    {
+     "say": "और जवाब में, पाकिस्तान की टेलीकॉम अथॉरिटी ने भी, इंडिया से जुड़े कई यूट्यूब चैनल्स और वेबसाइट्स ब्लॉक कर दीं।",
+     "sub": "Aur jawab mein, Pakistan ki Telecom Authority ne bhi, India se jude kai YouTube channels aur websites block kar deen.",
+     "visual": {
+      "type": "stock",
+      "query": "laptop screen website loading",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "stage",
+   "mood": "dusk",
+   "chapter": "2026: Dar-e-Nijaat aur Netflix",
+   "music": "action",
+   "tension": 0.6,
+   "tag": "2026",
+   "board": {
+    "label": "SOCIAL MEDIA VIEWS",
+    "from": 0,
+    "to": 1.7,
+    "decimals": 1,
+    "suffix": " BILLION+",
+    "at": 0.15,
+    "until": 0.85,
+    "x": 0.5,
+    "y": 0.42,
+    "size": 130,
+    "color": "green"
+   },
+   "lines": [
+    {
+     "say": "बैन था, लेकिन फ़ैन्स रुके नहीं। तेरे बिन, यूट्यूब पर पाँच बिलियन व्यूज़ पार करने वाला, पहला पाकिस्तानी ड्रामा बन गया।",
+     "sub": "Ban tha, lekin fans ruke nahi. Tere Bin, YouTube par 5 billion views paar karne wala, pehla Pakistani drama ban gaya.",
+     "visual": {
+      "type": "stock",
+      "query": "woman watching phone video in bed night",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "night"
+      }
+     },
+     "energy": "high",
+     "text": "5 BILLION+ VIEWS",
+     "sfx": [
+      "cash"
+     ]
+    },
+    {
+     "say": "और फिर आया, दर-ए-निजात। एआरवाई डिजिटल का ये ड्रामा, सोशल मीडिया पर वन पॉइंट सेवन बिलियन से ज़्यादा व्यूज़ के साथ, पाकिस्तान की हिस्ट्री का सबसे ज़्यादा देखा गया शो बन गया।",
+     "sub": "Aur phir aaya, Dar-e-Nijaat. ARY Digital ka yeh drama, social media par 1.7 billion se zyada views ke saath, Pakistan ki history ka sab se zyada dekha gaya show ban gaya.",
+     "energy": "high",
+     "text": "DAR-E-NIJAAT",
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "dusk",
+      "board": {
+       "label": "SOCIAL MEDIA VIEWS",
+       "from": 0,
+       "to": 1.7,
+       "decimals": 1,
+       "suffix": " BILLION+",
+       "at": 0.15,
+       "until": 0.85,
+       "x": 0.5,
+       "y": 0.42,
+       "size": 130,
+       "color": "green"
+      }
+     }
+    },
+    {
+     "say": "दिल्ली, बेंगलुरु और हैदराबाद में, लोगों ने वॉच पार्टीज़ कीं। टिकट ले कर, एक साथ बैठ कर, एपिसोड देखा।",
+     "sub": "Delhi, Bengaluru aur Hyderabad mein, logon ne watch parties keen. Ticket le kar, ek saath baith kar, episode dekha.",
+     "visual": {
+      "type": "stock",
+      "query": "friends watching screen together cafe",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "stage",
+       "mood": "night"
+      }
+     },
+     "sfx": [
+      "crowd"
+     ]
+    },
+    {
+     "say": "इसका गाना, अलविदा अलविदा, स्पॉटिफ़ाई की एक बड़ी प्लेलिस्ट में नंबर वन पर पहुँचा।",
+     "sub": "Iska gaana, Alvida Alvida, Spotify ki ek bari playlist mein number one par pahuncha.",
+     "visual": {
+      "type": "stock",
+      "query": "headphones music phone streaming",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "gamer_room",
+       "mood": "night"
+      }
+     },
+     "text": "#1 PLAYLIST",
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "फिर नेटफ़्लिक्स ने, अपना पहला पाकिस्तानी, यानी पहला उर्दू ओरिजिनल शो अनाउंस किया: जो बचे हैं संग समेट लो। ये फ़रहत इश्तियाक़ की, दो हज़ार तेरह की नॉवेल पर बना है।",
+     "sub": "Phir Netflix ne, apna pehla Pakistani, yani pehla Urdu original show announce kiya: Jo Bachay Hain Sang Samait Lo. Yeh Farhat Ishtiaq ki, 2013 ki novel par bana hai.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "dusk",
+      "tv": {
+       "kind": "flat",
+       "title": "JO BACHAY HAIN SANG SAMAIT LO",
+       "sub": "Release: 4 December 2026",
+       "color": "#20304a",
+       "w": 940,
+       "y": 0.45
+      }
+     },
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "चौबीस नवंबर को ट्रेलर आया, और इंडिया में कंट्रोवर्सी शुरू हो गई।",
+     "sub": "24 November ko trailer aaya, aur India mein controversy shuru ho gayi.",
+     "visual": {
+      "type": "stock",
+      "query": "trailer movie screen audience dark",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "cinema",
+       "mood": "night"
+      }
+     },
+     "energy": "high"
+    },
+    {
+     "say": "दो इंडियन फ़िल्म यूनियन्स, ए आई सी डब्ल्यू ए और एफ़ डब्ल्यू आई सी ई ने, प्राइम मिनिस्टर को लेटर लिखा। मिनिस्ट्री ने नेटफ़्लिक्स को, आठ मई दो हज़ार पच्चीस वाला ऑर्डर याद दिलाया।",
+     "sub": "Do Indian film unions, AICWA aur FWICE ne, Prime Minister ko letter likha. Ministry ne Netflix ko, 8 May 2025 wala order yaad dilaya.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "day",
+      "namecard": [
+       {
+        "text": "AICWA",
+        "bg": "grey",
+        "x": 0.3,
+        "y": 0.42,
+        "w": 400,
+        "at": 0.05
+       },
+       {
+        "text": "FWICE",
+        "bg": "grey",
+        "x": 0.7,
+        "y": 0.42,
+        "w": 400,
+        "at": 0.25
+       },
+       {
+        "text": "LETTER → PM",
+        "bg": "red",
+        "x": 0.5,
+        "y": 0.78,
+        "w": 460,
+        "at": 0.5
+       }
+      ]
+     },
+     "sfx": [
+      "type"
+     ]
+    },
+    {
+     "say": "एफ़ डब्ल्यू आई सी ई ने धमकी दी, कि अगर शो इंडिया में आया, तो उसके मेंबर्स, नेटफ़्लिक्स के इंडियन प्रोजेक्ट्स पर काम बंद कर देंगे।",
+     "sub": "FWICE ne dhamki di, ke agar show India mein aaya, to us ke members, Netflix ke Indian projects par kaam band kar denge.",
+     "visual": {
+      "type": "stock",
+      "query": "film crew walking off set",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "lot",
+       "mood": "grey"
+      }
+     },
+     "text": "KAAM BAND?",
+     "text_color": "red",
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "रिज़ल्ट? रिपोर्ट्स के हिसाब से, नेटफ़्लिक्स ने ये शो, चार दिसंबर को पूरी दुनिया के लिए रखा, लेकिन इंडिया में रिलीज़ न करने का डिसीज़न लिया।",
+     "sub": "Result? Reports ke hisaab se, Netflix ne yeh show, 4 December ko poori duniya ke liye rakha, lekin India mein release na karne ka decision liya.",
+     "visual": {
+      "type": "map",
+      "view": [
+       40,
+       20,
+       140
+      ],
+      "to": [
+       75,
+       25,
+       60
+      ],
+      "highlight": [
+       {
+        "iso": "IND",
+        "color": "red",
+        "at": 0.3
+       }
+      ],
+      "labels": [
+       {
+        "text": "INDIA: NOT AVAILABLE",
+        "lon": 78,
+        "lat": 22,
+        "at": 0.5,
+        "size": 44
+       }
+      ]
+     },
+     "energy": "high",
+     "sfx": [
+      "glass"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "office",
+   "mood": "dusk",
+   "chapter": "Dono taraf ki baat",
+   "music": "mystery",
+   "tension": 0.4,
+   "chars": [
+    {
+     "type": "office_worker",
+     "x": 0.22,
+     "action": "talk"
+    },
+    {
+     "type": "youth_f",
+     "x": 0.78,
+     "action": "talk",
+     "flip": true
+    }
+   ],
+   "namecard": [
+    {
+     "text": "VIEW 1",
+     "bg": "grey",
+     "x": 0.22,
+     "y": 0.22,
+     "w": 320,
+     "at": 0.05
+    },
+    {
+     "text": "VIEW 2",
+     "bg": "teal",
+     "x": 0.78,
+     "y": 0.22,
+     "w": 320,
+     "at": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "say": "तो कौन सही है? यहाँ दो व्यूज़ हैं, और हम दोनों आपके सामने रखते हैं।",
+     "sub": "To kaun sahi hai? Yahan do views hain, aur hum dono aap ke saamne rakhte hain.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "पहला व्यू: इंडियन गवर्नमेंट और फ़िल्म यूनियन्स कहती हैं, कि अटैक्स के बाद, पाकिस्तान से कोई भी कंटेंट नहीं चलना चाहिए। उनके हिसाब से ये नेशनल सिक्योरिटी और सॉलिडैरिटी का इश्यू है।",
+     "sub": "Pehla view: Indian government aur film unions kehti hain, ke attacks ke baad, Pakistan se koi bhi content nahi chalna chahiye. Un ke hisaab se yeh national security aur solidarity ka issue hai.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "namecard": [
+       {
+        "text": "VIEW 1",
+        "bg": "grey",
+        "x": 0.5,
+        "y": 0.4,
+        "w": 520,
+        "at": 0.05,
+        "sub": "National security + solidarity"
+       }
+      ]
+     }
+    },
+    {
+     "say": "दूसरा व्यू: फ़ैन्स कहते हैं, ड्रामे में पॉलिटिक्स नहीं, कहानियाँ होती हैं। एसोसिएटेड प्रेस की एक रिपोर्ट ने लिखा, कि ये ड्रामे वो दीवारें तोड़ते हैं, जो डिप्लोमेसी नहीं तोड़ पाती।",
+     "sub": "Doosra view: fans kehte hain, drame mein politics nahi, kahaniyan hoti hain. Associated Press ki ek report ne likha, ke yeh drame woh deewarein todte hain, jo diplomacy nahi tod paati.",
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "day",
+      "namecard": [
+       {
+        "text": "VIEW 2",
+        "bg": "teal",
+        "x": 0.5,
+        "y": 0.4,
+        "w": 520,
+        "at": 0.05,
+        "sub": "Kahaniyan, politics nahi"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और याद रहे, ये प्यार दोनों तरफ़ है। पाकिस्तान में बॉलीवुड फ़िल्में और एक्टर्स, घर-घर में जाने जाते हैं।",
+     "sub": "Aur yaad rahe, yeh pyaar dono taraf hai. Pakistan mein Bollywood filmein aur actors, ghar ghar mein jaane jate hain.",
+     "visual": {
+      "type": "stock",
+      "query": "family watching television together sofa",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     },
+     "energy": "calm"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "chapter": "Asal wajah: itne famous kyun?",
+   "music": "hope",
+   "tension": 0.2,
+   "items": [
+    {
+     "big": "4 WAJAHEIN",
+     "small": "Fans ne khud batayi",
+     "color": "yellow"
+    }
+   ],
+   "lines": [
+    {
+     "say": "अब असली सवाल: पाकिस्तानी ड्रामे, इंडिया में इतने पॉपुलर क्यों हैं? फ़ैन्स और क्रिटिक्स चार बड़ी वजहें बताते हैं।",
+     "sub": "Ab asli sawal: Pakistani drame, India mein itne popular kyun hain? Fans aur critics chaar bari wajahein batate hain.",
+     "energy": "high",
+     "sfx": [
+      "riser"
+     ]
+    },
+    {
+     "say": "पहली वजह: छोटे। ज़्यादातर ड्रामे, पच्चीस से तीस एपिसोड में ख़त्म। कुछ महीनों में कहानी पूरी।",
+     "sub": "Pehli wajah: chhote. Zyada tar drame, 25 se 30 episode mein khatam. Kuch mahinon mein kahani poori.",
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "day",
+      "calendar": {
+       "pages": [
+        [
+         "EPISODE",
+         "1",
+         ""
+        ],
+        [
+         "EPISODE",
+         "15",
+         ""
+        ],
+        [
+         "EPISODE",
+         "30",
+         "THE END"
+        ]
+       ],
+       "at": 0.1,
+       "until": 0.8,
+       "x": 0.5,
+       "y": 0.5,
+       "w": 340,
+       "color": "teal"
+      }
+     },
+     "text": "1. CHHOTE",
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "दूसरी वजह: रियल। बड़े-बड़े महल नहीं, मिडिल क्लास घर। कम मेकअप, आम लोगों जैसे कैरेक्टर्स।",
+     "sub": "Doosri wajah: real. Bare bare mahal nahi, middle class ghar. Kam makeup, aam logon jaise characters.",
+     "visual": {
+      "type": "stock",
+      "query": "simple home kitchen family evening",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "dusk"
+      }
+     },
+     "text": "2. REAL",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "तीसरी वजह: लैंग्वेज और कल्चर। एक जैसी लैंग्वेज, एक जैसे घर, एक जैसी शादियाँ। एक इंडियन एडिटर ने कहा, ये कहानियाँ आसानी से इंडिया में भी सेट हो सकती थीं।",
+     "sub": "Teesri wajah: language aur culture. Ek jaisi language, ek jaise ghar, ek jaisi shaadiyan. Ek Indian editor ne kaha, yeh kahaniyan aasani se India mein bhi set ho sakti theen.",
+     "visual": {
+      "type": "stock",
+      "query": "indian wedding celebration dance",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "palace",
+       "mood": "night"
+      }
+     },
+     "text": "3. LANGUAGE + CULTURE",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "और डायलॉग्स, जिनमें उर्दू की शायरी जैसी मिठास होती है। ज़ी के ज़िंदगी चैनल की शैलजा केजरीवाल के हिसाब से, यही डायलॉग्स इन कहानियों के असली हीरो हैं।",
+     "sub": "Aur dialogues, jin mein Urdu ki shayari jaisi mithaas hoti hai. Zee ke Zindagi channel ki Shailja Kejriwal ke hisaab se, yahi dialogues in kahaniyon ke asli hero hain.",
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "night",
+      "openbook": {
+       "title": "DIALOGUES = HERO",
+       "w": 700,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "say": "चौथी वजह: रोमांस। बड़े ड्रामे और शोर नहीं। छोटी बातें, साइलेंस, और गहरे इमोशन्स।",
+     "sub": "Chauthi wajah: romance. Bare drame aur shor nahi. Chhoti baatein, silence, aur gehre emotions.",
+     "visual": {
+      "type": "stock",
+      "query": "rain window couple silhouette",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "night"
+      }
+     },
+     "text": "4. SIMPLE ROMANCE",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "लेकिन ये कहना भी सही नहीं, कि इंडियन टीवी कमज़ोर है। इंडिया में सैकड़ों चैनल्स हैं, और बहुत अच्छे शोज़ भी। बात बस स्टाइल की है: लंबे डेली सोप्स, या छोटी फ़िक्स्ड कहानियाँ।",
+     "sub": "Lekin yeh kehna bhi sahi nahi, ke Indian TV kamzor hai. India mein saikdon channels hain, aur bohat achhe shows bhi. Baat bas style ki hai: lambe daily soaps, ya chhoti fixed kahaniyan.",
+     "visual": {
+      "type": "stage",
+      "bg": "lot",
+      "mood": "dusk",
+      "studios": [
+       {
+        "name": "DAILY SOAP",
+        "color": "blue",
+        "x": 0.3,
+        "w": 420,
+        "h": 320,
+        "at": 0.1
+       },
+       {
+        "name": "30 EPISODES",
+        "color": "green",
+        "x": 0.7,
+        "w": 420,
+        "h": 320,
+        "at": 0.3
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "town",
+   "mood": "night",
+   "chapter": "Kahaniyan border nahi dekhtin",
+   "music": "hope",
+   "tension": 0.2,
+   "tv": [
+    {
+     "kind": "crt",
+     "title": "PAKISTANI DRAMA",
+     "w": 420,
+     "x": 0.3,
+     "y": 0.45,
+     "color": "#204030"
+    },
+    {
+     "kind": "crt",
+     "title": "BOLLYWOOD FILM",
+     "w": 420,
+     "x": 0.7,
+     "y": 0.45,
+     "color": "#402020"
+    }
+   ],
+   "lines": [
+    {
+     "say": "चालीस साल में बहुत कुछ बदला। कैसेट से टीवी, टीवी से यूट्यूब, और अब नेटफ़्लिक्स। बैन आए, बैन हटे, फिर आए।",
+     "sub": "40 saal mein bohat kuch badla. Cassette se TV, TV se YouTube, aur ab Netflix. Ban aaye, ban hate, phir aaye.",
+     "energy": "calm"
+    },
+    {
+     "say": "लेकिन एक चीज़ नहीं बदली: अच्छी कहानी, बॉर्डर नहीं देखती। वो लोगों तक पहुँच ही जाती है।",
+     "sub": "Lekin ek cheez nahi badli: achhi kahani, border nahi dekhti. Woh logon tak pahunch hi jati hai.",
+     "visual": {
+      "type": "stock",
+      "query": "sunrise city skyline birds flying",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "city",
+       "mood": "dusk"
+      }
+     },
+     "text": "KAHANI BORDER NAHI DEKHTI"
+    },
+    {
+     "say": "आपका फ़ेवरेट पाकिस्तानी ड्रामा कौन सा है? और आपकी फ़ेवरेट इंडियन फ़िल्म? कमेंट में ज़रूर बताइए।",
+     "sub": "Aap ka favourite Pakistani drama kaun sa hai? Aur aap ki favourite Indian film? Comment mein zaroor bataiye.",
+     "visual": {
+      "type": "stage",
+      "bg": "xmas_room",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "viewer_m",
+        "x": 0.25,
+        "action": "talk"
+       },
+       {
+        "type": "viewer_f",
+        "x": 0.5
+       },
+       {
+        "type": "child_f",
+        "x": 0.7,
+        "height": 270,
+        "action": "cheer"
+       },
+       {
+        "type": "uncle",
+        "x": 0.86,
+        "flip": true
+       }
+      ]
+     },
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "और ऐसी ही कहानियों के लिए, इनफ़िनिट अपलिफ़्ट को सब्सक्राइब कीजिए। मिलते हैं अगली वीडियो में।",
+     "sub": "Aur aisi hi kahaniyon ke liye, Infinite Uplift ko subscribe kijiye. Milte hain agli video mein.",
+     "visual": {
+      "type": "stage",
+      "bg": "neon",
+      "mood": "night",
+      "tv": {
+       "kind": "flat",
+       "title": "INFINITE UPLIFT",
+       "sub": "Next video jald",
+       "color": "#1a2a4a",
+       "w": 760,
+       "y": 0.42
+      }
+     },
+     "energy": "high",
+     "subscribe": true
+    }
+   ]
+  }
+ ]
+}
