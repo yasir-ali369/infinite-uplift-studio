@@ -1392,14 +1392,37 @@
      "say": "इसलिए वो पूरी रात जागते थे, कहानियाँ सुनाते थे, और सुबह के सूरज का इंतज़ार करते थे।",
      "sub": "Is liye woh poori raat jaagte the, kahaniyan sunate the, aur subah ke sooraj ka intezar karte the.",
      "visual": {
-      "type": "stock",
-      "query": "family gathering candles night",
-      "kind": "video",
-      "look": "plain",
-      "fallback": {
-       "bg": "palace",
-       "mood": "dusk"
-      }
+      "type": "stage",
+      "bg": "palace",
+      "mood": "dusk",
+      "fx": [
+       "embers"
+      ],
+      "chars": [
+       {
+        "type": "jeweller",
+        "x": 0.22,
+        "action": "talk"
+       },
+       {
+        "type": "begum",
+        "x": 0.45,
+        "action": "idle"
+       },
+       {
+        "type": "child_f",
+        "x": 0.62,
+        "height": 270,
+        "action": "idle"
+       },
+       {
+        "type": "child_m",
+        "x": 0.78,
+        "height": 270,
+        "action": "cheer",
+        "flip": true
+       }
+      ]
      }
     },
     {
