@@ -112,8 +112,8 @@
     "kind": "flat",
     "title": "PAKISTANI DRAMA",
     "sub": "Watch party, New Delhi",
-    "w": 860,
-    "y": 0.42,
+    "w": 720,
+    "y": 0.52,
     "color": "#3a2050"
    },
    "crowd": {
@@ -358,7 +358,7 @@
      "sub": "Us waqt na satellite tha, na internet. To yeh drame border paar kaise karte the? VHS cassette mein.",
      "visual": {
       "type": "stage",
-      "bg": "store",
+      "bg": "gamer_room",
       "mood": "night",
       "tapes": {
        "labels": [
@@ -406,7 +406,7 @@
         "y": 0.4,
         "w": 760,
         "at": 0.05,
-        "sub": "\"Naye Bachchan film jitne popular\""
+        "sub": "\"Nayi Bachchan film jitne popular\""
        }
       ]
      },
