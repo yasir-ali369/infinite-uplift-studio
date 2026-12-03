@@ -1,5 +1,17 @@
 # Channel rules (from the owner, always follow)
 
+## ⚠️ LANGUAGE RULE #1 (owner has repeated this many times, 2026-12-03)
+- Narration = **modern everyday Hindi/Urdu + English words.** Whenever an easy English word exists, USE THE ENGLISH
+  WORD, not the traditional Hindi/Urdu one. Examples: Earth (not धरती/पृथ्वी), tilt (not झुकाव), point (23 point 4, not
+  दशमलव), degree/temperature (not तापमान), tunnel (not सुरंग), distance (not दूरी/फ़ासला), moment (not लम्हा), result
+  (not नतीजा), proof (not सबूत), sea/ocean (not समंदर), journey (not सफ़र), Egypt (not मिस्र), Stone Age (not पत्थर का
+  ज़माना), AD/CE (not ईसवी), according to (not मुताबिक़), south/north (not दक्षिण/उत्तर).
+- Write the English word in Devanagari in `say` (अर्थ, टिल्ट, टनल) and in English in `sub` (Earth, tilt, tunnel).
+- `python -m studio.check` now FAILS on every word in `studio/language.py` (HARD_WORDS). That list is a minimum:
+  before every render, Claude ALSO re-reads every line and swaps any other bookish word for English.
+  Every new word the owner points out goes into HARD_WORDS in the same push.
+- Video 009 was made before this check (owner: leave it as it is). Apply from video 010 onward.
+
 ## Topics
 - The owner may (a) give a topic, (b) give a rough story idea, or (c) ask for trending topics.
   For (c) research what is trending/current (news, anniversaries "on this day", viral

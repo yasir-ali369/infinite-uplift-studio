@@ -7,6 +7,8 @@ This repo makes long-form history/incident videos for the YouTube channel **Infi
 
 ## Talking to the owner
 - Reply in **Roman Urdu** with English terms. Direct, step-by-step, complete outputs.
+- **Most repeated owner instruction:** narration in modern everyday language with English words, never traditional
+  Hindi/Urdu words (see LANGUAGE RULE #1 in `docs/CHANNEL_RULES.md`).
 - The owner does not code. Do all repo work yourself; tell him only what to click or check.
 
 ## If the owner only sends the repo link
@@ -20,7 +22,9 @@ his own topic, his rough story idea, or trending-topic research (offer 3-5 resea
 3. Write `stories/NNN-slug/story.json` (next free number) following `docs/STORY_FORMAT.md`
    and every rule in `docs/CHANNEL_RULES.md`.
 4. Run `python -m studio.check stories/NNN-slug` (owner's variety rules: new visual every line, 40%+ stock,
-   no repeated animation, hook looks not reused before the middle). Fix every FAIL.
+   no repeated animation, hook looks not reused before the middle, AND the language rule: no bookish Hindi/Urdu
+   word where an easy English word exists, see `studio/language.py`). Fix every FAIL. Then re-read every `say`
+   line yourself once more only for language: modern words + English (Earth, tilt, distance, tunnel...).
 5. Preview locally before pushing (no voice/stock in the sandbox):
    `STUDIO_OFFLINE=1 STUDIO_SCALE=0.5 python -m studio.render stories/NNN-slug`
    and look at frames (ffmpeg -ss ... -frames:v 1).

@@ -71,3 +71,6 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - Background music slightly louder throughout every video (music_db -21 -> -18). SFX unchanged.
 - Schedule idea (to finalise later): Galwan to a Tuesday, Santa/Christmas to Tuesday 22 Dec, new videos on Fridays.
 - Next video 009: "Saal ki sab se lambi raat" (winter solstice science, Facts and Figures).
+- (after 009) Owner, again: use modern language with English words, not traditional Hindi/Urdu (e.g. 009 said
+  धरती, झुकाव, दशमलव, सुरंग, ईसवी...). Do NOT change video 009; apply from the next video. Added LANGUAGE RULE #1,
+  `studio/language.py` word list, and a FAIL in `studio/check.py` for every hard word.

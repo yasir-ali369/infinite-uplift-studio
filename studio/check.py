@@ -1,4 +1,4 @@
-"""Pre-render check for the owner's engagement rules (run before every push):
+"""Pre-render check for the owner's engagement + language rules (run before every push):
 
     python -m studio.check stories/NNN-slug
 
@@ -10,6 +10,8 @@ Exit code 1 when a rule is broken, so fix the story before pushing."""
 import json
 import os
 import sys
+
+from .language import hard_words
 
 
 def signature(v):
@@ -84,6 +86,11 @@ def main(path):
             b = bg_of(v)
             if b:
                 bgs.setdefault(b, []).append(line_no)
+    # owner's language rule: easy English words instead of bookish Hindi/Urdu
+    for si, sc in enumerate(story["scenes"]):
+        for li, line in enumerate(sc.get("lines", [])):
+            for w, rep in hard_words(line.get("say", "")):
+                problems.append(f"scene {si} line {li + 1}: hard word '{w}' -> use English '{rep}' (language rule)")
     # hook must open with question(s)
     first = story["scenes"][0].get("lines", [])[:3]
     if not any("?" in l.get("say", "") for l in first):
