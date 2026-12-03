@@ -206,3 +206,17 @@ def paper_label(text, size=34, bg="white", fg="ink", fnt="bold", rot=0.0):
     if rot:
         img = img.rotate(rot, resample=Image.BICUBIC, expand=True)
     return pil_to_rgba(img)
+
+
+@lru_cache(maxsize=64)
+def glow_layer(cx, cy, r, col, sigma):
+    """Blurred glow disc as float32 HxWx3, cached (blurring a full frame every frame is very slow)."""
+    g = np.zeros((H, W, 3), np.float32)
+    cv2.circle(g, (int(cx), int(cy)), int(r), tuple(float(c) for c in col), -1)
+    return cv2.GaussianBlur(g, (0, 0), max(1.0, float(sigma)))
+
+
+def add_glow(img, cx, cy, r, col, sigma, strength):
+    """img += cached glow * strength (in place, uint8)."""
+    g = glow_layer(int(cx), int(cy), int(r), tuple(int(c) for c in col), round(float(sigma), 1))
+    img[:] = np.clip(img.astype(np.float32) + g * strength, 0, 255).astype(np.uint8)

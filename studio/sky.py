@@ -16,7 +16,7 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw
 
-from .common import H, W, alpha_blit, color, ease, ease_out, lerp, pil_to_rgba, px, text_sprite
+from .common import H, W, add_glow, alpha_blit, color, ease, ease_out, lerp, pil_to_rgba, px, text_sprite
 
 SUN = (255, 196, 70)
 NIGHT = (16, 20, 44)
@@ -175,9 +175,7 @@ def draw_globe(img, g, t, p, dur):
                     cv2.arrowedLine(img, (int(x0), int(yv)), (int(x1), int(yv)), SUN, max(2, px(5)), cv2.LINE_AA, tipLength=0.25)
     if g.get("sun_disc", True):
         sx = px(-60) if sun_left else W + px(60)
-        glow = np.zeros_like(img)
-        cv2.circle(glow, (int(sx), int(cy)), px(260), SUN, -1)
-        img[:] = np.clip(img.astype(np.int16) + (cv2.GaussianBlur(glow, (0, 0), px(60)) * 0.5).astype(np.int16), 0, 255).astype(np.uint8)
+        add_glow(img, sx, cy, px(260), SUN, px(60), 0.5)
         cv2.circle(img, (int(sx), int(cy)), px(170), SUN, -1, cv2.LINE_AA)
     for lab in g.get("labels", []):
         if p < lab.get("at", 0):
@@ -221,11 +219,8 @@ def draw_orbit(img, o, t, p, dur):
     for i in range(0, len(pts) - 1, 2):
         cv2.line(img, pts[i], pts[i + 1], (200, 200, 230), max(1, px(3)), cv2.LINE_AA)
     # sun
-    glow = np.zeros_like(img)
     sr = px(o.get("sun", 95))
-    cv2.circle(glow, (int(sx), int(cy)), int(sr * 1.9), SUN, -1)
-    pulse = 0.5 + 0.1 * math.sin(t * 3)
-    img[:] = np.clip(img.astype(np.int16) + (cv2.GaussianBlur(glow, (0, 0), sr * 0.6) * pulse).astype(np.int16), 0, 255).astype(np.uint8)
+    add_glow(img, sx, cy, sr * 1.9, SUN, sr * 0.6, 0.5 + 0.1 * math.sin(t * 3))
     cv2.circle(img, (int(sx), int(cy)), sr, SUN, -1, cv2.LINE_AA)
     cv2.circle(img, (int(sx), int(cy)), int(sr * 0.75), (255, 222, 120), -1, cv2.LINE_AA)
     for m in o.get("marks", []):
@@ -283,9 +278,12 @@ def draw_sunpath(img, sp, t, p, dur):
         hh, ww = H * ARC_H[on], W * ARC_W[on]
         a = math.pi - math.pi * q
         x, y = cx + ww * math.cos(a), gy - hh * math.sin(a)
-        glow = np.zeros_like(img)
-        cv2.circle(glow, (int(x), int(y)), px(110), SUN, -1)
-        img[:] = np.clip(img.astype(np.int16) + (cv2.GaussianBlur(glow, (0, 0), px(40)) * 0.6).astype(np.int16), 0, 255).astype(np.uint8)
+        x0, y0 = int(max(0, x - px(260))), int(max(0, y - px(260)))
+        x1, y1 = int(min(W, x + px(260))), int(min(H, y + px(260)))
+        sub = np.zeros((y1 - y0, x1 - x0, 3), np.float32)
+        cv2.circle(sub, (int(x) - x0, int(y) - y0), px(110), SUN, -1)
+        sub = cv2.GaussianBlur(sub, (0, 0), px(40))
+        img[y0:y1, x0:x1] = np.clip(img[y0:y1, x0:x1].astype(np.float32) + sub * 0.6, 0, 255).astype(np.uint8)
         cv2.circle(img, (int(x), int(y)), px(55), SUN, -1, cv2.LINE_AA)
     # ground strip over everything below the horizon
     cv2.rectangle(img, (0, int(gy)), (W, H), (70, 92, 70), -1)
@@ -370,9 +368,7 @@ def draw_openbook(img, b, t, p, dur):
     spr = _openbook_sprite(int(b.get("w", 760)))
     cx, cy = W * b.get("x", 0.5), H * b.get("y", 0.6) + (1 - k) * px(80)
     if b.get("glow", True):
-        glow = np.zeros_like(img)
-        cv2.circle(glow, (int(cx), int(cy)), int(spr.shape[1] * 0.55), (255, 210, 130), -1)
-        img[:] = np.clip(img.astype(np.int16) + (cv2.GaussianBlur(glow, (0, 0), spr.shape[1] * 0.2 + 1) * (0.35 + 0.08 * math.sin(t * 5))).astype(np.int16), 0, 255).astype(np.uint8)
+        add_glow(img, cx, H * b.get("y", 0.6), spr.shape[1] * 0.55, (255, 210, 130), spr.shape[1] * 0.2 + 1, 0.35 + 0.08 * math.sin(t * 5))
     alpha_blit(img, spr, cx - spr.shape[1] / 2, cy - spr.shape[0] / 2, k)
     if b.get("title"):
         s = text_sprite(b["title"], b.get("size", 64), fnt="title", fill="yellow", stroke=6)

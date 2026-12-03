@@ -9,7 +9,7 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw
 
-from .common import H, W, alpha_blit, color, ease_out, pil_to_rgba, px, text_sprite
+from .common import H, W, add_glow, alpha_blit, color, ease_out, pil_to_rgba, px, text_sprite
 
 
 @lru_cache(maxsize=16)
@@ -56,6 +56,8 @@ def draw_tv(img, tv, t, p, dur):
         rng = np.random.default_rng(int(t * 30))
         scr = rng.uniform(40, 220, (sh, sw, 1)).repeat(3, 2).astype(np.float32)
     else:
+        scr = _screen(sw, sh, tuple(int(c) for c in col), tv.get("title", ""), tv.get("sub", ""), tv.get("size", 64), tv.get("sub_size", 34)).copy()
+    if False:
         if tv.get("title"):
             s = text_sprite(tv["title"], tv.get("size", 64), fnt="title", fill="white", stroke=4)
             if s.shape[1] > sw * 0.92:
@@ -70,8 +72,7 @@ def draw_tv(img, tv, t, p, dur):
                     s2 = cv2.resize(s2, (int(s2.shape[1] * f), int(s2.shape[0] * f)))
                 alpha_blit(tmp, s2, (sw - s2.shape[1]) / 2, sh * 0.68 - s2.shape[0] / 2)
             scr = tmp.astype(np.float32)
-    lines = (np.arange(sh) % max(2, px(4)) < 1)[:, None, None]
-    scr = np.where(lines, scr * 0.85, scr) * (0.96 + 0.04 * math.sin(t * 40))
+    scr = scr * (0.96 + 0.04 * math.sin(t * 40))
     spr[sy0:sy1, sx0:sx1, :3] = np.clip(scr, 0, 255).astype(np.uint8)
     spr[sy0:sy1, sx0:sx1, 3] = 255
     if tv.get("kind", "crt") == "crt":   # rounded screen corners stay dark
@@ -80,10 +81,27 @@ def draw_tv(img, tv, t, p, dur):
     spr = cv2.resize(spr, (max(2, int(spr.shape[1] * sc)), max(2, int(spr.shape[0] * sc))))
     cx, cy = W * tv.get("x", 0.5), H * tv.get("y", 0.5)
     if tv.get("glow", True):
-        glow = np.zeros_like(img)
-        cv2.circle(glow, (int(cx), int(cy)), int(spr.shape[1] * 0.6), tuple(int(c) for c in col * 0.8 + 40), -1)
-        img[:] = np.clip(img.astype(np.int16) + (cv2.GaussianBlur(glow, (0, 0), spr.shape[1] * 0.25 + 1) * 0.35).astype(np.int16), 0, 255).astype(np.uint8)
+        full = _tv_sprite(tv.get("kind", "crt"), int(tv.get("w", 720)))[0].shape[1]
+        add_glow(img, W * tv.get("x", 0.5), H * tv.get("y", 0.5), full * 0.6, tuple(int(c) for c in col * 0.8 + 40), full * 0.25 + 1, 0.35 * k)
     alpha_blit(img, spr, cx - spr.shape[1] / 2, cy - spr.shape[0] / 2)
+
+
+@lru_cache(maxsize=32)
+def _screen(sw, sh, col, title, sub, size, sub_size):
+    scr = np.ones((sh, sw, 3), np.float32) * np.array(col, np.float32)
+    yy = np.linspace(0, 1, sh)[:, None]
+    scr *= (0.75 + 0.35 * (1 - np.abs(yy - 0.45)))[..., None]
+    tmp = np.clip(scr, 0, 255).astype(np.uint8)
+    for txt, sz, fill, fnt, yfrac, stroke in ((title, size, "white", "title", 0.42, 4), (sub, sub_size, "yellow", "bold", 0.68, 3)):
+        if not txt:
+            continue
+        s = text_sprite(txt, sz, fnt=fnt, fill=fill, stroke=stroke)
+        if s.shape[1] > sw * 0.92:
+            f = sw * 0.92 / s.shape[1]
+            s = cv2.resize(s, (max(2, int(s.shape[1] * f)), max(2, int(s.shape[0] * f))))
+        alpha_blit(tmp, s, (sw - s.shape[1]) / 2, sh * yfrac - s.shape[0] / 2)
+    lines = (np.arange(sh) % max(2, px(4)) < 1)[:, None, None]
+    return np.where(lines, tmp * 0.85, tmp).astype(np.float32)
 
 
 @lru_cache(maxsize=64)
