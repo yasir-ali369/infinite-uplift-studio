@@ -78,3 +78,5 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - Marvel (005) moves to Tue 15 Dec. New video 010 "Pakistani drame India mein famous kyun?" for Fri 18 Dec.
 - Owner: background music must play continuously and be audible (also under the voice) -> duck_db -10 -> -6.
   Again: modern language with English words, easy language.
+- Render speed: glow/blur layers are now cached (010's first render hit the 150-min limit; now ~20 min).
+- Stock filter for brand/logo words added after a Jurassic Park VHS clip appeared in 010.

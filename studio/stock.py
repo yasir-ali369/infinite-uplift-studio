@@ -39,6 +39,22 @@ def _download(url, ext):
     return path
 
 
+# Owner rule: no logos / brands / film titles / mismatched religious festivals in stock. Clips whose page title or
+# tags mention any of these are skipped and the next result is used.
+BLOCKED_WORDS = (
+    "jurassic", "disney", "marvel", "netflix", "pixar", "star wars", "starwars", "batman", "superman", "spiderman",
+    "spider-man", "harry potter", "pokemon", "nintendo", "playstation", "xbox", "coca cola", "coca-cola", "pepsi", "nike",
+    "adidas", "apple logo", "iphone", "macbook", "samsung", "starbucks", "mcdonald", "burger king", "kfc",
+    "youtube", "instagram", "facebook", "whatsapp", "tiktok", "twitter", "google", "logo", "brand", "trademark",
+    "hanukkah", "menorah", "barbie", "lego", "ferrari", "lamborghini", "tesla", "bmw", "mercedes",
+)
+
+
+def _blocked(*texts):
+    t = " ".join(x or "" for x in texts).lower().replace("-", " ")
+    return any(w.replace("-", " ") in t for w in BLOCKED_WORDS)
+
+
 def pexels_video(query, index=0):
     key = os.environ.get("PEXELS_API_KEY")
     if not key:
@@ -51,6 +67,9 @@ def pexels_video(query, index=0):
     if not vids:
         return None
     v = vids[index % len(vids)]
+    if _blocked(v.get("url"), " ".join(t for t in v.get("tags", []) if isinstance(t, str))):
+        print(f"  stock '{query}': skipped (brand/logo words) {v.get('url')}")
+        return "SKIP"
     files = [f for f in v.get("video_files", []) if f.get("width") and f.get("file_type") == "video/mp4"]
     if not files:
         return None
@@ -75,6 +94,9 @@ def pexels_photo(query, index=0):
     if not ph:
         return None
     p = ph[index % len(ph)]
+    if _blocked(p.get("url"), p.get("alt")):
+        print(f"  stock '{query}': skipped (brand/logo words) {p.get('url')}")
+        return "SKIP"
     path = _download(p["src"]["large2x"], ".jpg")
     if path:
         CREDITS.append(f"Photo by {p.get('photographer', 'Pexels')} on Pexels: {p.get('url')}")
@@ -94,6 +116,9 @@ def pixabay_photo(query, index=0):
     if not hits:
         return None
     h = hits[index % len(hits)]
+    if _blocked(h.get("pageURL"), h.get("tags")):
+        print(f"  stock '{query}': skipped (brand/logo words) {h.get('pageURL')}")
+        return "SKIP"
     path = _download(h.get("largeImageURL") or h["webformatURL"], ".jpg")
     if path:
         CREDITS.append(f"Image by {h.get('user', 'Pixabay')} on Pixabay: {h.get('pageURL')}")
@@ -112,6 +137,9 @@ def pixabay_video(query, index=0):
     if not hits:
         return None
     h = hits[index % len(hits)]
+    if _blocked(h.get("pageURL"), h.get("tags")):
+        print(f"  stock '{query}': skipped (brand/logo words) {h.get('pageURL')}")
+        return "SKIP"
     vids = h.get("videos", {})
     pick = vids.get("large") or vids.get("medium") or vids.get("small")
     if not pick or not pick.get("url"):
@@ -172,10 +200,13 @@ def fetch(query, kind="video", index=0, source=None):
     for fn in order:
         for i in range(index, index + 6):
             path = fn(query, i)
+            if path == "SKIP":
+                continue
             if not path:
                 break
             if path not in USED:
                 USED.add(path)
+                print(f"  stock '{query}' -> {CREDITS[-1] if CREDITS else path}")
                 return path, ("video" if path.endswith(".mp4") else "image")
     return None, None
 

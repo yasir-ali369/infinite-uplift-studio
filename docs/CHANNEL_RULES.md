@@ -160,6 +160,10 @@ question to the audience. Titles use curiosity ("Why...", "The day...", "Downfal
   30 sec must NOT come back before the middle. Example of the mistake: the car/traffic animation was used again
   and again (city/neon backgrounds have traffic; car chases): max 2 car scenes per video.
 - Before pushing, run `python -m studio.check stories/NNN-slug` and fix every FAIL (and the WARNs).
+- **Stock filter (2026-12-03):** `studio/stock.py` skips clips whose title/tags contain brand, logo, film-title or
+  mismatched-festival words (BLOCKED_WORDS: e.g. a "Jurassic Park" VHS clip in video 010, a "Hanukkah" clip in 009).
+  After every render, read the STOCK USED list in upload.txt; if a clip clearly does not fit, add the word and re-render.
+  The render log prints which query picked which clip (`stock 'query' -> ...`).
 
 ## Audience + QA rules (owner, 2026-11-30)
 - **Audience is Pakistan AND India.** When looking for topics, research trending searches/videos in BOTH
