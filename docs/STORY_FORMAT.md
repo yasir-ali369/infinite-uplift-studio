@@ -10,7 +10,7 @@ One folder per video: `stories/<slug>/story.json`. Pushing it to `main` renders 
 | `voice` | edge-tts voice, default `hi-IN-MadhurNeural` (also `hi-IN-SwaraNeural`, `ur-PK-AsadNeural`, `ur-PK-UzmaNeural`) |
 | `rate` | speaking speed, default `"+25%"` (1.25x house rule) |
 | `music_mood` | default mood for calm scenes: `mystery`, `curious`, `epic`, `sad`, `hope` |
-| `music_db` | music level under voice, default `-21` |
+| `music_db` | music level under voice, default `-18` (owner 2026-12-03: a little louder than the old -21) |
 | `youtube` | ENGLISH: `titles` (3 options), `description` (SEO, keywords in first 2 lines), `tags`, `hashtags` |
 | `subscribe_at` | mid-video corner popup time as fraction of length (default 0.5 = exact middle) |
 | `thumbnail` | `scene` (index) or `visual` (any scene spec), `at` (0-1), `text`, `tag`, `size` |
@@ -95,3 +95,13 @@ Colors: `red, blue, yellow, green, teal, grey, white, black, ink, hungary, czech
 ### Calendar element
 - `calendar`: one or a list of `{pages: [[top, big, bottom], ...], at, until, x, y, w, color, stamp, stamp_at}` paper tear-off
   calendar; pages flip one by one between `at` and `until`. Characters: `caesar`, `pope`, `astronomer`, `georgian`, `georgian_f`, `office_worker`.
+
+### Sky / space elements (video 009, longest night)
+- Background `space` (stars + milky band). Elements in `studio/sky.py`:
+- `globe`: `{x, y, r, season: dec|jun|equinox, sun: left|right, tilt, spin, lines: [equator, cancer, capricorn, arctic, antarctic], night, rays, sun_disc, labels: [{text, x, y, at, size, color}], at}`
+  paper Earth with tilted axis (N), day/night line and sun rays (December: north leans away from the sun).
+- `orbit`: `{a0, a1, at, until, rx, ry, offset, earth, sun, marks: [{a, text, color, at}], near, near_at}` Earth moving on an
+  ellipse around an off-centre sun; axis always points the same way. `near` draws the closest/farthest distance lines.
+- `sunpath`: `{arcs: [{kind: summer|equinox|winter, color, label, at}], sun_on, at, until, ground}` sun arcs over the horizon (east left).
+- `dayclock`: `{day_h, big, small, left, right, compare_h, x, y, r, at}` 24-hour ring: day (yellow) vs night (navy).
+- `openbook`: `{title, w, x, y, at, glow}` an old poetry book lying open (no real page art).

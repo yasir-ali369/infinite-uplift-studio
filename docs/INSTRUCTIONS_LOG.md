@@ -66,3 +66,8 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - Hook questions must be big and curious, not simple.
 - Owner: when GitHub space is needed, Claude can delete old stories/videos itself. Already-made videos stay as they are (no rework of 007).
 - Next video 008: "1 January hi naya saal kyun?" for Friday 1 Jan.
+
+## 2026-12-03
+- Background music slightly louder throughout every video (music_db -21 -> -18). SFX unchanged.
+- Schedule idea (to finalise later): Galwan to a Tuesday, Santa/Christmas to Tuesday 22 Dec, new videos on Fridays.
+- Next video 009: "Saal ki sab se lambi raat" (winter solstice science, Facts and Figures).

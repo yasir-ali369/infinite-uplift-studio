@@ -420,6 +420,9 @@ def background_layers(kind, mood, seed=3):
         return _xmas_room(mood), []
     if kind == "palace":
         return _palace(mood), []
+    if kind == "space":
+        from .sky import space_bg
+        return space_bg().copy(), []
     if kind == "neon":
         return _neon_sky(), [(_neon_skyline(int(W * 1.5), seed), 0.5),
                              (_traffic_layer(int(W * 2), "night", seed), 2.4)]
@@ -469,7 +472,7 @@ def _moon_stars(img, t, mood):
 def render_background(kind, mood, t, drift=1.0):
     sky, layers = background_layers(kind, mood)
     img = sky.copy()
-    if kind not in ("hall", "store", "exchange", "office", "gamer_room", "stage", "neon", "neon_road", "cinema", "xmas_room", "palace"):
+    if kind not in ("hall", "store", "exchange", "office", "gamer_room", "stage", "neon", "neon_road", "cinema", "xmas_room", "palace", "space"):
         img = img.astype(np.uint8)
         _moon_stars(img, t, mood)
         img = img.astype(np.float32)
@@ -1047,6 +1050,21 @@ def render_stage(scene, t, dur):
         draw_sleigh(img, scene["sleigh"], t, p, dur)
     if scene.get("gem"):
         draw_gem(img, scene["gem"], t, p, dur)
+    if kind == "space":
+        from .sky import twinkle
+        twinkle(img, t)
+    if scene.get("sunpath") or scene.get("orbit") or scene.get("globe") or scene.get("dayclock") or scene.get("openbook"):
+        from . import sky
+        if scene.get("sunpath"):
+            sky.draw_sunpath(img, scene["sunpath"], t, p, dur)
+        if scene.get("orbit"):
+            sky.draw_orbit(img, scene["orbit"], t, p, dur)
+        if scene.get("globe"):
+            sky.draw_globe(img, scene["globe"], t, p, dur)
+        if scene.get("dayclock"):
+            sky.draw_dayclock(img, scene["dayclock"], t, p, dur)
+        if scene.get("openbook"):
+            sky.draw_openbook(img, scene["openbook"], t, p, dur)
     if scene.get("calendar"):
         for c in (scene["calendar"] if isinstance(scene["calendar"], list) else [scene["calendar"]]):
             draw_calendar(img, c, t, p, dur)

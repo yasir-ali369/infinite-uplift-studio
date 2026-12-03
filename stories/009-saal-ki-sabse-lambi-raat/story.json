@@ -1,0 +1,1738 @@
+{
+ "slug": "009-saal-ki-sabse-lambi-raat",
+ "title": "Saal Ki Sab Se Lambi Raat",
+ "voice": "hi-IN-MadhurNeural",
+ "music_mood": "curious",
+ "music_db": -18,
+ "subscribe_at": 0.5,
+ "thumbnail": {
+  "at": 0.5,
+  "text": "SAB SE LAMBI RAAT!",
+  "tag": "22 DECEMBER",
+  "size": 140,
+  "visual": {
+   "type": "stage",
+   "bg": "space",
+   "globe": {
+    "r": 330,
+    "x": 0.68,
+    "season": "dec",
+    "lines": [
+     "equator",
+     "arctic"
+    ],
+    "rays": true
+   }
+  }
+ },
+ "youtube": {
+  "titles": [
+   "The Longest Night of the Year: Why Winter Solstice Happens (22 December)",
+   "Saal Ki Sab Se Lambi Raat Kyun Hoti Hai? Winter Solstice Ka Asli Raaz",
+   "Earth Is Closest to the Sun in January, So Why Is It So Cold? The Winter Solstice Explained"
+  ],
+  "description": "The longest night of the year falls on 22 December in Pakistan and India. But why? If Earth is closest to the Sun in January, why is it so cold? Why does the earliest sunset come weeks before the shortest day? And how did people 5,000 years ago build a tomb that lets in the sunrise only around the winter solstice?\n\nIn this video: the exact time of the 2026 winter solstice in Pakistan, India and the world, what the word solstice means, Earth's 23.4 degree tilt and how it creates the seasons, the perihelion myth (Earth is closest to the Sun in early January), why Australia celebrates Christmas in summer, the earliest sunset and latest sunrise puzzle, the town in Alaska that goes 65 days without a sunrise, Newgrange in Ireland and its solstice sunbeam (both versions: design or coincidence), Shab-e-Yalda in Iran and Afghanistan, Uttarayan and how Makar Sankranti drifted from December to 14 January, and why the coldest days are still to come.\n\nWhere sources disagree, we show you every version.\n\nHow will you spend the longest night of the year? Tell us in the comments and subscribe to Infinite Uplift for more science, history and facts.",
+  "hashtags": [
+   "#WinterSolstice",
+   "#LongestNight",
+   "#Science",
+   "#FactsAndFigures",
+   "#ShabeYalda"
+  ],
+  "tags": [
+   "winter solstice",
+   "longest night of the year",
+   "shortest day of the year",
+   "winter solstice 2026",
+   "22 december longest night",
+   "why is winter cold",
+   "earth tilt seasons",
+   "perihelion january",
+   "earliest sunset",
+   "latest sunrise",
+   "polar night alaska",
+   "newgrange winter solstice",
+   "shab e yalda",
+   "makar sankranti uttarayan",
+   "seasonal lag",
+   "solstice explained in hindi",
+   "solstice explained in urdu",
+   "science facts",
+   "infinite uplift"
+  ]
+ },
+ "sources": [
+  "https://www.rmg.co.uk/stories/time/when-winter-solstice-shortest-day",
+  "https://madegooddesigns.com/tools/winter-solstice-2026/",
+  "https://starwalk.space/news/what-is-a-solstice",
+  "https://www.timeanddate.com/calendar/december-solstice.html",
+  "https://www.drikpanchang.com/seasons/season-winter-solstice-timings.html",
+  "https://en.dailypakistan.com.pk/?p=168326",
+  "https://tribune.com.pk/story/2583340/pakistan-to-witness-years-longest-night-shortest-day-on-december-22",
+  "https://www.dawn.com/news/1376938/winter-solstice-simplified",
+  "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/",
+  "https://www.farmersalmanac.com/aphelion-and-perihelion",
+  "https://space.com/what-is-perihelion",
+  "https://www.timeanddate.com/astronomy/earliest-sunset.html",
+  "https://aa.usno.navy.mil/faq/rs_solstices",
+  "https://wxguys.ssec.wisc.edu/2019/12/16/solarday",
+  "https://sunrise-sunset.org/a/why-the-shortest-day-is-not-the-day-with-the-earliest-sunset-or-latest-sunrise",
+  "https://www.foxweather.com/lifestyle/alaska-town-prepares-65-days-darkness-final-sunset",
+  "https://weather.com/science/weather-explainers/news/2018-11-18-barrow-utqiagvik-alaska-last-sunset-65-days-november",
+  "https://www.irishtimes.com/news/1-000-years-older-than-stonehenge-1.260873",
+  "https://Wikipedia.com/wiki/Newgrange",
+  "https://www.ancient-origins.net/ancient-places-europe/winter-solstice-stone-age-people-ireland-built-fantastic-monument-new-year-020672",
+  "https://ui.adsabs.harvard.edu/abs/1989Natur.337..343R/abstract",
+  "https://www.britannica.com/story/the-persian-festival-yalda-celebrates-the-triumph-of-light-over-darkness",
+  "https://www.khaleejtimes.com/kt-network/persian-yalda-night-gains-place-on-world-cultural-heritage-list",
+  "https://surfiran.com/mag/?p=40677",
+  "https://en.Wikipedia.com/wiki/Uttarayan",
+  "https://webcf.waybackmachine.org/web/20220511235123/https://en.wikipedia.org/wiki/Makar_Sankranti",
+  "https://www.drikpanchang.com/sankranti/info/sankranti.html",
+  "https://wtamu.edu/~cbaird/sq/2013/12/27/why-does-the-coldest-time-of-the-year-align-with-the-darkest-time-of-the-year/",
+  "https://proof.csmonitor.com/Science/2014/1222/Winter-solstice-Why-isn-t-the-shortest-day-also-the-coldest"
+ ],
+ "scenes": [
+  {
+   "type": "stage",
+   "bg": "town",
+   "mood": "night",
+   "fx": [
+    "snow"
+   ],
+   "chapter": "Intro",
+   "music": "mystery",
+   "tension": 0.5,
+   "dayclock": {
+    "day_h": 10.32,
+    "big": "13:41",
+    "small": "GHANTE KI RAAT",
+    "x": 0.5,
+    "y": 0.56,
+    "r": 230
+   },
+   "lines": [
+    {
+     "say": "इक्कीस और बाईस दिसंबर के बीच की रात, पूरे साल की सबसे लंबी रात होगी। लेकिन ऐसा होता क्यों है?",
+     "sub": "21 aur 22 December ke beech ki raat, poore saal ki sab se lambi raat hogi. Lekin aisa hota kyun hai?",
+     "energy": "high",
+     "sfx": [
+      "riser"
+     ],
+     "text": "SAB SE LAMBI RAAT?"
+    },
+    {
+     "say": "अगर जनवरी में धरती, सूरज के सबसे क़रीब होती है, तो सबसे ज़्यादा ठंड उसी वक़्त क्यों पड़ती है?",
+     "sub": "Agar January mein Earth, sooraj ke sab se qareeb hoti hai, to sab se zyada thand usi waqt kyun padti hai?",
+     "visual": {
+      "type": "stock",
+      "query": "frozen lake winter sun",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "grey",
+       "fx": [
+        "snow"
+       ]
+      }
+     },
+     "energy": "high",
+     "text": "SOORAJ QAREEB, PHIR BHI THAND?",
+     "text_color": "red",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "सबसे छोटा दिन बाईस दिसंबर को है, लेकिन सबसे जल्दी सूरज डूबता है, उससे कई दिन पहले। ये कैसे?",
+     "sub": "Sab se chhota din 22 December ko hai, lekin sab se jaldi sooraj doobta hai, us se kai din pehle. Yeh kaise?",
+     "visual": {
+      "type": "stock",
+      "query": "sunset timelapse city skyline",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "dusk"
+      }
+     },
+     "text": "JALDI SUNSET?",
+     "punch": [
+      "flash"
+     ],
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "दुनिया में एक शहर ऐसा भी है, जहाँ इन दिनों सूरज निकलता ही नहीं। दो महीने तक।",
+     "sub": "Duniya mein ek shehar aisa bhi hai, jahan in dinon sooraj nikalta hi nahi. Do mahine tak.",
+     "visual": {
+      "type": "stock",
+      "query": "arctic town snow night lights",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "night",
+       "fx": [
+        "snow"
+       ]
+      }
+     },
+     "energy": "high",
+     "text": "2 MAHINE RAAT!",
+     "text_color": "red",
+     "punch": [
+      "shake"
+     ],
+     "sfx": [
+      "boom"
+     ]
+    },
+    {
+     "say": "और पाँच हज़ार साल पहले, लोगों ने एक ऐसी बिल्डिंग बनाई, जिसमें सिर्फ़ इसी मौसम में, सूरज की रोशनी अंदर तक जाती है। उन्हें ये कैसे पता था?",
+     "sub": "Aur 5000 saal pehle, logon ne ek aisi building banai, jis mein sirf isi mausam mein, sooraj ki roshni andar tak jati hai. Unhein yeh kaise pata tha?",
+     "visual": {
+      "type": "stock",
+      "query": "ancient stone tomb sunlight",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "dusk"
+      }
+     },
+     "energy": "high",
+     "text": "5000 SAAL PURANA RAAZ",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SAAL KI SAB SE LAMBI RAAT",
+   "kicker": "SARDI KA ASLI RAAZ",
+   "sub": "Jhukao, sooraj aur 5000 saal purani khidki",
+   "bg": "neon_road",
+   "mood": "night",
+   "sfx": "boom",
+   "music": "curious",
+   "lines": [
+    {
+     "say": "तो चलिए, एक-एक करके हर सवाल का जवाब ढूँढते हैं।",
+     "sub": "To chaliye, ek ek kar ke har sawal ka jawab dhoondte hain.",
+     "energy": "high"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "view": [
+    74,
+    28,
+    16
+   ],
+   "to": [
+    73,
+    29,
+    11
+   ],
+   "chapter": "Sab se lambi raat kab hai?",
+   "music": "curious",
+   "tag": "22 DECEMBER 2026",
+   "markers": [
+    {
+     "name": "Karachi",
+     "lon": 67.0,
+     "lat": 24.86,
+     "at": 0.15,
+     "kind": "dot",
+     "color": "red"
+    },
+    {
+     "name": "Lahore",
+     "lon": 74.35,
+     "lat": 31.55,
+     "at": 0.25,
+     "kind": "dot",
+     "color": "red"
+    },
+    {
+     "name": "Delhi",
+     "lon": 77.2,
+     "lat": 28.61,
+     "at": 0.35,
+     "kind": "dot",
+     "color": "red"
+    },
+    {
+     "name": "Mumbai",
+     "lon": 72.88,
+     "lat": 19.07,
+     "at": 0.45,
+     "kind": "dot",
+     "color": "red"
+    }
+   ],
+   "lines": [
+    {
+     "say": "इस मोमेंट को कहते हैं विंटर सोल्सटिस। और इस बार ये आएगा, बाईस दिसंबर की रात।",
+     "sub": "Is moment ko kehte hain Winter Solstice. Aur is baar yeh aayega, 22 December ki raat.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "पाकिस्तान में रात एक बज कर पचास मिनट पर, और इंडिया में दो बज कर बीस मिनट पर। एक ही मोमेंट, पूरी दुनिया में।",
+     "sub": "Pakistan mein raat 1:50 par, aur India mein 2:20 par. Ek hi moment, poori duniya mein.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "1:50 AM",
+        "small": "Pakistan, 22 Dec",
+        "color": "green"
+       },
+       {
+        "big": "2:20 AM",
+        "small": "India, 22 Dec",
+        "color": "yellow"
+       },
+       {
+        "big": "20:50 UTC",
+        "small": "21 Dec, poori duniya",
+        "color": "white"
+       }
+      ]
+     },
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "सोल्सटिस लैटिन के दो लफ़्ज़ों से बना है: सोल, यानी सूरज, और सिस्टेरे, यानी रुक जाना।",
+     "sub": "Solstice Latin ke do lafzon se bana hai: Sol, yani sooraj, aur sistere, yani ruk jana.",
+     "visual": {
+      "type": "title",
+      "text": "SOL + SISTERE",
+      "kicker": "LATIN",
+      "sub": "Sooraj + ruk jana",
+      "bg": "hall",
+      "mood": "dusk"
+     }
+    },
+    {
+     "say": "क्योंकि इन दिनों सूरज, आसमान में साउथ की तरफ़ खिसकना बंद कर देता है, जैसे रुक गया हो। और फिर वापस मुड़ता है।",
+     "sub": "Kyunki in dinon sooraj, aasmaan mein south ki taraf khisakna band kar deta hai, jaise ruk gaya ho. Aur phir wapas mudta hai.",
+     "visual": {
+      "type": "stock",
+      "query": "sun low winter sky trees",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "उस दिन दिल्ली में, दिन सिर्फ़ दस घंटे उन्नीस मिनट का होगा। और रात? तेरह घंटे से भी लंबी।",
+     "sub": "Us din Delhi mein, din sirf 10 ghante 19 minute ka hoga. Aur raat? 13 ghante se bhi lambi.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "dayclock": {
+       "day_h": 10.32,
+       "big": "10:19",
+       "small": "GHANTE DIN",
+       "left": "DIN",
+       "right": "RAAT 13:41",
+       "compare_h": 13.9,
+       "x": 0.5,
+       "y": 0.5
+      }
+     },
+     "energy": "high",
+     "text": "10 GHANTE 19 MINUTE",
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "पाकिस्तान के मौसम डिपार्टमेंट के मुताबिक़, यहाँ भी इस दिन, धूप लगभग दस घंटे बाईस मिनट ही रहती है।",
+     "sub": "Pakistan ke mausam department ke mutabiq, yahan bhi is din, dhoop taqreeban 10 ghante 22 minute hi rehti hai.",
+     "visual": {
+      "type": "stock",
+      "query": "winter morning fog road",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "लेकिन असली सवाल ये है: ये सब होता क्यों है? जवाब छुपा है, हमारी धरती के एक झुकाव में।",
+     "sub": "Lekin asli sawal yeh hai: yeh sab hota kyun hai? Jawab chhupa hai, hamari Earth ke ek jhukao mein.",
+     "visual": {
+      "type": "stock",
+      "query": "earth from space rotating",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "night"
+      }
+     },
+     "energy": "high",
+     "sfx": [
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "space",
+   "chapter": "Asli wajah: Earth ka jhukao",
+   "music": "curious",
+   "tension": 0.3,
+   "globe": {
+    "r": 300,
+    "season": "equinox",
+    "lines": [
+     "equator"
+    ],
+    "sun_disc": false,
+    "rays": false,
+    "night": false,
+    "labels": [
+     {
+      "text": "23.4°",
+      "x": 0.62,
+      "y": 0.18,
+      "at": 0.4,
+      "size": 70,
+      "color": "red"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "हमारी धरती सीधी खड़ी नहीं है। ये तेईस दशमलव चार डिग्री झुकी हुई है।",
+     "sub": "Hamari Earth seedhi khadi nahi hai. Yeh 23.4 degree jhuki hui hai.",
+     "visual": {
+      "type": "stage",
+      "bg": "space",
+      "globe": {
+       "r": 300,
+       "season": "dec",
+       "sun": "right",
+       "lines": [
+        "equator"
+       ],
+       "sun_disc": false,
+       "rays": false,
+       "night": false,
+       "labels": [
+        {
+         "text": "23.4°",
+         "x": 0.62,
+         "y": 0.16,
+         "at": 0.3,
+         "size": 70,
+         "color": "red"
+        }
+       ]
+      }
+     },
+     "text": "23.4° JHUKAO",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "और मज़े की बात: ये झुकाव पूरे साल एक ही तरफ़ रहता है। धरती सूरज के चारों तरफ़ घूमती है, लेकिन इसका रुख़ नहीं बदलता।",
+     "sub": "Aur maze ki baat: yeh jhukao poore saal ek hi taraf rehta hai. Earth sooraj ke charon taraf ghoomti hai, lekin iska rukh nahi badalta.",
+     "visual": {
+      "type": "stage",
+      "bg": "space",
+      "orbit": {
+       "a0": 90,
+       "a1": 450,
+       "at": 0.05,
+       "until": 0.95,
+       "earth": 50,
+       "marks": [
+        {
+         "a": 0,
+         "text": "DECEMBER",
+         "color": "white"
+        },
+        {
+         "a": 180,
+         "text": "JUNE",
+         "color": "yellow"
+        }
+       ]
+      }
+     },
+     "sfx": [
+      "whoosh"
+     ]
+    },
+    {
+     "say": "दिसंबर में, धरती का नॉर्थ वाला हिस्सा, यानी पाकिस्तान और इंडिया वाला हिस्सा, सूरज से दूर झुका होता है।",
+     "sub": "December mein, Earth ka north wala hissa, yani Pakistan aur India wala hissa, sooraj se door jhuka hota hai.",
+     "visual": {
+      "type": "stage",
+      "bg": "space",
+      "globe": {
+       "r": 320,
+       "x": 0.56,
+       "season": "dec",
+       "lines": [
+        "equator",
+        "arctic"
+       ],
+       "labels": [
+        {
+         "text": "DECEMBER: NORTH SOORAJ SE DOOR",
+         "x": 0.5,
+         "y": 0.08,
+         "at": 0.2,
+         "size": 44,
+         "color": "yellow"
+        }
+       ]
+      }
+     },
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "इसलिए सूरज आसमान में ऊपर नहीं चढ़ता। सुबह देर से निकलता है, नीचे-नीचे चलता है, और शाम को जल्दी डूब जाता है।",
+     "sub": "Is liye sooraj aasmaan mein upar nahi chadhta. Subah der se nikalta hai, neeche neeche chalta hai, aur shaam ko jaldi doob jata hai.",
+     "visual": {
+      "type": "stage",
+      "bg": "field",
+      "mood": "dusk",
+      "sunpath": {
+       "arcs": [
+        {
+         "kind": "summer",
+         "color": "orange",
+         "label": "JUNE",
+         "at": 0.0
+        },
+        {
+         "kind": "winter",
+         "color": "yellow",
+         "label": "DECEMBER",
+         "at": 0.25
+        }
+       ],
+       "sun_on": "winter",
+       "at": 0.3,
+       "until": 0.98
+      }
+     }
+    },
+    {
+     "say": "अब एक टॉर्च सोचिए। दीवार पर सीधी मारें, तो छोटा सा, तेज़ गोला बनता है। तिरछी मारें, तो वही रोशनी फैल कर कमज़ोर हो जाती है।",
+     "sub": "Ab ek torch sochiye. Deewar par seedhi maarein, to chhota sa, tez gola banta hai. Tirchhi maarein, to wohi roshni phail kar kamzor ho jati hai.",
+     "visual": {
+      "type": "stock",
+      "query": "flashlight beam dark room",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "सर्दियों में सूरज की धूप, हम पर तिरछी पड़ती है। यही है सर्दी का असली राज़: धूप के घंटे भी कम, और धूप भी कमज़ोर।",
+     "sub": "Sardiyon mein sooraj ki dhoop, hum par tirchhi padti hai. Yahi hai sardi ka asli raaz: dhoop ke ghante bhi kam, aur dhoop bhi kamzor.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "KAM GHANTE",
+        "small": "Din chhota",
+        "color": "yellow"
+       },
+       {
+        "big": "TIRCHHI DHOOP",
+        "small": "Garmi kam",
+        "color": "red"
+       },
+       {
+        "big": "= SARDI",
+        "small": "Asli wajah",
+        "color": "white"
+       }
+      ]
+     },
+     "energy": "high",
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "इस मोमेंट पर सूरज, साउथ में ट्रॉपिक ऑफ़ कैप्रिकॉर्न के ठीक ऊपर होता है। पूरे साल में, इससे ज़्यादा साउथ वो कभी नहीं जाता।",
+     "sub": "Is moment par sooraj, south mein Tropic of Capricorn ke theek upar hota hai. Poore saal mein, is se zyada south woh kabhi nahi jata.",
+     "visual": {
+      "type": "stage",
+      "bg": "space",
+      "globe": {
+       "r": 330,
+       "x": 0.58,
+       "season": "dec",
+       "spin": 30,
+       "lines": [
+        "capricorn",
+        "cancer"
+       ],
+       "labels": [
+        {
+         "text": "TROPIC OF CAPRICORN",
+         "x": 0.7,
+         "y": 0.9,
+         "at": 0.25,
+         "size": 40,
+         "color": "yellow"
+        }
+       ]
+      }
+     },
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "और जून में? बिल्कुल उल्टा। नॉर्थ, सूरज की तरफ़ झुक जाता है, और हमें मिलते हैं लंबे, जलते हुए दिन।",
+     "sub": "Aur June mein? Bilkul ulta. North, sooraj ki taraf jhuk jata hai, aur humein milte hain lambe, jalte hue din.",
+     "visual": {
+      "type": "stage",
+      "bg": "space",
+      "globe": {
+       "r": 300,
+       "x": 0.4,
+       "season": "jun",
+       "sun": "right",
+       "lines": [
+        "equator",
+        "cancer"
+       ],
+       "labels": [
+        {
+         "text": "JUNE: NORTH SOORAJ KI TARAF",
+         "x": 0.42,
+         "y": 0.08,
+         "at": 0.2,
+         "size": 44,
+         "color": "orange"
+        }
+       ]
+      }
+     },
+     "energy": "high"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "field",
+   "mood": "day",
+   "chapter": "Sab se bara myth: sooraj door hai?",
+   "music": "mystery",
+   "tension": 0.4,
+   "chars": [
+    {
+     "type": "student",
+     "x": 0.3,
+     "action": "talk"
+    },
+    {
+     "type": "villager_m",
+     "x": 0.7,
+     "action": "idle",
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "say": "अब एक बड़ा सवाल। ज़्यादातर लोग सोचते हैं कि सर्दी इसलिए आती है, क्योंकि धरती सूरज से दूर चली जाती है।",
+     "sub": "Ab ek bara sawal. Zyada tar log sochte hain ke sardi is liye aati hai, kyunki Earth sooraj se door chali jati hai.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "लेकिन सच, बिल्कुल उल्टा है।",
+     "sub": "Lekin sach, bilkul ulta hai.",
+     "visual": {
+      "type": "stock",
+      "query": "surprised man face closeup",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     },
+     "energy": "high",
+     "text": "BILKUL ULTA!",
+     "text_color": "red",
+     "punch": [
+      "shake"
+     ],
+     "sfx": [
+      "glass"
+     ]
+    },
+    {
+     "say": "धरती का रास्ता पूरा गोल नहीं, थोड़ा अंडे जैसा है। और जनवरी की शुरुआत में, धरती सूरज के सबसे क़रीब होती है।",
+     "sub": "Earth ka raasta poora gol nahi, thora ande jaisa hai. Aur January ki shuruat mein, Earth sooraj ke sab se qareeb hoti hai.",
+     "visual": {
+      "type": "stage",
+      "bg": "space",
+      "orbit": {
+       "a0": -40,
+       "a1": 0,
+       "at": 0.0,
+       "until": 0.7,
+       "near": true,
+       "near_at": 0.55,
+       "marks": [
+        {
+         "a": 0,
+         "text": "JANUARY: SAB SE QAREEB",
+         "color": "green",
+         "at": 0.5
+        },
+        {
+         "a": 180,
+         "text": "JULY: SAB SE DOOR",
+         "color": "red",
+         "at": 0.6
+        }
+       ]
+      }
+     }
+    },
+    {
+     "say": "अगली बार ये होगा तीन जनवरी, दो हज़ार सत्ताईस को। डिस्टेंस? लगभग चौदह करोड़ इकहत्तर लाख किलोमीटर।",
+     "sub": "Agli baar yeh hoga 3 January, 2027 ko. Distance? Taqreeban 14 crore 71 lakh kilometre.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "3 JANUARY 2027",
+        "small": "Perihelion",
+        "color": "green"
+       },
+       {
+        "big": "147.1 MILLION KM",
+        "small": "Sab se qareeb",
+        "color": "yellow"
+       }
+      ]
+     },
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "और जुलाई में, जब हमारे यहाँ आग बरसती है, धरती सूरज से सबसे दूर होती है। लगभग पचास लाख किलोमीटर ज़्यादा दूर।",
+     "sub": "Aur July mein, jab hamare yahan aag barasti hai, Earth sooraj se sab se door hoti hai. Taqreeban 50 lakh kilometre zyada door.",
+     "visual": {
+      "type": "stock",
+      "query": "heat wave hot sun summer street",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "dusk"
+      }
+     },
+     "energy": "high",
+     "text": "+50 LAKH KM DOOR",
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "यानी दूरी से मौसम नहीं बनता। मौसम बनता है, उस झुकाव से।",
+     "sub": "Yani doori se mausam nahi banta. Mausam banta hai, us jhukao se.",
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "night",
+      "namecard": [
+       {
+        "text": "DOORI",
+        "bg": "grey",
+        "x": 0.3,
+        "y": 0.5,
+        "w": 520,
+        "at": 0.05,
+        "strike": true,
+        "strike_at": 0.35
+       },
+       {
+        "text": "JHUKAO",
+        "bg": "green",
+        "x": 0.7,
+        "y": 0.5,
+        "w": 520,
+        "at": 0.45,
+        "sub": "Asli wajah"
+       }
+      ]
+     },
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "इसका सबूत? जब हमारे यहाँ सर्दी होती है, ठीक उसी वक़्त ऑस्ट्रेलिया में गर्मी होती है। वहाँ लोग क्रिसमस, समंदर किनारे मनाते हैं।",
+     "sub": "Is ka saboot? Jab hamare yahan sardi hoti hai, theek usi waqt Australia mein garmi hoti hai. Wahan log Christmas, samandar kinare manate hain.",
+     "visual": {
+      "type": "stock",
+      "query": "australia beach summer people",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "उनके लिए यही रात, साल की सबसे छोटी रात है।",
+     "sub": "Un ke liye yahi raat, saal ki sab se chhoti raat hai.",
+     "visual": {
+      "type": "stock",
+      "query": "sydney harbour summer evening",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "city",
+       "mood": "dusk"
+      }
+     },
+     "text": "WAHAN SAB SE CHHOTI RAAT",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "office",
+   "mood": "day",
+   "chapter": "Sab se jaldi sunset ka raaz",
+   "music": "curious",
+   "tension": 0.35,
+   "calendar": {
+    "pages": [
+     [
+      "DECEMBER",
+      "1",
+      ""
+     ],
+     [
+      "DECEMBER",
+      "5",
+      "SUNSET SAB SE JALDI"
+     ]
+    ],
+    "at": 0.1,
+    "until": 0.5,
+    "x": 0.5,
+    "y": 0.52,
+    "w": 360,
+    "color": "red"
+   },
+   "lines": [
+    {
+     "say": "अब दूसरा राज़। अगर बाईस दिसंबर सबसे छोटा दिन है, तो सूरज सबसे जल्दी भी उसी दिन डूबना चाहिए। है ना?",
+     "sub": "Ab doosra raaz. Agar 22 December sab se chhota din hai, to sooraj sab se jaldi bhi usi din doobna chahiye. Hai na?",
+     "visual": {
+      "type": "stock",
+      "query": "orange sun sinking horizon sea",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "dusk"
+      }
+     },
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "लेकिन ऐसा नहीं होता। हमारे जैसे शहरों में, सबसे जल्दी सनसेट, दिसंबर की शुरुआत में ही हो जाता है।",
+     "sub": "Lekin aisa nahi hota. Hamare jaise sheharon mein, sab se jaldi sunset, December ki shuruat mein hi ho jata hai.",
+     "energy": "high",
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "day",
+      "calendar": {
+       "pages": [
+        [
+         "DECEMBER",
+         "1",
+         ""
+        ],
+        [
+         "DECEMBER",
+         "5",
+         "SUNSET SAB SE JALDI"
+        ]
+       ],
+       "at": 0.1,
+       "until": 0.5,
+       "x": 0.5,
+       "y": 0.52,
+       "w": 360,
+       "color": "red"
+      }
+     }
+    },
+    {
+     "say": "और सबसे देर से सनराइज़? वो आता है जनवरी में, सोल्सटिस के कई दिन बाद।",
+     "sub": "Aur sab se der se sunrise? Woh aata hai January mein, solstice ke kai din baad.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "day",
+      "calendar": {
+       "pages": [
+        [
+         "DECEMBER",
+         "22",
+         "SOLSTICE"
+        ],
+        [
+         "JANUARY",
+         "5",
+         "SUNRISE SAB SE DER SE"
+        ]
+       ],
+       "at": 0.1,
+       "until": 0.6,
+       "x": 0.5,
+       "y": 0.52,
+       "w": 360,
+       "color": "blue"
+      }
+     },
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "वजह ये है: हमारी घड़ी का दिन, हमेशा पूरे चौबीस घंटे का होता है। लेकिन सूरज का दिन, यानी एक दोपहर से अगली दोपहर तक, सोल्सटिस के आस-पास, चौबीस घंटे से थोड़ा लंबा होता है।",
+     "sub": "Wajah yeh hai: hamari ghadi ka din, hamesha poore 24 ghante ka hota hai. Lekin sooraj ka din, yani ek dopahar se agli dopahar tak, solstice ke aas paas, 24 ghante se thora lamba hota hai.",
+     "visual": {
+      "type": "stock",
+      "query": "clock gears mechanism close up",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "इसकी एक वजह है धरती का अंडे जैसा रास्ता, जिस पर वो इन दिनों तेज़ चलती है, और दूसरी, यही झुकाव।",
+     "sub": "Is ki ek wajah hai Earth ka ande jaisa raasta, jis par woh in dinon tez chalti hai, aur doosri, yahi jhukao.",
+     "visual": {
+      "type": "stage",
+      "bg": "space",
+      "orbit": {
+       "a0": -70,
+       "a1": 20,
+       "at": 0.0,
+       "until": 1.0,
+       "rx": 560,
+       "ry": 300,
+       "offset": 110,
+       "earth": 40,
+       "marks": [
+        {
+         "a": 0,
+         "text": "YAHAN TEZ",
+         "color": "green"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "say": "तो सूरज के हिसाब से दोपहर, हर रोज़ घड़ी में थोड़ी आगे खिसकती है। सनसेट भी आगे, और सनराइज़ भी आगे।",
+     "sub": "To sooraj ke hisaab se dopahar, har roz ghadi mein thori aage khisakti hai. Sunset bhi aage, aur sunrise bhi aage.",
+     "visual": {
+      "type": "stage",
+      "bg": "gamer_room",
+      "mood": "night",
+      "screen": {
+       "kind": "monitor",
+       "title": "SOORAJ KA DIN",
+       "title_color": "yellow",
+       "text": "DOPAHAR: roz thori aage\nSUNSET: roz thora aage\nSUNRISE: roz thora aage",
+       "x": 0.5,
+       "y": 0.45,
+       "w": 900,
+       "size": 40
+      }
+     },
+     "sfx": [
+      "type"
+     ]
+    },
+    {
+     "say": "रिज़ल्ट? सबसे छोटा दिन, ना सबसे जल्दी सनसेट वाला होता है, ना सबसे देर वाले सनराइज़ वाला। तीनों अलग-अलग तारीख़ें।",
+     "sub": "Result? Sab se chhota din, na sab se jaldi sunset wala hota hai, na sab se der wale sunrise wala. Teeno alag alag tareekhein.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "EARLY DECEMBER",
+        "small": "Sab se jaldi sunset",
+        "color": "orange"
+       },
+       {
+        "big": "22 DECEMBER",
+        "small": "Sab se chhota din",
+        "color": "yellow"
+       },
+       {
+        "big": "JANUARY",
+        "small": "Sab se der se sunrise",
+        "color": "blue"
+       }
+      ]
+     },
+     "energy": "high",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "view": [
+    -150,
+    66,
+    40
+   ],
+   "to": [
+    -156.8,
+    71.3,
+    12
+   ],
+   "chapter": "Jahan sooraj nikalta hi nahi",
+   "music": "tension",
+   "tension": 0.5,
+   "tag": "UTQIAGVIK, ALASKA",
+   "markers": [
+    {
+     "name": "Utqiagvik",
+     "lon": -156.79,
+     "lat": 71.29,
+     "at": 0.35,
+     "kind": "star",
+     "color": "red"
+    }
+   ],
+   "lines": [
+    {
+     "say": "अब सोचिए उन लोगों के बारे में, जिनके लिए ये रात, दो महीने लंबी है।",
+     "sub": "Ab sochiye un logon ke baare mein, jin ke liye yeh raat, do mahine lambi hai.",
+     "visual": {
+      "type": "stock",
+      "query": "polar night aurora snow houses",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "night",
+       "fx": [
+        "snow"
+       ]
+      }
+     },
+     "energy": "calm"
+    },
+    {
+     "say": "अमरीका का सबसे नॉर्थ वाला शहर, उत्क़ियाग्विक, अलास्का। यहाँ अठारह नवंबर को, साल का आख़िरी सूरज डूब गया।",
+     "sub": "America ka sab se north wala shehar, Utqiagvik, Alaska. Yahan 18 November ko, saal ka aakhri sooraj doob gaya.",
+     "sfx": [
+      "pop"
+     ],
+     "visual": {
+      "type": "map",
+      "view": [
+       -150,
+       66,
+       40
+      ],
+      "to": [
+       -156.8,
+       71.3,
+       12
+      ],
+      "markers": [
+       {
+        "name": "Utqiagvik",
+        "lon": -156.79,
+        "lat": 71.29,
+        "at": 0.35,
+        "kind": "star",
+        "color": "red"
+       }
+      ]
+     }
+    },
+    {
+     "say": "अब सूरज यहाँ दोबारा निकलेगा, तेईस जनवरी, दो हज़ार सत्ताईस को। यानी लगभग पैंसठ दिन तक, कोई सूरज नहीं।",
+     "sub": "Ab sooraj yahan dobara niklega, 23 January, 2027 ko. Yani taqreeban 65 din tak, koi sooraj nahi.",
+     "visual": {
+      "type": "stage",
+      "bg": "mountains",
+      "mood": "night",
+      "fx": [
+       "snow"
+      ],
+      "calendar": {
+       "pages": [
+        [
+         "NOVEMBER",
+         "18",
+         "AAKHRI SUNSET"
+        ],
+        [
+         "JANUARY",
+         "23",
+         "AGLA SUNRISE"
+        ]
+       ],
+       "at": 0.15,
+       "until": 0.6,
+       "x": 0.5,
+       "y": 0.5,
+       "w": 340,
+       "color": "teal",
+       "stamp": "~65 DIN",
+       "stamp_at": 0.7
+      }
+     },
+     "energy": "high",
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "लेकिन पूरा घुप अँधेरा भी नहीं होता। दोपहर में कुछ घंटे, हल्की नीली सी रोशनी रहती है, जिसे सिविल ट्विलाइट कहते हैं।",
+     "sub": "Lekin poora ghup andhera bhi nahi hota. Dopahar mein kuch ghante, halki neeli si roshni rehti hai, jise civil twilight kehte hain.",
+     "visual": {
+      "type": "stock",
+      "query": "blue hour snowy landscape",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "grey",
+       "fx": [
+        "snow"
+       ]
+      }
+     }
+    },
+    {
+     "say": "और ठीक इसी वक़्त, दुनिया के दूसरे सिरे पर, अंटार्कटिका में, सूरज चौबीस घंटे चमकता है। वहाँ रात होती ही नहीं।",
+     "sub": "Aur theek isi waqt, duniya ke doosre sire par, Antarctica mein, sooraj 24 ghante chamakta hai. Wahan raat hoti hi nahi.",
+     "visual": {
+      "type": "stock",
+      "query": "antarctica penguins ice sunshine",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "day",
+       "fx": [
+        "snow"
+       ]
+      }
+     },
+     "energy": "high",
+     "text": "24 GHANTE DIN",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "view": [
+    -4,
+    53,
+    14
+   ],
+   "to": [
+    -6.48,
+    53.69,
+    4
+   ],
+   "chapter": "5000 saal purana raaz",
+   "music": "mystery",
+   "tension": 0.4,
+   "tag": "IRELAND",
+   "markers": [
+    {
+     "name": "Newgrange",
+     "lon": -6.475,
+     "lat": 53.694,
+     "at": 0.4,
+     "kind": "star",
+     "color": "red"
+    }
+   ],
+   "lines": [
+    {
+     "say": "अब वापस चलते हैं, पाँच हज़ार साल पीछे। आयरलैंड में।",
+     "sub": "Ab wapas chalte hain, 5000 saal peeche. Ireland mein.",
+     "energy": "calm",
+     "sfx": [
+      "whoosh"
+     ]
+    },
+    {
+     "say": "वहाँ पत्थर के ज़माने के लोगों ने, घास से ढका एक बड़ा सा टीला बनाया, जिसका नाम है न्यूग्रेंज।",
+     "sub": "Wahan patthar ke zamane ke logon ne, ghaas se dhaka ek bara sa teela banaya, jis ka naam hai Newgrange.",
+     "visual": {
+      "type": "stock",
+      "query": "Newgrange",
+      "kind": "image",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "grey"
+      },
+      "source": "commons"
+     }
+    },
+    {
+     "say": "ये मिस्र के पिरामिड से लगभग पाँच सौ साल पुराना है, और स्टोनहेंज से, हज़ार साल।",
+     "sub": "Yeh Misr ke pyramid se taqreeban 500 saal purana hai, aur Stonehenge se, 1000 saal.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "NEWGRANGE",
+        "small": "~3200 BC",
+        "color": "green"
+       },
+       {
+        "big": "+500 SAAL",
+        "small": "Pyramid se purana",
+        "color": "yellow"
+       },
+       {
+        "big": "+1000 SAAL",
+        "small": "Stonehenge se purana",
+        "color": "red"
+       }
+      ]
+     },
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "इसके अंदर उन्नीस मीटर लंबी एक सुरंग है, जो पूरे साल घुप अँधेरे में रहती है।",
+     "sub": "Is ke andar 19 metre lambi ek surang hai, jo poore saal ghup andhere mein rehti hai.",
+     "visual": {
+      "type": "stock",
+      "query": "dark stone passage tunnel",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "लेकिन सर्दियों की सबसे छोटी सुबहों में, सूरज की पहली किरण, दरवाज़े के ऊपर एक छोटी सी खिड़की से घुसती है, और सुरंग पार करके, अंदर के कमरे तक पहुँच जाती है।",
+     "sub": "Lekin sardiyon ki sab se chhoti subhon mein, sooraj ki pehli kiran, darwaze ke upar ek chhoti si khidki se ghusti hai, aur surang paar kar ke, andar ke kamre tak pahunch jati hai.",
+     "visual": {
+      "type": "stock",
+      "query": "sunbeam light ray dark room dust",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "hall",
+       "mood": "dusk"
+      }
+     },
+     "energy": "high",
+     "text": "SIRF SARDIYON KI SUBAH",
+     "sfx": [
+      "riser"
+     ]
+    },
+    {
+     "say": "उन्नीस सौ सड़सठ में, आर्कियोलॉजिस्ट माइकल ओ'केली ने, हज़ारों साल में पहली बार, ये नज़ारा अपनी आँखों से देखा।",
+     "sub": "1967 mein, archaeologist Michael O'Kelly ne, hazaron saal mein pehli baar, yeh nazara apni aankhon se dekha.",
+     "visual": {
+      "type": "stage",
+      "bg": "mountains",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "reporter",
+        "x": 0.4,
+        "action": "shock"
+       }
+      ],
+      "tag": "1967"
+     },
+     "sfx": [
+      "camera"
+     ]
+    },
+    {
+     "say": "तो क्या ये कोइंसिडेंस था, या डिज़ाइन? यहाँ दो वर्ज़न हैं।",
+     "sub": "To kya yeh coincidence tha, ya design? Yahan do version hain.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "VERSION 1",
+        "small": "Jaan boojh kar banaya gaya",
+        "color": "green"
+       },
+       {
+        "big": "VERSION 2",
+        "small": "Sirf coincidence?",
+        "color": "yellow"
+       }
+      ]
+     },
+     "energy": "high"
+    },
+    {
+     "say": "उन्नीस सौ नवासी में, साइंस जर्नल नेचर में छपी एक रिसर्च ने कहा: ये रोशनी कोइंसिडेंस नहीं लगती, ये सोच समझ कर बनाया गया डिज़ाइन है। यानी उन्हें सूरज का कैलेंडर पता था।",
+     "sub": "1989 mein, science journal Nature mein chhapi ek research ne kaha: yeh roshni coincidence nahi lagti, yeh soch samajh kar banaya gaya design hai. Yani unhein sooraj ka calendar pata tha.",
+     "visual": {
+      "type": "stock",
+      "query": "old scientific journal pages",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "palace",
+   "mood": "night",
+   "chapter": "Duniya is raat ko kaise manati hai",
+   "music": "hope",
+   "tension": 0.2,
+   "chars": [
+    {
+     "type": "jeweller",
+     "x": 0.3,
+     "action": "talk"
+    },
+    {
+     "type": "begum",
+     "x": 0.68,
+     "action": "idle",
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "say": "पुराने ईरान में लोग मानते थे, कि सबसे लंबी और अँधेरी रात में, बुरी ताक़तें सबसे ज़्यादा ताक़तवर होती हैं।",
+     "sub": "Purane Iran mein log maante the, ke sab se lambi aur andheri raat mein, buri taaqatein sab se zyada taaqatwar hoti hain.",
+     "energy": "calm"
+    },
+    {
+     "say": "इसलिए वो पूरी रात जागते थे, कहानियाँ सुनाते थे, और सुबह के सूरज का इंतज़ार करते थे।",
+     "sub": "Is liye woh poori raat jaagte the, kahaniyan sunate the, aur subah ke sooraj ka intezar karte the.",
+     "visual": {
+      "type": "stock",
+      "query": "family gathering candles night",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "palace",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "आज भी ईरान और अफ़ग़ानिस्तान में, ये रात मनाई जाती है। इसे कहते हैं, शब-ए-यल्दा, या शब-ए-चिल्ला।",
+     "sub": "Aaj bhi Iran aur Afghanistan mein, yeh raat manai jati hai. Ise kehte hain, Shab-e-Yalda, ya Shab-e-Chilla.",
+     "visual": {
+      "type": "map",
+      "view": [
+       60,
+       33,
+       26
+      ],
+      "to": [
+       60,
+       33,
+       20
+      ],
+      "highlight": [
+       {
+        "iso": "IRN",
+        "color": "yellow",
+        "at": 0.15
+       },
+       {
+        "iso": "AFG",
+        "color": "green",
+        "at": 0.35
+       }
+      ],
+      "labels": [
+       {
+        "text": "SHAB-E-YALDA",
+        "lon": 59,
+        "lat": 37,
+        "at": 0.5,
+        "size": 48
+       }
+      ]
+     },
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "टेबल पर अनार और तरबूज़ होते हैं। अनार की लाल चमक, जैसे अँधेरे में सुबह की उम्मीद।",
+     "sub": "Table par anaar aur tarbooz hote hain. Anaar ki laal chamak, jaise andhere mein subah ki umeed.",
+     "visual": {
+      "type": "stock",
+      "query": "pomegranate cut red seeds",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "palace",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "और फिर खुलता है, दीवान-ए-हाफ़िज़। लोग दिल में एक सवाल सोचते हैं, किताब खोलते हैं, और जो शेर निकले, उसे अपना जवाब मानते हैं। इसे कहते हैं, फ़ाल-ए-हाफ़िज़।",
+     "sub": "Aur phir khulta hai, Diwan-e-Hafez. Log dil mein ek sawal sochte hain, kitaab kholte hain, aur jo sher nikle, use apna jawab maante hain. Ise kehte hain, Faal-e-Hafez.",
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "dusk",
+      "openbook": {
+       "title": "DIWAN-E-HAFEZ",
+       "w": 780,
+       "y": 0.6
+      }
+     },
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "दो हज़ार बाईस में, यूनेस्को ने यल्दा को, ईरान और अफ़ग़ानिस्तान दोनों के नाम पर, अपनी कल्चरल हेरिटेज लिस्ट में शामिल किया।",
+     "sub": "2022 mein, UNESCO ne Yalda ko, Iran aur Afghanistan dono ke naam par, apni cultural heritage list mein shamil kiya.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "2022",
+        "small": "UNESCO list",
+        "color": "yellow"
+       },
+       {
+        "big": "IRAN + AFGHANISTAN",
+        "small": "Dono ki heritage",
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और हमारे यहाँ? पुराने हिंदू कैलेंडर में, उत्तरायण, यानी सूरज के नॉर्थ की तरफ़ सफ़र की शुरुआत, असल में यही सोल्सटिस है।",
+     "sub": "Aur hamare yahan? Purane Hindu calendar mein, Uttarayan, yani sooraj ke north ki taraf safar ki shuruat, asal mein yahi solstice hai.",
+     "visual": {
+      "type": "stock",
+      "query": "sunrise over river temple",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "और मकर संक्रांति, कभी इसी दिन पड़ती थी। एक हिसाब से दो सौ बहत्तर ईसवी में, दूसरे हिसाब से दो सौ इक्यानवे ईसवी में।",
+     "sub": "Aur Makar Sankranti, kabhi isi din padti thi. Ek hisaab se 272 CE mein, doosre hisaab se 291 CE mein.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "VERSION 1",
+        "small": "272 CE: 21 December",
+        "color": "yellow"
+       },
+       {
+        "big": "VERSION 2",
+        "small": "291 CE",
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "say": "फिर धरती के धीरे-धीरे डोलने से, ये तारीख़ खिसकती गई। सन एक हज़ार में ये इकत्तीस दिसंबर को थी, और आज चौदह जनवरी को आती है। पतंगें उड़ती हैं, आग जलती है।",
+     "sub": "Phir Earth ke dheere dheere dolne se, yeh tareekh khisakti gayi. San 1000 mein yeh 31 December ko thi, aur aaj 14 January ko aati hai. Patangein udti hain, aag jalti hai.",
+     "visual": {
+      "type": "stock",
+      "query": "kite flying festival sky",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "day"
+      }
+     },
+     "energy": "high",
+     "text": "21 DEC → 14 JAN",
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "town",
+   "mood": "grey",
+   "fx": [
+    "snow"
+   ],
+   "chapter": "Asli thand to abhi baaqi hai",
+   "music": "tension",
+   "tension": 0.45,
+   "board": {
+    "label": "TEMPERATURE",
+    "from": 14,
+    "to": 3,
+    "at": 0.15,
+    "until": 0.9,
+    "x": 0.5,
+    "y": 0.4,
+    "size": 120,
+    "suffix": "°C",
+    "color": "blue"
+   },
+   "lines": [
+    {
+     "say": "अब आख़िरी सवाल। अगर बाईस दिसंबर के बाद दिन बड़े होने लगते हैं, तो सबसे ठंडे दिन, जनवरी में क्यों आते हैं?",
+     "sub": "Ab aakhri sawal. Agar 22 December ke baad din bare hone lagte hain, to sab se thande din, January mein kyun aate hain?",
+     "energy": "high",
+     "sfx": [
+      "riser"
+     ]
+    },
+    {
+     "say": "जवाब है, सीज़नल लैग। ज़मीन और समंदर, गर्मियों की जमा की हुई गर्मी को, धीरे-धीरे छोड़ते हैं।",
+     "sub": "Jawab hai, seasonal lag. Zameen aur samandar, garmiyon ki jama ki hui garmi ko, dheere dheere chhodte hain.",
+     "visual": {
+      "type": "stock",
+      "query": "ocean waves winter grey sky",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "field",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "जैसे फ़्रिज में रखा पानी, एक दम बर्फ़ नहीं बनता। उसे वक़्त लगता है।",
+     "sub": "Jaise fridge mein rakha paani, ek dum barf nahi banta. Use waqt lagta hai.",
+     "visual": {
+      "type": "stock",
+      "query": "ice cubes water freezing",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "इसलिए नॉर्थ में, एवरेज सबसे ठंडा वक़्त, जनवरी के बीच के आस-पास आता है। यानी असली ठंड, अभी बाक़ी है।",
+     "sub": "Is liye north mein, average sab se thanda waqt, January ke beech ke aas paas aata hai. Yani asli thand, abhi baaqi hai.",
+     "visual": {
+      "type": "stock",
+      "query": "people warming hands bonfire winter",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "town",
+       "mood": "night",
+       "fx": [
+        "embers"
+       ]
+      }
+     },
+     "energy": "high",
+     "text": "ASLI THAND ABHI BAAQI",
+     "sfx": [
+      "thud"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "field",
+   "mood": "dusk",
+   "chapter": "Andhere ke baad roshni",
+   "music": "hope",
+   "tension": 0.2,
+   "sunpath": {
+    "arcs": [
+     {
+      "kind": "winter",
+      "color": "yellow",
+      "at": 0.0
+     },
+     {
+      "kind": "equinox",
+      "color": "orange",
+      "at": 0.4,
+      "label": "DIN BARE HONE LAGE"
+     }
+    ],
+    "sun_on": "equinox",
+    "at": 0.3,
+    "until": 0.95
+   },
+   "lines": [
+    {
+     "say": "तो बाईस दिसंबर की रात, सिर्फ़ एक लंबी रात नहीं है। ये वो मोड़ है, जहाँ से रोशनी वापस लौटना शुरू करती है।",
+     "sub": "To 22 December ki raat, sirf ek lambi raat nahi hai. Yeh woh mod hai, jahan se roshni wapas lautna shuru karti hai.",
+     "energy": "calm"
+    },
+    {
+     "say": "शायद इसीलिए, हज़ारों साल से, इंसान इस रात को उम्मीद की रात मानता आया है। अँधेरा कितना भी लंबा हो, सुबह आती ज़रूर है।",
+     "sub": "Shayad isi liye, hazaron saal se, insaan is raat ko umeed ki raat maanta aaya hai. Andhera kitna bhi lamba ho, subah aati zaroor hai.",
+     "visual": {
+      "type": "stock",
+      "query": "sunrise timelapse mountains clouds",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "dusk"
+      }
+     },
+     "energy": "calm",
+     "text": "SUBAH AATI ZAROOR HAI"
+    },
+    {
+     "say": "आप इस साल की सबसे लंबी रात कैसे गुज़ारेंगे? और आपके घर में, सर्दी की कौन सी ट्रेडिशन है? कमेंट में ज़रूर बताइए।",
+     "sub": "Aap is saal ki sab se lambi raat kaise guzarenge? Aur aap ke ghar mein, sardi ki kaun si tradition hai? Comment mein zaroor bataiye.",
+     "visual": {
+      "type": "stage",
+      "bg": "town",
+      "mood": "night",
+      "fx": [
+       "snow"
+      ],
+      "chars": [
+       {
+        "type": "villager_m",
+        "x": 0.35,
+        "action": "talk"
+       },
+       {
+        "type": "villager_f",
+        "x": 0.6,
+        "action": "idle"
+       },
+       {
+        "type": "child_m",
+        "x": 0.75,
+        "height": 270,
+        "action": "cheer"
+       }
+      ]
+     },
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "और ऐसी ही दिलचस्प कहानियों के लिए, इनफ़िनिट अपलिफ़्ट को सब्सक्राइब कीजिए। मिलते हैं अगली वीडियो में।",
+     "sub": "Aur aisi hi dilchasp kahaniyon ke liye, Infinite Uplift ko subscribe kijiye. Milte hain agli video mein.",
+     "visual": {
+      "type": "stage",
+      "bg": "space",
+      "globe": {
+       "r": 260,
+       "x": 0.5,
+       "season": "dec",
+       "spin": 40,
+       "lines": [
+        "equator"
+       ],
+       "rays": true,
+       "sun_disc": true,
+       "night": true
+      }
+     },
+     "energy": "high",
+     "subscribe": true
+    }
+   ]
+  }
+ ]
+}
