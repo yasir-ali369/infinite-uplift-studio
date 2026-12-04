@@ -1,10 +1,29 @@
 # Channel rules (from the owner, always follow)
 
+## ✅ APPROVAL FIRST (owner, 2026-12-04)
+- Never start making or RE-RENDERING a video without the owner's approval. First tell him what will change and
+  how long it will take (script/fixes + render time, see below), then wait for "ok/approve".
+- Typical times: new video = research + script + checks ~1-1.5 h, then render ~25-40 min.
+  Re-render of an existing video with a few fixes = ~10-20 min fixes + ~25-40 min render.
+
+## 🎯 VISUALS MUST MATCH WHO WE TALK ABOUT (YouTube feedback on video 010, 2026-12-04)
+- No blank / green-screen / chroma clips ever (they look like a glitch and viewers leave).
+  `studio/stock.py` now skips chroma clips automatically and blocks words like "green screen", "mockup".
+- When the narration is about South Asian people, places or culture (Pakistan, India, Delhi, Lahore, families,
+  watch parties, weddings...), stock people must look South Asian: put "indian"/"pakistani"/"south asian" in the
+  query, and if the clip may still show Western people, use our own animation (South Asian characters, living
+  room, namecards, motion-graphic cards) instead. Never Western cafes/couples for a South Asian story.
+- After each render read the STOCK USED list (and the log's `stock 'query' -> clip` lines) and replace any clip
+  that does not fit before sending.
+- Remind the owner to upload `thumbnail.jpg` as custom thumbnail (YouTube otherwise picks a random frame).
+
 ## 🎨 LOOK MATCHES THE STORY (owner, 2026-12-04)
 - Every video's animation colours, design, layout and music must fit the story's era and mood, so viewers feel it.
   Example: Chaplin (silent-film era, dark mystery) -> whole video black & white old-film look
   (`"style": "silent_film"` in story.json: grain, flicker, dust, scratches), silent-film title cards
   (`intertitle`), film reels, old rotary phones, ragtime/stride piano music (`ragtime`, `silent_dark` moods).
+- Owner repeated (2026-12-04): EVERY video, not just Chaplin: animation, colour combination, style and visuals
+  must feel relevant to what the viewer is hearing, so they stay engaged.
 - Plan the look BEFORE writing scenes: era (1700s, 1940s, 1980s VHS, modern neon...), palette, fonts, props,
   backgrounds, music moods. Add new elements/styles to `studio/` when the story needs them.
 

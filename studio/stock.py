@@ -47,7 +47,33 @@ BLOCKED_WORDS = (
     "adidas", "apple logo", "iphone", "macbook", "samsung", "starbucks", "mcdonald", "burger king", "kfc",
     "youtube", "instagram", "facebook", "whatsapp", "tiktok", "twitter", "google", "logo", "brand", "trademark",
     "hanukkah", "menorah", "barbie", "lego", "ferrari", "lamborghini", "tesla", "bmw", "mercedes",
+    "green screen", "greenscreen", "chroma", "blue screen", "bluescreen", "mock up", "mockup", "blank screen",
 )
+
+
+def _chroma_clip(path):
+    """True if the clip is mostly a flat green/blue chroma screen (owner feedback 010: a blank green screen
+    looked like a glitch for 4 seconds). Samples a few frames."""
+    try:
+        import cv2
+        cap = cv2.VideoCapture(path)
+        n = int(cap.get(cv2.CAP_PROP_FRAME_COUNT)) or 1
+        bad = 0
+        for k in range(4):
+            cap.set(cv2.CAP_PROP_POS_FRAMES, int(n * (0.1 + 0.25 * k)))
+            ok, fr = cap.read()
+            if not ok:
+                continue
+            fr = cv2.resize(fr, (160, 90)).astype(int)
+            b, g, r = fr[..., 0], fr[..., 1], fr[..., 2]
+            green = (g > 120) & (g > r * 1.5) & (g > b * 1.5)
+            blue = (b > 120) & (b > r * 1.6) & (b > g * 1.3)
+            if max(green.mean(), blue.mean()) > 0.18:
+                bad += 1
+        cap.release()
+        return bad >= 1
+    except Exception:
+        return False
 
 
 def _blocked(*texts):
@@ -204,6 +230,9 @@ def fetch(query, kind="video", index=0, source=None):
                 continue
             if not path:
                 break
+            if path.endswith(".mp4") and _chroma_clip(path):
+                print(f"  stock '{query}': skipped (green/blue screen clip)")
+                continue
             if path not in USED:
                 USED.add(path)
                 print(f"  stock '{query}' -> {CREDITS[-1] if CREDITS else path}")

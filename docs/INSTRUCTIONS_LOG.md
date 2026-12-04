@@ -86,3 +86,8 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
   old film). Added story `style` ("silent_film"), intertitle cards, vintage font (Limelight, OFL), reel/coffin/rotary/
   booths elements, cemetery + cornfield backgrounds, ragtime/silent_dark music moods.
 - Video 011: Charlie Chaplin's stolen coffin, for Fri 25 Dec. No Chaplin photos and no Tramp lookalike (owner rule + copyright).
+- Schedule: New Year video (008) -> Tue 29 Dec, Chaplin (011) -> Fri 1 Jan. Koh-i-Noor assumed Fri 25 Dec (to confirm).
+- YouTube feedback on 010 (forwarded by owner): 4 s blank green screen at 4:14 ("trailer" stock clip) and Western
+  cafe / elderly Western couple clips during South Asian watch-party and family lines; auto-thumbnail picked one.
+  New rules: no chroma clips (auto-skip in stock.py), South Asian visuals for South Asian stories, review stock list.
+- Owner: always tell the time and wait for approval before making or re-rendering a video.

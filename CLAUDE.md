@@ -10,6 +10,9 @@ This repo makes long-form history/incident videos for the YouTube channel **Infi
 - **Most repeated owner instruction:** narration in modern everyday language with English words, never traditional
   Hindi/Urdu words (see LANGUAGE RULE #1 in `docs/CHANNEL_RULES.md`).
 - The owner does not code. Do all repo work yourself; tell him only what to click or check.
+- **Approval first:** never start a new video or a re-render before the owner approves; tell him the time first.
+- Every video's look (colours, style, animation, music) matches its era and mood; people in stock clips match
+  the people in the story (South Asian stories -> South Asian visuals). See `docs/CHANNEL_RULES.md`.
 
 ## If the owner only sends the repo link
 Read this file and `docs/CHANNEL_RULES.md`, then ask (in Roman Urdu) which he wants:
