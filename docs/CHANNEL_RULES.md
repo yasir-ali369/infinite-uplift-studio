@@ -43,7 +43,7 @@
 - Voice test tool (2026-12-04): Actions -> "Voice test" (story folder, number of lines) narrates the same script
   with the current voice (edge), Indic Parler-TTS (Rohit) and IndicF5, and publishes MP3s as release
   `voice-test-<story>`. The open-source models are gated: repo secret `HF_TOKEN` is needed. Never clone a voice we
-  have no permission for (IndicF5 terms); the F5 reference clip is made with Parler-TTS.
+  have no permission for (IndicF5 terms); the F5 reference clip is AI4Bharat's own example prompt.
 
 ## ⚠️ LANGUAGE RULE #1 (owner has repeated this many times, 2026-12-03)
 - Narration = **modern everyday Hindi/Urdu + English words.** Whenever an easy English word exists, USE THE ENGLISH

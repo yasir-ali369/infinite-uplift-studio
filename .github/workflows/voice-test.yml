@@ -40,8 +40,11 @@ jobs:
         if: matrix.engine != 'edge'
         run: |
           pip install -q "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
-          pip install -q git+https://github.com/huggingface/parler-tts.git soundfile numpy
-          if [ "${{ matrix.engine }}" = "f5" ]; then pip install -q git+https://github.com/ai4bharat/IndicF5.git; fi
+          if [ "${{ matrix.engine }}" = "f5" ]; then
+            pip install -q git+https://github.com/ai4bharat/IndicF5.git soundfile numpy "transformers==4.50.0"
+          else
+            pip install -q git+https://github.com/huggingface/parler-tts.git soundfile numpy
+          fi
           # make sure torch + torchaudio are the matching CPU builds (deps may pull CUDA builds)
           pip install -q --force-reinstall --no-deps "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
           python -c "import torch, torchaudio; print('torch', torch.__version__, 'torchaudio', torchaudio.__version__)"

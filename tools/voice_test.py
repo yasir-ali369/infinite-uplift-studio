@@ -5,7 +5,7 @@
   python tools/voice_test.py f5     stories/011-... out/f5.mp3        (AI4Bharat IndicF5, MIT)
 
 The open-source models are gated on Hugging Face: they need HF_TOKEN (GitHub secret) from an account that
-accepted the model terms. IndicF5 copies the voice of a reference clip; we use a clip made by Parler-TTS
+accepted the model terms. IndicF5 copies the voice of a reference clip; we use AI4Bharat's own example prompt that ships with the model
 (not the Microsoft voice: the model terms only allow cloning voices we have permission to use).
 Open-source outputs are sped up to roughly match the channel's 1.25x pace.
 """
@@ -89,19 +89,20 @@ def run_parler(lines, out):
     write_mp3(parts, m.config.sampling_rate, out, SPEED)
 
 
+F5_REF = ("prompts/PAN_F_HAPPY_00001.wav",
+          "ਭਹੰਪੀ ਵਿੱਚ ਸਮਾਰਕਾਂ ਦੇ ਭਵਨ ਨਿਰਮਾਣ ਕਲਾ ਦੇ ਵੇਰਵੇ ਗੁੰਝਲਦਾਰ ਅਤੇ ਹੈਰਾਨ ਕਰਨ ਵਾਲੇ ਹਨ, ਜੋ ਮੈਨੂੰ ਖੁਸ਼ ਕਰਦੇ  ਹਨ।")
+
+
 def run_f5(lines, out):
-    # 1) reference clip of a permitted voice: made by Parler-TTS (our own output)
-    m, pt, dt = load_parler()
-    ref = parler_say(m, pt, dt, REF_TEXT)
-    sf.write("ref.wav", ref, m.config.sampling_rate)
-    del m
-    # 2) IndicF5 copies that voice for every line
+    # reference voice = AI4Bharat's own example prompt shipped with the model (permitted), text from the model card
+    from huggingface_hub import hf_hub_download
     from transformers import AutoModel
+    ref = hf_hub_download("ai4bharat/IndicF5", F5_REF[0])
     f5 = AutoModel.from_pretrained("ai4bharat/IndicF5", trust_remote_code=True)
     parts = []
     t0 = time.time()
     for i, text in enumerate(lines):
-        a = f5(text, ref_audio_path="ref.wav", ref_text=REF_TEXT)
+        a = f5(text, ref_audio_path=ref, ref_text=F5_REF[1])
         a = np.asarray(a)
         if a.dtype == np.int16:
             a = a.astype(np.float32) / 32768.0
