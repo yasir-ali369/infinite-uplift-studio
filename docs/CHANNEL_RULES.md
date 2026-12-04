@@ -1,5 +1,13 @@
 # Channel rules (from the owner, always follow)
 
+## 🎨 LOOK MATCHES THE STORY (owner, 2026-12-04)
+- Every video's animation colours, design, layout and music must fit the story's era and mood, so viewers feel it.
+  Example: Chaplin (silent-film era, dark mystery) -> whole video black & white old-film look
+  (`"style": "silent_film"` in story.json: grain, flicker, dust, scratches), silent-film title cards
+  (`intertitle`), film reels, old rotary phones, ragtime/stride piano music (`ragtime`, `silent_dark` moods).
+- Plan the look BEFORE writing scenes: era (1700s, 1940s, 1980s VHS, modern neon...), palette, fonts, props,
+  backgrounds, music moods. Add new elements/styles to `studio/` when the story needs them.
+
 ## ⚠️ LANGUAGE RULE #1 (owner has repeated this many times, 2026-12-03)
 - Narration = **modern everyday Hindi/Urdu + English words.** Whenever an easy English word exists, USE THE ENGLISH
   WORD, not the traditional Hindi/Urdu one. Examples: Earth (not धरती/पृथ्वी), tilt (not झुकाव), point (23 point 4, not

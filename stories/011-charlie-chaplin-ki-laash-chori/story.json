@@ -1,0 +1,1159 @@
+{
+ "slug": "011-charlie-chaplin-ki-laash-chori",
+ "title": "Charlie Chaplin Ki Laash Chori",
+ "voice": "hi-IN-MadhurNeural",
+ "style": "silent_film",
+ "music_mood": "silent_dark",
+ "music_db": -18,
+ "duck_db": -6,
+ "subscribe_at": 0.5,
+ "thumbnail": {
+  "at": 0.6,
+  "text": "CHAPLIN KI LAASH CHORI!",
+  "tag": "SACHCHI KAHANI",
+  "size": 130,
+  "visual": {
+   "type": "stage",
+   "bg": "cemetery",
+   "mood": "grey",
+   "fx": [
+    "rain"
+   ],
+   "coffin": {
+    "x": 0.7,
+    "y": 0.7,
+    "w": 600,
+    "lift": 0.2,
+    "lift_at": 0.0,
+    "dirt": true
+   }
+  }
+ },
+ "youtube": {
+  "titles": [
+   "Charlie Chaplin's Body Was Stolen: The Bizarre True Story of the 1978 Coffin Ransom",
+   "Charlie Chaplin Ki Laash Chori Ho Gayi! Ek Ajeeb Sachchi Kahani",
+   "Who Stole Charlie Chaplin's Coffin? The Ransom, 200 Phone Booths and a Cornfield"
+  ],
+  "description": "On Christmas Day 1977, Charlie Chaplin died in Switzerland. Two months later his coffin vanished from a village cemetery. Who stole the body of the world's most famous comedian, and why? A ransom demand, a widow who refused to pay, police watching 200 phone booths, and thieves who could not remember where they had buried the coffin.\n\nIn this video: Chaplin's childhood in London's workhouses, the birth of the Little Tramp, his 1952 exile from the United States, the record 12-minute Oscar standing ovation, his death on 25 December 1977, the night of 1-2 March 1978, the rumours, the ransom (and the different amounts reported), how the police caught the callers, the two mechanics behind the crime, the cornfield, the sentences, Oona Chaplin's forgiveness and the concrete grave.\n\nWhere sources disagree, we show you every version.\n\nWas Oona right to refuse the ransom? Tell us in the comments and subscribe to Infinite Uplift for more true stories.",
+  "hashtags": [
+   "#CharlieChaplin",
+   "#TrueStory",
+   "#Mystery",
+   "#History",
+   "#ChristmasDay"
+  ],
+  "tags": [
+   "charlie chaplin",
+   "charlie chaplin body stolen",
+   "chaplin coffin stolen 1978",
+   "charlie chaplin death christmas 1977",
+   "chaplin ransom",
+   "oona chaplin",
+   "roman wardas gantscho ganev",
+   "corsier sur vevey",
+   "grave robbery true story",
+   "bizarre true crime",
+   "silent film history",
+   "chaplin 12 minute standing ovation",
+   "chaplin exile switzerland",
+   "charlie chaplin story in hindi",
+   "charlie chaplin story in urdu",
+   "infinite uplift"
+  ]
+ },
+ "sources": [
+  "https://www.historytoday.com/archive/charlie-chaplin%E2%80%99s-coffin-stolen",
+  "https://www.snopes.com/movies/actors/chaplin.asp",
+  "https://www.history.com/this-day-in-history/March-2/grave-robbers-steal-charlie-chaplins-body",
+  "https://ca.news.yahoo.com/stolen-coffin-600k-ransom-why-133851229.html",
+  "https://www.vice.com/en/article/the-silent-film-comedian-whose-corpse-was-stolen-and-held-for-ransom/",
+  "https://crimereads.com/that-time-charlie-chaplins-body-was-stolen-from-his-grave/",
+  "https://www.todayifoundout.com/index.php/2015/03/day-history-march-2nd-stealing-chaplin/",
+  "https://blog.nationalmuseum.ch/en/2023/06/when-chaplins-corpse-was-kidnapped/",
+  "https://lwlies.com/article/charlie-chaplin-body-stolen-1978",
+  "https://faroutmagazine.co.uk/charlie-chaplins-body-stolen-story/",
+  "https://www.smithsonianmag.com/smart-news/grave-robbers-once-held-charlie-chaplins-body-ransom-180954443/",
+  "https://macaudailytimes.com.mo/this-day-in-history-1978-charlie-chaplins-stolen-body-found.html",
+  "https://www.pressreader.com/uk/huddersfield-daily-examiner/20180303/282205126387775",
+  "https://the-line-up.com/grave-robbing-charlie-chaplin",
+  "https://thevintagenews.com/2016/05/07/40747",
+  "https://telex.hu/eszkombajn/2021/12/14/egyszer-kiastak-es-elloptak-chaplin-koporsojat-chaplinnel-egyutt",
+  "https://www.remindmagazine.com/article/11567/charlie-chaplin-body-coffin-stolen-1977/",
+  "https://artsandculture.google.com/entity/m01lc5",
+  "https://britannica.com/biography/Charlie-Chaplin/Introduction",
+  "https://www.abajournal.com/magazine/article/1952_charlie_chaplin_exile",
+  "https://www.history.com/articles/charlie-chaplin-controversies-exile",
+  "https://iamexpat.ch/node/560587",
+  "https://www.swissinfo.ch/eng/charlie-chaplin-s-tramp-lives-on/6330354",
+  "https://wikipedia.com/wiki/44th_Academy_Awards",
+  "https://www.scotsman.com/news/uk-news/how-charlie-chaplins-roots-were-hidden-from-mi5-limelight-1642727"
+ ],
+ "scenes": [
+  {
+   "type": "stage",
+   "bg": "cemetery",
+   "mood": "grey",
+   "fx": [
+    "rain"
+   ],
+   "chapter": "Intro",
+   "music": "silent_dark",
+   "tension": 0.6,
+   "coffin": {
+    "x": 0.5,
+    "y": 0.74,
+    "lift": 0.22,
+    "lift_at": 0.25,
+    "dirt": true
+   },
+   "lines": [
+    {
+     "say": "दो मार्च, उन्नीस सौ अठहत्तर की सुबह। स्विट्ज़रलैंड के एक छोटे से गाँव के क़ब्रिस्तान में, एक क़ब्र खुदी हुई मिली। और अंदर का कॉफ़िन, गायब था।",
+     "sub": "2 March, 1978 ki subah. Switzerland ke ek chhote se gaon ke qabristan mein, ek qabr khudi hui mili. Aur andar ka coffin, gayab tha.",
+     "visual": {
+      "type": "stock",
+      "query": "open grave dirt cemetery",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "cemetery",
+       "mood": "grey",
+       "fx": [
+        "rain"
+       ]
+      }
+     },
+     "energy": "high",
+     "sfx": [
+      "riser"
+     ],
+     "text": "COFFIN GAYAB!"
+    },
+    {
+     "say": "वो कॉफ़िन किसका था? उस इंसान का, जिसने बिना कुछ बोले, पूरी दुनिया को हँसाया।",
+     "sub": "Woh coffin kis ka tha? Us insaan ka, jisne bina kuch bole, poori duniya ko hansaya.",
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "night",
+      "intertitle": {
+       "text": "CHARLIE CHAPLIN",
+       "sub": "1889 - 1977"
+      }
+     },
+     "energy": "high",
+     "sfx": [
+      "boom"
+     ]
+    },
+    {
+     "say": "कोई किसी की लाश क्यों चुराएगा? कोई फ़ैन? कोई नफ़रत? या कुछ और?",
+     "sub": "Koi kisi ki laash kyun churayega? Koi fan? Koi nafrat? Ya kuch aur?",
+     "visual": {
+      "type": "stock",
+      "query": "old cemetery fog night",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "cemetery",
+       "mood": "night"
+      }
+     },
+     "text": "KYUN?",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "पुलिस ने एक साथ, दो सौ फ़ोन बूथ्स पर नज़र क्यों रखी?",
+     "sub": "Police ne ek saath, 200 phone booths par nazar kyun rakhi?",
+     "visual": {
+      "type": "stage",
+      "bg": "city",
+      "mood": "night",
+      "booths": {
+       "n": 7,
+       "at": 0.0,
+       "catch": 4,
+       "catch_at": 0.6
+      }
+     },
+     "energy": "high",
+     "text": "200 PHONE BOOTHS",
+     "punch": [
+      "flash"
+     ],
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "और जब चोर पकड़े गए, तो उन्हें ख़ुद याद नहीं था, कि कॉफ़िन कहाँ छुपाया था!",
+     "sub": "Aur jab chor pakde gaye, to unhein khud yaad nahi tha, ke coffin kahan chhupaya tha!",
+     "visual": {
+      "type": "stock",
+      "query": "corn field at night wind",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "cornfield",
+       "mood": "night"
+      }
+     },
+     "energy": "high",
+     "text": "BHOOL GAYE?!",
+     "punch": [
+      "shake"
+     ],
+     "sfx": [
+      "glass"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "cinema",
+   "mood": "night",
+   "music": "ragtime",
+   "intertitle": {
+    "text": "CHAPLIN KI LAASH\nCHORI HO GAYI!",
+    "sub": "Ek sachchi kahani"
+   },
+   "lines": [
+    {
+     "say": "ये एक सच्ची कहानी है, जो किसी चैपलिन फ़िल्म जैसी ही लगती है। चलिए, शुरू से शुरू करते हैं।",
+     "sub": "Yeh ek sachchi kahani hai, jo kisi Chaplin film jaisi hi lagti hai. Chaliye, shuru se shuru karte hain.",
+     "energy": "high",
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "view": [
+    -2.5,
+    53.5,
+    14
+   ],
+   "to": [
+    -0.5,
+    51.8,
+    8
+   ],
+   "chapter": "Kaun tha Charlie Chaplin?",
+   "music": "ragtime",
+   "tension": 0.2,
+   "tag": "LONDON, 1889",
+   "markers": [
+    {
+     "name": "London",
+     "lon": -0.12,
+     "lat": 51.5,
+     "at": 0.3,
+     "kind": "star",
+     "color": "red"
+    }
+   ],
+   "lines": [
+    {
+     "say": "चार्ली चैपलिन पैदा हुए, सोलह अप्रैल अठारह सौ नवासी को, लंदन में।",
+     "sub": "Charlie Chaplin paida hue, 16 April 1889 ko, London mein.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "बचपन बहुत ग़रीबी में गुज़रा। फ़ादर साथ नहीं थे, और माँ पैसों के लिए स्ट्रगल करती थीं।",
+     "sub": "Bachpan bohat ghareebi mein guzra. Father saath nahi the, aur maa paison ke liye struggle karti theen.",
+     "visual": {
+      "type": "stock",
+      "query": "old cobblestone street rain",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "town",
+       "mood": "grey"
+      }
+     },
+     "energy": "calm"
+    },
+    {
+     "say": "नौ साल की उम्र से पहले, उन्हें दो बार वर्कहाउस भेजा गया। यानी वो जगह, जहाँ बहुत ग़रीब लोगों को रखा जाता था। और जब वो चौदह साल के थे, माँ को मेंटल हॉस्पिटल में भर्ती करना पड़ा।",
+     "sub": "9 saal ki umar se pehle, unhein do baar workhouse bheja gaya. Yani woh jagah, jahan bohat ghareeb logon ko rakha jata tha. Aur jab woh 14 saal ke the, maa ko mental hospital mein bharti karna pada.",
+     "visual": {
+      "type": "stage",
+      "bg": "town",
+      "mood": "night",
+      "fx": [
+       "rain"
+      ],
+      "chars": [
+       {
+        "type": "child_m",
+        "x": 0.5,
+        "height": 280,
+        "action": "idle"
+       }
+      ],
+      "tag": "WORKHOUSE"
+     },
+     "energy": "calm",
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "फिर उन्नीस सौ चौदह में, एक छोटी सी फ़िल्म आई। और उसमें पहली बार दिखा वो कैरेक्टर, जिसे दुनिया आज भी पहचानती है: द लिटल ट्रैम्प।",
+     "sub": "Phir 1914 mein, ek chhoti si film aayi. Aur us mein pehli baar dikha woh character, jise duniya aaj bhi pehchanti hai: The Little Tramp.",
+     "visual": {
+      "type": "stage",
+      "bg": "cinema",
+      "mood": "night",
+      "intertitle": {
+       "text": "THE LITTLE TRAMP",
+       "sub": "1914"
+      }
+     },
+     "energy": "high",
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "द किड, मॉडर्न टाइम्स, द ग्रेट डिक्टेटर। फ़िल्मों में आवाज़ नहीं थी, फिर भी पूरी दुनिया हँसती थी।",
+     "sub": "The Kid, Modern Times, The Great Dictator. Filmon mein awaaz nahi thi, phir bhi poori duniya hansti thi.",
+     "visual": {
+      "type": "stage",
+      "bg": "cinema",
+      "mood": "night",
+      "reel": {
+       "x": 0.5,
+       "y": 0.4,
+       "r": 170
+      }
+     },
+     "sfx": [
+      "whoosh"
+     ]
+    },
+    {
+     "say": "लेकिन उन्नीस सौ बावन में, जब वो एक फ़िल्म के प्रीमियर के लिए, जहाज़ से लंदन जा रहे थे, अमरीका ने उनका री-एंट्री परमिट कैंसल कर दिया।",
+     "sub": "Lekin 1952 mein, jab woh ek film ke premiere ke liye, jahaaz se London ja rahe the, America ne un ka re-entry permit cancel kar diya.",
+     "visual": {
+      "type": "stock",
+      "query": "ship sailing ocean waves",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "grey"
+      }
+     },
+     "energy": "high",
+     "text": "PERMIT CANCEL!",
+     "text_color": "red",
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "वजह बताई गई, उनके पॉलिटिकल व्यूज़ और मॉरल बिहेवियर पर सवाल। लेकिन बाद की इन्वेस्टिगेशन्स में, उनके ख़िलाफ़ कोई पक्का प्रूफ़ नहीं मिला।",
+     "sub": "Wajah batai gayi, un ke political views aur moral behaviour par sawal. Lekin baad ki investigations mein, un ke khilaf koi pakka proof nahi mila.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "POLITICAL VIEWS?",
+        "small": "Ek wajah",
+        "color": "white"
+       },
+       {
+        "big": "NO PROOF",
+        "small": "Baad ki investigations",
+        "color": "yellow"
+       }
+      ]
+     }
+    },
+    {
+     "say": "चैपलिन फिर कभी अमरीका में रहने नहीं गए। वो स्विट्ज़रलैंड में, लेक जिनेवा के पास एक बड़े घर में बस गए, अपनी वाइफ़ ऊना और बच्चों के साथ।",
+     "sub": "Chaplin phir kabhi America mein rehne nahi gaye. Woh Switzerland mein, Lake Geneva ke paas ek bare ghar mein bas gaye, apni wife Oona aur bachchon ke saath.",
+     "visual": {
+      "type": "stock",
+      "query": "lake geneva mountains view",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "mountains",
+       "mood": "day"
+      }
+     }
+    },
+    {
+     "say": "उन्नीस सौ बहत्तर में, बीस साल बाद, वो एक अवॉर्ड लेने अमरीका लौटे। और ऑस्कर में ऑडियंस, बारह मिनट तक खड़ी हो कर तालियाँ बजाती रही। ये आज भी, ऑस्कर हिस्ट्री का सबसे लंबा स्टैंडिंग ओवेशन है।",
+     "sub": "1972 mein, 20 saal baad, woh ek award lene America laute. Aur Oscar mein audience, 12 minute tak khadi ho kar taaliyan bajati rahi. Yeh aaj bhi, Oscar history ka sab se lamba standing ovation hai.",
+     "visual": {
+      "type": "stock",
+      "query": "theater audience standing applause",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "stage",
+       "mood": "night"
+      }
+     },
+     "energy": "high",
+     "text": "12 MINUTE TAALIYAN!",
+     "sfx": [
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "hall",
+   "mood": "night",
+   "chapter": "25 December 1977",
+   "music": "silent_dark",
+   "tension": 0.3,
+   "intertitle": {
+    "text": "25 DECEMBER 1977",
+    "sub": "Corsier-sur-Vevey, Switzerland"
+   },
+   "lines": [
+    {
+     "say": "फिर आया पच्चीस दिसंबर, उन्नीस सौ सतहत्तर। क्रिसमस की सुबह, अठासी साल के चार्ली चैपलिन, अपने घर में दुनिया छोड़ गए।",
+     "sub": "Phir aaya 25 December, 1977. Christmas ki subah, 88 saal ke Charlie Chaplin, apne ghar mein duniya chhod gaye.",
+     "energy": "calm",
+     "sfx": [
+      "bell"
+     ]
+    },
+    {
+     "say": "दो दिन बाद, उन्हें घर के पास, कोर्सियर-सुर-वेवे गाँव के छोटे से क़ब्रिस्तान में दफ़नाया गया।",
+     "sub": "Do din baad, unhein ghar ke paas, Corsier-sur-Vevey gaon ke chhote se qabristan mein dafnaya gaya.",
+     "visual": {
+      "type": "stock",
+      "query": "funeral flowers on grave",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     },
+     "energy": "calm"
+    },
+    {
+     "say": "एक लेजेंड को आराम मिल गया था। कम से कम, सबको यही लगा। क्योंकि कहानी का सबसे अजीब चैप्टर, अभी बाक़ी था।",
+     "sub": "Ek legend ko aaraam mil gaya tha. Kam se kam, sab ko yahi laga. Kyunki kahani ka sab se ajeeb chapter, abhi baaqi tha.",
+     "visual": {
+      "type": "stock",
+      "query": "candle flame dark background",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "hall",
+       "mood": "night"
+      }
+     },
+     "energy": "calm",
+     "sfx": [
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "cemetery",
+   "mood": "grey",
+   "fx": [
+    "rain"
+   ],
+   "chapter": "Woh raat",
+   "music": "tension",
+   "tension": 0.7,
+   "tag": "1-2 MARCH 1978",
+   "chars": [
+    {
+     "type": "shadow_m",
+     "x": 0.05,
+     "x2": 0.45,
+     "action": "march"
+    },
+    {
+     "type": "shadow_m",
+     "x": 0.0,
+     "x2": 0.33,
+     "action": "march",
+     "seed": 2
+    }
+   ],
+   "lines": [
+    {
+     "say": "एक और दो मार्च, उन्नीस सौ अठहत्तर की रात। बारिश हो रही थी, और आसमान में चाँद भी नहीं था।",
+     "sub": "1 aur 2 March, 1978 ki raat. Baarish ho rahi thi, aur aasmaan mein chaand bhi nahi tha.",
+     "sfx": [
+      "thunder"
+     ]
+    },
+    {
+     "say": "दो आदमी, अँधेरे में ठोकरें खाते हुए, क़ब्रिस्तान में घुसे, और आख़िरकार चैपलिन की क़ब्र ढूँढ ली।",
+     "sub": "Do aadmi, andhere mein thokarein khate hue, qabristan mein ghuse, aur aakhirkaar Chaplin ki qabr dhoondh li.",
+     "visual": {
+      "type": "stock",
+      "query": "flashlight in dark woods night",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "cemetery",
+       "mood": "night"
+      }
+     },
+     "energy": "high"
+    },
+    {
+     "say": "उन्होंने क़ब्र खोदी, पूरा कॉफ़िन बाहर निकाला, और एक गाड़ी में डाल कर ग़ायब हो गए।",
+     "sub": "Unhon ne qabr khodi, poora coffin bahar nikala, aur ek gaadi mein daal kar gayab ho gaye.",
+     "visual": {
+      "type": "stage",
+      "bg": "cemetery",
+      "mood": "night",
+      "coffin": {
+       "x": 0.5,
+       "y": 0.76,
+       "w": 560,
+       "lift": 0.3,
+       "lift_at": 0.15,
+       "dirt": true
+      },
+      "chars": [
+       {
+        "type": "shadow_m",
+        "x": 0.2,
+        "action": "dig"
+       },
+       {
+        "type": "shadow_m",
+        "x": 0.82,
+        "action": "dig",
+        "flip": true
+       }
+      ]
+     },
+     "energy": "high",
+     "text": "COFFIN CHORI!",
+     "text_color": "red",
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "सुबह ऊना चैपलिन के पास, पुलिस का फ़ोन आया: क़ब्र खुदी हुई है, और कॉफ़िन गायब है।",
+     "sub": "Subah Oona Chaplin ke paas, police ka phone aaya: qabr khudi hui hai, aur coffin gayab hai.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "day",
+      "rotary": {
+       "x": 0.5,
+       "y": 0.58,
+       "label": "POLICE CALL"
+      }
+     },
+     "sfx": [
+      "ring"
+     ]
+    },
+    {
+     "say": "ख़बर पूरी दुनिया में फैल गई।",
+     "sub": "Khabar poori duniya mein phail gayi.",
+     "visual": {
+      "type": "stock",
+      "query": "newspaper printing press machine",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "office",
+       "mood": "day"
+      }
+     },
+     "energy": "high",
+     "sfx": [
+      "whoosh"
+     ]
+    },
+    {
+     "say": "और रूमर्स शुरू हो गए। एक रूमर ये था, कि किसी फ़ैन ने लाश उठाई, ताकि चैपलिन को उनके अपने देश इंग्लैंड में दफ़नाया जा सके।",
+     "sub": "Aur rumours shuru ho gaye. Ek rumour yeh tha, ke kisi fan ne laash uthai, taake Chaplin ko un ke apne desh England mein dafnaya ja sake.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "RUMOUR 1",
+        "small": "Fans: England mein dafnane ke liye",
+        "color": "white"
+       }
+      ]
+     }
+    },
+    {
+     "say": "दूसरा रूमर ये था, कि ये किसी नफ़रत की वजह से किया गया। लेकिन सच, इन दोनों से बिल्कुल अलग निकला।",
+     "sub": "Doosra rumour yeh tha, ke yeh kisi nafrat ki wajah se kiya gaya. Lekin sach, in dono se bilkul alag nikla.",
+     "visual": {
+      "type": "stock",
+      "query": "people reading newspapers street",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "town",
+       "mood": "day"
+      }
+     },
+     "text": "RUMOUR 2: NAFRAT?"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "office",
+   "mood": "night",
+   "chapter": "Ransom ka khel",
+   "music": "tension",
+   "tension": 0.7,
+   "rotary": {
+    "x": 0.5,
+    "y": 0.6,
+    "label": "RANSOM CALL"
+   },
+   "lines": [
+    {
+     "say": "कुछ हफ़्तों बाद, फ़ोन बजा। दूसरी तरफ़ एक आदमी था, जिसकी बोली में ईस्ट यूरोप का एक्सेंट था। वो रैनसम माँग रहा था।",
+     "sub": "Kuch hafton baad, phone baja. Doosri taraf ek aadmi tha, jis ki boli mein East Europe ka accent tha. Woh ransom maang raha tha.",
+     "energy": "high",
+     "sfx": [
+      "ring"
+     ]
+    },
+    {
+     "say": "रकम कितनी थी? यहाँ भी अलग-अलग वर्ज़न हैं। ज़्यादातर रिपोर्ट्स कहती हैं लगभग छह लाख डॉलर। कुछ कहती हैं छह लाख स्विस फ़्रैंक, और एक पुरानी रिपोर्ट, चार लाख पाउंड।",
+     "sub": "Raqam kitni thi? Yahan bhi alag alag version hain. Zyada tar reports kehti hain taqreeban 6 lakh dollar. Kuch kehti hain 6 lakh Swiss franc, aur ek purani report, 4 lakh pound.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "$600,000",
+        "small": "Zyada tar reports",
+        "color": "yellow"
+       },
+       {
+        "big": "600,000 CHF",
+        "small": "Kuch reports",
+        "color": "white"
+       },
+       {
+        "big": "£400,000",
+        "small": "Ek purani report",
+        "color": "white"
+       }
+      ]
+     },
+     "sfx": [
+      "cash"
+     ]
+    },
+    {
+     "say": "ऊना ने साफ़ मना कर दिया। उन्होंने कहा: चार्ली को ये बिल्कुल रिडिक्युलस लगता।",
+     "sub": "Oona ne saaf mana kar diya. Unhon ne kaha: Charlie ko yeh bilkul ridiculous lagta.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "intertitle": {
+       "text": "\"Charlie would have\nthought it ridiculous.\"",
+       "sub": "Oona Chaplin"
+      }
+     },
+     "energy": "high",
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "लेकिन पुलिस के कहने पर, फ़ैमिली के लॉयर ने कॉल्स पर बात जारी रखी, जैसे वो रकम कम करवाने की कोशिश कर रहे हों।",
+     "sub": "Lekin police ke kehne par, family ke lawyer ne calls par baat jaari rakhi, jaise woh raqam kam karwane ki koshish kar rahe hon.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "lawyer",
+        "x": 0.3,
+        "action": "talk"
+       },
+       {
+        "type": "police_eu",
+        "x": 0.72,
+        "action": "idle",
+        "flip": true
+       }
+      ]
+     }
+    },
+    {
+     "say": "चोर हर बार अलग फ़ोन से कॉल करता था। तो पुलिस ने एक बड़ा प्लान बनाया: ऊना का फ़ोन टैप किया, और इलाक़े के दो सौ फ़ोन बूथ्स पर नज़र रखी।",
+     "sub": "Chor har baar alag phone se call karta tha. To police ne ek bara plan banaya: Oona ka phone tap kiya, aur ilaqe ke 200 phone booths par nazar rakhi.",
+     "visual": {
+      "type": "stock",
+      "query": "telephone booth street night",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "city",
+       "mood": "night"
+      }
+     },
+     "energy": "high",
+     "text": "200 BOOTHS PAR NAZAR"
+    },
+    {
+     "say": "चोर धमकियों पर भी उतर आया। उसने फ़ैमिली के छोटे बच्चों को नुक़सान पहुँचाने तक की धमकी दी।",
+     "sub": "Chor dhamkiyon par bhi utar aaya. Usne family ke chhote bachchon ko nuqsaan pahunchane tak ki dhamki di.",
+     "visual": {
+      "type": "stock",
+      "query": "hand on old telephone receiver",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "office",
+       "mood": "night"
+      }
+     },
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "और फिर, सोलह मई को, जाल बंद हुआ। वो एक फ़ोन बूथ से कॉल करते हुए पकड़ा गया।",
+     "sub": "Aur phir, 16 May ko, jaal band hua. Woh ek phone booth se call karte hue pakda gaya.",
+     "visual": {
+      "type": "stage",
+      "bg": "city",
+      "mood": "night",
+      "booths": {
+       "n": 6,
+       "at": 0.0,
+       "catch": 2,
+       "catch_at": 0.3,
+       "w": 170
+      },
+      "chars": [
+       {
+        "type": "police_eu",
+        "x": 0.0,
+        "x2": 0.3,
+        "action": "march"
+       },
+       {
+        "type": "police_eu",
+        "x": 1.0,
+        "x2": 0.62,
+        "action": "march",
+        "flip": true
+       }
+      ]
+     },
+     "energy": "high",
+     "text": "PAKDA GAYA!",
+     "punch": [
+      "flash"
+     ],
+     "sfx": [
+      "siren"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "office",
+   "mood": "day",
+   "chapter": "Chor kaun the?",
+   "music": "ragtime",
+   "tension": 0.4,
+   "chars": [
+    {
+     "type": "mechanic",
+     "x": 0.3,
+     "action": "idle"
+    },
+    {
+     "type": "mechanic_b",
+     "x": 0.7,
+     "action": "idle",
+     "flip": true
+    }
+   ],
+   "namecard": [
+    {
+     "text": "ROMAN WARDAS",
+     "bg": "grey",
+     "x": 0.3,
+     "y": 0.2,
+     "w": 520,
+     "at": 0.1,
+     "sub": "24, Poland"
+    },
+    {
+     "text": "GANTSCHO GANEV",
+     "bg": "grey",
+     "x": 0.7,
+     "y": 0.2,
+     "w": 560,
+     "at": 0.35,
+     "sub": "38, Bulgaria"
+    }
+   ],
+   "lines": [
+    {
+     "say": "पकड़े गए दो मैकेनिक्स: पोलैंड का चौबीस साल का रोमन वार्दास, और बुल्गारिया का अड़तीस साल का गांचो गानेव।",
+     "sub": "Pakde gaye do mechanics: Poland ka 24 saal ka Roman Wardas, aur Bulgaria ka 38 saal ka Gantscho Ganev.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "दोनों रिफ़्यूजी बन कर स्विट्ज़रलैंड आए थे। काम नहीं मिल रहा था, और पैसों की बहुत तंगी थी।",
+     "sub": "Dono refugee ban kar Switzerland aaye the. Kaam nahi mil raha tha, aur paison ki bohat tangi thi.",
+     "visual": {
+      "type": "stock",
+      "query": "car mechanic garage tools",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "lot",
+       "mood": "grey"
+      }
+     }
+    },
+    {
+     "say": "वार्दास को ये आइडिया, इटली के एक न्यूज़पेपर से मिला। उसमें ऐसे ही एक केस की ख़बर थी, जिसमें चोरों को रैनसम मिल भी गया था।",
+     "sub": "Wardas ko yeh idea, Italy ke ek newspaper se mila. Us mein aise hi ek case ki khabar thi, jis mein choron ko ransom mil bhi gaya tha.",
+     "visual": {
+      "type": "stock",
+      "query": "reading old newspaper close up",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "office",
+       "mood": "night"
+      }
+     },
+     "text": "IDEA: EK NEWSPAPER"
+    },
+    {
+     "say": "प्लान था, रैनसम के पैसे से, अपनी एक रिपेयर शॉप खोलना।",
+     "sub": "Plan tha, ransom ke paise se, apni ek repair shop kholna.",
+     "visual": {
+      "type": "stage",
+      "bg": "lot",
+      "mood": "dusk",
+      "namecard": [
+       {
+        "text": "PLAN",
+        "bg": "grey",
+        "x": 0.5,
+        "y": 0.38,
+        "w": 420,
+        "at": 0.05,
+        "sub": "Ransom ke paise = apni repair shop"
+       }
+      ]
+     },
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "और अब सबसे मज़ेदार हिस्सा: जब पुलिस ने पूछा, कॉफ़िन कहाँ है, तो उन्हें ख़ुद ठीक से याद नहीं था, कि कहाँ दफ़नाया था!",
+     "sub": "Aur ab sab se mazedaar hissa: jab police ne poocha, coffin kahan hai, to unhein khud theek se yaad nahi tha, ke kahan dafnaya tha!",
+     "visual": {
+      "type": "stage",
+      "bg": "cornfield",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "mechanic",
+        "x": 0.3,
+        "action": "shock"
+       },
+       {
+        "type": "police_eu",
+        "x": 0.7,
+        "action": "talk",
+        "flip": true
+       }
+      ]
+     },
+     "energy": "high",
+     "text": "YAAD NAHI!",
+     "punch": [
+      "shake"
+     ],
+     "sfx": [
+      "glass"
+     ]
+    },
+    {
+     "say": "आख़िरकार सत्रह मई को, कॉफ़िन एक मकई के खेत में मिला। बिना खुले, बिल्कुल सही हालत में।",
+     "sub": "Aakhirkaar 17 May ko, coffin ek makai ke khet mein mila. Bina khule, bilkul sahi haalat mein.",
+     "visual": {
+      "type": "stage",
+      "bg": "cornfield",
+      "mood": "day",
+      "coffin": {
+       "x": 0.5,
+       "y": 0.86,
+       "w": 520,
+       "at": 0.15
+      }
+     },
+     "energy": "high",
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "ये खेत कितनी दूर था? एक रिपोर्ट कहती है, चैपलिन के घर से सिर्फ़ एक मील। दूसरी कहती है, क़ब्रिस्तान से लगभग दस मील, नोविल गाँव के पास।",
+     "sub": "Yeh khet kitni door tha? Ek report kehti hai, Chaplin ke ghar se sirf ek mile. Doosri kehti hai, qabristan se taqreeban 10 mile, Noville gaon ke paas.",
+     "visual": {
+      "type": "map",
+      "view": [
+       8.0,
+       46.8,
+       5.5
+      ],
+      "to": [
+       6.88,
+       46.45,
+       2.6
+      ],
+      "markers": [
+       {
+        "name": "Corsier-sur-Vevey",
+        "lon": 6.845,
+        "lat": 46.47,
+        "at": 0.15,
+        "kind": "dot",
+        "color": "red"
+       },
+       {
+        "name": "Noville",
+        "lon": 6.9,
+        "lat": 46.38,
+        "at": 0.5,
+        "kind": "star",
+        "color": "red"
+       }
+      ],
+      "labels": [
+       {
+        "text": "1 MILE? 10 MILE?",
+        "lon": 7.25,
+        "lat": 46.2,
+        "at": 0.7,
+        "size": 52
+       }
+      ]
+     },
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "hall",
+   "mood": "day",
+   "chapter": "Saza aur maafi",
+   "music": "silent_dark",
+   "tension": 0.3,
+   "tag": "DECEMBER 1978",
+   "chars": [
+    {
+     "type": "mechanic",
+     "x": 0.25,
+     "action": "idle"
+    },
+    {
+     "type": "mechanic_b",
+     "x": 0.4,
+     "action": "idle"
+    },
+    {
+     "type": "lawyer",
+     "x": 0.75,
+     "action": "talk",
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "say": "दिसंबर उन्नीस सौ अठहत्तर में, दोनों को क़ब्र से छेड़छाड़ और एक्सटॉर्शन की कोशिश में गिल्टी पाया गया।",
+     "sub": "December 1978 mein, dono ko qabr se chhedchhaad aur extortion ki koshish mein guilty paya gaya.",
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "वार्दास, जो मास्टरमाइंड था, उसे साढ़े चार साल की सज़ा मिली। कुछ रिपोर्ट्स चार साल भी लिखती हैं। और गानेव को अठारह महीने की सस्पेंडेड सज़ा।",
+     "sub": "Wardas, jo mastermind tha, use saadhe chaar saal ki saza mili. Kuch reports chaar saal bhi likhti hain. Aur Ganev ko 18 mahine ki suspended saza.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "4.5 SAAL",
+        "small": "Wardas (kuch reports: 4 saal)",
+        "color": "white"
+       },
+       {
+        "big": "18 MAHINE",
+        "small": "Ganev, suspended",
+        "color": "white"
+       }
+      ]
+     }
+    },
+    {
+     "say": "और फिर कुछ ऐसा हुआ, जिसकी किसी को उम्मीद नहीं थी। दोनों ने ऊना को लेटर लिख कर माफ़ी माँगी। और ऊना ने उन्हें माफ़ कर दिया।",
+     "sub": "Aur phir kuch aisa hua, jis ki kisi ko umeed nahi thi. Dono ne Oona ko letter likh kar maafi maangi. Aur Oona ne unhein maaf kar diya.",
+     "visual": {
+      "type": "stock",
+      "query": "old letter envelope desk",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "hall",
+       "mood": "dusk"
+      }
+     },
+     "energy": "calm",
+     "text": "MAAF KAR DIYA"
+    },
+    {
+     "say": "चैपलिन को उसी क़ब्रिस्तान में, दोबारा दफ़नाया गया। लेकिन इस बार, क़ब्र के ऊपर मोटी कंक्रीट डाली गई, ताकि कोई फिर से ऐसा न कर सके।",
+     "sub": "Chaplin ko usi qabristan mein, dobara dafnaya gaya. Lekin is baar, qabr ke upar moti concrete daali gayi, taake koi phir se aisa na kar sake.",
+     "visual": {
+      "type": "stock",
+      "query": "pouring concrete construction",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "lot",
+       "mood": "grey"
+      }
+     },
+     "text": "CONCRETE!",
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "और जिस खेत में कॉफ़िन मिला था, उसके मालिक ने, उस जगह पर एक क्रॉस लगा दिया।",
+     "sub": "Aur jis khet mein coffin mila tha, us ke owner ne, us jagah par ek cross laga diya.",
+     "visual": {
+      "type": "stock",
+      "query": "wooden cross in field",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "cornfield",
+       "mood": "dusk"
+      }
+     },
+     "energy": "calm"
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "cinema",
+   "mood": "night",
+   "chapter": "Aakhri scene",
+   "music": "ragtime",
+   "tension": 0.2,
+   "reel": {
+    "x": 0.5,
+    "y": 0.4,
+    "r": 150,
+    "spin": 80
+   },
+   "lines": [
+    {
+     "say": "सोचिए। जिस इंसान ने अपनी फ़िल्मों में, ग़रीबी, पुलिस और मुसीबतों को हमेशा हँसी में बदल दिया, उसकी अपनी कहानी का आख़िरी चैप्टर भी, किसी चैपलिन फ़िल्म जैसा ही निकला।",
+     "sub": "Sochiye. Jis insaan ne apni filmon mein, ghareebi, police aur museebaton ko hamesha hansi mein badal diya, us ki apni kahani ka aakhri chapter bhi, kisi Chaplin film jaisa hi nikla.",
+     "energy": "calm"
+    },
+    {
+     "say": "दो हज़ार चौदह में, इस पूरे इंसिडेंट पर एक फ़्रेंच फ़िल्म भी बनी: द प्राइस ऑफ़ फ़ेम।",
+     "sub": "2014 mein, is poore incident par ek French film bhi bani: The Price of Fame.",
+     "visual": {
+      "type": "stage",
+      "bg": "cinema",
+      "mood": "night",
+      "intertitle": {
+       "text": "THE PRICE OF FAME",
+       "sub": "2014, France"
+      }
+     },
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "आपको क्या लगता है, ऊना का रैनसम न देने का डिसीज़न सही था? कमेंट में ज़रूर बताइए।",
+     "sub": "Aap ko kya lagta hai, Oona ka ransom na dene ka decision sahi tha? Comment mein zaroor bataiye.",
+     "visual": {
+      "type": "stock",
+      "query": "rain on window night",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "town",
+       "mood": "night"
+      }
+     },
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "और ऐसी ही अनसुनी कहानियों के लिए, इनफ़िनिट अपलिफ़्ट को सब्सक्राइब कीजिए। मिलते हैं अगली वीडियो में।",
+     "sub": "Aur aisi hi ansuni kahaniyon ke liye, Infinite Uplift ko subscribe kijiye. Milte hain agli video mein.",
+     "visual": {
+      "type": "stage",
+      "bg": "stage",
+      "mood": "night",
+      "intertitle": {
+       "text": "THE END",
+       "sub": "Infinite Uplift"
+      }
+     },
+     "energy": "high",
+     "subscribe": true
+    }
+   ]
+  }
+ ]
+}

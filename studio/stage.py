@@ -423,6 +423,9 @@ def background_layers(kind, mood, seed=3):
     if kind == "space":
         from .sky import space_bg
         return space_bg().copy(), []
+    if kind in ("cemetery", "cornfield"):
+        from . import vintage
+        return _sky(mood), (vintage.cemetery_layers(mood) if kind == "cemetery" else vintage.cornfield_layers(mood))
     if kind == "neon":
         return _neon_sky(), [(_neon_skyline(int(W * 1.5), seed), 0.5),
                              (_traffic_layer(int(W * 2), "night", seed), 2.4)]
@@ -505,6 +508,11 @@ CHAR_STYLES = {
     "broker": dict(coat=(96, 84, 70), tie=(120, 40, 40), hat="bowler", mustache=True),
     # 1960s / today
     "police_us": dict(coat=(34, 52, 100), hat="police", belt=(30, 26, 24), badge=True),
+    # Chaplin story (video 011): 1970s Switzerland, generic looks only (no real-person likeness)
+    "police_eu": dict(coat=(60, 70, 64), hat="police", belt=(30, 26, 24), badge=True),
+    "widow": dict(coat=(30, 30, 34), skirt=(26, 26, 30), hair=(40, 30, 26), long_hair=True),
+    "mechanic": dict(coat=(70, 80, 100), hat="none", hair=(60, 44, 30), belt=(40, 34, 30)),
+    "mechanic_b": dict(coat=(90, 70, 50), hat="none", hair=(30, 26, 24), mustache=(30, 26, 24)),
     "reporter": dict(coat=(120, 96, 70), tie=(38, 92, 170), hat="fedora", glasses=True),
     "shopper_m": dict(coat=(46, 104, 150), hat="none", hair=(50, 36, 30), bag=(196, 52, 44)),
     "shopper_f": dict(coat=(190, 70, 110), skirt=(60, 60, 90), hair=(70, 44, 30), long_hair=True, bag=(238, 190, 52)),
@@ -882,6 +890,9 @@ def draw_character(img, c, t, p, dur):
         k = min(1.0, local / 0.25)
         sy = 1 + 0.12 * (1 - k) * math.sin(local * 40)
         ang = math.sin(local * 25) * 2 * (1 - k) - 3 * k
+    elif action == "dig":   # bending down and up, like digging
+        ang = 8 + math.sin(local * 5 + phase) * 9
+        bob = -abs(math.sin(local * 5 + phase)) * px(14)
     elif action == "type":
         bob = abs(math.sin(local * 16 + phase)) * px(3)
         ang = math.sin(local * 3 + phase) * 0.8
@@ -1072,6 +1083,12 @@ def render_stage(scene, t, dur):
             sky.draw_dayclock(img, scene["dayclock"], t, p, dur)
         if scene.get("openbook"):
             sky.draw_openbook(img, scene["openbook"], t, p, dur)
+    if any(scene.get(k) for k in ("reel", "coffin", "rotary", "booths", "intertitle")):
+        from . import vintage
+        for key, fn in (("reel", vintage.draw_reel), ("coffin", vintage.draw_coffin), ("rotary", vintage.draw_rotary),
+                        ("booths", vintage.draw_booths)):
+            if scene.get(key):
+                fn(img, scene[key], t, p, dur)
     if scene.get("tv") or scene.get("tapes"):
         from . import media
         for tv in (scene["tv"] if isinstance(scene.get("tv"), list) else ([scene["tv"]] if scene.get("tv") else [])):
@@ -1096,7 +1113,20 @@ def render_stage(scene, t, dur):
         fx_money(img, t)
     if "glitch" in fx:
         fx_glitch(img, t)
+    if "rain" in fx:
+        fx_rain(img, t)
+    if scene.get("intertitle"):
+        from .vintage import draw_intertitle
+        draw_intertitle(img, scene["intertitle"], t, p, dur)
     return img
+
+
+def fx_rain(img, t):
+    rng = np.random.default_rng(int(t * 24))
+    for _ in range(140):
+        x, y = rng.uniform(0, W), rng.uniform(0, H)
+        L = px(rng.uniform(25, 45))
+        cv2.line(img, (int(x), int(y)), (int(x - L * 0.25), int(y + L)), (200, 205, 215), max(1, px(2)), cv2.LINE_AA)
 
 
 # --------------------------------------------------------------------------

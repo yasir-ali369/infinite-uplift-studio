@@ -66,6 +66,7 @@ def font(name, size):
         "bold": "Poppins-Bold.ttf",
         "semi": "Poppins-SemiBold.ttf",
         "regular": "Poppins-Regular.ttf",
+        "vintage": "Limelight-Regular.ttf",
     }
     return ImageFont.truetype(os.path.join(FONT_DIR, files[name]), px(size))
 

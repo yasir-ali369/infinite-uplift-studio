@@ -277,6 +277,9 @@ MOODS = {
     "synth":   ([("A", "m"), ("F", ""), ("C", ""), ("G", "")], 104, ("bass", "arp", "drums", "pad")),
     "hype":    ([("F", "m"), ("C#", ""), ("G#", ""), ("D#", "")], 122, ("bass", "arp", "drums", "strings")),
     "cool":    ([("D", "m"), ("C", ""), ("A#", ""), ("C", "")], 92, ("bass", "pad", "tick", "bells")),
+    # silent-film era (video 011): honky-tonk stride piano, playful or dark
+    "ragtime": ([("C", ""), ("A", ""), ("D", ""), ("G", "")], 112, ("stride", "melody")),
+    "silent_dark": ([("A", "m"), ("D", "m"), ("E", ""), ("A", "m")], 76, ("stride", "melody", "drone")),
 }
 
 
@@ -392,6 +395,19 @@ def mood_music(seconds, mood, seed):
         if "tick" in layers:
             for i in range(8):
                 _drum(out, b0 + i * beat / 2, "tick", 0.08)
+        if "stride" in layers:   # oom-pah: low bass on 1 & 3, chord on 2 & 4 (slightly detuned = old upright piano)
+            for i in range(4):
+                if i % 2 == 0:
+                    nm = chord[0] if i == 0 else chord[2]
+                    _note(out, b0 + i * beat, beat * 0.9, hz(nm, 2) * 1.003, rng, "piano", 0.11)
+                else:
+                    for nm in chord:
+                        _note(out, b0 + i * beat, beat * 0.6, hz(nm, 4) * 0.997, rng, "piano", 0.05)
+        if "melody" in layers:
+            for i in range(8):
+                if rng.random() < 0.7:
+                    nm = chord[int(rng.integers(0, 3))]
+                    _note(out, b0 + i * beat / 2 + (0.04 if i % 2 else 0), beat * 0.5, hz(nm, 5), rng, "piano", 0.045)
     return out[:int(seconds * SR)]
 
 
@@ -582,11 +598,41 @@ def sfx_thud(seed=0):
     return _norm(y, 0.6)
 
 
+def sfx_ring(seed=0):
+    """Old rotary phone bell: fast metal clapper, two bursts."""
+    t = np.arange(int(1.6 * SR)) / SR
+    gate = ((t < 0.6) | ((t > 0.9) & (t < 1.5))).astype(np.float32)
+    clap = (np.sin(2 * np.pi * 22 * t) > 0).astype(np.float32)
+    tone = np.sin(2 * np.pi * 1180 * t) + 0.6 * np.sin(2 * np.pi * 1730 * t) + 0.3 * np.sin(2 * np.pi * 2650 * t)
+    y = tone * (0.5 + 0.5 * clap) * gate
+    return (y / np.abs(y).max() * 0.45).astype(np.float32)
+
+
+def sfx_thunder(seed=0):
+    rng = np.random.default_rng(seed + 9)
+    n = int(2.6 * SR)
+    t = np.arange(n) / SR
+    y = rng.normal(0, 1, n).astype(np.float32)
+    y = _onepole(y, 0.02)
+    y = _onepole(y, 0.03)
+    env = np.clip(t / 0.05, 0, 1) * np.exp(-t * 1.3) * (1 + 0.6 * np.sin(2 * np.pi * 3 * t) ** 2)
+    y = y * env
+    return (y / (np.abs(y).max() + 1e-6) * 0.7).astype(np.float32)
+
+
+def sfx_bell(seed=0):
+    """Distant church bell."""
+    t = np.arange(int(3.0 * SR)) / SR
+    f = 220
+    y = sum(a * np.sin(2 * np.pi * f * m * t) * np.exp(-t * d) for a, m, d in ((1, 1, 0.9), (0.6, 2.0, 1.4), (0.4, 2.76, 2.0), (0.25, 5.4, 3.0)))
+    return (y / np.abs(y).max() * 0.45).astype(np.float32)
+
+
 SFX = {"pop": sfx_pop, "ding": sfx_ding, "notify": sfx_ding, "cash": sfx_cash, "coins": sfx_coins,
        "glass": sfx_glass, "siren": sfx_siren, "engine": sfx_engine, "screech": sfx_screech,
        "type": sfx_type, "keyboard": sfx_type, "beep": sfx_beep, "alarm": sfx_beep, "crowd": sfx_crowd,
        "cheer": sfx_crowd, "camera": sfx_camera, "riser": sfx_riser, "glitch": sfx_glitch,
-       "thud": sfx_thud, "click": lambda seed=0: click(), "whoosh": whoosh, "boom": boom}
+       "thud": sfx_thud, "ring": sfx_ring, "phone": sfx_ring, "thunder": sfx_thunder, "bell": sfx_bell, "click": lambda seed=0: click(), "whoosh": whoosh, "boom": boom}
 
 
 def make_sfx(name, seed=0):

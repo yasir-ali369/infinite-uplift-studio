@@ -12,6 +12,8 @@ import time
 import cv2
 import numpy as np
 
+from . import styles
+
 from . import audio, stock
 from .cards import (apply_punch, chunk_subs, overlay_pop_text, overlay_sub,
                     overlay_subscribe, overlay_tag, overlay_watermark, render_fact,
@@ -235,6 +237,8 @@ def render_video(story, scenes, total, wav_path, out_path):
             if sc.get("tag") and not (win and win[3] and win[2]["visual"].get("type") == "stock"):
                 overlay_tag(img, sc["tag"], t)
             img = finish(img)
+            if story.get("style"):
+                img = styles.apply(img, story["style"], fi)
             if win:
                 lt = t - win[0]
                 line = win[2]
@@ -281,6 +285,8 @@ def render_thumbnail(story, scenes, out_path):
     if img.dtype != np.uint8:
         img = np.clip(img, 0, 255).astype(np.uint8)
     img = finish(img)
+    if story.get("style"):
+        img = styles.apply(img, story["style"], 1)
     grad = np.clip(np.linspace(0.2, 1.4, W), 0, 1)[None, :, None]
     img = (img * grad).astype(np.uint8)
     big = text_sprite(th.get("text", story.get("title", "")), th.get("size", 150), "title",

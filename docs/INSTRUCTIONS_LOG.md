@@ -80,3 +80,9 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
   Again: modern language with English words, easy language.
 - Render speed: glow/blur layers are now cached (010's first render hit the 150-min limit; now ~20 min).
 - Stock filter for brand/logo words added after a Jurassic Park VHS clip appeared in 010.
+
+## 2026-12-04
+- Owner: every story's animation colours/design/layout should match its era and mood (e.g. Chaplin = black & white
+  old film). Added story `style` ("silent_film"), intertitle cards, vintage font (Limelight, OFL), reel/coffin/rotary/
+  booths elements, cemetery + cornfield backgrounds, ragtime/silent_dark music moods.
+- Video 011: Charlie Chaplin's stolen coffin, for Fri 25 Dec. No Chaplin photos and no Tramp lookalike (owner rule + copyright).

@@ -111,3 +111,11 @@ Colors: `red, blue, yellow, green, teal, grey, white, black, ink, hungary, czech
 - `tv`: one or a list of `{kind: crt|flat, title, sub, color, x, y, w, at, static, glow}` paper TV showing a title card (no real footage).
 - `tapes`: `{labels: [...], x, y, w, at, until}` VHS cassettes with handwritten labels sliding in one by one.
 - Characters: `viewer_m`, `viewer_f`, `aunty`, `uncle`, `youth_m`, `youth_f` (everyday South Asian viewers).
+
+### Era styles + old-film elements (video 011)
+- Top-level `"style": "silent_film"`: black & white old-film look on every frame and the thumbnail (subtitles stay clean).
+- `intertitle`: `{text, sub, at, size}` silent-film card (black, double white border, Limelight font). Use as a stage key.
+- `reel` `{x, y, r, spin, at}`, `coffin` `{x, y, w, lift, lift_at, dirt, open, at}`, `rotary` `{x, y, w, ring, label, at}`,
+  `booths` `{n, w, y, catch, catch_at, at}`. Backgrounds `cemetery`, `cornfield`. fx `rain`.
+- Characters: `police_eu`, `widow`, `mechanic`, `mechanic_b` (generic, no real-person likeness).
+- Music moods `ragtime` (stride piano, playful) and `silent_dark` (minor, piano + drone).

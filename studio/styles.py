@@ -1,0 +1,66 @@
+"""Whole-video looks that match a story's era and mood (owner rule, 2026-12-04).
+
+story.json: "style": "silent_film"  -> black & white old-film look on every frame (grain, flicker, dust,
+scratches, gate weave, heavy vignette). Subtitles, watermark and the subscribe button are drawn after the
+style, so they stay sharp and readable. Default "none" = normal paper look.
+"""
+import math
+from functools import lru_cache
+
+import cv2
+import numpy as np
+
+from .common import H, W, px
+
+
+@lru_cache(maxsize=1)
+def _grain_bank():
+    rng = np.random.default_rng(11)
+    bank = []
+    for _ in range(8):
+        g = rng.normal(0, 1, (H // 2, W // 2)).astype(np.float32)
+        g = cv2.resize(g, (W, H), interpolation=cv2.INTER_LINEAR)
+        bank.append(g)
+    return bank
+
+
+@lru_cache(maxsize=1)
+def _heavy_vignette():
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    d = np.sqrt(((x - W / 2) / (W / 2)) ** 2 + ((y - H / 2) / (H / 2)) ** 2)
+    return np.clip(1.08 - 0.55 * d ** 2.2, 0.25, 1.0)
+
+
+def silent_film(img, fi):
+    rng = np.random.default_rng(fi * 7919 + 3)
+    g = img.astype(np.float32) @ np.array([0.299, 0.587, 0.114], np.float32)
+    g = (g - 128) * 1.18 + 128                                   # punchy contrast
+    g = g * 0.9 + 22                                              # lift the blacks a little (night scenes stay readable)
+    g = g * (1.0 + 0.035 * math.sin(fi * 1.7) + rng.uniform(-0.03, 0.03))   # flicker
+    g = g + _grain_bank()[fi % 8] * 9                            # grain
+    g = g * _heavy_vignette()
+    # dust specks
+    for _ in range(int(rng.integers(0, 5))):
+        cx, cy = int(rng.uniform(0, W)), int(rng.uniform(0, H))
+        cv2.circle(g, (cx, cy), int(rng.uniform(1, px(4)) + 1), float(rng.choice([15, 240])), -1, cv2.LINE_AA)
+    # vertical scratches (some frames)
+    if rng.random() < 0.35:
+        x = int(rng.uniform(W * 0.05, W * 0.95))
+        cv2.line(g, (x, 0), (x + int(rng.uniform(-8, 8)), H), float(rng.choice([30, 225])), max(1, px(2)), cv2.LINE_AA)
+    g = np.clip(g, 0, 255)
+    # slight silver-warm tone
+    out = np.stack([g * 1.02, g * 1.0, g * 0.94], -1)
+    out = np.clip(out, 0, 255).astype(np.uint8)
+    # gate weave: tiny vertical jitter
+    dy = int(round(math.sin(fi * 0.9) * px(2)))
+    if dy:
+        out = np.roll(out, dy, axis=0)
+    return out
+
+
+STYLES = {"silent_film": silent_film}
+
+
+def apply(img, style, fi):
+    fn = STYLES.get(style or "none")
+    return fn(img, fi) if fn else img
