@@ -27,6 +27,14 @@
 - Plan the look BEFORE writing scenes: era (1700s, 1940s, 1980s VHS, modern neon...), palette, fonts, props,
   backgrounds, music moods. Add new elements/styles to `studio/` when the story needs them.
 
+## 🎙️ WRITE FOR THE VOICE (owner, 2026-12-04)
+- Write `say` so it is EASY TO SPEAK and sounds like a fluent native speaker talking, not reading:
+  short natural sentences, few commas (every comma = a pause; too many make the voice robotic), no long lists.
+- English words and short English sentences go in ENGLISH LETTERS inside the Devanagari line when that is how
+  people say them (e.g. "ये Oscar history का सबसे लंबा standing ovation है"), so the voice says them like
+  normal Hinglish instead of breaking them up. Full English sentences are fine where needed.
+- Don't change pitch per line just for "energy" (sounds fake); use rate only, gently.
+
 ## ⚠️ LANGUAGE RULE #1 (owner has repeated this many times, 2026-12-03)
 - Narration = **modern everyday Hindi/Urdu + English words.** Whenever an easy English word exists, USE THE ENGLISH
   WORD, not the traditional Hindi/Urdu one. Examples: Earth (not धरती/पृथ्वी), tilt (not झुकाव), point (23 point 4, not
