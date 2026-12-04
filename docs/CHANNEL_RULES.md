@@ -17,6 +17,11 @@
   that does not fit before sending.
 - Remind the owner to upload `thumbnail.jpg` as custom thumbnail (YouTube otherwise picks a random frame).
 
+## 💎 QUALITY OVER FILE SIZE (owner, 2026-12-04)
+- File size does not matter (e.g. 011 is 1.1 GB because of film grain; that is fine). Never lower quality to save
+  space. Use as many animations/effects as the story needs; visuals may change every few seconds if that keeps
+  them relevant to what is being said.
+
 ## 🎨 LOOK MATCHES THE STORY (owner, 2026-12-04)
 - Every video's animation colours, design, layout and music must fit the story's era and mood, so viewers feel it.
   Example: Chaplin (silent-film era, dark mystery) -> whole video black & white old-film look
