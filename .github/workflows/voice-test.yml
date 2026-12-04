@@ -11,6 +11,9 @@ on:
       limit:
         description: "Only the first N lines (0 = whole script)"
         default: "15"
+      engines:
+        description: 'Engines as JSON list, e.g. ["edge","parler","f5"]'
+        default: '["edge","parler","f5"]'
 
 permissions:
   contents: write
@@ -22,7 +25,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        engine: [edge, parler, f5]
+        engine: ${{ fromJSON(github.event.inputs.engines) }}
     env:
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
       HUGGING_FACE_HUB_TOKEN: ${{ secrets.HF_TOKEN }}
@@ -44,6 +47,7 @@ jobs:
             pip install -q git+https://github.com/ai4bharat/IndicF5.git soundfile numpy "transformers==4.50.0"
           else
             pip install -q git+https://github.com/huggingface/parler-tts.git soundfile numpy
+            pip install -q -U "protobuf>=5.28"
           fi
           # make sure torch + torchaudio are the matching CPU builds (deps may pull CUDA builds)
           pip install -q --force-reinstall --no-deps "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
@@ -74,7 +78,10 @@ jobs:
         run: |
           ls -la out || true
           TAG="voice-test-${{ github.event.inputs.story }}"
-          gh release delete "$TAG" --repo "${{ github.repository }}" --yes --cleanup-tag || true
+          if gh release view "$TAG" --repo "${{ github.repository }}" >/dev/null 2>&1; then
+            ls out/*.mp3 >/dev/null 2>&1 && gh release upload "$TAG" out/*.mp3 --repo "${{ github.repository }}" --clobber
+            exit 0
+          fi
           cat > notes.md <<'NOTES'
           Voice test (same script, different voices). Listen and pick:
           - edge.mp3: current voice (Microsoft Madhur, the one in our videos)
