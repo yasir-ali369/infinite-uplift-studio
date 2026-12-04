@@ -44,6 +44,8 @@
   with the current voice (edge), Indic Parler-TTS (Rohit) and IndicF5, and publishes MP3s as release
   `voice-test-<story>`. The open-source models are gated: repo secret `HF_TOKEN` is needed. Never clone a voice we
   have no permission for (IndicF5 terms); the F5 reference clip is AI4Bharat's own example prompt.
+  Results 2026-12-04 (free CPU runner, 15 lines ~2 min audio): Parler ~34 min (full video ~2 h narration);
+  IndicF5 did not finish in 3 h -> not usable without a GPU. Waiting for the owner's choice after listening.
 
 ## ⚠️ LANGUAGE RULE #1 (owner has repeated this many times, 2026-12-03)
 - Narration = **modern everyday Hindi/Urdu + English words.** Whenever an easy English word exists, USE THE ENGLISH
