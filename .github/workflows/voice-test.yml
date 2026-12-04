@@ -1,0 +1,79 @@
+name: Voice test
+
+# Narrates one story's script with the current voice and with free open-source voices,
+# then publishes the MP3s as a release "voice-test-<story>" so the owner can listen.
+on:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: "Story folder (e.g. 011-charlie-chaplin-ki-laash-chori)"
+        required: true
+      limit:
+        description: "Only the first N lines (0 = whole script)"
+        default: "15"
+
+permissions:
+  contents: write
+
+jobs:
+  narrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [edge, parler, f5]
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HUGGING_FACE_HUB_TOKEN: ${{ secrets.HF_TOKEN }}
+      VT_LIMIT: ${{ github.event.inputs.limit }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Install (edge)
+        if: matrix.engine == 'edge'
+        run: pip install -q -r requirements.txt soundfile
+      - name: Install (open-source, CPU)
+        if: matrix.engine != 'edge'
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q git+https://github.com/huggingface/parler-tts.git soundfile numpy
+          if [ "${{ matrix.engine }}" = "f5" ]; then pip install -q git+https://github.com/ai4bharat/IndicF5.git; fi
+      - name: Check Hugging Face token
+        if: matrix.engine != 'edge'
+        run: |
+          if [ -z "$HF_TOKEN" ]; then echo "HF_TOKEN secret missing: open-source models are gated"; exit 1; fi
+      - name: Narrate
+        run: python tools/voice_test.py ${{ matrix.engine }} stories/${{ github.event.inputs.story }} out/${{ matrix.engine }}.mp3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-${{ matrix.engine }}
+          path: out/${{ matrix.engine }}.mp3
+
+  publish:
+    needs: narrate
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+          merge-multiple: true
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls -la out || true
+          TAG="voice-test-${{ github.event.inputs.story }}"
+          gh release delete "$TAG" --repo "${{ github.repository }}" --yes --cleanup-tag || true
+          cat > notes.md <<'NOTES'
+          Voice test (same script, different voices). Listen and pick:
+          - edge.mp3: current voice (Microsoft Madhur, the one in our videos)
+          - parler.mp3: AI4Bharat Indic Parler-TTS, speaker Rohit (free, open-source)
+          - f5.mp3: AI4Bharat IndicF5 (free, open-source)
+          A missing file means that engine failed or timed out (see the Actions log).
+          NOTES
+          gh release create "$TAG" out/*.mp3 --repo "${{ github.repository }}" --title "Voice test: ${{ github.event.inputs.story }}" --notes-file notes.md --prerelease

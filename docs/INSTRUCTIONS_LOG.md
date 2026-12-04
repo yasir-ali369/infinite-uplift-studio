@@ -94,3 +94,4 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - Owner: write scripts so the voice can speak them easily and fluently; English words/sentences in English letters where needed. Voice quality test (current vs better script vs other voices) proposed, waiting for approval.
 - Owner decision: no voice test now. Next video uses the improved 'write for the voice' script style with the current voice; if still not natural, then test other voices / open-source TTS.
 - Owner: file size is not a problem, quality first; use as many animations as needed; visuals can change within seconds if relevant.
+- Owner asked to set up free open-source TTS in GitHub and test it on the Chaplin script vs the current voice. Added tools/voice_test.py + 'Voice test' workflow; needs HF_TOKEN secret (models are gated).

@@ -40,6 +40,11 @@
   normal Hinglish instead of breaking them up. Full English sentences are fine where needed.
 - Don't change pitch per line just for "energy" (sounds fake); use rate only, gently.
 
+- Voice test tool (2026-12-04): Actions -> "Voice test" (story folder, number of lines) narrates the same script
+  with the current voice (edge), Indic Parler-TTS (Rohit) and IndicF5, and publishes MP3s as release
+  `voice-test-<story>`. The open-source models are gated: repo secret `HF_TOKEN` is needed. Never clone a voice we
+  have no permission for (IndicF5 terms); the F5 reference clip is made with Parler-TTS.
+
 ## ⚠️ LANGUAGE RULE #1 (owner has repeated this many times, 2026-12-03)
 - Narration = **modern everyday Hindi/Urdu + English words.** Whenever an easy English word exists, USE THE ENGLISH
   WORD, not the traditional Hindi/Urdu one. Examples: Earth (not धरती/पृथ्वी), tilt (not झुकाव), point (23 point 4, not
