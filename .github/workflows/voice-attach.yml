@@ -1,0 +1,33 @@
+name: Voice test attach
+
+# Re-attach an MP3 artifact from an earlier "Voice test" run to the voice-test release.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run id of the Voice test run"
+        required: true
+      artifact:
+        description: "Artifact name, e.g. voice-parler"
+        required: true
+      tag:
+        description: "Release tag, e.g. voice-test-011-charlie-chaplin-ki-laash-chori"
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ github.event.inputs.artifact }}
+          run-id: ${{ github.event.inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: out
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${{ github.event.inputs.tag }}" out/*.mp3 --repo "${{ github.repository }}" --clobber
