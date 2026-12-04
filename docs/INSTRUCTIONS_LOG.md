@@ -92,3 +92,4 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
   New rules: no chroma clips (auto-skip in stock.py), South Asian visuals for South Asian stories, review stock list.
 - Owner: always tell the time and wait for approval before making or re-rendering a video.
 - Owner: write scripts so the voice can speak them easily and fluently; English words/sentences in English letters where needed. Voice quality test (current vs better script vs other voices) proposed, waiting for approval.
+- Owner decision: no voice test now. Next video uses the improved 'write for the voice' script style with the current voice; if still not natural, then test other voices / open-source TTS.
