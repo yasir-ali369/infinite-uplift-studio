@@ -714,14 +714,31 @@
      "say": "चोर हर बार अलग फ़ोन से कॉल करता था। तो पुलिस ने एक बड़ा प्लान बनाया: ऊना का फ़ोन टैप किया, और इलाक़े के दो सौ फ़ोन बूथ्स पर नज़र रखी।",
      "sub": "Chor har baar alag phone se call karta tha. To police ne ek bara plan banaya: Oona ka phone tap kiya, aur ilaqe ke 200 phone booths par nazar rakhi.",
      "visual": {
-      "type": "stock",
-      "query": "telephone booth street night",
-      "kind": "video",
-      "look": "bw",
-      "fallback": {
-       "bg": "city",
-       "mood": "night"
-      }
+      "type": "stage",
+      "bg": "town",
+      "mood": "night",
+      "fx": [
+       "rain"
+      ],
+      "booths": {
+       "n": 9,
+       "w": 120,
+       "y": 0.9,
+       "at": 0.0
+      },
+      "chars": [
+       {
+        "type": "police_eu",
+        "x": 0.08,
+        "action": "idle"
+       },
+       {
+        "type": "police_eu",
+        "x": 0.93,
+        "action": "idle",
+        "flip": true
+       }
+      ]
      },
      "energy": "high",
      "text": "200 BOOTHS PAR NAZAR"
@@ -1012,6 +1029,16 @@
     {
      "say": "दिसंबर उन्नीस सौ अठहत्तर में, दोनों को क़ब्र से छेड़छाड़ और एक्सटॉर्शन की कोशिश में गिल्टी पाया गया।",
      "sub": "December 1978 mein, dono ko qabr se chhedchhaad aur extortion ki koshish mein guilty paya gaya.",
+     "visual": {
+      "type": "stock",
+      "query": "judge gavel courtroom",
+      "kind": "video",
+      "look": "bw",
+      "fallback": {
+       "bg": "hall",
+       "mood": "day"
+      }
+     },
      "sfx": [
       "thud"
      ]
