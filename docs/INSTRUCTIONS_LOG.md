@@ -99,3 +99,4 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 
 ## 2026-12-07
 - Owner picked Parler (fluent, good accent) but wants it deeper/mature/confident. Chaplin (011) re-rendered with the Parler voice; upload pending.
+- 011 Parler render hit the 340-min limit on one runner. Added 'Render (Parler voice)' workflow (8 parallel narration jobs + render).

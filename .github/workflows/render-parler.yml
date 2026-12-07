@@ -1,0 +1,188 @@
+name: Render (Parler voice)
+
+on:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: "Story folder name (e.g. 011-charlie-chaplin-ki-laash-chori)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  KEEP_VIDEOS: "20"   # oldest videos are deleted first when there are more than this
+
+jobs:
+  narrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7]
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HUGGING_FACE_HUB_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Install
+        run: |
+          pip install -q -r requirements.txt
+          pip install -q "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
+          pip install -q git+https://github.com/huggingface/parler-tts.git soundfile
+          pip install -q -U "protobuf>=5.28"
+          pip install -q --force-reinstall --no-deps "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
+      - name: Narrate chunk
+        run: python tools/narrate_chunk.py stories/${{ github.event.inputs.story }} ${{ matrix.chunk }} 8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tts-${{ matrix.chunk }}
+          path: .cache/tts
+
+  render:
+    needs: narrate
+    runs-on: ubuntu-latest
+    timeout-minutes: 340   # open-source voice (Parler) needs ~2 h narration on the free CPU runner
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Restore voice cache (saves TTS calls on re-runs)
+        uses: actions/cache@v4
+        with:
+          path: .cache/tts
+          key: tts-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: tts-
+
+      - name: Voices made by the narrate jobs
+        uses: actions/download-artifact@v4
+        with:
+          pattern: tts-*
+          path: .cache/tts
+          merge-multiple: true
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Open-source voice packages (only if a story uses the parler voice)
+        run: |
+          if grep -lq '"voice": "parler"' stories/*/story.json 2>/dev/null; then
+            pip install -q "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
+            pip install -q git+https://github.com/huggingface/parler-tts.git soundfile
+            pip install -q -U "protobuf>=5.28"
+            pip install -q --force-reinstall --no-deps "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
+          fi
+
+      - name: Pick stories to render
+        id: pick
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            list="${{ github.event.inputs.story }}"
+          else
+            list=$(git diff --name-only HEAD~1 HEAD -- 'stories/*/story.json' 2>/dev/null | cut -d/ -f2 | sort -u | tr '\n' ' ')
+          fi
+          list=$(for s in $list; do if [ -f "stories/$s/story.json" ]; then echo -n "$s "; fi; done)
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ]; then
+            keep=""; for s in $list; do
+              if grep -q '"voice": "parler"' "stories/$s/story.json"; then echo "skip $s: uses Parler voice -> run 'Render (Parler voice)'"; else keep="$keep $s"; fi
+            done; list="$keep"
+          fi
+          echo "Stories: $list"
+          echo "list=$list" >> "$GITHUB_OUTPUT"
+
+      - name: QA check (owner rules) before render
+        if: steps.pick.outputs.list != ''
+        run: |
+          for s in ${{ steps.pick.outputs.list }}; do
+            n=$(echo "$s" | cut -d- -f1 | sed 's/^0*//')
+            if [ "${n:-0}" -ge 3 ]; then
+              echo "== QA $s =="
+              python -m studio.check "stories/$s"
+            fi
+          done
+
+      - name: Render
+        if: steps.pick.outputs.list != ''
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HUGGING_FACE_HUB_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          failed=""
+          for s in ${{ steps.pick.outputs.list }}; do
+            echo "::group::Render $s"
+            python -m studio.render "stories/$s" || { failed="$failed $s"; rm -rf "output/$s"; }
+            echo "::endgroup::"
+          done
+          echo "failed=$failed" >> "$GITHUB_ENV"
+          if [ -n "$failed" ]; then echo "::warning::Render failed for:$failed (others are still published)"; fi
+
+      - name: Publish to Videos (Releases)
+        if: always() && steps.pick.outputs.list != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for d in output/*/; do
+            [ -f "$d$(basename "$d").mp4" ] || continue
+            s=$(basename "$d")
+            tag="video-$s-$(date -u +%Y%m%d-%H%M)"
+            gh release create "$tag" "$d$s.mp4" "$d/thumbnail.jpg" "$d/subtitles.srt" "$d/upload.txt" \
+              --title "$s ($(date -u '+%d %b %Y'))" --notes-file "$d/upload.txt" --latest
+            echo "===== UPLOAD NOTES $s ====="
+            cat "$d/upload.txt"
+            echo "===== END NOTES ====="
+          done
+
+      - name: Delete older copies of the same story (keep only the newest per story)
+        if: always() && steps.pick.outputs.list != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list --limit 200 --json tagName,createdAt \
+            --jq 'map(select(.tagName | startswith("video-"))) | sort_by(.createdAt) | reverse | .[].tagName' |
+          while read -r tag; do
+            story=$(echo "$tag" | sed -E 's/^video-(.*)-[0-9]{8}-[0-9]{4}$/\1/')
+            if echo " $seen " | grep -q " $story "; then
+              echo "Deleting older copy $tag"
+              gh release delete "$tag" --yes --cleanup-tag
+            else
+              seen="$seen $story"
+            fi
+          done
+
+      - name: Delete oldest videos beyond limit
+        if: always() && steps.pick.outputs.list != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list --limit 200 --json tagName,createdAt \
+            --jq 'map(select(.tagName | startswith("video-"))) | sort_by(.createdAt) | reverse | .[(env.KEEP_VIDEOS|tonumber):] | .[].tagName' |
+          while read -r tag; do
+            echo "Deleting old video $tag"
+            gh release delete "$tag" --yes --cleanup-tag
+          done
+
+      - name: Fail the run if any story failed
+        if: always()
+        run: |
+          if [ -n "${failed:-}" ]; then echo "Failed:$failed"; exit 1; fi

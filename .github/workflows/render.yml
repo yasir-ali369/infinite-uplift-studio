@@ -66,6 +66,11 @@ jobs:
             list=$(git diff --name-only HEAD~1 HEAD -- 'stories/*/story.json' 2>/dev/null | cut -d/ -f2 | sort -u | tr '\n' ' ')
           fi
           list=$(for s in $list; do if [ -f "stories/$s/story.json" ]; then echo -n "$s "; fi; done)
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ]; then
+            keep=""; for s in $list; do
+              if grep -q '"voice": "parler"' "stories/$s/story.json"; then echo "skip $s: uses Parler voice -> run 'Render (Parler voice)'"; else keep="$keep $s"; fi
+            done; list="$keep"
+          fi
           echo "Stories: $list"
           echo "list=$list" >> "$GITHUB_OUTPUT"
 

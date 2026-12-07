@@ -52,8 +52,7 @@ def build_timeline(story):
         for li, line in enumerate(sc.get("lines", [])):
             print(f"  voice {si + 1}/{len(scenes)} line {li + 1}", flush=True)
             lr, lp = line_voice(line, rate, pitch)
-            spd = story.get("tts_speed", 1.15) * {"high": 1.04, "calm": 0.96}.get(line.get("energy"), 1.0)
-            a = audio.speak(line["say"], line.get("voice", voice), lr, lp, caption=story.get("tts_caption"), speed=round(spd, 3))
+            a = audio.speak(line["say"], line.get("voice", voice), lr, lp, caption=story.get("tts_caption"), speed=line_speed(story, line))
             d = len(a) / audio.SR
             voice_parts.append((t + lt, a))
             for c0, c1, txt in chunk_subs(line.get("sub", ""), d):
@@ -75,6 +74,11 @@ def build_timeline(story):
 ENERGY = {  # narrator energy per line: (rate change in %, pitch change in Hz)
     "hype": (12, 6), "high": (7, 3), "normal": (0, 0), "calm": (-8, -2), "sad": (-12, -4), "whisper": (-10, -6),
 }
+
+
+def line_speed(story, line):
+    """Speed-up for open-source (Parler) lines, same formula everywhere so cached files match."""
+    return round(story.get("tts_speed", 1.15) * {"high": 1.04, "calm": 0.96}.get(line.get("energy"), 1.0), 3)
 
 
 def line_voice(line, rate, pitch):

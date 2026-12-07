@@ -49,7 +49,10 @@
 - **Owner's choice (2026-12-07): Parler voice** (more fluent, better accent, fewer mistakes than Madhur), made
   deeper, mature and confident via the caption (`PARLER_CAPTION` in studio/audio.py, override with `tts_caption`).
   story.json: `"voice": "parler"`, `"tts_speed": 1.15`. Narration takes ~2 h on the free runner (cached in .cache/tts,
-  so re-renders of the same lines are fast); the render job timeout is 340 min.
+  so re-renders of the same lines are fast).
+  A single runner is too slow (first 011 attempt hit the 340-min limit), so Parler stories are rendered with
+  Actions -> "Render (Parler voice)" (story folder): 8 parallel narrate jobs (tools/narrate_chunk.py) make the
+  voice, then the normal render runs. A push no longer auto-renders a Parler story.
 
 ## ⚠️ LANGUAGE RULE #1 (owner has repeated this many times, 2026-12-03)
 - Narration = **modern everyday Hindi/Urdu + English words.** Whenever an easy English word exists, USE THE ENGLISH
