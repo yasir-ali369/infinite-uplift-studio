@@ -206,7 +206,7 @@
      "sub": "Aur aakhir mein ek aisa twist, jo shayad is poori kahani ka asli jawab hai.",
      "visual": {
       "type": "stock",
-      "query": "moon reflection on water night",
+      "query": "Taj Mahal Yamuna river view",
       "kind": "video",
       "look": "plain",
       "fallback": {
@@ -1085,7 +1085,7 @@
      "sub": "Lekin yeh garden, flood wale ilaqe mein tha. Baarish ke season mein, baar baar paani bhar jata tha.",
      "visual": {
       "type": "stock",
-      "query": "river flood monsoon India",
+      "query": "Yamuna river flood",
       "kind": "video",
       "look": "plain",
       "fallback": {
@@ -1128,7 +1128,7 @@
      "sub": "Phir log yahan se patthar utha kar le jate rahe. Aur dheere dheere poora garden, mitti ke neeche dab gaya.",
      "visual": {
       "type": "stock",
-      "query": "ancient ruins overgrown",
+      "query": "Mughal ruins India",
       "kind": "video",
       "look": "plain",
       "fallback": {
@@ -1169,7 +1169,7 @@
      "sub": "Phir 1994 mein, Archaeological Survey of India ne, yahan bari khudai ki.",
      "visual": {
       "type": "stock",
-      "query": "archaeologists brushing soil",
+      "query": "Mehtab Bagh Agra",
       "kind": "video",
       "look": "plain",
       "fallback": {
