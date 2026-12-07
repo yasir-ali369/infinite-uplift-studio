@@ -420,6 +420,9 @@ def background_layers(kind, mood, seed=3):
         return _xmas_room(mood), []
     if kind == "palace":
         return _palace(mood), []
+    if kind in ("yamuna", "garden", "fort"):
+        from . import mughal
+        return {"yamuna": mughal.yamuna_bg, "garden": mughal.garden_bg, "fort": mughal.fort_bg}[kind](mood).copy(), []
     if kind == "space":
         from .sky import space_bg
         return space_bg().copy(), []
@@ -475,13 +478,18 @@ def _moon_stars(img, t, mood):
 def render_background(kind, mood, t, drift=1.0):
     sky, layers = background_layers(kind, mood)
     img = sky.copy()
-    if kind not in ("hall", "store", "exchange", "office", "gamer_room", "stage", "neon", "neon_road", "cinema", "xmas_room", "palace", "space"):
+    if kind not in ("hall", "store", "exchange", "office", "gamer_room", "stage", "neon", "neon_road", "cinema", "xmas_room", "palace", "space", "yamuna", "garden", "fort"):
         img = img.astype(np.uint8)
         _moon_stars(img, t, mood)
         img = img.astype(np.float32)
     for rgba, par in layers:
         off = -((t * px(14) * par * drift) % (rgba.shape[1] - W))
         alpha_blit(img, rgba, off, 0)
+    if kind == "yamuna":
+        from .mughal import water_shimmer
+        img = np.clip(img, 0, 255).astype(np.uint8)
+        water_shimmer(img, t, mood)
+        img = img.astype(np.float32)
     return img
 
 
@@ -571,6 +579,14 @@ CHAR_STYLES = {
     "queen": dict(coat=(40, 40, 60), skirt=(30, 30, 48), hair=(80, 60, 44), long_hair=True, hat="tiara", collar=(240, 240, 240)),
     "redcoat": dict(coat=(180, 30, 36), hat="shako", belt=(240, 240, 240)),
     "company_man": dict(coat=(40, 40, 48), vest=(220, 210, 190), hat="tophat", hair=(120, 100, 80), beard=(120, 100, 80)),
+    # Kaala Taj story (video 012): generic paper looks, no real-person likeness
+    "mughal_old": dict(coat=(236, 226, 196), long=True, hat="turban", turban=(250, 246, 236), jewel=True, beard=(236, 236, 230), belt=(200, 160, 60), collar=(200, 160, 60)),
+    "prince": dict(coat=(54, 70, 52), long=True, hat="turban", turban=(220, 200, 150), jewel=True, beard=(24, 20, 18), belt=(200, 160, 60), sword=True),
+    "traveller": dict(coat=(110, 70, 42), long=True, hat="cavalier", hair=(120, 86, 56), mustache=(110, 76, 50), collar=(236, 230, 214)),
+    "mason": dict(coat=(236, 230, 214), hat="pagri", mustache=(30, 24, 20), belt=(150, 110, 70)),
+    "architect": dict(coat=(200, 180, 140), long=True, hat="turban", turban=(170, 60, 56), beard=(60, 50, 40), belt=(120, 80, 50)),
+    "archaeologist": dict(coat=(176, 156, 110), hat="fedora", hair=(40, 30, 26), glasses=True, belt=(90, 70, 50)),
+    "guide": dict(coat=(60, 90, 120), hat="none", hair=(26, 22, 20), mustache=(26, 22, 20), tag=True),
     "jeweller": dict(coat=(90, 80, 70), vest=(200, 190, 170), hat="none", hair=(120, 110, 100), glasses=True),
     # Calendar story
     "caesar": dict(coat=(240, 236, 226), long=True, hat="laurel", hair=(60, 50, 40), collar=(160, 30, 40), belt=(160, 30, 40)),
@@ -773,6 +789,11 @@ def character_sprite(kind, height=440, seed=0):
         if st.get("jewel"):
             d.ellipse(P((-12, 36), (12, 60)), fill=(230, 240, 255), outline=(200, 160, 60), width=int(4 * s))
             d.line(P((0, 36), (8, 4)), fill=(250, 250, 250), width=int(5 * s))
+    elif hat == "cavalier":
+        d.ellipse(P((-74, 52), (74, 72)), fill=(40, 30, 26))
+        d.chord(P((-42, 22), (42, 86)), 180, 360, fill=(48, 36, 30))
+        d.rectangle(P((-42, 50), (42, 58)), fill=(150, 40, 40))
+        d.ellipse(P((20, 4), (74, 40)), fill=(236, 230, 214))
     elif hat == "kulah":
         d.polygon(P((-44, 70), (44, 70), (30, -10), (0, -30), (-30, -10)), fill=(40, 30, 30), outline=(200, 160, 60), width=lw)
         d.rounded_rectangle(P((-50, 58), (50, 78)), radius=int(8 * s), fill=(200, 160, 60))
@@ -1055,6 +1076,16 @@ def render_stage(scene, t, dur):
         draw_board(img, scene["board"], t, p, dur)
     if scene.get("screen"):
         draw_screen(img, scene["screen"], t, p, dur)
+    if any(scene.get(k) for k in ("taj", "bridge", "stones", "pool")):
+        from . import mughal
+        if scene.get("stones"):
+            mughal.draw_stones(img, scene["stones"], t, p, dur)
+        for tj in (scene["taj"] if isinstance(scene.get("taj"), list) else ([scene["taj"]] if scene.get("taj") else [])):
+            mughal.draw_taj(img, tj, t, p, dur)
+        if scene.get("bridge"):
+            mughal.draw_bridge(img, scene["bridge"], t, p, dur)
+        if scene.get("pool"):
+            mughal.draw_pool(img, scene["pool"], t, p, dur)
     chars = list(scene.get("chars", []))
     if scene.get("crowd"):
         chars += _crowd(scene["crowd"])
@@ -1115,6 +1146,15 @@ def render_stage(scene, t, dur):
         fx_glitch(img, t)
     if "rain" in fx:
         fx_rain(img, t)
+    if "petals" in fx or "gold_dust" in fx:
+        from . import mughal
+        if "petals" in fx:
+            mughal.fx_petals(img, t)
+        if "gold_dust" in fx:
+            mughal.fx_gold_dust(img, t)
+    if scene.get("scroll"):
+        from .mughal import draw_scroll
+        draw_scroll(img, scene["scroll"], t, p, dur)
     if scene.get("intertitle"):
         from .vintage import draw_intertitle
         draw_intertitle(img, scene["intertitle"], t, p, dur)

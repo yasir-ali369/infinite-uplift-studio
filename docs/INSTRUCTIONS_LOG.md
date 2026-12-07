@@ -101,3 +101,4 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - Owner picked Parler (fluent, good accent) but wants it deeper/mature/confident. Chaplin (011) re-rendered with the Parler voice; upload pending.
 - 011 Parler render hit the 340-min limit on one runner. Added 'Render (Parler voice)' workflow (8 parallel narration jobs + render).
 - Owner: Chaplin (011) final with Parler, uploads Fri 1 Jan. Next videos: all on Parler with slightly more bass (+3 dB low shelf). Every video its own colour theme (Chaplin dark, GTA pink).
+- Owner picked the Kaala Taj Mahal story (012). Built with Parler voice, new "mughal_moon" look (moonlit blue + gold, gold frame), Mughal paper set (Taj, river, garden, fort, pool, scroll) and raag music (tanpura + santoor + tabla). Owner asked which playlists to make: list saved in docs/VIDEOS.md.

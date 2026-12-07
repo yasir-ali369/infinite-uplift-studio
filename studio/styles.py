@@ -58,7 +58,48 @@ def silent_film(img, fi):
     return out
 
 
-STYLES = {"silent_film": silent_film}
+@lru_cache(maxsize=1)
+def _soft_vignette():
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    d = np.sqrt(((x - W / 2) / (W / 2)) ** 2 + ((y - H / 2) / (H / 2)) ** 2)
+    return np.clip(1.05 - 0.28 * d ** 2.0, 0.6, 1.0)[..., None]
+
+
+@lru_cache(maxsize=1)
+def _mughal_frame():
+    """Thin gold double border with small corner flowers (RGBA float layer)."""
+    from PIL import Image, ImageDraw
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    gold = (214, 172, 84, 210)
+    m1, m2 = px(16), px(26)
+    d.rectangle([m1, m1, W - m1, H - m1], outline=gold, width=max(1, px(3)))
+    d.rectangle([m2, m2, W - m2, H - m2], outline=(214, 172, 84, 120), width=max(1, px(1)))
+    for cx, cy in ((m2, m2), (W - m2, m2), (m2, H - m2), (W - m2, H - m2)):
+        r = px(16)
+        for k in range(8):
+            a = math.radians(k * 45)
+            x, y = cx + math.cos(a) * r * 0.7, cy + math.sin(a) * r * 0.7
+            d.ellipse([x - r * 0.35, y - r * 0.35, x + r * 0.35, y + r * 0.35], fill=gold)
+        d.ellipse([cx - r * 0.35, cy - r * 0.35, cx + r * 0.35, cy + r * 0.35], fill=(160, 40, 50, 230))
+    a = np.array(im).astype(np.float32)
+    return a[..., :3], a[..., 3:4] / 255.0
+
+
+def mughal_moon(img, fi):
+    """Video 012 look: moonlit split tone (blue-silver shadows, warm gold highlights), soft vignette, gold frame."""
+    f = img.astype(np.float32)
+    lum = (f @ np.array([0.299, 0.587, 0.114], np.float32))[..., None] / 255.0
+    shadow = (1 - lum) ** 2 * np.array([-8, 2, 22], np.float32)
+    high = lum ** 2 * np.array([16, 8, -14], np.float32)
+    f = (f + shadow + high - 128) * 1.06 + 128
+    f = f * _soft_vignette()
+    rgb, a = _mughal_frame()
+    f = f * (1 - a) + rgb * a
+    return np.clip(f, 0, 255).astype(np.uint8)
+
+
+STYLES = {"silent_film": silent_film, "mughal_moon": mughal_moon}
 
 
 def apply(img, style, fi):

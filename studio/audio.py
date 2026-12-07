@@ -332,7 +332,15 @@ MOODS = {
     # silent-film era (video 011): honky-tonk stride piano, playful or dark
     "ragtime": ([("C", ""), ("A", ""), ("D", ""), ("G", "")], 112, ("stride", "melody")),
     "silent_dark": ([("A", "m"), ("D", "m"), ("E", ""), ("A", "m")], 76, ("stride", "melody", "drone")),
+    # Mughal moonlight (video 012): tanpura drone + santoor-like plucks on a raga scale (+ soft tabla)
+    #   major root = Yaman-like scale (romantic, moonlit), minor root = Bhairavi-like scale (sad, dark)
+    "raag": ([("C", "")] * 4, 84, ("tanpura", "santoor", "tabla")),
+    "raag_calm": ([("C", "")] * 4, 70, ("tanpura", "santoor_slow", "pad")),
+    "raag_dark": ([("C", "m")] * 4, 66, ("tanpura", "santoor_slow", "drone")),
+    "raag_epic": ([("D", "")] * 4, 96, ("tanpura", "santoor", "tabla", "strings")),
 }
+
+RAAG_SCALES = {"": [0, 2, 4, 6, 7, 9, 11], "m": [0, 1, 3, 5, 7, 8, 10]}
 
 
 def _tone(f, t, rng, kind):
@@ -354,6 +362,12 @@ def _tone(f, t, rng, kind):
         return _onepole(saw.astype(np.float32), 0.25) * np.exp(-t * 1.5) * 1.6
     if kind == "pluck":
         return (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 7)
+    if kind == "tanpura":   # buzzy long pluck, many harmonics (jawari)
+        env = np.exp(-t * 0.7)
+        return sum((1.0 / k) * (1 + 0.35 * np.sin(2 * np.pi * 0.6 * t * k)) * np.sin(2 * np.pi * f * k * t) for k in range(1, 9)) * env * 0.5
+    if kind == "santoor":   # hammered metal strings: slightly inharmonic, quick decay
+        return (np.sin(2 * np.pi * f * t) + 0.45 * np.sin(2 * np.pi * 2.01 * f * t) + 0.22 * np.sin(2 * np.pi * 3.03 * f * t)
+                + 0.3 * np.sin(2 * np.pi * (f + 1.2) * t)) * np.exp(-t * 3.8)
     if kind == "bell":
         return (np.sin(2 * np.pi * f * t) * np.exp(-t * 1.8) + 0.4 * np.sin(2 * np.pi * 2.76 * f * t) * np.exp(-t * 3.5))
     return np.sin(2 * np.pi * f * t)
@@ -384,6 +398,16 @@ def _drum(out, start, kind, gain):
     elif kind == "tom":
         f = 110 * np.exp(-t * 6) + 70
         y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 7)
+    elif kind in ("dha", "na", "ti", "ge", "ka"):   # tabla-like strokes
+        y = 0
+        if kind in ("dha", "ge"):
+            f = 95 * np.exp(-t * 4) + 70
+            y = y + np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 6)
+        if kind in ("dha", "na", "ti"):
+            ft = 520 if kind != "ti" else 680
+            y = y + 0.7 * (np.sin(2 * np.pi * ft * t) + 0.4 * np.sin(2 * np.pi * ft * 2.1 * t)) * np.exp(-t * (14 if kind == "ti" else 9))
+        if kind == "ka":
+            y = np.random.default_rng(int(start * 100)).normal(0, 1, L) * np.exp(-t * 45) * 0.5
     else:  # tick / hat
         y = np.random.default_rng(int(start * 100)).normal(0, 1, L) * np.exp(-t * 60) * 0.3
     out[s0:s0 + L] += (y * gain).astype(np.float32)
@@ -403,6 +427,7 @@ def mood_music(seconds, mood, seed):
     n = int(seconds * SR) + SR
     out = np.zeros(n, np.float32)
     names = list(NOTE.keys())
+    deg_state = [7]
     for k in range(int(seconds / bar) + 2):
         root, kind = prog[k % len(prog)]
         idx = (NOTE[root] + 9 + shift) % 12
@@ -447,6 +472,27 @@ def mood_music(seconds, mood, seed):
         if "tick" in layers:
             for i in range(8):
                 _drum(out, b0 + i * beat / 2, "tick", 0.08)
+        if "tanpura" in layers:   # Pa - Sa - Sa - Sa (low)
+            sa = hz(names[idx], 2)
+            for i, mult in enumerate((1.5, 2.0, 2.0, 1.0)):
+                _note(out, b0 + i * bar / 4, bar * 0.9, sa * mult, rng, "tanpura", 0.06)
+        if "santoor" in layers or "santoor_slow" in layers:
+            sc = RAAG_SCALES.get(kind, RAAG_SCALES[""])
+            slow = "santoor_slow" in layers
+            steps = 4 if slow else 8
+            for i in range(steps):
+                if rng.random() < (0.6 if slow else 0.78):
+                    deg_state[0] = int(np.clip(deg_state[0] + rng.choice([-2, -1, -1, 1, 1, 2]), 0, 13))
+                    deg = deg_state[0]
+                    semis = sc[deg % 7] + 12 * (deg // 7)
+                    f = hz(names[idx], 4) * 2 ** (semis / 12)
+                    st = b0 + i * bar / steps
+                    _note(out, st, beat * (1.6 if slow else 0.9), f, rng, "santoor", 0.06)
+                    if not slow and rng.random() < 0.35:   # tremolo double stroke
+                        _note(out, st + beat / 6, beat * 0.6, f, rng, "santoor", 0.035)
+        if "tabla" in layers:   # keherwa-ish: dha ge na ti na ka dhi na
+            for i, (kd, g) in enumerate((("dha", 0.3), ("ge", 0.2), ("na", 0.18), ("ti", 0.12), ("na", 0.18), ("ka", 0.1), ("dha", 0.26), ("na", 0.16))):
+                _drum(out, b0 + i * beat / 2, kd, g)
         if "stride" in layers:   # oom-pah: low bass on 1 & 3, chord on 2 & 4 (slightly detuned = old upright piano)
             for i in range(4):
                 if i % 2 == 0:

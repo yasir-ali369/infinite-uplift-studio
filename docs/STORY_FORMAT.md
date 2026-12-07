@@ -119,3 +119,12 @@ Colors: `red, blue, yellow, green, teal, grey, white, black, ink, hungary, czech
   `booths` `{n, w, y, catch, catch_at, at}`. Backgrounds `cemetery`, `cornfield`. fx `rain`.
 - Characters: `police_eu`, `widow`, `mechanic`, `mechanic_b` (generic, no real-person likeness).
 - Music moods `ragtime` (stride piano, playful) and `silent_dark` (minor, piano + drone).
+
+### Mughal moonlight elements (video 012, `studio/mughal.py`)
+- Top-level `"style": "mughal_moon"`: moonlit split tone (blue shadows, gold highlights), soft vignette, thin gold frame.
+- Backgrounds `yamuna` (moonlit river, shimmer), `garden` (Mughal charbagh: channel, cypress, red wall), `fort` (red sandstone fort, arched window with a small Taj across the river, marble jali).
+- `taj`: one or a list of `{x, y, w, tone: white|black|ghost, at, until (build from bottom with scaffold), reflect: true|"dark", glow}`.
+- `bridge` `{x0, x1, y, at, until, tone, arches}`, `scroll` `{title, lines, x, y, w, size, at, until}`,
+  `stones` `{x, y, w, at, turn_at, label}` (dark stones turn white), `pool` `{x, y, w, fountains, reflect: "dark", taj_w}`.
+- fx `petals`, `gold_dust`. Characters `mughal_old`, `prince`, `traveller`, `mason`, `architect`, `archaeologist`, `guide`.
+- Music moods `raag` (tanpura + santoor + tabla), `raag_calm`, `raag_dark` (Bhairavi-like scale), `raag_epic`.
