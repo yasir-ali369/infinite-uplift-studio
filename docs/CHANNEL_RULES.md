@@ -3,8 +3,20 @@
 ## ✅ APPROVAL FIRST (owner, 2026-12-04)
 - Never start making or RE-RENDERING a video without the owner's approval. First tell him what will change and
   how long it will take (script/fixes + render time, see below), then wait for "ok/approve".
+  Exception (owner 2026-12-07): fixing mistakes found in our own post-render QA -> re-render immediately, no wait.
 - Typical times: new video = research + script + checks ~1-1.5 h, then render ~25-40 min.
   Re-render of an existing video with a few fixes = ~10-20 min fixes + ~25-40 min render.
+
+## 🔍 FULL QA AFTER EVERY RENDER, THEN FIX + RE-RENDER YOURSELF (owner, 2026-12-07, after video 012)
+- After the render, ALWAYS do the full QA before sending anything to the owner:
+  1. Read the `===== STOCK QA =====` table in the job log: every stock clip must match its SENTENCE and the MOOD
+     (012 had fireworks for a moon line, Egyptian hieroglyphs for an Agra dig, a Europe flood, a Western house).
+     Check clip page names/tags; anything off-topic, wrong region or wrong mood = FAIL.
+  2. Check preview frames, chapters/length, music level, language, visuals per line (the usual QA).
+- If QA finds a wrong clip or any mistake: fix it and START THE RE-RENDER RIGHT AWAY with the corrected version
+  (owner gave standing approval for these QA fix re-renders). Deliver only the corrected video.
+- Code helps: story `"region": "south_asia"` + `"stock_avoid": [...]` reject off-region clips, and a clip must match
+  at least half of the query's key words (studio/stock.py). The code is a filter, not a replacement for your review.
 
 ## 🎯 VISUALS MUST MATCH WHO WE TALK ABOUT (YouTube feedback on video 010, 2026-12-04)
 - No blank / green-screen / chroma clips ever (they look like a glitch and viewers leave).

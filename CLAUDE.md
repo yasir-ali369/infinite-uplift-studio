@@ -11,6 +11,7 @@ This repo makes long-form history/incident videos for the YouTube channel **Infi
   Hindi/Urdu words (see LANGUAGE RULE #1 in `docs/CHANNEL_RULES.md`).
 - The owner does not code. Do all repo work yourself; tell him only what to click or check.
 - **Approval first:** never start a new video or a re-render before the owner approves; tell him the time first.
+  Exception: mistakes found in our own post-render QA are fixed and re-rendered right away.
 - Every video's look (colours, style, animation, music) matches its era and mood; people in stock clips match
   the people in the story (South Asian stories -> South Asian visuals). See `docs/CHANNEL_RULES.md`.
 
@@ -38,6 +39,9 @@ his own topic, his rough story idea, or trending-topic research (offer 3-5 resea
    upload.txt between `===== UPLOAD NOTES` and `===== END NOTES =====`.
 8. Send the owner in chat, each in its own code block: **Titles**, **Description**
    (English, SEO, with real chapter timestamps), **Tags** (English), **Settings**. Plus the Releases link.
+8b. FULL QA before step 8 (owner rule 2026-12-07): read the `===== STOCK QA =====` table in the log; every clip must
+   match its sentence + mood + region. If anything is wrong: fix and re-render right away (standing approval),
+   deliver only the corrected video.
 9. Be honest: Claude cannot watch or hear the final video (downloads are blocked in the
    sandbox). Say what was checked (preview frames, logs) and ask the owner to review.
 

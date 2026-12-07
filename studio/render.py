@@ -381,6 +381,7 @@ def write_upload_notes(story, scenes, total, path):
 
 def main(folder):
     story = load_story(folder)
+    stock.set_story(story)
     slug = story.get("slug") or os.path.basename(os.path.normpath(folder))
     out_dir = os.path.join("output", slug)
     os.makedirs(out_dir, exist_ok=True)
@@ -397,6 +398,10 @@ def main(folder):
     print("[3/4] Video frames", flush=True)
     mp4 = os.path.join(out_dir, f"{slug}.mp4")
     render_video(story, scenes, total, wav, mp4)
+    print("===== STOCK QA (query -> clip, key words matched) =====", flush=True)
+    for q, url, hit, n in stock.QA_LOG:
+        print(f"  {hit}/{n}  {q}  ->  {url}", flush=True)
+    print("===== END STOCK QA =====", flush=True)
     print("[4/4] Thumbnail, subtitles, upload notes", flush=True)
     render_thumbnail(story, scenes, os.path.join(out_dir, "thumbnail.jpg"))
     write_srt(scenes, os.path.join(out_dir, "subtitles.srt"))

@@ -292,6 +292,8 @@ story = {
     "voice": "parler",
     "tts_speed": 1.15,
     "style": "mughal_moon",
+    "region": "south_asia",
+    "stock_avoid": ["fireworks", "egypt", "europe"],
     "music_mood": "raag_calm",
     "music_db": -18,
     "duck_db": -6,
