@@ -1,7 +1,8 @@
 {
  "slug": "011-charlie-chaplin-ki-laash-chori",
  "title": "Charlie Chaplin Ki Laash Chori",
- "voice": "hi-IN-MadhurNeural",
+ "voice": "parler",
+ "tts_speed": 1.15,
  "style": "silent_film",
  "music_mood": "silent_dark",
  "music_db": -18,

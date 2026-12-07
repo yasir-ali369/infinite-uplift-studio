@@ -28,12 +28,62 @@ async def _tts(text, voice, rate, pitch, path):
     await comm.save(path)
 
 
-def speak(text, voice, rate="+0%", pitch="+0Hz"):
+# ---- Open-source voice: AI4Bharat Indic Parler-TTS (Apache-2.0), owner's choice from 2026-12-07 ----
+# voice "parler" in story.json -> `tts_caption` describes the voice; `tts_speed` speeds it up (channel pace).
+PARLER_CAPTION = ("Rohit speaks with a deep, low-pitched, mature and confident voice, at a moderately fast pace, "
+                  "with a clear, engaging and expressive tone. The recording is very high quality, with the "
+                  "speaker's voice sounding clear and very close up, and no background noise.")
+_PARLER = {}
+
+
+def _parler_model():
+    if not _PARLER:
+        import torch
+        from parler_tts import ParlerTTSForConditionalGeneration
+        from transformers import AutoTokenizer
+        torch.set_num_threads(os.cpu_count() or 4)
+        m = ParlerTTSForConditionalGeneration.from_pretrained("ai4bharat/indic-parler-tts")
+        _PARLER.update(m=m, pt=AutoTokenizer.from_pretrained("ai4bharat/indic-parler-tts"),
+                       dt=AutoTokenizer.from_pretrained(m.config.text_encoder._name_or_path))
+    return _PARLER
+
+
+def _parler_tts(text, caption, speed, path):
+    import torch
+    import soundfile as sf
+    P = _parler_model()
+    d = P["dt"](caption, return_tensors="pt")
+    q = P["pt"](text, return_tensors="pt")
+    torch.manual_seed(7)
+    with torch.no_grad():
+        o = P["m"].generate(input_ids=d.input_ids, attention_mask=d.attention_mask,
+                            prompt_input_ids=q.input_ids, prompt_attention_mask=q.attention_mask)
+    a = o.cpu().numpy().squeeze().astype(np.float32)
+    wav = path + ".wav"
+    sf.write(wav, a, P["m"].config.sampling_rate)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-af", f"atempo={speed}", "-b:a", "192k", path], check=True)
+    os.remove(wav)
+
+
+def speak(text, voice, rate="+0%", pitch="+0Hz", caption=None, speed=1.15):
     """Synthesize one line, cached. Returns mono float32 at SR."""
     if OFFLINE:
         n = len(text.split())
         return np.zeros(int(SR * max(1.0, n / 2.4)), np.float32)
     os.makedirs(CACHE, exist_ok=True)
+    if voice == "parler":
+        cap = caption or PARLER_CAPTION
+        key = hashlib.md5(f"parler|{cap}|{speed}|{text}".encode()).hexdigest()
+        path = os.path.join(CACHE, key + ".mp3")
+        if not (os.path.exists(path) and os.path.getsize(path) > 0):
+            t0 = time.time()
+            _parler_tts(text, cap, speed, path)
+            print(f"  parler voice: {time.time() - t0:.0f}s  {text[:40]}...", flush=True)
+        a = decode(path)
+        nz = np.where(np.abs(a) > 0.01)[0]
+        if len(nz):
+            a = a[max(0, nz[0] - int(0.03 * SR)): nz[-1] + int(0.08 * SR)]
+        return level_line(a)
     key = hashlib.md5(f"{voice}|{rate}|{pitch}|{text}".encode()).hexdigest()
     path = os.path.join(CACHE, key + ".mp3")
     if not (os.path.exists(path) and os.path.getsize(path) > 0):

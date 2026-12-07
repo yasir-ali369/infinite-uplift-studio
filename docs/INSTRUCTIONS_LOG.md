@@ -96,3 +96,6 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - Owner: file size is not a problem, quality first; use as many animations as needed; visuals can change within seconds if relevant.
 - Owner asked to set up free open-source TTS in GitHub and test it on the Chaplin script vs the current voice. Added tools/voice_test.py + 'Voice test' workflow; needs HF_TOKEN secret (models are gated).
 - Voice test done: edge.mp3 + parler.mp3 on release voice-test-011-...; IndicF5 too slow on CPU (cancelled after 3 h).
+
+## 2026-12-07
+- Owner picked Parler (fluent, good accent) but wants it deeper/mature/confident. Chaplin (011) re-rendered with the Parler voice; upload pending.

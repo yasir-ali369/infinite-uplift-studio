@@ -45,7 +45,11 @@
   `voice-test-<story>`. The open-source models are gated: repo secret `HF_TOKEN` is needed. Never clone a voice we
   have no permission for (IndicF5 terms); the F5 reference clip is AI4Bharat's own example prompt.
   Results 2026-12-04 (free CPU runner, 15 lines ~2 min audio): Parler ~34 min (full video ~2 h narration);
-  IndicF5 did not finish in 3 h -> not usable without a GPU. Waiting for the owner's choice after listening.
+  IndicF5 did not finish in 3 h -> not usable without a GPU.
+- **Owner's choice (2026-12-07): Parler voice** (more fluent, better accent, fewer mistakes than Madhur), made
+  deeper, mature and confident via the caption (`PARLER_CAPTION` in studio/audio.py, override with `tts_caption`).
+  story.json: `"voice": "parler"`, `"tts_speed": 1.15`. Narration takes ~2 h on the free runner (cached in .cache/tts,
+  so re-renders of the same lines are fast); the render job timeout is 340 min.
 
 ## ⚠️ LANGUAGE RULE #1 (owner has repeated this many times, 2026-12-03)
 - Narration = **modern everyday Hindi/Urdu + English words.** Whenever an easy English word exists, USE THE ENGLISH

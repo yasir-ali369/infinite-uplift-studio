@@ -24,7 +24,7 @@ env:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 340   # open-source voice (Parler) needs ~2 h narration on the free CPU runner
     steps:
       - uses: actions/checkout@v4
         with:
@@ -47,6 +47,15 @@ jobs:
 
       - name: Install Python packages
         run: pip install -r requirements.txt
+
+      - name: Open-source voice packages (only if a story uses the parler voice)
+        run: |
+          if grep -lq '"voice": "parler"' stories/*/story.json 2>/dev/null; then
+            pip install -q "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
+            pip install -q git+https://github.com/huggingface/parler-tts.git soundfile
+            pip install -q -U "protobuf>=5.28"
+            pip install -q --force-reinstall --no-deps "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
+          fi
 
       - name: Pick stories to render
         id: pick
@@ -76,6 +85,8 @@ jobs:
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HUGGING_FACE_HUB_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           failed=""
           for s in ${{ steps.pick.outputs.list }}; do

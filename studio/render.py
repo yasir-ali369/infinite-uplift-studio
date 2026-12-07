@@ -52,7 +52,8 @@ def build_timeline(story):
         for li, line in enumerate(sc.get("lines", [])):
             print(f"  voice {si + 1}/{len(scenes)} line {li + 1}", flush=True)
             lr, lp = line_voice(line, rate, pitch)
-            a = audio.speak(line["say"], line.get("voice", voice), lr, lp)
+            spd = story.get("tts_speed", 1.15) * {"high": 1.04, "calm": 0.96}.get(line.get("energy"), 1.0)
+            a = audio.speak(line["say"], line.get("voice", voice), lr, lp, caption=story.get("tts_caption"), speed=round(spd, 3))
             d = len(a) / audio.SR
             voice_parts.append((t + lt, a))
             for c0, c1, txt in chunk_subs(line.get("sub", ""), d):
