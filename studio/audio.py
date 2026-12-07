@@ -34,6 +34,8 @@ PARLER_CAPTION = ("Rohit speaks with a deep, low-pitched, mature and confident v
                   "with a clear, engaging and expressive tone. The recording is very high quality, with the "
                   "speaker's voice sounding clear and very close up, and no background noise.")
 _PARLER = {}
+# owner 2026-12-07: "thori aur base" -> a gentle low boost (+3 dB around 110 Hz), not more
+PARLER_EQ = "bass=g=3:f=110:w=0.7"
 
 
 def _parler_model():
@@ -61,7 +63,7 @@ def _parler_tts(text, caption, speed, path):
     a = o.cpu().numpy().squeeze().astype(np.float32)
     wav = path + ".wav"
     sf.write(wav, a, P["m"].config.sampling_rate)
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-af", f"atempo={speed}", "-b:a", "192k", path], check=True)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-af", f"{PARLER_EQ},atempo={speed}", "-b:a", "192k", path], check=True)
     os.remove(wav)
 
 
@@ -73,7 +75,7 @@ def speak(text, voice, rate="+0%", pitch="+0Hz", caption=None, speed=1.15):
     os.makedirs(CACHE, exist_ok=True)
     if voice == "parler":
         cap = caption or PARLER_CAPTION
-        key = hashlib.md5(f"parler|{cap}|{speed}|{text}".encode()).hexdigest()
+        key = hashlib.md5(f"parler|{cap}|{speed}|{PARLER_EQ}|{text}".encode()).hexdigest()
         path = os.path.join(CACHE, key + ".mp3")
         if not (os.path.exists(path) and os.path.getsize(path) > 0):
             t0 = time.time()

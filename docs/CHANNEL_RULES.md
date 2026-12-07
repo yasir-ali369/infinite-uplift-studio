@@ -22,11 +22,17 @@
   space. Use as many animations/effects as the story needs; visuals may change every few seconds if that keeps
   them relevant to what is being said.
 
+## 🎙️ VOICE = PARLER FOR ALL NEW VIDEOS (owner, 2026-12-07)
+- Every new video uses `"voice": "parler"` (deep, mature, confident + a slight bass boost `PARLER_EQ`).
+  Only a little more bass than video 011, never heavy. Render with Actions -> "Render (Parler voice)".
+
 ## 🎨 LOOK MATCHES THE STORY (owner, 2026-12-04)
 - Every video's animation colours, design, layout and music must fit the story's era and mood, so viewers feel it.
   Example: Chaplin (silent-film era, dark mystery) -> whole video black & white old-film look
   (`"style": "silent_film"` in story.json: grain, flicker, dust, scratches), silent-film title cards
   (`intertitle`), film reels, old rotary phones, ragtime/stride piano music (`ragtime`, `silent_dark` moods).
+- Owner repeated again (2026-12-07): every video gets its own colour theme like Chaplin = dark black & white,
+  GTA = pink/neon. Pick the palette from the story's mood before writing scenes.
 - Owner repeated (2026-12-04): EVERY video, not just Chaplin: animation, colour combination, style and visuals
   must feel relevant to what the viewer is hearing, so they stay engaged.
 - Plan the look BEFORE writing scenes: era (1700s, 1940s, 1980s VHS, modern neon...), palette, fonts, props,
