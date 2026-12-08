@@ -105,3 +105,4 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - Owner uploaded 012 as is (4 off-topic stock clips stayed). New rule: after every render do the full QA, especially
   stock clips vs sentence and mood; if anything is wrong, fix and re-render the corrected version straight away
   (standing approval). Added stock relevance gate + region/avoid words + STOCK QA table in the render log.
+- 2026-12-08: owner picked Roopkund (013), asked for relevant visuals + animation. Built Himalaya ice set (lake, bones, DNA helix, timeline, skull fracture, pilgrims with parasols, hail/blizzard/fog), himalaya_ice look, frost music (pahadi flute + wind).

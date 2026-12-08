@@ -130,3 +130,12 @@ Colors: `red, blue, yellow, green, teal, grey, white, black, ink, hungary, czech
   `stones` `{x, y, w, at, turn_at, label}` (dark stones turn white), `pool` `{x, y, w, fountains, reflect: "dark", taj_w}`.
 - fx `petals`, `gold_dust`. Characters `mughal_old`, `prince`, `traveller`, `mason`, `architect`, `archaeologist`, `guide`.
 - Music moods `raag` (tanpura + santoor + tabla), `raag_calm`, `raag_dark` (Bhairavi-like scale), `raag_epic`.
+
+### Himalaya ice elements (video 013, `studio/himalaya.py`)
+- `"style": "himalaya_ice"`: cold blue split tone, a bit less colour, frosted corners.
+- Backgrounds `himalaya` (snow peaks; day|dusk|night|storm), `roopkund` (wide view of a small lake in a rock bowl),
+  `lakeshore` (close view from the shore; ice band `ice {"band": [0.52, 0.74]}`).
+- `bones` (one or list) `{x, y, w, n, at, seed, glow}`, `ice {at, until, band}`, `dna {x, y, h, at, groups, step}`,
+  `timeline {from, to, points:[{year,label,color}], gap}`, `skull {x, y, w, at, crack_at, label}`,
+  `procession {n, parasols, x0, y0, x1, y1}`. fx `hail`, `blizzard`, `fog`.
+- Characters `ranger`, `scientist`, `scientist_f`, `pilgrim`, `raja`, `trekker`. Music `frost`, `frost_dark`, `frost_tension`.

@@ -99,7 +99,32 @@ def mughal_moon(img, fi):
     return np.clip(f, 0, 255).astype(np.uint8)
 
 
-STYLES = {"silent_film": silent_film, "mughal_moon": mughal_moon}
+@lru_cache(maxsize=1)
+def _frost_edges():
+    """Frosted white corners (alpha map)."""
+    rng = np.random.default_rng(9)
+    small = rng.random((H // 24 + 2, W // 24 + 2)).astype(np.float32)
+    small = cv2.GaussianBlur(small, (0, 0), 1.2)
+    noise = cv2.resize(small, (W, H))
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    d = np.sqrt(((x - W / 2) / (W / 2)) ** 2 + ((y - H / 2) / (H / 2)) ** 2)
+    a = np.clip((d - 1.05) * 1.6 + (noise - 0.5) * 0.5, 0, 0.55)
+    return a[..., None]
+
+
+def himalaya_ice(img, fi):
+    """Video 013 look: cold blue split tone, slightly lower saturation, frosted corners."""
+    f = img.astype(np.float32)
+    lum = (f @ np.array([0.299, 0.587, 0.114], np.float32))[..., None]
+    f = f * 0.86 + lum * 0.14                       # a bit less colour
+    f = f + (1 - lum / 255.0) * np.array([-10, 0, 18], np.float32) + (lum / 255.0) * np.array([-4, 2, 8], np.float32)
+    f = f * _soft_vignette()
+    a = _frost_edges()
+    f = f * (1 - a) + np.array([236, 244, 252], np.float32) * a
+    return np.clip(f, 0, 255).astype(np.uint8)
+
+
+STYLES = {"silent_film": silent_film, "mughal_moon": mughal_moon, "himalaya_ice": himalaya_ice}
 
 
 def apply(img, style, fi):

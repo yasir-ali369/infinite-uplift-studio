@@ -340,6 +340,13 @@ MOODS = {
     "raag_epic": ([("D", "")] * 4, 96, ("tanpura", "santoor", "tabla", "strings")),
 }
 
+# Himalaya ice (video 013): cold pad, breathy pahadi flute on a pentatonic scale, wind; dark/tension variants
+MOODS.update({
+    "frost": ([("D", "m"), ("A#", ""), ("F", ""), ("C", "")], 72, ("pad", "flute", "wind")),
+    "frost_dark": ([("D", "m"), ("D", "m"), ("A#", ""), ("A", "")], 64, ("drone", "bells", "wind")),
+    "frost_tension": ([("E", "m"), ("F", ""), ("E", "m"), ("D#", "")], 82, ("drone", "pulse", "strings", "wind")),
+})
+
 RAAG_SCALES = {"": [0, 2, 4, 6, 7, 9, 11], "m": [0, 1, 3, 5, 7, 8, 10]}
 
 
@@ -362,6 +369,12 @@ def _tone(f, t, rng, kind):
         return _onepole(saw.astype(np.float32), 0.25) * np.exp(-t * 1.5) * 1.6
     if kind == "pluck":
         return (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 7)
+    if kind == "flute":    # breathy sine with vibrato and a soft attack
+        vib = np.sin(2 * np.pi * 5.2 * t) * 0.004 * np.clip(t * 2, 0, 1)
+        ph = 2 * np.pi * f * np.cumsum(1 + vib) / SR
+        env = np.clip(t * 6, 0, 1) * np.exp(-t * 0.9)
+        breath = rng.normal(0, 0.05, len(t))
+        return (np.sin(ph) + 0.18 * np.sin(2 * ph) + breath) * env
     if kind == "tanpura":   # buzzy long pluck, many harmonics (jawari)
         env = np.exp(-t * 0.7)
         return sum((1.0 / k) * (1 + 0.35 * np.sin(2 * np.pi * 0.6 * t * k)) * np.sin(2 * np.pi * f * k * t) for k in range(1, 9)) * env * 0.5
@@ -472,6 +485,21 @@ def mood_music(seconds, mood, seed):
         if "tick" in layers:
             for i in range(8):
                 _drum(out, b0 + i * beat / 2, "tick", 0.08)
+        if "flute" in layers:
+            penta = [0, 2, 3, 7, 9, 12, 14]
+            for i in range(4):
+                if rng.random() < 0.55:
+                    semis = penta[int(rng.integers(0, len(penta)))]
+                    _note(out, b0 + i * beat + rng.uniform(0, 0.08), beat * rng.choice([1.5, 2.5]), hz(names[idx], 5) * 2 ** (semis / 12), rng, "flute", 0.045)
+        if "wind" in layers:   # filtered noise swell
+            L = int(bar * SR)
+            st = int(b0 * SR)
+            if st < len(out):
+                nz = rng.normal(0, 1, L + 400)
+                nz = np.convolve(nz, np.ones(400) / 400, mode="same")[:L]
+                sw = 0.5 + 0.5 * np.sin(np.linspace(0, np.pi, L))
+                seg = nz * sw * 0.9
+                out[st:st + L] += seg[:max(0, min(L, len(out) - st))]
         if "tanpura" in layers:   # Pa - Sa - Sa - Sa (low)
             sa = hz(names[idx], 2)
             for i, mult in enumerate((1.5, 2.0, 2.0, 1.0)):

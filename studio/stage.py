@@ -420,6 +420,9 @@ def background_layers(kind, mood, seed=3):
         return _xmas_room(mood), []
     if kind == "palace":
         return _palace(mood), []
+    if kind in ("himalaya", "roopkund", "lakeshore"):
+        from . import himalaya
+        return {"himalaya": himalaya.himalaya_bg, "roopkund": himalaya.roopkund_bg, "lakeshore": himalaya.lakeshore_bg}[kind](mood).copy(), []
     if kind in ("yamuna", "garden", "fort"):
         from . import mughal
         return {"yamuna": mughal.yamuna_bg, "garden": mughal.garden_bg, "fort": mughal.fort_bg}[kind](mood).copy(), []
@@ -478,7 +481,7 @@ def _moon_stars(img, t, mood):
 def render_background(kind, mood, t, drift=1.0):
     sky, layers = background_layers(kind, mood)
     img = sky.copy()
-    if kind not in ("hall", "store", "exchange", "office", "gamer_room", "stage", "neon", "neon_road", "cinema", "xmas_room", "palace", "space", "yamuna", "garden", "fort"):
+    if kind not in ("hall", "store", "exchange", "office", "gamer_room", "stage", "neon", "neon_road", "cinema", "xmas_room", "palace", "space", "yamuna", "garden", "fort", "himalaya", "roopkund", "lakeshore"):
         img = img.astype(np.uint8)
         _moon_stars(img, t, mood)
         img = img.astype(np.float32)
@@ -587,6 +590,13 @@ CHAR_STYLES = {
     "architect": dict(coat=(200, 180, 140), long=True, hat="turban", turban=(170, 60, 56), beard=(60, 50, 40), belt=(120, 80, 50)),
     "archaeologist": dict(coat=(176, 156, 110), hat="fedora", hair=(40, 30, 26), glasses=True, belt=(90, 70, 50)),
     "guide": dict(coat=(60, 90, 120), hat="none", hair=(26, 22, 20), mustache=(26, 22, 20), tag=True),
+    # Roopkund story (video 013)
+    "ranger": dict(coat=(126, 118, 76), hat="fedora", mustache=(30, 24, 20), belt=(80, 56, 36), hair=(30, 24, 20)),
+    "scientist": dict(coat=(244, 244, 240), long=True, hat="none", hair=(40, 30, 26), glasses=True),
+    "scientist_f": dict(coat=(244, 244, 240), skirt=(60, 70, 90), hat="none", hair=(30, 22, 20), long_hair=True, glasses=True),
+    "pilgrim": dict(coat=(236, 226, 200), hat="pagri", mustache=(40, 30, 26), belt=(200, 120, 40)),
+    "raja": dict(coat=(150, 40, 40), long=True, hat="turban", turban=(240, 190, 80), jewel=True, mustache=(30, 24, 20), belt=(220, 180, 70), sword=True),
+    "trekker": dict(coat=(220, 80, 50), hat="cap", hair=(30, 24, 20)),
     "jeweller": dict(coat=(90, 80, 70), vest=(200, 190, 170), hat="none", hair=(120, 110, 100), glasses=True),
     # Calendar story
     "caesar": dict(coat=(240, 236, 226), long=True, hat="laurel", hair=(60, 50, 40), collar=(160, 30, 40), belt=(160, 30, 40)),
@@ -1076,6 +1086,20 @@ def render_stage(scene, t, dur):
         draw_board(img, scene["board"], t, p, dur)
     if scene.get("screen"):
         draw_screen(img, scene["screen"], t, p, dur)
+    if any(scene.get(k) for k in ("ice", "bones", "procession", "timeline", "dna", "skull")):
+        from . import himalaya as hm
+        if scene.get("ice"):
+            hm.draw_ice(img, scene["ice"], t, p, dur)
+        for bo in (scene["bones"] if isinstance(scene.get("bones"), list) else ([scene["bones"]] if scene.get("bones") else [])):
+            hm.draw_bones(img, bo, t, p, dur)
+        if scene.get("procession"):
+            hm.draw_procession(img, scene["procession"], t, p, dur)
+        if scene.get("timeline"):
+            hm.draw_timeline(img, scene["timeline"], t, p, dur)
+        if scene.get("dna"):
+            hm.draw_dna(img, scene["dna"], t, p, dur)
+        if scene.get("skull"):
+            hm.draw_skull(img, scene["skull"], t, p, dur)
     if any(scene.get(k) for k in ("taj", "bridge", "stones", "pool")):
         from . import mughal
         if scene.get("stones"):
@@ -1146,6 +1170,14 @@ def render_stage(scene, t, dur):
         fx_glitch(img, t)
     if "rain" in fx:
         fx_rain(img, t)
+    if any(k in fx for k in ("hail", "blizzard", "fog")):
+        from . import himalaya as hm
+        if "fog" in fx:
+            hm.fx_fog(img, t)
+        if "blizzard" in fx:
+            hm.fx_blizzard(img, t)
+        if "hail" in fx:
+            hm.fx_hail(img, t)
     if "petals" in fx or "gold_dust" in fx:
         from . import mughal
         if "petals" in fx:
