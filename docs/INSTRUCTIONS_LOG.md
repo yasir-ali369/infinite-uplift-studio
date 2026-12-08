@@ -106,3 +106,4 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
   stock clips vs sentence and mood; if anything is wrong, fix and re-render the corrected version straight away
   (standing approval). Added stock relevance gate + region/avoid words + STOCK QA table in the render log.
 - 2026-12-08: owner picked Roopkund (013), asked for relevant visuals + animation. Built Himalaya ice set (lake, bones, DNA helix, timeline, skull fracture, pilgrims with parasols, hail/blizzard/fog), himalaya_ice look, frost music (pahadi flute + wind).
+- 2026-12-08: first QA under the new rule on 013 found 6 wrong stock picks (revolutionary-war reenactment for WW2, umbrella art installation, typewriter desk for a 2019 scientist, Crete coast on the Southeast Asian line, generic hikers for pilgrims, path without mules). Fixed queries/animations and re-rendered right away (standing approval). Gate now matches compound words; "reenactment" clips blocked.

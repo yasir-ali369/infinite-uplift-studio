@@ -493,28 +493,36 @@
      "say": "उस वक़्त दूसरी वर्ल्ड वॉर चल रही थी। तो ब्रिटिश अफ़सर डर गए: कहीं ये जापानी सोल्जर्स तो नहीं, जो चुपके से इंडिया में घुस रहे थे?",
      "sub": "Us waqt doosri World War chal rahi thi. To British afsar dar gaye: kahin yeh Japanese soldiers to nahi, jo chupke se India mein ghus rahe the?",
      "visual": {
-      "type": "stock",
-      "query": "World War soldiers marching snow",
-      "kind": "video",
-      "look": "plain",
-      "fallback": {
-       "type": "stage",
-       "bg": "himalaya",
-       "mood": "storm",
-       "chars": [
-        {
-         "type": "officer_in",
-         "x": 0.2,
-         "action": "fear"
-        },
-        {
-         "type": "colonel",
-         "x": 0.8,
-         "action": "talk",
-         "flip": true
-        }
-       ]
-      }
+      "type": "stage",
+      "bg": "himalaya",
+      "mood": "storm",
+      "fx": [
+       "blizzard"
+      ],
+      "chars": [
+       {
+        "type": "officer_in",
+        "x": 0.2,
+        "action": "fear"
+       },
+       {
+        "type": "colonel",
+        "x": 0.8,
+        "action": "talk",
+        "flip": true
+       }
+      ],
+      "namecard": [
+       {
+        "text": "1942: WORLD WAR 2",
+        "bg": "red",
+        "x": 0.5,
+        "y": 0.16,
+        "w": 900,
+        "at": 0.05,
+        "size": 80
+       }
+      ]
      },
      "energy": "high",
      "sfx": [
@@ -716,7 +724,7 @@
      "sub": "Uttarakhand mein har 12 saal mein, Nanda Devi ki ek bari yatra nikalti hai. Nanda Devi Raj Jat.",
      "visual": {
       "type": "stock",
-      "query": "Hindu pilgrims walking mountain",
+      "query": "Kedarnath pilgrims trek",
       "kind": "video",
       "look": "plain",
       "fallback": {
@@ -792,24 +800,29 @@
      "say": "साथ में ऐसे छाते भी मिले, जैसे इस यात्रा में इस्तेमाल होते हैं। तो कहानी लगभग पूरी लग रही थी।",
      "sub": "Saath mein aise chhaate bhi mile, jaise is yatra mein istemaal hote hain. To kahani taqreeban poori lag rahi thi.",
      "visual": {
-      "type": "stock",
-      "query": "colorful umbrellas festival India",
-      "kind": "video",
-      "look": "plain",
-      "fallback": {
-       "type": "stage",
-       "bg": "lakeshore",
-       "mood": "dusk",
-       "procession": {
-        "at": 0.0,
-        "n": 9,
-        "parasols": true,
-        "y0": 0.98,
-        "y1": 0.8,
-        "x0": 0.1,
-        "x1": 0.9
+      "type": "stage",
+      "bg": "lakeshore",
+      "mood": "dusk",
+      "procession": {
+       "at": 0.0,
+       "n": 9,
+       "parasols": true,
+       "y0": 0.98,
+       "y1": 0.8,
+       "x0": 0.1,
+       "x1": 0.9
+      },
+      "namecard": [
+       {
+        "text": "CHHAATE BHI MILE",
+        "bg": "red",
+        "x": 0.5,
+        "y": 0.2,
+        "w": 800,
+        "at": 0.05,
+        "size": 80
        }
-      }
+      ]
      }
     }
    ]
@@ -986,7 +999,7 @@
      "sub": "Aur ek insaan, South East Asia ka tha.",
      "visual": {
       "type": "stock",
-      "query": "Greek island Crete coast",
+      "query": "Malaysia rainforest aerial",
       "kind": "video",
       "look": "plain",
       "fallback": {
@@ -1012,29 +1025,35 @@
      "say": "कोई भी किसी का रिश्तेदार नहीं था। और दोनों बड़े ग्रुप्स का खाना भी, बिल्कुल अलग था।",
      "sub": "Koi bhi kisi ka rishtedaar nahi tha. Aur dono bade groups ka khana bhi, bilkul alag tha.",
      "visual": {
-      "type": "stage",
-      "bg": "himalaya",
-      "mood": "night",
-      "namecard": [
-       {
-        "text": "KOI RISHTEDAAR NAHI",
-        "bg": "grey",
-        "x": 0.5,
-        "y": 0.35,
-        "w": 980,
-        "at": 0.05,
-        "size": 80
-       },
-       {
-        "text": "KHANA BHI ALAG",
-        "bg": "blue",
-        "x": 0.5,
-        "y": 0.62,
-        "w": 760,
-        "at": 0.45,
-        "size": 80
-       }
-      ]
+      "type": "stock",
+      "query": "Indian food thali",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "himalaya",
+       "mood": "night",
+       "namecard": [
+        {
+         "text": "KOI RISHTEDAAR NAHI",
+         "bg": "grey",
+         "x": 0.5,
+         "y": 0.35,
+         "w": 980,
+         "at": 0.05,
+         "size": 80
+        },
+        {
+         "text": "KHANA BHI ALAG",
+         "bg": "blue",
+         "x": 0.5,
+         "y": 0.62,
+         "w": 760,
+         "at": 0.45,
+         "size": 80
+        }
+       ]
+      }
      }
     }
    ]
@@ -1242,7 +1261,7 @@
      "sub": "Study ke ek scientist, Niraj Rai ne saaf kaha: hum yeh nahi bata paaye, ke woh yahan kyun aaye the.",
      "visual": {
       "type": "stock",
-      "query": "old research papers desk",
+      "query": "scientist reading research paper",
       "kind": "video",
       "look": "plain",
       "fallback": {
@@ -1383,7 +1402,7 @@
      "sub": "Chamoli ke district magistrate ne to yahan tak report kiya, ke log khachchar par laad kar skeletons le ja rahe the.",
      "visual": {
       "type": "stock",
-      "query": "mules mountain path",
+      "query": "mules carrying load mountain",
       "kind": "video",
       "look": "plain",
       "fallback": {

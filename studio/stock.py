@@ -47,6 +47,7 @@ BLOCKED_WORDS = (
     "adidas", "apple logo", "iphone", "macbook", "samsung", "starbucks", "mcdonald", "burger king", "kfc",
     "youtube", "instagram", "facebook", "whatsapp", "tiktok", "twitter", "google", "logo", "brand", "trademark",
     "hanukkah", "menorah", "barbie", "lego", "ferrari", "lamborghini", "tesla", "bmw", "mercedes",
+    "reenactment", "revolutionary war", "civil war reenact",
     "green screen", "greenscreen", "chroma", "blue screen", "bluescreen", "mock up", "mockup", "blank screen",
 )
 
@@ -119,7 +120,12 @@ def _relevant(query, *texts):
     keys = [w for w in _words(query) if len(w) >= 3 and w not in STOP]
     if not keys:
         return True, 0, 0, ""
-    hit = sum(1 for w in keys if _stem(w) in pw)
+    flat = page.lower().replace("-", "").replace(" ", "")
+
+    def match(w):   # stem match, or compound words: "hailstorm" vs "hail-storm", "trekkers" vs "trekking"
+        return _stem(w) in pw or w in flat or (len(w) >= 6 and w[:5] in flat)
+
+    hit = sum(1 for w in keys if match(w))
     need = max(1, (len(keys) + 1) // 2)
     if hit < need:
         return False, hit, len(keys), f"only {hit}/{len(keys)} key words match"

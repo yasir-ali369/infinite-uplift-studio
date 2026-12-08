@@ -112,7 +112,8 @@ scenes.append({
              chars=[{"type": "ranger", "x": 0.12, "action": "shock"}]), energy="high", text="HAR TARAF HADDIYAN", sfx=["boom"]),
         L("उस वक़्त दूसरी वर्ल्ड वॉर चल रही थी। तो ब्रिटिश अफ़सर डर गए: कहीं ये जापानी सोल्जर्स तो नहीं, जो चुपके से इंडिया में घुस रहे थे?",
           "Us waqt doosri World War chal rahi thi. To British afsar dar gaye: kahin yeh Japanese soldiers to nahi, jo chupke se India mein ghus rahe the?",
-          stock("World War soldiers marching snow", st("himalaya", "storm", chars=[{"type": "officer_in", "x": 0.2, "action": "fear"}, {"type": "colonel", "x": 0.8, "action": "talk", "flip": True}])),
+          st("himalaya", "storm", fx=["blizzard"], chars=[{"type": "officer_in", "x": 0.2, "action": "fear"}, {"type": "colonel", "x": 0.8, "action": "talk", "flip": True}],
+             namecard=[card("1942: WORLD WAR 2", y=0.16, w=900, size=80, bg="red")]),
           energy="high", sfx=["thud"]),
         L("लेकिन इन्वेस्टिगेशन हुई, तो पता चला कि ये हड्डियाँ, उस वॉर से बहुत, बहुत ज़्यादा पुरानी हैं।",
           "Lekin investigation hui, to pata chala ke yeh haddiyan, us war se bohat, bohat zyada purani hain.",
@@ -145,7 +146,7 @@ scenes.append({
              namecard=[card("RAJA JASDHAVAL", x=0.5, y=0.14, w=760, size=80, sub="Local kahani", bg="red")])),
         L("उत्तराखंड में हर बारह साल में, नंदा देवी की एक बड़ी यात्रा निकलती है। नंदा देवी राज जात।",
           "Uttarakhand mein har 12 saal mein, Nanda Devi ki ek bari yatra nikalti hai. Nanda Devi Raj Jat.",
-          stock("Hindu pilgrims walking mountain", st("himalaya", "dusk", procession={"at": 0.0, "n": 18, "parasols": True, "y0": 0.98, "y1": 0.8, "x0": 0.0, "x1": 1.0})),
+          stock("Kedarnath pilgrims trek", st("himalaya", "dusk", procession={"at": 0.0, "n": 18, "parasols": True, "y0": 0.98, "y1": 0.8, "x0": 0.0, "x1": 1.0})),
           text="HAR 12 SAAL", sfx=["bell"]),
         L("एक पुराने फ़ोक सॉन्ग में आता है, कि एक यात्रा में, लोगों ने इस सेक्रेड जगह के रूल्स तोड़े। और गुस्से में देवी ने आसमान से, लोहे के गोले बरसाए।",
           "Ek purane folk song mein aata hai, ke ek yatra mein, logon ne is sacred jagah ke rules tode. Aur gusse mein devi ne aasmaan se, lohe ke gole barsaye.",
@@ -156,7 +157,8 @@ scenes.append({
           energy="high", punch=["zoom"], sfx=["glass"]),
         L("साथ में ऐसे छाते भी मिले, जैसे इस यात्रा में इस्तेमाल होते हैं। तो कहानी लगभग पूरी लग रही थी।",
           "Saath mein aise chhaate bhi mile, jaise is yatra mein istemaal hote hain. To kahani taqreeban poori lag rahi thi.",
-          stock("colorful umbrellas festival India", st("lakeshore", "dusk", procession={"at": 0.0, "n": 9, "parasols": True, "y0": 0.98, "y1": 0.8, "x0": 0.1, "x1": 0.9}))),
+          st("lakeshore", "dusk", procession={"at": 0.0, "n": 9, "parasols": True, "y0": 0.98, "y1": 0.8, "x0": 0.1, "x1": 0.9},
+             namecard=[card("CHHAATE BHI MILE", y=0.2, w=800, size=80, bg="red")])),
     ]})
 
 # ---------------- CH4: DNA ----------------
@@ -186,10 +188,10 @@ scenes.append({
           energy="high", text="GREECE SE HIMALAYA?", sfx=["whoosh"]),
         L("और एक इंसान, साउथ ईस्ट एशिया का था।",
           "Aur ek insaan, South East Asia ka tha.",
-          stock("Greek island Crete coast", st("himalaya", "dusk", namecard=[card("1", y=0.42, w=300, size=160, sub="Southeast Asian", bg="green")]))),
+          stock("Malaysia rainforest aerial", st("himalaya", "dusk", namecard=[card("1", y=0.42, w=300, size=160, sub="Southeast Asian", bg="green")]))),
         L("कोई भी किसी का रिश्तेदार नहीं था। और दोनों बड़े ग्रुप्स का खाना भी, बिल्कुल अलग था।",
           "Koi bhi kisi ka rishtedaar nahi tha. Aur dono bade groups ka khana bhi, bilkul alag tha.",
-          st("himalaya", "night", namecard=[card("KOI RISHTEDAAR NAHI", y=0.35, w=980, size=80, bg="grey"), card("KHANA BHI ALAG", y=0.62, w=760, size=80, at=0.45, bg="blue")])),
+          stock("Indian food thali", st("himalaya", "night", namecard=[card("KOI RISHTEDAAR NAHI", y=0.35, w=980, size=80, bg="grey"), card("KHANA BHI ALAG", y=0.62, w=760, size=80, at=0.45, bg="blue")]))),
     ]})
 
 # ---------------- CH5: 1000 saal ----------------
@@ -226,7 +228,7 @@ scenes.append({
           energy="high", text="YAHAN KYA KAR RAHE THE?", sfx=["riser"]),
         L("स्टडी के एक साइंटिस्ट, नीरज राय ने साफ़ कहा: हम ये नहीं बता पाए, कि वो यहाँ क्यों आए थे।",
           "Study ke ek scientist, Niraj Rai ne saaf kaha: hum yeh nahi bata paaye, ke woh yahan kyun aaye the.",
-          stock("old research papers desk", st("himalaya", "day", namecard=[card("NIRAJ RAI", y=0.2, w=600, size=90, sub="Scientist, 2019 study")], chars=[{"type": "scientist", "x": 0.8, "action": "talk", "flip": True}]))),
+          stock("scientist reading research paper", st("himalaya", "day", namecard=[card("NIRAJ RAI", y=0.2, w=600, size=90, sub="Scientist, 2019 study")], chars=[{"type": "scientist", "x": 0.8, "action": "talk", "flip": True}]))),
         L("और स्टडी की लीड रिसर्चर, ईडन हार्नी ने भी कहा: ये बिल्कुल वो नहीं था, जिसकी हमें उम्मीद थी।",
           "Aur study ki lead researcher, Eadaoin Harney ne bhi kaha: yeh bilkul woh nahi tha, jis ki hamein umeed thi.",
           st("roopkund", "day", chars=[{"type": "scientist_f", "x": 0.18, "action": "shock"}], namecard=[card("EADAOIN HARNEY", x=0.6, y=0.18, w=760, size=80, sub="Lead researcher")])),
@@ -248,7 +250,7 @@ scenes.append({
           "Aur aaj ek nayi mushkil hai. Trekkers aur tourists, souvenir ke taur par haddiyan utha le jate hain.", sfx=["thud"]),
         L("चमोली के डिस्ट्रिक्ट मजिस्ट्रेट ने तो यहाँ तक रिपोर्ट किया, कि लोग खच्चरों पर लाद कर स्केलेटन्स ले जा रहे थे।",
           "Chamoli ke district magistrate ne to yahan tak report kiya, ke log khachchar par laad kar skeletons le ja rahe the.",
-          stock("mules mountain path", st("roopkund", "dusk", procession={"at": 0.0, "n": 8, "y0": 0.98, "y1": 0.7, "x0": 0.9, "x1": 0.3}))),
+          stock("mules carrying load mountain", st("roopkund", "dusk", procession={"at": 0.0, "n": 8, "y0": 0.98, "y1": 0.7, "x0": 0.9, "x1": 0.3}))),
         L("अगर ऐसे ही चलता रहा, तो शायद एक दिन, ये प्रूफ़ ही ग़ायब हो जाएँ, और ये राज़ हमेशा के लिए दफ़्न रह जाए।",
           "Agar aise hi chalta raha, to shayad ek din, yeh proof hi ghaayab ho jaye, aur yeh raaz hamesha ke liye dafn reh jaye.",
           stock("snow covering mountain lake", st("roopkund", "night", fx=["blizzard"], ice={"at": 0.0, "until": 0.05})), energy="calm"),
