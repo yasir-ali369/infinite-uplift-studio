@@ -124,7 +124,36 @@ def himalaya_ice(img, fi):
     return np.clip(f, 0, 255).astype(np.uint8)
 
 
-STYLES = {"silent_film": silent_film, "mughal_moon": mughal_moon, "himalaya_ice": himalaya_ice}
+@lru_cache(maxsize=1)
+def _clay_edges():
+    """Uneven baked-clay darkening at the borders + a few hairline cracks in the corners (multiply map)."""
+    rng = np.random.default_rng(14)
+    noise = cv2.resize(cv2.GaussianBlur(rng.random((H // 30 + 2, W // 30 + 2)).astype(np.float32), (0, 0), 1.4), (W, H))
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    d = np.maximum(np.abs(x - W / 2) / (W / 2), np.abs(y - H / 2) / (H / 2))
+    m = 1 - np.clip((d - 0.9) * 5 + (noise - 0.5) * 0.6, 0, 0.36)
+    for cx, cy, sx, sy in ((0, 0, 1, 1), (W, 0, -1, 1), (0, H, 1, -1), (W, H, -1, -1)):
+        for _ in range(3):
+            pts, px_, py_ = [], cx + sx * rng.uniform(0, W * 0.08), cy + sy * rng.uniform(0, H * 0.03)
+            for _ in range(6):
+                pts.append((px_, py_))
+                px_ += sx * rng.uniform(-10, 30) * W / 1920
+                py_ += sy * rng.uniform(8, 32) * W / 1920
+            cv2.polylines(m, [np.array(pts, np.int32)], False, 0.45, max(1, px(2)), cv2.LINE_AA)
+    return m[..., None]
+
+
+def indus_clay(img, fi):
+    """Video 014 look: terracotta warmth (amber highlights, brown shadows), clay-dark cracked edges.
+    Teal AI scenes keep their colour because the shift is small."""
+    f = img.astype(np.float32)
+    lum = (f @ np.array([0.299, 0.587, 0.114], np.float32))[..., None] / 255.0
+    f = f + (1 - lum) * np.array([12, 2, -4], np.float32) + lum * np.array([8, 2, -16], np.float32)
+    f = (f - 128) * 1.05 + 128
+    return np.clip(f * _soft_vignette() * _clay_edges(), 0, 255).astype(np.uint8)
+
+
+STYLES = {"indus_clay": indus_clay, "silent_film": silent_film, "mughal_moon": mughal_moon, "himalaya_ice": himalaya_ice}
 
 
 def apply(img, style, fi):

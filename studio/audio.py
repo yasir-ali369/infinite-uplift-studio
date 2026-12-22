@@ -347,6 +347,13 @@ MOODS.update({
     "frost_tension": ([("E", "m"), ("F", ""), ("E", "m"), ("D#", "")], 82, ("drone", "pulse", "strings", "wind")),
 })
 
+# Indus clay (video 014): earthy flute + tanpura + soft hand drum; dark cave version; AI version with a digital pulse
+MOODS.update({
+    "indus": ([("D", "m"), ("C", ""), ("A#", ""), ("C", "")], 78, ("tanpura", "flute", "tabla")),
+    "indus_dark": ([("D", "m"), ("D", "m"), ("D#", ""), ("D", "m")], 66, ("tanpura", "flute", "drone", "bells")),
+    "indus_ai": ([("D", "m"), ("A#", ""), ("C", ""), ("D", "m")], 100, ("bass", "arp", "drone", "tick")),
+})
+
 RAAG_SCALES = {"": [0, 2, 4, 6, 7, 9, 11], "m": [0, 1, 3, 5, 7, 8, 10]}
 
 

@@ -139,3 +139,17 @@ Colors: `red, blue, yellow, green, teal, grey, white, black, ink, hungary, czech
   `timeline {from, to, points:[{year,label,color}], gap}`, `skull {x, y, w, at, crack_at, label}`,
   `procession {n, parasols, x0, y0, x1, y1}`. fx `hail`, `blizzard`, `fog`.
 - Characters `ranger`, `scientist`, `scientist_f`, `pilgrim`, `raja`, `trekker`. Music `frost`, `frost_dark`, `frost_tension`.
+
+### Indus clay + AI elements (video 014, `studio/indus.py`)
+- `"style": "indus_clay"`: terracotta warmth, baked-clay dark edges with small cracks.
+- Backgrounds `mohenjo` (brick ruins + mound), `indus_city` (living city street), `greatbath`, `dig` (trench with soil layers),
+  `clay_desk` (lamp-lit table for close-ups), `ai_lab` (teal grid room; mood `dusk` = red warning look).
+- `seal` (one or list) `{x, y, w, at, signs, tone: stone|clay|scan, scan, glow}`, `signs` (one or list) `{names, x, y, size, gap, at, step, color, q, rtl, box}`
+  (names: fish jar man three two wheel comb arrow diamond leaf trident bearer hill crab gate), `signboard {y, w, step}`,
+  `rosetta {x, y, w, labels}`, `loco {at, until, y}` (steam train on bricks), `rollseal {at, until}`, `signcloud {n}`. fx `dust`.
+- Characters `indus_m`, `indus_f`, `indus_trader`, `akkadian`, `coder`, `professor`. Music `indus`, `indus_dark`, `indus_ai`.
+- Pop `text` sits near y 0.2: keep seals/signboards below y 0.3 on lines that have pop text.
+
+### Check stock clips BEFORE the long render
+Actions -> "Stock preview" (story folder): picks the same clips as the render in ~2 min and prints a contact sheet (base64) in the log.
+Look at every clip, fix the queries, then start "Render (Parler voice)".

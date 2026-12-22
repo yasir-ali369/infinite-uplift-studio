@@ -21,7 +21,7 @@ def signature(v):
         return ("stock", v.get("query", "").lower().strip())
     if t == "stage":
         keys = []
-        for k in ("board", "screen", "chase", "crowd", "studios", "transfer", "namecard", "book", "sleigh", "items", "gem", "calendar", "globe", "orbit", "sunpath", "dayclock", "openbook", "tv", "tapes", "reel", "coffin", "rotary", "booths", "intertitle", "taj", "bridge", "scroll", "stones", "pool", "ice", "bones", "procession", "timeline", "dna", "skull"):
+        for k in ("board", "screen", "chase", "crowd", "studios", "transfer", "namecard", "book", "sleigh", "items", "gem", "calendar", "globe", "orbit", "sunpath", "dayclock", "openbook", "tv", "tapes", "reel", "coffin", "rotary", "booths", "intertitle", "taj", "bridge", "scroll", "stones", "pool", "ice", "bones", "procession", "timeline", "dna", "skull", "seal", "signs", "signboard", "rosetta", "loco", "rollseal", "signcloud"):
             if v.get(k):
                 keys.append(k + ":" + json.dumps(v[k], sort_keys=True)[:160])
         keys += sorted(f for f in v.get("fx", []) if f in ("money", "confetti", "glitch"))

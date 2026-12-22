@@ -1,0 +1,1495 @@
+{
+ "slug": "014-mohenjo-daro-ki-likhai-ka-raaz",
+ "title": "Mohenjo-daro: Woh Writing Jo Koi Nahi Parh Saka",
+ "voice": "parler",
+ "tts_speed": 1.15,
+ "style": "indus_clay",
+ "region": "south_asia",
+ "stock_avoid": [
+  "roman",
+  "greek",
+  "greece",
+  "maya",
+  "inca",
+  "castle",
+  "pompeii",
+  "angkor",
+  "halloween",
+  "bible",
+  "quran",
+  "torah",
+  "israel",
+  "graveyard",
+  "beer",
+  "wine"
+ ],
+ "music_mood": "indus",
+ "music_db": -18,
+ "duck_db": -6,
+ "subscribe_at": 0.5,
+ "thumbnail": {
+  "at": 0.5,
+  "text": "KOI NAHI PARH SAKA",
+  "tag": "$1 MILLION PRIZE",
+  "size": 200,
+  "visual": {
+   "type": "stage",
+   "bg": "clay_desk",
+   "mood": "dusk",
+   "fx": [
+    "dust"
+   ],
+   "seal": {
+    "x": 0.74,
+    "y": 0.5,
+    "w": 820,
+    "glow": true
+   }
+  }
+ },
+ "youtube": {
+  "titles": [
+   "Mohenjo-daro's Secret Writing: The $1 Million Mystery Nobody Can Read",
+   "Did AI Crack the Indus Script? Mohenjo-daro Ki Writing Ka Raaz",
+   "Mohenjo-daro Ki Woh Writing Jo 100 Saal Mein Koi Nahi Parh Saka"
+  ],
+  "description": "The Indus script of Mohenjo-daro is more than 4,000 years old, and nobody has been able to prove what it says. There is a $1 million prize for the person who can read it. In November 2026 a data scientist claimed that AI had cracked the code. So why are experts not convinced?\n\nIn this video: the lost city of Mohenjo-daro in Sindh, Pakistan, the Harappa bricks used for a railway line, the 1922 excavation, the tiny seals with mysterious signs, why there is no Rosetta Stone for the Indus Valley Civilization, Shu-ilishu the translator of Meluhha, the giant signboard of Dholavira in Gujarat, the three big theories (Dravidian, Sanskrit, or not a language at all), and the Japanese test that challenged the AI claim.\n\nWhere experts disagree, we show you every side.\n\nDo you think AI will read the Indus script one day? Tell us in the comments and subscribe to Infinite Uplift for more unsolved mysteries.",
+  "hashtags": [
+   "#MohenjoDaro",
+   "#IndusValley",
+   "#IndusScript",
+   "#Mystery",
+   "#History"
+  ],
+  "tags": [
+   "mohenjo daro",
+   "indus script",
+   "indus valley civilization",
+   "mohenjo daro mystery",
+   "indus valley script decoded",
+   "harappa",
+   "dholavira signboard",
+   "ai indus script",
+   "undeciphered script",
+   "ancient mystery",
+   "mohenjo daro history in urdu",
+   "sindhu ghati sabhyata",
+   "harappan civilization in hindi",
+   "million dollar prize",
+   "unsolved mysteries",
+   "history in hindi",
+   "infinite uplift"
+  ]
+ },
+ "sources": [
+  "https://www.nationalgeographic.com/history/article/indus-script-ai-debate",
+  "https://greekreporter.com/2026/12/16/ai-claims-decode-ancient-indus-script/",
+  "https://www.penn.museum/sites/expedition/shu-ilishus-cylinder-seal/",
+  "https://www.harappa.com/blog/dholavira-and-its-mysterious-sign-board",
+  "https://www.nationalgeographic.com/history/article/mohenjo-daro",
+  "https://www.tribuneindia.com/news/wonder-land-discovery-of-harappa-and-mohenjodaro-100-years-ago",
+  "https://www.smithsonianmag.com/smart-news/officials-are-offering-1-million-to-anyone-who-can-decode-this-ancient-script-180985922/",
+  "https://livehistoryindia.com/story/snapshort-histories/harappa-raising-a-civilisation"
+ ],
+ "scenes": [
+  {
+   "type": "stage",
+   "bg": "clay_desk",
+   "mood": "dusk",
+   "chapter": "Intro",
+   "music": "indus_dark",
+   "tension": 0.6,
+   "fx": [
+    "dust"
+   ],
+   "seal": {
+    "x": 0.5,
+    "y": 0.54,
+    "w": 500,
+    "glow": true
+   },
+   "lines": [
+    {
+     "say": "इस छोटे से पत्थर पर कुछ लिखा है। और इसे पढ़ने का prize है, वन मिलियन डॉलर!",
+     "sub": "Is chhote se patthar par kuch likha hai. Aur ise parhne ka prize hai, 1 million dollar!",
+     "energy": "high",
+     "text": "$1 MILLION PRIZE",
+     "sfx": [
+      "riser"
+     ]
+    },
+    {
+     "say": "ये writing मोहनजोदड़ो के लोगों की है। चार हज़ार साल से ज़्यादा पुरानी। लेकिन इसमें लिखा क्या है?",
+     "sub": "Yeh writing Mohenjo-daro ke logon ki hai. 4000 saal se zyada purani. Lekin is mein likha kya hai?",
+     "visual": {
+      "type": "stage",
+      "bg": "clay_desk",
+      "mood": "night",
+      "signs": {
+       "names": [
+        "fish",
+        "jar",
+        "man",
+        "three",
+        "wheel"
+       ],
+       "size": 200,
+       "y": 0.45,
+       "box": true,
+       "color": "clay",
+       "q": true,
+       "rtl": true,
+       "step": 0.3
+      }
+     },
+     "energy": "high",
+     "punch": [
+      "zoom"
+     ],
+     "sfx": [
+      "boom"
+     ]
+    },
+    {
+     "say": "सौ साल से दुनिया के बड़े-बड़े experts कोशिश कर रहे हैं। तो फिर सब फ़ेल क्यों हो गए?",
+     "sub": "100 saal se duniya ke bade bade experts koshish kar rahe hain. To phir sab fail kyun ho gaye?",
+     "visual": {
+      "type": "stock",
+      "query": "old books library",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "office",
+       "mood": "night"
+      }
+     },
+     "energy": "high",
+     "text": "SAB FAIL!",
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "और अब एक आदमी कहता है, कि AI ने ये code तोड़ दिया। क्या ये सच है?",
+     "sub": "Aur ab ek aadmi kehta hai, ke AI ne yeh code tod diya. Kya yeh sach hai?",
+     "visual": {
+      "type": "stage",
+      "bg": "ai_lab",
+      "mood": "night",
+      "seal": {
+       "x": 0.5,
+       "y": 0.55,
+       "w": 460,
+       "tone": "scan",
+       "scan": true
+      }
+     },
+     "energy": "high",
+     "text": "AI NE CODE TOD DIYA?",
+     "sfx": [
+      "glitch"
+     ]
+    },
+    {
+     "say": "अगर हाँ, तो experts उसकी बात मान क्यों नहीं रहे?",
+     "sub": "Agar haan, to experts us ki baat maan kyun nahi rahe?",
+     "visual": {
+      "type": "stock",
+      "query": "magnifying glass old document",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "office",
+       "mood": "dusk"
+      }
+     },
+     "energy": "high",
+     "sfx": [
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MOHENJO-DARO",
+   "kicker": "WOH WRITING JO KOI NAHI PARH SAKA",
+   "sub": "Indus Script ka raaz",
+   "bg": "mohenjo",
+   "mood": "night",
+   "music": "indus",
+   "lines": [
+    {
+     "say": "चलिए, शुरू से शुरू करते हैं।",
+     "sub": "Chaliye, shuru se shuru karte hain.",
+     "energy": "high",
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "chapter": "A city ahead of its time",
+   "music": "indus",
+   "tension": 0.2,
+   "view": [
+    72,
+    26,
+    34
+   ],
+   "to": [
+    68.4,
+    27.4,
+    9
+   ],
+   "markers": [
+    {
+     "name": "Mohenjo-daro",
+     "lon": 68.14,
+     "lat": 27.33,
+     "at": 0.35,
+     "kind": "star",
+     "color": "red"
+    },
+    {
+     "name": "Karachi",
+     "lon": 67.0,
+     "lat": 24.86,
+     "at": 0.2,
+     "kind": "dot",
+     "color": "grey"
+    }
+   ],
+   "lines": [
+    {
+     "say": "ये है मोहनजोदड़ो। पाकिस्तान के सिंध में, लाड़काना के पास।",
+     "sub": "Yeh hai Mohenjo-daro. Pakistan ke Sindh mein, Larkana ke paas.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "आज यहाँ सिर्फ़ ईंटें हैं और silence। लेकिन साढ़े चार हज़ार साल पहले, ये दुनिया के सबसे बड़े शहरों में से एक था।",
+     "sub": "Aaj yahan sirf eentein hain aur silence. Lekin 4500 saal pehle, yeh duniya ke sab se bade shehron mein se ek tha.",
+     "visual": {
+      "type": "stage",
+      "bg": "mohenjo",
+      "mood": "day",
+      "fx": [
+       "dust"
+      ]
+     }
+    },
+    {
+     "say": "यहाँ लगभग चालीस हज़ार लोग रहते थे। सीधी streets थीं, और पक्की ईंटों के घर।",
+     "sub": "Yahan taqreeban 40,000 log rehte the. Seedhi streets thin, aur pakki eenton ke ghar.",
+     "visual": {
+      "type": "stage",
+      "bg": "indus_city",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "indus_m",
+        "x": 0.3,
+        "y": 0.9,
+        "action": "talk"
+       },
+       {
+        "type": "indus_f",
+        "x": 0.44,
+        "y": 0.88,
+        "action": "talk",
+        "flip": true
+       },
+       {
+        "type": "indus_trader",
+        "x": 0.9,
+        "y": 0.93,
+        "action": "march",
+        "x2": 0.62
+       }
+      ]
+     },
+     "text": "40,000 LOG",
+     "sfx": [
+      "crowd"
+     ]
+    },
+    {
+     "say": "गंदे पानी के लिए ढकी हुई drains थीं। वो भी तब, जब दुनिया के ज़्यादातर लोग छोटे गाँवों में रहते थे।",
+     "sub": "Gande paani ke liye dhaki hui drains thin. Woh bhi tab, jab duniya ke zyada tar log chhote gaon mein rehte the.",
+     "visual": {
+      "type": "stock",
+      "query": "water flowing stone channel",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "indus_city",
+       "mood": "dusk"
+      }
+     }
+    },
+    {
+     "say": "और एक बहुत बड़ा bath था, जिसकी ईंटों से पानी लीक तक नहीं होता था।",
+     "sub": "Aur ek bohat bara bath tha, jis ki eenton se paani leak tak nahi hota tha.",
+     "visual": {
+      "type": "stage",
+      "bg": "greatbath",
+      "mood": "day",
+      "namecard": {
+       "text": "THE GREAT BATH",
+       "bg": "#9c4a2c",
+       "x": 0.5,
+       "y": 0.12,
+       "w": 760,
+       "at": 0.05,
+       "size": 80
+      }
+     },
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "लेकिन एक अजीब बात है। यहाँ किसी राजा का palace नहीं मिला। कोई बड़ा राजा, कोई नाम, कुछ भी नहीं।",
+     "sub": "Lekin ek ajeeb baat hai. Yahan kisi raja ka palace nahi mila. Koi bara raja, koi naam, kuch bhi nahi.",
+     "visual": {
+      "type": "stage",
+      "bg": "indus_city",
+      "mood": "night",
+      "namecard": [
+       {
+        "text": "RAJA KA PALACE?",
+        "bg": "#9c4a2c",
+        "x": 0.5,
+        "y": 0.2,
+        "w": 900,
+        "at": 0.05,
+        "size": 90,
+        "strike": true,
+        "strike_at": 0.45
+       }
+      ]
+     },
+     "energy": "high",
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "यहाँ तक कि मोहनजोदड़ो भी इसका असली नाम नहीं है। सिंधी में इसका मतलब है, मरे हुए लोगों का mound। असली नाम? हमें पता ही नहीं!",
+     "sub": "Yahan tak ke Mohenjo-daro bhi is ka asli naam nahi hai. Sindhi mein is ka matlab hai, mare hue logon ka mound. Asli naam? Humein pata hi nahi!",
+     "visual": {
+      "type": "stock",
+      "query": "desert sunset landscape",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "mohenjo",
+       "mood": "dusk"
+      }
+     },
+     "energy": "high",
+     "text": "ASLI NAAM: ???",
+     "sfx": [
+      "bell"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "field",
+   "mood": "dusk",
+   "chapter": "Bricks used for a railway",
+   "music": "indus_dark",
+   "tension": 0.4,
+   "loco": {
+    "at": 0.0,
+    "until": 1.0,
+    "y": 0.78
+   },
+   "lines": [
+    {
+     "say": "अब सुनिए एक sad बात। अठारह सौ पचास के आसपास, अंग्रेज़ लाहौर से मुल्तान तक railway line बना रहे थे।",
+     "sub": "Ab suniye ek sad baat. 1850s ke aaspaas, angrez Lahore se Multan tak railway line bana rahe the.",
+     "sfx": [
+      "engine"
+     ]
+    },
+    {
+     "say": "उन्हें पास में बहुत सारी पुरानी ईंटें मिल गईं। और उन्होंने उठा कर track के नीचे बिछा दीं। वो ईंटें हड़प्पा की थीं!",
+     "sub": "Unhein paas mein bohat saari purani eentein mil gayin. Aur unhon ne utha kar track ke neeche bichha din. Woh eentein Harappa ki thin!",
+     "visual": {
+      "type": "stock",
+      "query": "steam train railway",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "field",
+       "mood": "day"
+      }
+     },
+     "energy": "high",
+     "text": "HARAPPA KI EENTEIN!",
+     "sfx": [
+      "glass"
+     ]
+    },
+    {
+     "say": "फिर उन्नीस सौ बाईस में, archaeologist राखालदास बनर्जी ने मोहनजोदड़ो में digging शुरू की।",
+     "sub": "Phir 1922 mein, archaeologist Rakhaldas Banerji ne Mohenjo-daro mein digging shuru ki.",
+     "visual": {
+      "type": "stage",
+      "bg": "dig",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "archaeologist",
+        "x": 0.36,
+        "y": 0.92,
+        "action": "dig"
+       },
+       {
+        "type": "mason",
+        "x": 0.6,
+        "y": 0.94,
+        "action": "dig",
+        "flip": true
+       }
+      ],
+      "namecard": {
+       "text": "R. D. BANERJI",
+       "bg": "#9c4a2c",
+       "x": 0.5,
+       "y": 0.13,
+       "w": 680,
+       "at": 0.05,
+       "size": 80,
+       "sub": "1922"
+      }
+     }
+    },
+    {
+     "say": "और मिट्टी के नीचे से, एक पूरा शहर निकल आया।",
+     "sub": "Aur mitti ke neeche se, ek poora sheher nikal aaya.",
+     "visual": {
+      "type": "stock",
+      "query": "archaeology excavation brush",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "dig",
+       "mood": "dusk"
+      }
+     },
+     "sfx": [
+      "riser"
+     ]
+    },
+    {
+     "say": "सितंबर उन्नीस सौ चौबीस में, जॉन मार्शल ने लंदन के एक newspaper में ये news दी। और हमारी history एक ही दिन में हज़ारों साल पीछे चली गई।",
+     "sub": "September 1924 mein, John Marshall ne London ke ek newspaper mein yeh news di. Aur hamari history ek hi din mein hazaaron saal peeche chali gayi.",
+     "visual": {
+      "type": "stock",
+      "query": "old newspaper",
+      "kind": "image",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "office",
+       "mood": "dusk"
+      }
+     },
+     "energy": "high",
+     "text": "SEPTEMBER 1924",
+     "sfx": [
+      "camera"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "dig",
+   "mood": "dusk",
+   "chapter": "The tiny seals",
+   "music": "indus",
+   "tension": 0.3,
+   "seal": [
+    {
+     "x": 0.3,
+     "y": 0.52,
+     "w": 330,
+     "at": 0.05,
+     "signs": [
+      "arrow",
+      "fish",
+      "jar"
+     ]
+    },
+    {
+     "x": 0.52,
+     "y": 0.56,
+     "w": 300,
+     "at": 0.3,
+     "signs": [
+      "comb",
+      "two",
+      "man",
+      "jar"
+     ]
+    },
+    {
+     "x": 0.72,
+     "y": 0.5,
+     "w": 320,
+     "at": 0.55,
+     "signs": [
+      "diamond",
+      "bearer",
+      "wheel"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "say": "इसी मिट्टी से निकलीं, छोटी-छोटी seals। ज़्यादातर बस एक डाक टिकट जितनी।",
+     "sub": "Isi mitti se niklin, chhoti chhoti seals. Zyada tar bas ek daak ticket jitni.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "इन पर एक animal बना होता है। और ऊपर, कुछ signs की एक line।",
+     "sub": "In par ek animal bana hota hai. Aur oopar, kuch signs ki ek line.",
+     "visual": {
+      "type": "stage",
+      "bg": "mohenjo",
+      "mood": "dusk",
+      "seal": {
+       "x": 0.5,
+       "y": 0.47,
+       "w": 680,
+       "signs": [
+        "trident",
+        "fish",
+        "three",
+        "jar"
+       ]
+      }
+     }
+    },
+    {
+     "say": "Traders शायद इन्हें गीली clay पर दबाते थे। जैसे आज किसी parcel पर stamp लगता है।",
+     "sub": "Traders shayad inhein geeli clay par dabaate the. Jaise aaj kisi parcel par stamp lagta hai.",
+     "visual": {
+      "type": "stock",
+      "query": "hands clay pottery",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "indus_city",
+       "mood": "day",
+       "chars": [
+        {
+         "type": "indus_trader",
+         "x": 0.5,
+         "action": "talk"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "say": "अब तक ऐसी लगभग चार हज़ार चीज़ें मिल चुकी हैं, जिन पर ये signs हैं।",
+     "sub": "Ab tak aisi taqreeban 4000 cheezein mil chuki hain, jin par yeh signs hain.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "~4,000",
+        "small": "Cheezein jin par yeh signs hain",
+        "color": "yellow"
+       }
+      ]
+     },
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "और total signs कितने हैं? इस पर भी experts एक नहीं। कोई चार सौ के आसपास कहता है, और कोई सात सौ तक।",
+     "sub": "Aur total signs kitne hain? Is par bhi experts ek nahi. Koi 400 ke aaspaas kehta hai, aur koi 700 tak.",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "~400",
+        "small": "Kuch experts",
+        "color": "white"
+       },
+       {
+        "big": "700 TAK",
+        "small": "Kuch aur experts",
+        "color": "yellow"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "hall",
+   "mood": "night",
+   "chapter": "Why nobody can read it",
+   "music": "indus_dark",
+   "tension": 0.5,
+   "rosetta": {
+    "x": 0.32,
+    "y": 0.47,
+    "w": 560,
+    "labels": [
+     "PICTURE WRITING",
+     "ROZ KI WRITING",
+     "GREEK"
+    ]
+   },
+   "lines": [
+    {
+     "say": "तो problem क्या है? देखिए, इजिप्ट की picture writing भी कोई नहीं पढ़ सकता था। फिर एक पत्थर मिला, रोज़ेटा स्टोन। उस पर एक ही message, तीन तरह की writing में लिखा था।",
+     "sub": "To problem kya hai? Dekhiye, Egypt ki picture writing bhi koi nahi parh sakta tha. Phir ek patthar mila, Rosetta Stone. Us par ek hi message, teen tarah ki writing mein likha tha.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "उनमें से एक, Greek, लोग पढ़ सकते थे। बस, lock खुल गया।",
+     "sub": "Un mein se ek, Greek, log parh sakte the. Bas, lock khul gaya.",
+     "visual": {
+      "type": "stock",
+      "query": "key opening lock",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "hall",
+       "mood": "dusk"
+      }
+     },
+     "text": "LOCK KHUL GAYA",
+     "sfx": [
+      "click"
+     ]
+    },
+    {
+     "say": "लेकिन मोहनजोदड़ो का कोई रोज़ेटा स्टोन, आज तक नहीं मिला।",
+     "sub": "Lekin Mohenjo-daro ka koi Rosetta Stone, aaj tak nahi mila.",
+     "visual": {
+      "type": "stage",
+      "bg": "mohenjo",
+      "mood": "night",
+      "namecard": {
+       "text": "ROSETTA STONE: NAHI MILA",
+       "bg": "#9c4a2c",
+       "x": 0.5,
+       "y": 0.2,
+       "w": 1300,
+       "at": 0.05,
+       "size": 90
+      }
+     },
+     "energy": "high",
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "say": "दूसरी problem। ये messages बहुत छोटे हैं। Average, सिर्फ़ पाँच signs। अब पाँच signs से कोई पूरी language कैसे समझे?",
+     "sub": "Doosri problem. Yeh messages bohat chhote hain. Average, sirf 5 signs. Ab 5 signs se koi poori language kaise samjhe?",
+     "visual": {
+      "type": "stage",
+      "bg": "dig",
+      "mood": "night",
+      "signs": {
+       "names": [
+        "bearer",
+        "comb",
+        "fish",
+        "arrow",
+        "jar"
+       ],
+       "size": 210,
+       "y": 0.42,
+       "color": "gold",
+       "step": 0.45,
+       "rtl": true
+      }
+     },
+     "energy": "high",
+     "text": "SIRF 5 SIGNS",
+     "sfx": [
+      "tick"
+     ]
+    },
+    {
+     "say": "और तीसरी, सबसे बड़ी problem। हमें ये भी नहीं पता, कि वो लोग बोलते कौन सी language थे।",
+     "sub": "Aur teesri, sab se bari problem. Humein yeh bhi nahi pata, ke woh log bolte kaun si language the.",
+     "visual": {
+      "type": "stock",
+      "query": "people silhouettes sunset",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "indus_city",
+       "mood": "dusk",
+       "chars": [
+        {
+         "type": "indus_m",
+         "x": 0.4,
+         "action": "talk"
+        },
+        {
+         "type": "indus_f",
+         "x": 0.6,
+         "action": "talk",
+         "flip": true
+        }
+       ]
+      }
+     },
+     "sfx": [
+      "bell"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "chapter": "The man who knew their language",
+   "music": "indus",
+   "tension": 0.4,
+   "view": [
+    57,
+    29,
+    44
+   ],
+   "to": [
+    57,
+    29,
+    38
+   ],
+   "markers": [
+    {
+     "name": "Mesopotamia",
+     "lon": 44.4,
+     "lat": 32.5,
+     "at": 0.15,
+     "kind": "star",
+     "color": "blue"
+    },
+    {
+     "name": "Mohenjo-daro",
+     "lon": 68.14,
+     "lat": 27.33,
+     "at": 0.05,
+     "kind": "star",
+     "color": "red"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      68.14,
+      27.33
+     ],
+     "to": [
+      44.4,
+      32.5
+     ],
+     "at": 0.3,
+     "dur": 0.5,
+     "color": "red",
+     "bend": -0.25
+    }
+   ],
+   "lines": [
+    {
+     "say": "लेकिन रुकिए। एक आदमी था, जो ये language जानता था! वो मेसोपोटामिया में रहता था, यानी आज के इराक़ की तरफ़।",
+     "sub": "Lekin rukiye. Ek aadmi tha, jo yeh language jaanta tha! Woh Mesopotamia mein rehta tha, yani aaj ke Iraq ki taraf.",
+     "energy": "high",
+     "text": "EK AADMI JAANTA THA!",
+     "sfx": [
+      "riser"
+     ]
+    },
+    {
+     "say": "उसका नाम था शू-इलिशू। और उसकी अपनी seal पर, उसकी job लिखी है: मेलुहा की language का translator।",
+     "sub": "Us ka naam tha Shu-ilishu. Aur us ki apni seal par, us ki job likhi hai: Meluhha ki language ka translator.",
+     "visual": {
+      "type": "stage",
+      "bg": "clay_desk",
+      "mood": "dusk",
+      "rollseal": {
+       "at": 0.0,
+       "until": 0.7
+      },
+      "namecard": {
+       "text": "SHU-ILISHU",
+       "bg": "#9c4a2c",
+       "x": 0.5,
+       "y": 0.15,
+       "w": 640,
+       "at": 0.05,
+       "size": 84,
+       "sub": "Translator, ~2000 BC"
+      }
+     },
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "say": "और ज़्यादातर experts मानते हैं, कि मेलुहा यही Indus वाला area था।",
+     "sub": "Aur zyada tar experts maante hain, ke Meluhha yahi Indus wala area tha.",
+     "visual": {
+      "type": "stock",
+      "query": "river aerial Pakistan",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "mohenjo",
+       "mood": "day",
+       "namecard": {
+        "text": "MELUHHA = INDUS?",
+        "bg": "#9c4a2c",
+        "x": 0.5,
+        "y": 0.2,
+        "w": 900,
+        "at": 0.05,
+        "size": 90
+       }
+      }
+     }
+    },
+    {
+     "say": "यानी हो सकता है, कि इराक़ की रेत के नीचे कहीं, हमारा रोज़ेटा स्टोन आज भी पड़ा हो। बस अभी तक मिला नहीं।",
+     "sub": "Yani ho sakta hai, ke Iraq ki ret ke neeche kahin, hamara Rosetta Stone aaj bhi para ho. Bas abhi tak mila nahi.",
+     "visual": {
+      "type": "stock",
+      "query": "sand dunes wind",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "dig",
+       "mood": "dusk",
+       "fx": [
+        "dust"
+       ]
+      }
+     },
+     "energy": "calm",
+     "sfx": [
+      "bell"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "indus_city",
+   "mood": "dusk",
+   "chapter": "A 4,000-year-old signboard",
+   "music": "indus",
+   "tension": 0.3,
+   "signboard": {
+    "y": 0.44,
+    "w": 1700,
+    "step": 0.3
+   },
+   "lines": [
+    {
+     "say": "इंडिया के गुजरात में, धोलावीरा शहर के gate के पास, एक और कमाल की चीज़ मिली। लगभग तीन मीटर लंबा signboard!",
+     "sub": "India ke Gujarat mein, Dholavira sheher ke gate ke paas, ek aur kamaal ki cheez mili. Taqreeban 3 meter lamba signboard!",
+     "energy": "high",
+     "text": "3 METER KA SIGNBOARD",
+     "sfx": [
+      "riser"
+     ]
+    },
+    {
+     "say": "Wood का board तो मिट्टी में ख़त्म हो गया। लेकिन दस बड़े white signs, वहीं के वहीं पड़े रहे।",
+     "sub": "Wood ka board to mitti mein khatam ho gaya. Lekin 10 bade white signs, wahin ke wahin pade rahe.",
+     "visual": {
+      "type": "stage",
+      "bg": "dig",
+      "mood": "day",
+      "signs": {
+       "names": [
+        "wheel",
+        "arrow",
+        "jar",
+        "wheel",
+        "leaf",
+        "diamond",
+        "wheel",
+        "gate",
+        "trident",
+        "wheel"
+       ],
+       "size": 130,
+       "gap": 26,
+       "y": 0.62,
+       "step": 0.12,
+       "color": "white"
+      }
+     },
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "क्या लिखा था उस पर? शहर का नाम? Welcome? या कोई warning? कोई नहीं जानता।",
+     "sub": "Kya likha tha us par? Sheher ka naam? Welcome? Ya koi warning? Koi nahi jaanta.",
+     "visual": {
+      "type": "stage",
+      "bg": "mohenjo",
+      "mood": "dusk",
+      "namecard": [
+       {
+        "text": "SHEHER KA NAAM?",
+        "bg": "#9c4a2c",
+        "x": 0.3,
+        "y": 0.22,
+        "w": 640,
+        "at": 0.05,
+        "size": 70
+       },
+       {
+        "text": "WELCOME?",
+        "bg": "teal",
+        "x": 0.7,
+        "y": 0.36,
+        "w": 520,
+        "at": 0.3,
+        "size": 76
+       },
+       {
+        "text": "WARNING?",
+        "bg": "red",
+        "x": 0.42,
+        "y": 0.56,
+        "w": 520,
+        "at": 0.5,
+        "size": 76
+       }
+      ]
+     },
+     "energy": "high",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "office",
+   "mood": "dusk",
+   "chapter": "Three theories",
+   "music": "indus_dark",
+   "tension": 0.4,
+   "chars": [
+    {
+     "type": "professor",
+     "x": 0.2,
+     "y": 0.92,
+     "action": "talk"
+    }
+   ],
+   "namecard": [
+    {
+     "text": "1. TAMIL JAISI",
+     "bg": "teal",
+     "x": 0.62,
+     "y": 0.2,
+     "w": 820,
+     "at": 0.1,
+     "size": 80,
+     "sub": "Dravidian family"
+    },
+    {
+     "text": "2. SANSKRIT SE JURI",
+     "bg": "blue",
+     "x": 0.62,
+     "y": 0.52,
+     "w": 820,
+     "at": 0.6,
+     "size": 80
+    }
+   ],
+   "lines": [
+    {
+     "say": "इस पर तीन बड़ी theories हैं। कुछ experts कहते हैं, ये तमिल जैसी किसी पुरानी language में है। और कुछ कहते हैं, इसका connection संस्कृत से है।",
+     "sub": "Is par teen bari theories hain. Kuch experts kehte hain, yeh Tamil jaisi kisi purani language mein hai. Aur kuch kehte hain, is ka connection Sanskrit se hai.",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "say": "और तीसरी theory सबसे shocking है। दो हज़ार चार में तीन researchers ने कहा, कि ये language है ही नहीं! बस symbols हैं।",
+     "sub": "Aur teesri theory sab se shocking hai. 2004 mein teen researchers ne kaha, ke yeh language hai hi nahi! Bas symbols hain.",
+     "visual": {
+      "type": "stage",
+      "bg": "clay_desk",
+      "mood": "night",
+      "signs": [
+       {
+        "names": [
+         "hill",
+         "crab",
+         "gate",
+         "diamond"
+        ],
+        "size": 190,
+        "y": 0.52,
+        "color": "red",
+        "step": 0.25
+       }
+      ],
+      "namecard": {
+       "text": "3. LANGUAGE HAI HI NAHI!",
+       "bg": "red",
+       "x": 0.5,
+       "y": 0.17,
+       "w": 1200,
+       "at": 0.05,
+       "size": 86
+      }
+     },
+     "energy": "high",
+     "punch": [
+      "shake"
+     ],
+     "sfx": [
+      "glass"
+     ]
+    },
+    {
+     "say": "दूसरे experts इससे agree नहीं करते। उनके हिसाब से, signs एक ख़ास pattern में आते हैं, जैसे किसी असली language में।",
+     "sub": "Doosre experts is se agree nahi karte. Un ke hisaab se, signs ek khaas pattern mein aate hain, jaise kisi asli language mein.",
+     "visual": {
+      "type": "stock",
+      "query": "students writing notebook",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "office",
+       "mood": "day",
+       "chars": [
+        {
+         "type": "professor",
+         "x": 0.5,
+         "action": "talk"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "say": "फिर जनवरी दो हज़ार पच्चीस में, इंडिया की तमिलनाडु government ने announce किया: जो इसे पढ़ेगा, उसे मिलेंगे वन मिलियन डॉलर!",
+     "sub": "Phir January 2025 mein, India ki Tamil Nadu government ne announce kiya: jo ise parhega, use milenge 1 million dollar!",
+     "visual": {
+      "type": "stock",
+      "query": "dollar bills money",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "stage",
+       "mood": "night",
+       "fx": [
+        "money"
+       ]
+      }
+     },
+     "energy": "high",
+     "text": "$1,000,000",
+     "sfx": [
+      "cash"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stage",
+   "bg": "ai_lab",
+   "mood": "night",
+   "chapter": "Did AI crack it?",
+   "music": "indus_ai",
+   "tension": 0.6,
+   "signcloud": {
+    "n": 46,
+    "at": 0.0
+   },
+   "chars": [
+    {
+     "type": "coder",
+     "x": 0.22,
+     "y": 0.94,
+     "action": "type"
+    }
+   ],
+   "namecard": {
+    "text": "SIVA RAJ",
+    "bg": "#9c4a2c",
+    "x": 0.62,
+    "y": 0.24,
+    "w": 560,
+    "at": 0.05,
+    "size": 90,
+    "sub": "Data scientist, November 2026"
+   },
+   "lines": [
+    {
+     "say": "और फिर आया नवंबर दो हज़ार छब्बीस। Data scientist शिवा राज ने कहा, कि हमने AI की help से ये code तोड़ दिया है।",
+     "sub": "Aur phir aaya November 2026. Data scientist Siva Raj ne kaha, ke hum ne AI ki help se yeh code tod diya hai.",
+     "energy": "high",
+     "sfx": [
+      "glitch"
+     ]
+    },
+    {
+     "say": "उन्होंने Claude नाम का AI use किया, और एक सौ पचास signs के meaning दिए। उनका कहना है, कि पुरानी तमिल इन seals पर सबसे अच्छी fit होती है।",
+     "sub": "Unhon ne Claude naam ka AI use kiya, aur 150 signs ke meaning diye. Un ka kehna hai, ke purani Tamil in seals par sab se achhi fit hoti hai.",
+     "visual": {
+      "type": "stock",
+      "query": "programming code screen",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "ai_lab",
+       "mood": "night",
+       "signs": {
+        "names": [
+         "fish",
+         "jar",
+         "man"
+        ],
+        "color": "teal"
+       }
+      }
+     },
+     "text": "150 SIGNS",
+     "sfx": [
+      "type"
+     ]
+    },
+    {
+     "say": "Internet पर शोर मच गया। लेकिन फिर, एक researcher ने इसी code के साथ एक simple test किया।",
+     "sub": "Internet par shor mach gaya. Lekin phir, ek researcher ne isi code ke saath ek simple test kiya.",
+     "visual": {
+      "type": "stock",
+      "query": "typing keyboard laptop",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "office",
+       "mood": "night"
+      }
+     }
+    },
+    {
+     "say": "उसने तमिल हटाई, और Japanese डाल दी। वो language, जिसका मोहनजोदड़ो से कोई connection ही नहीं है।",
+     "sub": "Us ne Tamil hatayi, aur Japanese daal di. Woh language, jis ka Mohenjo-daro se koi connection hi nahi hai.",
+     "visual": {
+      "type": "stage",
+      "bg": "ai_lab",
+      "mood": "dusk",
+      "transfer": [
+       {
+        "text": "TAMIL",
+        "color": "teal",
+        "from": [
+         0.5,
+         0.42
+        ],
+        "to": [
+         0.17,
+         0.68
+        ],
+        "at": 0.15,
+        "until": 0.4,
+        "w": 520,
+        "size": 100
+       },
+       {
+        "text": "JAPANESE",
+        "color": "red",
+        "from": [
+         0.9,
+         0.2
+        ],
+        "to": [
+         0.5,
+         0.42
+        ],
+        "at": 0.4,
+        "until": 0.65,
+        "show": 0.38,
+        "w": 620,
+        "size": 100
+       }
+      ]
+     },
+     "sfx": [
+      "whoosh"
+     ]
+    },
+    {
+     "say": "और system ने उसे भी पढ़ लिया! दस में से चार tests में, Japanese का score तमिल से भी ज़्यादा आया!",
+     "sub": "Aur system ne use bhi parh liya! 10 mein se 4 tests mein, Japanese ka score Tamil se bhi zyada aaya!",
+     "visual": {
+      "type": "fact",
+      "items": [
+       {
+        "big": "10",
+        "small": "Tests",
+        "color": "white"
+       },
+       {
+        "big": "4",
+        "small": "Mein Japanese aage nikli!",
+        "color": "yellow"
+       }
+      ]
+     },
+     "energy": "high",
+     "punch": [
+      "shake"
+     ],
+     "sfx": [
+      "boom"
+     ]
+    },
+    {
+     "say": "इसे ऐसे समझिए। Clouds में आपको घोड़ा भी दिख सकता है, और हाथी भी। लेकिन इसका मतलब ये नहीं, कि वो सच में वहाँ हैं।",
+     "sub": "Ise aise samjhiye. Clouds mein aap ko ghora bhi dikh sakta hai, aur haathi bhi. Lekin is ka matlab yeh nahi, ke woh sach mein wahan hain.",
+     "visual": {
+      "type": "stock",
+      "query": "white clouds blue sky",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "field",
+       "mood": "day"
+      }
+     },
+     "energy": "calm"
+    },
+    {
+     "say": "Professor राजेश राव, जो ख़ुद सालों से इस script पर AI use कर रहे हैं, वो भी convince नहीं हुए। और ये study अभी तक peer review से नहीं निकली।",
+     "sub": "Professor Rajesh Rao, jo khud saalon se is script par AI use kar rahe hain, woh bhi convince nahi hue. Aur yeh study abhi tak peer review se nahi nikli.",
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "day",
+      "chars": [
+       {
+        "type": "professor",
+        "x": 0.22,
+        "y": 0.93,
+        "action": "talk"
+       }
+      ],
+      "namecard": [
+       {
+        "text": "RAJESH RAO",
+        "bg": "#9c4a2c",
+        "x": 0.62,
+        "y": 0.24,
+        "w": 640,
+        "at": 0.05,
+        "size": 86,
+        "sub": "University of Washington"
+       },
+       {
+        "text": "PEER REVIEW: ABHI NAHI",
+        "bg": "red",
+        "x": 0.62,
+        "y": 0.62,
+        "w": 860,
+        "at": 0.6,
+        "size": 70
+       }
+      ]
+     }
+    },
+    {
+     "say": "यानी आज की date में, वन मिलियन डॉलर का prize अभी भी किसी को नहीं मिला।",
+     "sub": "Yani aaj ki date mein, 1 million dollar ka prize abhi bhi kisi ko nahi mila.",
+     "visual": {
+      "type": "stock",
+      "query": "trophy winner gold",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "stage",
+       "mood": "night"
+      }
+     },
+     "energy": "high",
+     "text": "PRIZE ABHI BAAQI HAI",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stock",
+   "query": "dry river bed",
+   "kind": "video",
+   "look": "plain",
+   "fallback": {
+    "type": "stage",
+    "bg": "greatbath",
+    "mood": "night",
+    "fx": [
+     "dust"
+    ]
+   },
+   "chapter": "The city that went silent",
+   "music": "indus_dark",
+   "tension": 0.3,
+   "lines": [
+    {
+     "say": "लगभग उन्नीस सौ BC के बाद, ये शहर ख़ाली होने लगे। शायद rivers ने रास्ता बदला, शायद climate बदल गया। पक्का reason आज तक नहीं पता।",
+     "sub": "Taqreeban 1900 BC ke baad, yeh sheher khaali hone lage. Shayad rivers ne raasta badla, shayad climate badal gaya. Pakka reason aaj tak nahi pata.",
+     "energy": "calm",
+     "sfx": [
+      "bell"
+     ]
+    },
+    {
+     "say": "लोग चले गए। और उनके साथ, उनकी writing भी हमेशा के लिए चुप हो गई।",
+     "sub": "Log chale gaye. Aur un ke saath, un ki writing bhi hamesha ke liye chup ho gayi.",
+     "visual": {
+      "type": "stock",
+      "query": "dry cracked soil",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "mohenjo",
+       "mood": "dusk",
+       "fx": [
+        "dust"
+       ]
+      }
+     },
+     "energy": "calm"
+    },
+    {
+     "say": "ज़रा सोचिए। हो सकता है उन signs में किसी राजा का नाम हो, या बस किसी shop का bill। शायद बस एक नया पत्थर मिले, और हज़ारों साल पुराने लोग, फिर से बोलने लगें।",
+     "sub": "Zara sochiye. Ho sakta hai un signs mein kisi raja ka naam ho, ya bas kisi shop ka bill. Shayad bas ek naya patthar mile, aur hazaaron saal purane log, phir se bolne lagein.",
+     "visual": {
+      "type": "stage",
+      "bg": "indus_city",
+      "mood": "night",
+      "chars": [
+       {
+        "type": "indus_m",
+        "x": 0.4,
+        "y": 0.92,
+        "action": "talk"
+       },
+       {
+        "type": "indus_f",
+        "x": 0.58,
+        "y": 0.92,
+        "action": "talk",
+        "flip": true
+       }
+      ],
+      "signs": {
+       "names": [
+        "man",
+        "fish",
+        "three",
+        "jar"
+       ],
+       "y": 0.22,
+       "size": 150,
+       "color": "gold",
+       "at": 0.4
+      }
+     }
+    },
+    {
+     "say": "तो आपको क्या लगता है? क्या AI एक दिन ये code सच में तोड़ देगा? Comment में ज़रूर बताइए।",
+     "sub": "To aap ko kya lagta hai? Kya AI ek din yeh code sach mein tod dega? Comment mein zaroor bataiye.",
+     "visual": {
+      "type": "stock",
+      "query": "artificial intelligence technology",
+      "kind": "video",
+      "look": "plain",
+      "fallback": {
+       "type": "stage",
+       "bg": "ai_lab",
+       "mood": "night",
+       "signcloud": {
+        "n": 30
+       }
+      }
+     },
+     "energy": "high"
+    },
+    {
+     "say": "और ऐसी ही unsolved mysteries के लिए, इनफ़िनिट अपलिफ़्ट को सब्सक्राइब कीजिए। मिलते हैं अगली वीडियो में।",
+     "sub": "Aur aisi hi unsolved mysteries ke liye, Infinite Uplift ko subscribe kijiye. Milte hain agli video mein.",
+     "visual": {
+      "type": "stage",
+      "bg": "clay_desk",
+      "mood": "dusk",
+      "seal": {
+       "x": 0.5,
+       "y": 0.42,
+       "w": 420,
+       "glow": true,
+       "signs": [
+        "leaf",
+        "fish",
+        "two",
+        "jar"
+       ]
+      },
+      "fx": [
+       "dust"
+      ]
+     },
+     "energy": "high",
+     "subscribe": true
+    }
+   ]
+  }
+ ]
+}

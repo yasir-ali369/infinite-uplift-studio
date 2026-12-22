@@ -1,0 +1,29 @@
+name: Stock preview
+
+on:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: "Story folder name"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Pick clips
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          STORY: ${{ github.event.inputs.story }}
+        run: python tools/stock_preview.py "stories/$STORY"

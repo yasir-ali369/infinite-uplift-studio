@@ -426,6 +426,9 @@ def background_layers(kind, mood, seed=3):
     if kind in ("yamuna", "garden", "fort"):
         from . import mughal
         return {"yamuna": mughal.yamuna_bg, "garden": mughal.garden_bg, "fort": mughal.fort_bg}[kind](mood).copy(), []
+    if kind in ("mohenjo", "indus_city", "greatbath", "dig", "clay_desk", "ai_lab"):
+        from . import indus
+        return indus.BGS[kind](mood).copy(), []
     if kind == "space":
         from .sky import space_bg
         return space_bg().copy(), []
@@ -481,7 +484,8 @@ def _moon_stars(img, t, mood):
 def render_background(kind, mood, t, drift=1.0):
     sky, layers = background_layers(kind, mood)
     img = sky.copy()
-    if kind not in ("hall", "store", "exchange", "office", "gamer_room", "stage", "neon", "neon_road", "cinema", "xmas_room", "palace", "space", "yamuna", "garden", "fort", "himalaya", "roopkund", "lakeshore"):
+    if kind not in ("hall", "store", "exchange", "office", "gamer_room", "stage", "neon", "neon_road", "cinema", "xmas_room", "palace", "space", "yamuna", "garden", "fort", "himalaya", "roopkund", "lakeshore",
+                    "mohenjo", "indus_city", "greatbath", "dig", "clay_desk", "ai_lab"):
         img = img.astype(np.uint8)
         _moon_stars(img, t, mood)
         img = img.astype(np.float32)
@@ -597,6 +601,13 @@ CHAR_STYLES = {
     "pilgrim": dict(coat=(236, 226, 200), hat="pagri", mustache=(40, 30, 26), belt=(200, 120, 40)),
     "raja": dict(coat=(150, 40, 40), long=True, hat="turban", turban=(240, 190, 80), jewel=True, mustache=(30, 24, 20), belt=(220, 180, 70), sword=True),
     "trekker": dict(coat=(220, 80, 50), hat="cap", hair=(30, 24, 20)),
+    # Indus script story (video 014)
+    "indus_m": dict(coat=(238, 222, 188), long=True, hat="none", hair=(30, 22, 18), beard=(30, 22, 18), belt=(170, 80, 50)),
+    "indus_f": dict(coat=(196, 88, 54), skirt=(178, 72, 46), hair=(24, 18, 16), long_hair=True, scarf=(240, 196, 100)),
+    "indus_trader": dict(coat=(60, 104, 110), long=True, hat="pagri", beard=(30, 22, 18), belt=(220, 170, 80)),
+    "akkadian": dict(coat=(150, 96, 60), long=True, hat="none", hair=(26, 20, 18), beard=(26, 20, 18), collar=(230, 200, 140), belt=(230, 200, 140)),
+    "coder": dict(coat=(40, 54, 70), hat="none", hair=(24, 20, 18), glasses=True, beard=(24, 20, 18)),
+    "professor": dict(coat=(96, 70, 52), vest=(210, 196, 166), hat="none", hair=(150, 146, 140), glasses=True),
     "jeweller": dict(coat=(90, 80, 70), vest=(200, 190, 170), hat="none", hair=(120, 110, 100), glasses=True),
     # Calendar story
     "caesar": dict(coat=(240, 236, 226), long=True, hat="laurel", hair=(60, 50, 40), collar=(160, 30, 40), belt=(160, 30, 40)),
@@ -1110,6 +1121,9 @@ def render_stage(scene, t, dur):
             mughal.draw_bridge(img, scene["bridge"], t, p, dur)
         if scene.get("pool"):
             mughal.draw_pool(img, scene["pool"], t, p, dur)
+    if any(scene.get(k) for k in ("seal", "signs", "signboard", "rosetta", "loco", "rollseal", "signcloud")):
+        from . import indus
+        indus.draw_all(img, scene, t, p, dur)
     chars = list(scene.get("chars", []))
     if scene.get("crowd"):
         chars += _crowd(scene["crowd"])
@@ -1178,6 +1192,9 @@ def render_stage(scene, t, dur):
             hm.fx_blizzard(img, t)
         if "hail" in fx:
             hm.fx_hail(img, t)
+    if "dust" in fx:
+        from .indus import fx_dust
+        fx_dust(img, t)
     if "petals" in fx or "gold_dust" in fx:
         from . import mughal
         if "petals" in fx:
