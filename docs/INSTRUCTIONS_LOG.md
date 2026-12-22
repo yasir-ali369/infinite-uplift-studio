@@ -110,3 +110,4 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - 2026-12-22: owner asked for the next curiosity topic from the repo link; picked Mohenjo-daro / Indus script (014). Built indus_clay look, Indus set
   (seals, signs, city, dig, signboard, AI lab) and indus music. Added "Stock preview" workflow so wrong clips are caught before the long render.
 - 2026-12-22: 014 script + animation pushed, NOT rendered yet: GitHub Actions refused to start jobs (billing / minutes limit on the private repo). Next step: run "Stock preview", fix clips, then "Render (Parler voice)".
+- 2026-12-22: voice samples: owner rejected Kokoro/Piper pronunciation, likes Parler; heard Aman in the public demo and likes it too -> 014 set to Aman (tts_caption).

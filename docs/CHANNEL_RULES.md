@@ -38,6 +38,10 @@
 - Every new video uses `"voice": "parler"` (deep, mature, confident + a slight bass boost `PARLER_EQ`).
   Only a little more bass than video 011, never heavy. Render with Actions -> "Render (Parler voice)".
 
+- **Second approved voice: Aman (owner, 2026-12-22, "Aman ki bhi bohat achi hai").** Same Parler model; set `tts_caption` in story.json
+  with "Aman speaks with..." (copy it from 014). Default stays Rohit unless the owner says otherwise. Owner rejected Kokoro and Piper
+  (pronunciation not good). Possible upgrade to test later: bodhan-ai/indic-speak (gated, owner must accept the licence).
+
 ## 🎨 LOOK MATCHES THE STORY (owner, 2026-12-04)
 - Every video's animation colours, design, layout and music must fit the story's era and mood, so viewers feel it.
   Example: Chaplin (silent-film era, dark mystery) -> whole video black & white old-film look

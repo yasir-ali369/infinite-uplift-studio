@@ -272,7 +272,10 @@ scenes[-1]["lines"][2]["say"] = scenes[-1]["lines"][2]["say"].replace("पाँ
 story = {
     "slug": SLUG,
     "title": "Mohenjo-daro: Woh Writing Jo Koi Nahi Parh Saka",
-    "voice": "parler", "tts_speed": 1.15, "style": "indus_clay", "region": "south_asia",
+    "voice": "parler", "tts_speed": 1.15,
+    "tts_caption": ("Aman speaks with a deep, low-pitched, mature and confident voice, at a moderately fast pace, with a clear, engaging "
+                    "and expressive tone. The recording is very high quality, with the speaker's voice sounding clear and very close up, "
+                    "and no background noise."), "style": "indus_clay", "region": "south_asia",
     "stock_avoid": ["roman", "greek", "greece", "maya", "inca", "castle", "pompeii", "angkor", "halloween", "bible", "quran", "torah", "israel", "graveyard", "beer", "wine"],
     "music_mood": "indus", "music_db": -18, "duck_db": -6, "subscribe_at": 0.5,
     "thumbnail": {"at": 0.5, "text": "KOI NAHI PARH SAKA", "tag": "$1 MILLION PRIZE", "size": 200,
