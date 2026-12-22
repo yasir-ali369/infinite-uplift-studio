@@ -1,0 +1,38 @@
+# Copy to .github/workflows/voice.yml in the other repo (and parler_voice.py to the repo root).
+name: Aman voice
+on:
+  workflow_dispatch:
+    inputs:
+      lines:
+        description: "Text file, one line per MP3 (Devanagari)"
+        default: "lines.txt"
+      speaker:
+        description: "Aman or Rohit"
+        default: "Aman"
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          pip install -q "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
+          pip install -q git+https://github.com/huggingface/parler-tts.git soundfile
+          pip install -q -U "protobuf>=5.28"
+          pip install -q --force-reinstall --no-deps "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
+      - env:
+          LINES: ${{ github.event.inputs.lines }}
+          SPEAKER: ${{ github.event.inputs.speaker }}
+        run: python parler_voice.py "$LINES" out --speaker "$SPEAKER"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice
+          path: out
