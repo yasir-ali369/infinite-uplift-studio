@@ -16,7 +16,7 @@ Every video has its own folder in `stories/` (script + visuals in `story.json`).
 | 009 | `stories/009-saal-ki-sabse-lambi-raat` | Longest night: solstice time PK/IN, Earth's tilt, perihelion myth, earliest sunset, polar night, Newgrange, Yalda, Sankranti, seasonal lag | Facts and Figures | Rendered (44% stock), music -18 dB |
 | 012 | `stories/012-kaala-taj-mahal-sach-ya-kahani` | Black Taj Mahal: Mumtaz 1631, Taj build, 1658 war, Tavernier's line (no "black"), Mehtab Bagh, 1994 dig, 2006 pool reflection, Khuldabad | History | Parler voice, style mughal_moon, raag music (40% stock) |
 | 013 | `stories/013-roopkund-skeleton-lake-ka-raaz` | Roopkund Skeleton Lake: 1942 ranger, WWII Japanese fear, hailstorm + Nanda Devi folk song, 2019 DNA (23 South Asian / 14 Mediterranean / 1 SE Asian), 1000-year gap | Mystery | Parler, style himalaya_ice, frost music, 43% stock |
-| 014 | `stories/014-mohenjo-daro-ki-likhai-ka-raaz` | Indus script: Mohenjo-daro, Harappa railway bricks, seals, no Rosetta Stone, Shu-ilishu, Dholavira signboard, 3 theories, Nov 2026 AI claim + Japanese test | Mystery | Parler, style indus_clay, indus music |
+| 014 | `stories/014-mohenjo-daro-ki-likhai-ka-raaz` | Indus script: Mohenjo-daro, Harappa railway bricks, seals, no Rosetta Stone, Shu-ilishu, Dholavira signboard, 3 theories, Nov 2026 AI claim + Japanese test | Mystery | Parler, style indus_clay, indus music. NOT rendered yet (GitHub Actions billing limit) |
 
 **Playlists (suggested 2026-12-07):** History Ke Raaz (007, 008, 012) · Bizarre True Stories (011) · India-Pakistan Stories (004, 010, 012) · Pop Culture Ki Kahani (003, 005) · Festivals & Traditions (006, 008, 009) · Science & Space Simple (009)
 
