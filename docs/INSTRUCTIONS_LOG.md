@@ -113,3 +113,4 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - 2026-12-22: voice samples: owner rejected Kokoro/Piper pronunciation, likes Parler; heard Aman in the public demo and likes it too -> 014 set to Aman (tts_caption).
 - 2026-12-22: owner wants Aman usable in his other repos -> added portable `voice-kit/` (parler_voice.py, voice.yml, README).
 - 2026-12-24: owner made this repo PUBLIC (free Actions minutes; history scanned, no keys found) and asked for the 014 render. Never commit secrets here.
+- 2026-12-24: 014 first render failed QA (late markers/train/arrow/card, one wrong clip, "AI" pronunciation) -> fixed and re-rendered.

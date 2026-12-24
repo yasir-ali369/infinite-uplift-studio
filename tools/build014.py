@@ -92,7 +92,7 @@ scenes.append({
 
 # ---------------- CH2: khoj ----------------
 scenes.append({
-    "type": "stage", "bg": "field", "mood": "dusk", "chapter": "Bricks used for a railway", "music": "indus_dark", "tension": 0.4,
+    "type": "stage", "bg": "mohenjo", "mood": "dusk", "chapter": "Bricks used for a railway", "music": "indus_dark", "tension": 0.4,
     "loco": {"at": 0.0, "until": 1.0, "y": 0.78},
     "lines": [
         L("अब सुनिए एक sad बात। अठारह सौ पचास के आसपास, अंग्रेज़ लाहौर से मुल्तान तक railway line बना रहे थे।",
@@ -106,7 +106,7 @@ scenes.append({
              namecard=card("R. D. BANERJI", y=0.13, w=680, size=80, sub="1922"))),
         L("और मिट्टी के नीचे से, एक पूरा शहर निकल आया।",
           "Aur mitti ke neeche se, ek poora sheher nikal aaya.",
-          stock("archaeologist digging", st("dig", "dusk")), sfx=["riser"]),
+          stock("archaeologist brush", st("dig", "dusk"), kind="image"), sfx=["riser"]),
         L("सितंबर उन्नीस सौ चौबीस में, जॉन मार्शल ने लंदन के एक newspaper में ये news दी। और हमारी history एक ही दिन में हज़ारों साल पीछे चली गई।",
           "September 1924 mein, John Marshall ne London ke ek newspaper mein yeh news di. Aur hamari history ek hi din mein hazaaron saal peeche chali gayi.",
           stock("newspaper printing press", st("office", "dusk"), pick=1), energy="high", text="SEPTEMBER 1924", sfx=["camera"]),
@@ -255,7 +255,7 @@ scenes.append({
           "Taqreeban 1900 BC ke baad, yeh sheher khaali hone lage. Shayad rivers ne raasta badla, shayad climate badal gaya. Pakka reason aaj tak nahi pata.", energy="calm", sfx=["bell"]),
         L("लोग चले गए। और उनके साथ, उनकी writing भी हमेशा के लिए चुप हो गई।",
           "Log chale gaye. Aur un ke saath, un ki writing bhi hamesha ke liye chup ho gayi.",
-          stock("dry cracked soil", st("mohenjo", "dusk", fx=["dust"])), energy="calm"),
+          stock("footprints sand desert", st("mohenjo", "dusk", fx=["dust"])), energy="calm"),
         L("ज़रा सोचिए। हो सकता है उन signs में किसी राजा का नाम हो, या बस किसी shop का bill। शायद बस एक नया पत्थर मिले, और पाँच हज़ार साल पुराने लोग, फिर से बोलने लगें।",
           "Zara sochiye. Ho sakta hai un signs mein kisi raja ka naam ho, ya bas kisi shop ka bill. Shayad bas ek naya patthar mile, aur hazaaron saal purane log, phir se bolne lagein.",
           st("indus_city", "night", chars=[{"type": "indus_m", "x": 0.4, "y": 0.92, "action": "talk"}, {"type": "indus_f", "x": 0.58, "y": 0.92, "action": "talk", "flip": True}],
@@ -268,6 +268,19 @@ scenes.append({
           st("clay_desk", "dusk", seal={"x": 0.5, "y": 0.42, "w": 420, "glow": True, "signs": ["leaf", "fish", "two", "jar"]}, fx=["dust"]), energy="high", subscribe=True),
     ]})
 scenes[-1]["lines"][2]["say"] = scenes[-1]["lines"][2]["say"].replace("पाँच हज़ार साल पुराने", "हज़ारों साल पुराने")
+
+# Spell short forms the way Parler must say them (first render: "AI" sounded like "aai", "BC" and "peer review" were unclear).
+for sc in scenes:
+    for ln in sc["lines"]:
+        for w, dv in (("AI", "ए आई"), ("BC", "बी सी"), ("peer review", "पियर रिव्यू"), ("railway line", "रेलवे लाइन"), ("sad बात", "सैड बात")):
+            ln["say"] = ln["say"].replace(w, dv)
+
+# The scene's own picture is timed over the WHOLE scene, so on a multi-line scene its markers, train and cards came too
+# late and were never seen (first render, 2026-12-24). Give line 1 its own copy: then it is timed over line 1 only.
+META = {"lines", "chapter", "music", "tension"}
+for sc in scenes:
+    if sc["type"] in ("stage", "map") and len(sc["lines"]) > 1 and "visual" not in sc["lines"][0]:
+        sc["lines"][0]["visual"] = {k: v for k, v in sc.items() if k not in META}
 
 story = {
     "slug": SLUG,

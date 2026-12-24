@@ -153,3 +153,8 @@ Colors: `red, blue, yellow, green, teal, grey, white, black, ink, hungary, czech
 ### Check stock clips BEFORE the long render
 Actions -> "Stock preview" (story folder): picks the same clips as the render in ~2 min and prints a contact sheet (base64) in the log.
 Look at every clip, fix the queries, then start "Render (Parler voice)".
+
+### Two traps found in the 014 QA (check every story for them)
+- A scene's own picture is timed over the WHOLE scene. In a multi-line scene, `at` values above ~0.1 on that picture never show.
+  Give line 1 its own `visual` copy (see the META loop in `tools/build014.py`).
+- Parler reads Latin "AI" as "aai" and "BC" unclearly: write ए आई, बी सी, पियर रिव्यू in `say` (subtitles stay "AI", "BC").

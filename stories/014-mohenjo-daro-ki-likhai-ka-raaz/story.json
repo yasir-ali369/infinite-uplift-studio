@@ -117,7 +117,21 @@
      "text": "$1 MILLION PRIZE",
      "sfx": [
       "riser"
-     ]
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "clay_desk",
+      "mood": "dusk",
+      "fx": [
+       "dust"
+      ],
+      "seal": {
+       "x": 0.5,
+       "y": 0.54,
+       "w": 500,
+       "glow": true
+      }
+     }
     },
     {
      "say": "ये writing मोहनजोदड़ो के लोगों की है। चार हज़ार साल से ज़्यादा पुरानी। लेकिन इसमें लिखा क्या है?",
@@ -172,7 +186,7 @@
      ]
     },
     {
-     "say": "और अब एक आदमी कहता है, कि AI ने ये code तोड़ दिया। क्या ये सच है?",
+     "say": "और अब एक आदमी कहता है, कि ए आई ने ये code तोड़ दिया। क्या ये सच है?",
      "sub": "Aur ab ek aadmi kehta hai, ke AI ne yeh code tod diya. Kya yeh sach hai?",
      "visual": {
       "type": "stage",
@@ -272,7 +286,38 @@
      "sub": "Yeh hai Mohenjo-daro. Pakistan ke Sindh mein, Larkana ke paas.",
      "sfx": [
       "pop"
-     ]
+     ],
+     "visual": {
+      "type": "map",
+      "view": [
+       72,
+       26,
+       34
+      ],
+      "to": [
+       68.4,
+       27.4,
+       9
+      ],
+      "markers": [
+       {
+        "name": "Mohenjo-daro",
+        "lon": 68.14,
+        "lat": 27.33,
+        "at": 0.35,
+        "kind": "star",
+        "color": "red"
+       },
+       {
+        "name": "Karachi",
+        "lon": 67.0,
+        "lat": 24.86,
+        "at": 0.2,
+        "kind": "dot",
+        "color": "grey"
+       }
+      ]
+     }
     },
     {
      "say": "आज यहाँ सिर्फ़ ईंटें हैं और silence। लेकिन साढ़े चार हज़ार साल पहले, ये दुनिया के सबसे बड़े शहरों में से एक था।",
@@ -407,7 +452,7 @@
   },
   {
    "type": "stage",
-   "bg": "field",
+   "bg": "mohenjo",
    "mood": "dusk",
    "chapter": "Bricks used for a railway",
    "music": "indus_dark",
@@ -419,11 +464,21 @@
    },
    "lines": [
     {
-     "say": "अब सुनिए एक sad बात। अठारह सौ पचास के आसपास, अंग्रेज़ लाहौर से मुल्तान तक railway line बना रहे थे।",
+     "say": "अब सुनिए एक सैड बात। अठारह सौ पचास के आसपास, अंग्रेज़ लाहौर से मुल्तान तक रेलवे लाइन बना रहे थे।",
      "sub": "Ab suniye ek sad baat. 1850s ke aaspaas, angrez Lahore se Multan tak railway line bana rahe the.",
      "sfx": [
       "engine"
-     ]
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "mohenjo",
+      "mood": "dusk",
+      "loco": {
+       "at": 0.0,
+       "until": 1.0,
+       "y": 0.78
+      }
+     }
     },
     {
      "say": "उन्हें पास में बहुत सारी पुरानी ईंटें मिल गईं। और उन्होंने उठा कर track के नीचे बिछा दीं। वो ईंटें हड़प्पा की थीं!",
@@ -484,8 +539,8 @@
      "sub": "Aur mitti ke neeche se, ek poora sheher nikal aaya.",
      "visual": {
       "type": "stock",
-      "query": "archaeologist digging",
-      "kind": "video",
+      "query": "archaeologist brush",
+      "kind": "image",
       "look": "plain",
       "fallback": {
        "type": "stage",
@@ -569,7 +624,48 @@
      "sub": "Isi mitti se niklin, chhoti chhoti seals. Zyada tar bas ek daak ticket jitni.",
      "sfx": [
       "pop"
-     ]
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "dig",
+      "mood": "dusk",
+      "seal": [
+       {
+        "x": 0.3,
+        "y": 0.52,
+        "w": 330,
+        "at": 0.05,
+        "signs": [
+         "arrow",
+         "fish",
+         "jar"
+        ]
+       },
+       {
+        "x": 0.52,
+        "y": 0.56,
+        "w": 300,
+        "at": 0.3,
+        "signs": [
+         "comb",
+         "two",
+         "man",
+         "jar"
+        ]
+       },
+       {
+        "x": 0.72,
+        "y": 0.5,
+        "w": 320,
+        "at": 0.55,
+        "signs": [
+         "diamond",
+         "bearer",
+         "wheel"
+        ]
+       }
+      ]
+     }
     },
     {
      "say": "इन पर एक animal बना होता है। और ऊपर, कुछ signs की एक line।",
@@ -674,7 +770,22 @@
      "sub": "To problem kya hai? Dekhiye, Egypt ki picture writing bhi koi nahi parh sakta tha. Phir ek patthar mila, Rosetta Stone. Us par ek hi message, teen tarah ki writing mein likha tha.",
      "sfx": [
       "pop"
-     ]
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "hall",
+      "mood": "night",
+      "rosetta": {
+       "x": 0.32,
+       "y": 0.47,
+       "w": 560,
+       "labels": [
+        "PICTURE WRITING",
+        "ROZ KI WRITING",
+        "GREEK"
+       ]
+      }
+     }
     },
     {
      "say": "उनमें से एक, Greek, लोग पढ़ सकते थे। बस, lock खुल गया।",
@@ -837,7 +948,54 @@
      "text": "EK AADMI JAANTA THA!",
      "sfx": [
       "riser"
-     ]
+     ],
+     "visual": {
+      "type": "map",
+      "view": [
+       57,
+       29,
+       44
+      ],
+      "to": [
+       57,
+       29,
+       38
+      ],
+      "markers": [
+       {
+        "name": "Mesopotamia",
+        "lon": 44.4,
+        "lat": 32.5,
+        "at": 0.15,
+        "kind": "star",
+        "color": "blue"
+       },
+       {
+        "name": "Mohenjo-daro",
+        "lon": 68.14,
+        "lat": 27.33,
+        "at": 0.05,
+        "kind": "star",
+        "color": "red"
+       }
+      ],
+      "arrows": [
+       {
+        "from": [
+         68.14,
+         27.33
+        ],
+        "to": [
+         44.4,
+         32.5
+        ],
+        "at": 0.3,
+        "dur": 0.5,
+        "color": "red",
+        "bend": -0.25
+       }
+      ]
+     }
     },
     {
      "say": "उसका नाम था शू-इलिशू। और उसकी अपनी seal पर, उसकी job लिखी है: मेलुहा की language का translator।",
@@ -934,7 +1092,17 @@
      "text": "3 METER KA SIGNBOARD",
      "sfx": [
       "riser"
-     ]
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "indus_city",
+      "mood": "dusk",
+      "signboard": {
+       "y": 0.44,
+       "w": 1700,
+       "step": 0.3
+      }
+     }
     },
     {
      "say": "Wood का board तो मिट्टी में ख़त्म हो गया। लेकिन दस बड़े white signs, वहीं के वहीं पड़े रहे।",
@@ -1053,7 +1221,41 @@
      "sub": "Is par teen bari theories hain. Kuch experts kehte hain, yeh Tamil jaisi kisi purani language mein hai. Aur kuch kehte hain, is ka connection Sanskrit se hai.",
      "sfx": [
       "pop"
-     ]
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "office",
+      "mood": "dusk",
+      "chars": [
+       {
+        "type": "professor",
+        "x": 0.2,
+        "y": 0.92,
+        "action": "talk"
+       }
+      ],
+      "namecard": [
+       {
+        "text": "1. TAMIL JAISI",
+        "bg": "teal",
+        "x": 0.62,
+        "y": 0.2,
+        "w": 820,
+        "at": 0.1,
+        "size": 80,
+        "sub": "Dravidian family"
+       },
+       {
+        "text": "2. SANSKRIT SE JURI",
+        "bg": "blue",
+        "x": 0.62,
+        "y": 0.52,
+        "w": 820,
+        "at": 0.6,
+        "size": 80
+       }
+      ]
+     }
     },
     {
      "say": "और तीसरी theory सबसे shocking है। दो हज़ार चार में तीन researchers ने कहा, कि ये language है ही नहीं! बस symbols हैं।",
@@ -1173,15 +1375,42 @@
    },
    "lines": [
     {
-     "say": "और फिर आया नवंबर दो हज़ार छब्बीस। Data scientist शिवा राज ने कहा, कि हमने AI की help से ये code तोड़ दिया है।",
+     "say": "और फिर आया नवंबर दो हज़ार छब्बीस। Data scientist शिवा राज ने कहा, कि हमने ए आई की help से ये code तोड़ दिया है।",
      "sub": "Aur phir aaya November 2026. Data scientist Siva Raj ne kaha, ke hum ne AI ki help se yeh code tod diya hai.",
      "energy": "high",
      "sfx": [
       "glitch"
-     ]
+     ],
+     "visual": {
+      "type": "stage",
+      "bg": "ai_lab",
+      "mood": "night",
+      "signcloud": {
+       "n": 46,
+       "at": 0.0
+      },
+      "chars": [
+       {
+        "type": "coder",
+        "x": 0.22,
+        "y": 0.94,
+        "action": "type"
+       }
+      ],
+      "namecard": {
+       "text": "SIVA RAJ",
+       "bg": "#9c4a2c",
+       "x": 0.62,
+       "y": 0.24,
+       "w": 560,
+       "at": 0.05,
+       "size": 90,
+       "sub": "Data scientist, November 2026"
+      }
+     }
     },
     {
-     "say": "उन्होंने Claude नाम का AI use किया, और एक सौ पचास signs के meaning दिए। उनका कहना है, कि पुरानी तमिल इन seals पर सबसे अच्छी fit होती है।",
+     "say": "उन्होंने Claude नाम का ए आई use किया, और एक सौ पचास signs के meaning दिए। उनका कहना है, कि पुरानी तमिल इन seals पर सबसे अच्छी fit होती है।",
      "sub": "Unhon ne Claude naam ka AI use kiya, aur 150 signs ke meaning diye. Un ka kehna hai, ke purani Tamil in seals par sab se achhi fit hoti hai.",
      "visual": {
       "type": "stock",
@@ -1312,7 +1541,7 @@
      "energy": "calm"
     },
     {
-     "say": "Professor राजेश राव, जो ख़ुद सालों से इस script पर AI use कर रहे हैं, वो भी convince नहीं हुए। और ये study अभी तक peer review से नहीं निकली।",
+     "say": "Professor राजेश राव, जो ख़ुद सालों से इस script पर ए आई use कर रहे हैं, वो भी convince नहीं हुए। और ये study अभी तक पियर रिव्यू से नहीं निकली।",
      "sub": "Professor Rajesh Rao, jo khud saalon se is script par AI use kar rahe hain, woh bhi convince nahi hue. Aur yeh study abhi tak peer review se nahi nikli.",
      "visual": {
       "type": "stage",
@@ -1390,7 +1619,7 @@
    "tension": 0.3,
    "lines": [
     {
-     "say": "लगभग उन्नीस सौ BC के बाद, ये शहर ख़ाली होने लगे। शायद rivers ने रास्ता बदला, शायद climate बदल गया। पक्का reason आज तक नहीं पता।",
+     "say": "लगभग उन्नीस सौ बी सी के बाद, ये शहर ख़ाली होने लगे। शायद rivers ने रास्ता बदला, शायद climate बदल गया। पक्का reason आज तक नहीं पता।",
      "sub": "Taqreeban 1900 BC ke baad, yeh sheher khaali hone lage. Shayad rivers ne raasta badla, shayad climate badal gaya. Pakka reason aaj tak nahi pata.",
      "energy": "calm",
      "sfx": [
@@ -1402,7 +1631,7 @@
      "sub": "Log chale gaye. Aur un ke saath, un ki writing bhi hamesha ke liye chup ho gayi.",
      "visual": {
       "type": "stock",
-      "query": "dry cracked soil",
+      "query": "footprints sand desert",
       "kind": "video",
       "look": "plain",
       "fallback": {
@@ -1453,7 +1682,7 @@
      }
     },
     {
-     "say": "तो आपको क्या लगता है? क्या AI एक दिन ये code सच में तोड़ देगा? Comment में ज़रूर बताइए।",
+     "say": "तो आपको क्या लगता है? क्या ए आई एक दिन ये code सच में तोड़ देगा? Comment में ज़रूर बताइए।",
      "sub": "To aap ko kya lagta hai? Kya AI ek din yeh code sach mein tod dega? Comment mein zaroor bataiye.",
      "visual": {
       "type": "stock",
