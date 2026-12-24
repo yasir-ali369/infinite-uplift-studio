@@ -53,7 +53,7 @@ scenes.append({
           st("ai_lab", "night", seal={"x": 0.5, "y": 0.55, "w": 460, "tone": "scan", "scan": True}), energy="high", text="AI NE CODE TOD DIYA?", sfx=["glitch"]),
         L("अगर हाँ, तो experts उसकी बात मान क्यों नहीं रहे?",
           "Agar haan, to experts us ki baat maan kyun nahi rahe?",
-          stock("magnifying glass old document", st("office", "dusk")), energy="high", sfx=["riser"]),
+          stock("magnifying glass book", st("office", "dusk"), pick=2), energy="high", sfx=["riser"]),
     ]})
 
 scenes.append({
@@ -106,10 +106,10 @@ scenes.append({
              namecard=card("R. D. BANERJI", y=0.13, w=680, size=80, sub="1922"))),
         L("और मिट्टी के नीचे से, एक पूरा शहर निकल आया।",
           "Aur mitti ke neeche se, ek poora sheher nikal aaya.",
-          stock("archaeology excavation brush", st("dig", "dusk")), sfx=["riser"]),
+          stock("archaeologist digging", st("dig", "dusk")), sfx=["riser"]),
         L("सितंबर उन्नीस सौ चौबीस में, जॉन मार्शल ने लंदन के एक newspaper में ये news दी। और हमारी history एक ही दिन में हज़ारों साल पीछे चली गई।",
           "September 1924 mein, John Marshall ne London ke ek newspaper mein yeh news di. Aur hamari history ek hi din mein hazaaron saal peeche chali gayi.",
-          stock("old newspaper", st("office", "dusk"), kind="image"), energy="high", text="SEPTEMBER 1924", sfx=["camera"]),
+          stock("newspaper printing press", st("office", "dusk"), pick=1), energy="high", text="SEPTEMBER 1924", sfx=["camera"]),
     ]})
 
 # ---------------- CH3: likhai ----------------
@@ -144,7 +144,7 @@ scenes.append({
           sfx=["pop"]),
         L("उनमें से एक, Greek, लोग पढ़ सकते थे। बस, lock खुल गया।",
           "Un mein se ek, Greek, log parh sakte the. Bas, lock khul gaya.",
-          stock("key opening lock", st("hall", "dusk")), text="LOCK KHUL GAYA", sfx=["click"]),
+          stock("key door lock", st("hall", "dusk"), pick=1), text="LOCK KHUL GAYA", sfx=["click"]),
         L("लेकिन मोहनजोदड़ो का कोई रोज़ेटा स्टोन, आज तक नहीं मिला।",
           "Lekin Mohenjo-daro ka koi Rosetta Stone, aaj tak nahi mila.",
           st("mohenjo", "night", namecard=card("ROSETTA STONE: NAHI MILA", y=0.2, w=1300, size=90)), energy="high", sfx=["thud"]),
@@ -153,7 +153,7 @@ scenes.append({
           st("dig", "night", signs={"names": ["bearer", "comb", "fish", "arrow", "jar"], "size": 210, "y": 0.42, "color": "gold", "step": 0.45, "rtl": True}), energy="high", text="SIRF 5 SIGNS", sfx=["tick"]),
         L("और तीसरी, सबसे बड़ी problem। हमें ये भी नहीं पता, कि वो लोग बोलते कौन सी language थे।",
           "Aur teesri, sab se bari problem. Humein yeh bhi nahi pata, ke woh log bolte kaun si language the.",
-          stock("people silhouettes sunset", st("indus_city", "dusk", chars=[{"type": "indus_m", "x": 0.4, "action": "talk"}, {"type": "indus_f", "x": 0.6, "action": "talk", "flip": True}])), sfx=["bell"]),
+          stock("campfire night people", pick=2, fb= st("indus_city", "dusk", chars=[{"type": "indus_m", "x": 0.4, "action": "talk"}, {"type": "indus_f", "x": 0.6, "action": "talk", "flip": True}])), sfx=["bell"]),
     ]})
 
 # ---------------- CH5: interpreter ----------------
@@ -175,7 +175,7 @@ scenes.append({
           stock("river aerial Pakistan", st("mohenjo", "day", namecard=card("MELUHHA = INDUS?", y=0.2, w=900, size=90)))),
         L("यानी हो सकता है, कि इराक़ की रेत के नीचे कहीं, हमारा रोज़ेटा स्टोन आज भी पड़ा हो। बस अभी तक मिला नहीं।",
           "Yani ho sakta hai, ke Iraq ki ret ke neeche kahin, hamara Rosetta Stone aaj bhi para ho. Bas abhi tak mila nahi.",
-          stock("sand dunes wind", st("dig", "dusk", fx=["dust"])), energy="calm", sfx=["bell"]),
+          stock("desert sand dunes", st("dig", "dusk", fx=["dust"]), pick=1), energy="calm", sfx=["bell"]),
     ]})
 
 # ---------------- CH6: signboard ----------------
@@ -211,7 +211,7 @@ scenes.append({
           stock("students writing notebook", st("office", "day", chars=[{"type": "professor", "x": 0.5, "action": "talk"}]))),
         L("फिर जनवरी दो हज़ार पच्चीस में, इंडिया की तमिलनाडु government ने announce किया: जो इसे पढ़ेगा, उसे मिलेंगे वन मिलियन डॉलर!",
           "Phir January 2025 mein, India ki Tamil Nadu government ne announce kiya: jo ise parhega, use milenge 1 million dollar!",
-          stock("dollar bills money", st("stage", "night", fx=["money"])), energy="high", text="$1,000,000", sfx=["cash"]),
+          stock("dollar money", st("stage", "night", fx=["money"]), pick=1), energy="high", text="$1,000,000", sfx=["cash"]),
     ]})
 
 # ---------------- CH8: AI ----------------
@@ -244,7 +244,7 @@ scenes.append({
           st("hall", "day", chars=[{"type": "professor", "x": 0.22, "y": 0.93, "action": "talk"}], namecard=[card("RAJESH RAO", x=0.62, y=0.24, w=640, size=86, sub="University of Washington"), card("PEER REVIEW: ABHI NAHI", x=0.62, y=0.62, w=860, size=70, at=0.6, bg="red")])),
         L("यानी आज की date में, वन मिलियन डॉलर का prize अभी भी किसी को नहीं मिला।",
           "Yani aaj ki date mein, 1 million dollar ka prize abhi bhi kisi ko nahi mila.",
-          stock("trophy winner gold", st("stage", "night")), energy="high", text="PRIZE ABHI BAAQI HAI", sfx=["ding"]),
+          stock("gold coins", st("stage", "night"), pick=1), energy="high", text="PRIZE ABHI BAAQI HAI", sfx=["ding"]),
     ]})
 
 # ---------------- ENDING ----------------

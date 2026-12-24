@@ -197,14 +197,15 @@
      "sub": "Agar haan, to experts us ki baat maan kyun nahi rahe?",
      "visual": {
       "type": "stock",
-      "query": "magnifying glass old document",
+      "query": "magnifying glass book",
       "kind": "video",
       "look": "plain",
       "fallback": {
        "type": "stage",
        "bg": "office",
        "mood": "dusk"
-      }
+      },
+      "pick": 2
      },
      "energy": "high",
      "sfx": [
@@ -483,7 +484,7 @@
      "sub": "Aur mitti ke neeche se, ek poora sheher nikal aaya.",
      "visual": {
       "type": "stock",
-      "query": "archaeology excavation brush",
+      "query": "archaeologist digging",
       "kind": "video",
       "look": "plain",
       "fallback": {
@@ -501,14 +502,15 @@
      "sub": "September 1924 mein, John Marshall ne London ke ek newspaper mein yeh news di. Aur hamari history ek hi din mein hazaaron saal peeche chali gayi.",
      "visual": {
       "type": "stock",
-      "query": "old newspaper",
-      "kind": "image",
+      "query": "newspaper printing press",
+      "kind": "video",
       "look": "plain",
       "fallback": {
        "type": "stage",
        "bg": "office",
        "mood": "dusk"
-      }
+      },
+      "pick": 1
      },
      "energy": "high",
      "text": "SEPTEMBER 1924",
@@ -679,14 +681,15 @@
      "sub": "Un mein se ek, Greek, log parh sakte the. Bas, lock khul gaya.",
      "visual": {
       "type": "stock",
-      "query": "key opening lock",
+      "query": "key door lock",
       "kind": "video",
       "look": "plain",
       "fallback": {
        "type": "stage",
        "bg": "hall",
        "mood": "dusk"
-      }
+      },
+      "pick": 1
      },
      "text": "LOCK KHUL GAYA",
      "sfx": [
@@ -748,7 +751,7 @@
      "sub": "Aur teesri, sab se bari problem. Humein yeh bhi nahi pata, ke woh log bolte kaun si language the.",
      "visual": {
       "type": "stock",
-      "query": "people silhouettes sunset",
+      "query": "campfire night people",
       "kind": "video",
       "look": "plain",
       "fallback": {
@@ -768,7 +771,8 @@
          "flip": true
         }
        ]
-      }
+      },
+      "pick": 2
      },
      "sfx": [
       "bell"
@@ -890,7 +894,7 @@
      "sub": "Yani ho sakta hai, ke Iraq ki ret ke neeche kahin, hamara Rosetta Stone aaj bhi para ho. Bas abhi tak mila nahi.",
      "visual": {
       "type": "stock",
-      "query": "sand dunes wind",
+      "query": "desert sand dunes",
       "kind": "video",
       "look": "plain",
       "fallback": {
@@ -900,7 +904,8 @@
        "fx": [
         "dust"
        ]
-      }
+      },
+      "pick": 1
      },
      "energy": "calm",
      "sfx": [
@@ -1116,7 +1121,7 @@
      "sub": "Phir January 2025 mein, India ki Tamil Nadu government ne announce kiya: jo ise parhega, use milenge 1 million dollar!",
      "visual": {
       "type": "stock",
-      "query": "dollar bills money",
+      "query": "dollar money",
       "kind": "video",
       "look": "plain",
       "fallback": {
@@ -1126,7 +1131,8 @@
        "fx": [
         "money"
        ]
-      }
+      },
+      "pick": 1
      },
      "energy": "high",
      "text": "$1,000,000",
@@ -1348,14 +1354,15 @@
      "sub": "Yani aaj ki date mein, 1 million dollar ka prize abhi bhi kisi ko nahi mila.",
      "visual": {
       "type": "stock",
-      "query": "trophy winner gold",
+      "query": "gold coins",
       "kind": "video",
       "look": "plain",
       "fallback": {
        "type": "stage",
        "bg": "stage",
        "mood": "night"
-      }
+      },
+      "pick": 1
      },
      "energy": "high",
      "text": "PRIZE ABHI BAAQI HAI",
