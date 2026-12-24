@@ -214,6 +214,7 @@ question to the audience. Titles use curiosity ("Why...", "The day...", "Downfal
 - **Narrator voice:** energetic ("josh") and following the situation (fast/excited in action, calm/slow in
   sad parts), smooth, fluent, native-sounding, never stuck or robotic; modern easy Hindi/Urdu with common
   English words.
+- **Description: NEVER add sources, source links or a "Sources" section** (owner said it twice, 2026-12-24, permanent). Sources stay in story.json only, for our own fact check.
 - **Description:** never mention stock footage, animation, music source or how the video was made.
   (Stock credits are only written in upload.txt for the owner's record. Only no-attribution licences are used.)
 - **Copyright:** never draw or show other companies' characters, logos or game/film footage (e.g. GTA's

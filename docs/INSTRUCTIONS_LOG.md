@@ -115,3 +115,4 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - 2026-12-24: owner made this repo PUBLIC (free Actions minutes; history scanned, no keys found) and asked for the 014 render. Never commit secrets here.
 - 2026-12-24: 014 first render failed QA (late markers/train/arrow/card, one wrong clip, "AI" pronunciation) -> fixed and re-rendered.
 - 2026-12-24: 014 corrected render done (release video-014-...-20261224-0722, 4:53, voice Aman); QA of all 52 lines ok; owner to listen to "AI" at 3:29-3:44.
+- 2026-12-24: owner (second time): NEVER add sources to the description. Removed from the upload-notes code, rule made permanent.

@@ -22,7 +22,7 @@ his own topic, his rough story idea, or trending-topic research (offer 3-5 resea
 ## Making a new video (the workflow)
 1. Owner gives a topic / rough idea, or asks for trending topics (research them on the web).
 2. Research it on the web first. Every date, number and name must come from a source;
-   put the source URLs in `sources`. If sources disagree, say so in the script.
+   put the source URLs in `sources`. (record only: NEVER in the YouTube description or in the chat text he copies). If sources disagree, say so in the script.
 3. Write `stories/NNN-slug/story.json` (next free number) following `docs/STORY_FORMAT.md`
    and every rule in `docs/CHANNEL_RULES.md`.
 4. Run `python -m studio.check stories/NNN-slug` (owner's variety rules: new visual every line, 40%+ stock,

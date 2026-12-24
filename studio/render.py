@@ -355,10 +355,7 @@ def write_upload_notes(story, scenes, total, path):
         desc.append("⏱️ Chapters:")
         desc += [f"{fmt_ts(s)} {c}" for s, c in clean]
         desc.append("")
-    if story.get("sources"):
-        desc.append("📚 Sources:")
-        desc += story["sources"]
-        desc.append("")
+    # Owner rule (repeated 2026-12-24): NEVER put sources / links in the description. They stay in story.json only.
     # Owner rule: the description never says how the video was made (no stock/animation/music lines).
     if yt.get("hashtags"):
         desc += [" ".join(yt["hashtags"])]

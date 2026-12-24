@@ -15,7 +15,7 @@ One folder per video: `stories/<slug>/story.json`. Pushing it to `main` renders 
 | `youtube` | ENGLISH: `titles` (3 options), `description` (SEO, keywords in first 2 lines), `tags`, `hashtags` |
 | `subscribe_at` | mid-video corner popup time as fraction of length (default 0.5 = exact middle) |
 | `thumbnail` | `scene` (index) or `visual` (any scene spec), `at` (0-1), `text`, `tag`, `size` |
-| `sources` | list of URLs, printed in upload notes |
+| `sources` | list of URLs, our own record only, never printed in the description |
 | `region` | `south_asia` adds default stock avoid words (Europe, Egypt, church, fireworks...) |
 | `stock_avoid` | extra words: a stock clip whose page title/tags contain one is skipped |
 | `scenes` | list of scenes (below) |
