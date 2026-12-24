@@ -12,6 +12,10 @@ from studio import stock
 story = json.load(open(os.path.join(sys.argv[1], "story.json"), encoding="utf-8"))
 stock.set_story(story)
 cells, i = [], 0
+if os.environ.get("QUERIES", "").strip():   # compare other search words: "query a; query b" -> 3 candidates each
+    story["scenes"] = [{"lines": [{"visual": {"type": "stock", "query": q.strip().removeprefix("img:"), "pick": k,
+                                               "kind": "image" if q.strip().startswith("img:") else "video"}} for k in range(4)]}
+                       for q in os.environ["QUERIES"].split(";") if q.strip()]
 for si, sc in enumerate(story["scenes"]):
     for li, line in enumerate(sc["lines"]):
         v = line.get("visual") or (sc if li == 0 else {})

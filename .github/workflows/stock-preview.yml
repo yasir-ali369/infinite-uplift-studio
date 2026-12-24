@@ -6,6 +6,9 @@ on:
       story:
         description: "Story folder name"
         required: true
+      queries:
+        description: "Optional: other search words to compare, separated by ; (img: in front = photos)"
+        required: false
 
 permissions:
   contents: read
@@ -26,4 +29,5 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           STORY: ${{ github.event.inputs.story }}
+          QUERIES: ${{ github.event.inputs.queries }}
         run: python tools/stock_preview.py "stories/$STORY"
