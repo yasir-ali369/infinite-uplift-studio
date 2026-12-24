@@ -175,7 +175,7 @@ scenes.append({
           stock("river aerial Pakistan", st("mohenjo", "day", namecard=card("MELUHHA = INDUS?", y=0.2, w=900, size=90)))),
         L("यानी हो सकता है, कि इराक़ की रेत के नीचे कहीं, हमारा रोज़ेटा स्टोन आज भी पड़ा हो। बस अभी तक मिला नहीं।",
           "Yani ho sakta hai, ke Iraq ki ret ke neeche kahin, hamara Rosetta Stone aaj bhi para ho. Bas abhi tak mila nahi.",
-          stock("desert sand dunes", st("dig", "dusk", fx=["dust"]), pick=1), energy="calm", sfx=["bell"]),
+          stock("desert sand dunes", st("dig", "dusk", fx=["dust"]), pick=2), energy="calm", sfx=["bell"]),
     ]})
 
 # ---------------- CH6: signboard ----------------
