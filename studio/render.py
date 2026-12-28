@@ -27,6 +27,7 @@ SCENE_PAD = 0.35
 DEFAULT_RATE = "+25%"          # house rule: narration at 1.25x
 MIN_LEN, MAX_LEN = 240, 600    # house rule: 4-10 minutes
 SUBSCRIBE_DUR = 4.6
+LAST_PART = 0.75               # a subscribe line after this point is the ending: button in the centre
 
 
 def load_story(folder):
@@ -100,6 +101,12 @@ def line_voice(line, rate, pitch):
 
 
 def subscribe_time(story, total):
+    """Corner button: when the narrator asks mid-video (30-75%), exactly then; otherwise the middle of the video."""
+    for sc in story["scenes"]:
+        for w0, _, line in sc.get("windows", []):
+            s = sc["start"] + w0
+            if asks_subscribe(line) and 0.3 * total <= s < LAST_PART * total:
+                return s
     return total * story.get("subscribe_at", 0.5)
 
 
@@ -151,7 +158,7 @@ def build_audio(story, scenes, total, voice):
         add(subscribe_time(story, total) + 1.9, audio.click())
     for sc in scenes:
         for w0, _, line in sc["windows"]:
-            if asks_subscribe(line):
+            if asks_subscribe(line) and sc["start"] + w0 >= LAST_PART * total:
                 add(sc["start"] + w0 + 1.9, audio.click())
     base_mood = story.get("music_mood", "mystery")
     segments = []
@@ -268,12 +275,12 @@ def render_video(story, scenes, total, wav_path, out_path):
                 a = (fi - f0) / xf
                 img = cv2.addWeighted(img, a, prev_last, 1 - a, 0)
             overlay_watermark(img)
-            for s0, s1, txt in sc["subs"]:
+            for s0, s1, txt in sc["subs"] if story.get("burn_subtitles") else ():   # owner 2026-12-28: none in the video
                 if s0 <= t < s1:
                     overlay_sub(img, txt)
                     break
             overlay_subscribe(img, fi / FPS - sub_t, SUBSCRIBE_DUR, "corner")
-            if win and asks_subscribe(win[2]):
+            if win and asks_subscribe(win[2]) and sc["start"] + win[0] >= LAST_PART * total:
                 overlay_subscribe(img, t - win[0], max(3.0, win[1] - win[0]), "center")
             proc.stdin.write(img.tobytes())
             last = img

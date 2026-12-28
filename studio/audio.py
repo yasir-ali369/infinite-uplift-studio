@@ -273,6 +273,10 @@ def envelope(x, win=0.25):
     return e
 
 
+SFX_DB = -3.5          # owner 2026-12-28: element sounds a little quieter
+SFX_DUCK_DB = -5.0     # and lower again while the narrator speaks, so they never cover him
+
+
 def mix(voice, music, sfx, music_db=-20, duck_db=-10):
     n = len(voice)
     music = music[:n] if len(music) >= n else np.pad(music, (0, n - len(music)))
@@ -282,7 +286,8 @@ def mix(voice, music, sfx, music_db=-20, duck_db=-10):
     env = env / (env.max() + 1e-6)
     duck = 10 ** ((duck_db * np.clip(env * 3, 0, 1)) / 20)
     m = music * (10 ** (music_db / 20)) * duck
-    out = v + m + sfx[:n]
+    fx = sfx[:n] * 10 ** ((SFX_DB + SFX_DUCK_DB * np.clip(env * 3, 0, 1)) / 20)
+    out = v + m + fx
     peak = np.abs(out).max()
     if peak > 0.98:
         out = out / peak * 0.98

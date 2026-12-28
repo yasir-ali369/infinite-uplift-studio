@@ -15,6 +15,7 @@ This repo makes long-form history/incident videos for the YouTube channel **Infi
 - **Voice of every new video = Aman** (`"voice": "parler"`, Aman caption; render with "Render (Parler voice)").
 - **No whoosh/wind/crowd noise ever; every element has its own fitting soft sound; animation moves every second with the
   words** (`"@word"` times + `beats`, MOTION QA = 0 still seconds). See the two PERMANENT rules in `docs/CHANNEL_RULES.md`.
+- **No subtitles in the video**, sounds always below the narrator, subscribe asked mid-video (natural moment) + at the end.
 - Every video's look (colours, style, animation, music) matches its era and mood; people in stock clips match
   the people in the story (South Asian stories -> South Asian visuals). See `docs/CHANNEL_RULES.md`.
 

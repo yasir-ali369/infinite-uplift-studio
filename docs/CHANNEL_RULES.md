@@ -38,6 +38,16 @@
 - Every new video (015 onward) is narrated by **Aman** (Parler, `"voice": "parler"`). It is the default caption in
   `studio/audio.py` and `studio.check` FAILS on any other voice. 011-013 keep Rohit in their own `tts_caption`.
 
+## 📝 NO SUBTITLES IN THE VIDEO + SOUNDS BELOW THE NARRATOR (owner, 2026-12-28) - PERMANENT
+- No subtitles burned into the video any more. `sub` is still written: it makes subtitles.srt for optional upload on YouTube.
+  Big pop words, numbers and name cards that belong to the animation stay.
+- Element sounds are a little quieter (`SFX_DB`) and drop further while the narrator speaks (`SFX_DUCK_DB`):
+  the narrator is always clearly on top.
+- Subscribe is asked twice when it fits: once mid-video at a natural moment (right after a surprising answer or before a
+  cliffhanger, one short sentence, 30-75% of the video, never in the middle of a tragic part) and once at the end. The corner
+  button pops up exactly on the mid-video line (or in the middle if there is none), the centre button on the last one.
+- Hook stays: strong big questions. The narrator keeps talking to the viewer like a storyteller all through.
+
 ## 🔇 NO AIR / HISS SOUNDS, EVER (owner, 2026-12-28, said more than once) - PERMANENT
 - The "hawa" sound (whoosh) that played on nearly every picture change, plus the crowd noise and wind, was very
   annoying (e.g. 014 at "40,000 log rehte the"). `whoosh`, `crowd`, `cheer`, `wind` are removed from the engine and
@@ -190,7 +200,7 @@ question to the audience. Titles use curiosity ("Why...", "The day...", "Downfal
     bottom edge in the **bottom-right corner**, never in the centre of the frame.
   - **End:** when the narrator asks to subscribe (line contains "सब्सक्राइब"/"subscribe", or
     `"subscribe": true` on the line) the same animation appears **in the centre of the frame**.
-- Roman Urdu subtitles burned in; subtitles.srt also exported.
+- Subtitles: only subtitles.srt, nothing burned into the video (owner 2026-12-28).
 
 ## Opening + schedule (owner, 2026-12-02)
 - **Open on the main subject:** the very first frame shows the thing the story is about (the diamond, Santa,
