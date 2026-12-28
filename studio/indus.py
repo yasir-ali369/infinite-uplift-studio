@@ -405,7 +405,7 @@ def draw_seal(img, sl, t, p, dur):
         add_glow(img, W * sl.get("x", .5), H * sl.get("y", .5), px(w) * .5, (255, 190, 110), px(90), .45 * q)
     if q < 1:
         z = .6 + .4 * q
-        spr = cv2.resize(spr, (int(spr.shape[1] * z), int(spr.shape[0] * z)))
+        spr = cv2.resize(spr, (max(1, int(spr.shape[1] * z)), max(1, int(spr.shape[0] * z))))
     h_, w_ = spr.shape[:2]
     alpha_blit(img, spr, cx - w_ / 2, cy - h_ / 2, q)
     if sl.get("scan"):   # laser line moving up and down

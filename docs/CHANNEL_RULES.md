@@ -38,6 +38,24 @@
 - Every new video (015 onward) is narrated by **Aman** (Parler, `"voice": "parler"`). It is the default caption in
   `studio/audio.py` and `studio.check` FAILS on any other voice. 011-013 keep Rohit in their own `tts_caption`.
 
+## 🔇 NO AIR / HISS SOUNDS, EVER (owner, 2026-12-28, said more than once) - PERMANENT
+- The "hawa" sound (whoosh) that played on nearly every picture change, plus the crowd noise and wind, was very
+  annoying (e.g. 014 at "40,000 log rehte the"). `whoosh`, `crowd`, `cheer`, `wind` are removed from the engine and
+  `studio.check` FAILS on them. Never add them back, also not under another name, not in music either.
+- Every sound must belong to what is on screen and stay soft, under the voice. Elements bring their own sound
+  automatically when they appear (`ELEMENT_SOUND` in `studio/beats.py`: paper, stone, chisel, train, water, steps, tick...).
+  A new element in `studio/` = add its own fitting sound there. No fitting sound = no sound.
+- Background music keeps playing softly through the whole video.
+
+## 🎬 ANIMATION MOVES EVERY SECOND, WITH THE WORDS (owner, 2026-12-28, "jaise MR Y mein") - PERMANENT
+- Animation is the life of the video: powerful, acting out exactly what is being said at that moment, never standing still.
+- Time elements on the spoken word: `"at": "@word"` (word copied from `say`). Change the picture inside long lines with
+  `beats`. `studio.check` FAILS (015+) when an animation has no new event about every 2.5 s or one stock clip runs over 6 s.
+- After every preview AND render read `MOTION QA` in the log: still seconds on animations must be 0 (1-2 at most);
+  fix them before sending. Offline previews also list stock lines (no clips there), ignore those.
+- Every video has its own colouring + animation style that fits its topic (`"style"` is required from 015), never a copy
+  of an earlier video's look, and new elements drawn for that story.
+
 ## 📦 RELEASE STYLE = SAME AS THE MR Y REPO (owner, 2026-12-28)
 - Release title and tag = video folder name only. Files: mp4, thumbnail.jpg, subtitles.srt, youtube.md.
 - Release text = youtube.md: Titles, Description, Tags, Settings, each in its own copy box, then the video length.
@@ -220,7 +238,7 @@ question to the audience. Titles use curiosity ("Why...", "The day...", "Downfal
 - **Music all through the video**, in the background, changing with the situation (tension, sad, hope, action).
 - **Sound effects:** whenever something NEW appears on screen (tag, card, character, animation) play a
   relevant sound. Match the meaning: something destroyed = glass breaking, money = cash register/coins,
-  crash = impact, phone/notification = pop, police = siren, crowd = murmur, etc.
+  crash = impact, phone/notification = pop, police = siren, etc. (no crowd murmur, no whoosh: see the rule at the top)
 - **Narrator voice:** energetic ("josh") and following the situation (fast/excited in action, calm/slow in
   sad parts), smooth, fluent, native-sounding, never stuck or robotic; modern easy Hindi/Urdu with common
   English words.

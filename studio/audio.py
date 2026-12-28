@@ -257,17 +257,6 @@ def user_music(seconds):
     return out
 
 
-def whoosh(seed=0):
-    rng = np.random.default_rng(seed)
-    L = int(0.7 * SR)
-    noise = rng.normal(0, 1, L).astype(np.float32)
-    tb = np.arange(L) / SR
-    env = np.sin(np.pi * np.clip(tb / 0.7, 0, 1)) ** 2
-    a = 0.05 + 0.25 * env
-    y = _onepole(noise, 0.18) * env
-    return (y / (np.abs(y).max() + 1e-6) * 0.35).astype(np.float32) * (a / a.max())
-
-
 def boom(seed=0):
     L = int(1.6 * SR)
     tb = np.arange(L) / SR
@@ -343,9 +332,9 @@ MOODS = {
 
 # Himalaya ice (video 013): cold pad, breathy pahadi flute on a pentatonic scale, wind; dark/tension variants
 MOODS.update({
-    "frost": ([("D", "m"), ("A#", ""), ("F", ""), ("C", "")], 72, ("pad", "flute", "wind")),
-    "frost_dark": ([("D", "m"), ("D", "m"), ("A#", ""), ("A", "")], 64, ("drone", "bells", "wind")),
-    "frost_tension": ([("E", "m"), ("F", ""), ("E", "m"), ("D#", "")], 82, ("drone", "pulse", "strings", "wind")),
+    "frost": ([("D", "m"), ("A#", ""), ("F", ""), ("C", "")], 72, ("pad", "flute")),
+    "frost_dark": ([("D", "m"), ("D", "m"), ("A#", ""), ("A", "")], 64, ("drone", "bells")),
+    "frost_tension": ([("E", "m"), ("F", ""), ("E", "m"), ("D#", "")], 82, ("drone", "pulse", "strings")),
 })
 
 # Indus clay (video 014): earthy flute + tanpura + soft hand drum; dark cave version; AI version with a digital pulse
@@ -381,7 +370,7 @@ def _tone(f, t, rng, kind):
         vib = np.sin(2 * np.pi * 5.2 * t) * 0.004 * np.clip(t * 2, 0, 1)
         ph = 2 * np.pi * f * np.cumsum(1 + vib) / SR
         env = np.clip(t * 6, 0, 1) * np.exp(-t * 0.9)
-        breath = rng.normal(0, 0.05, len(t))
+        breath = rng.normal(0, 0.008, len(t))   # almost no air (owner 2026-12-28)
         return (np.sin(ph) + 0.18 * np.sin(2 * ph) + breath) * env
     if kind == "tanpura":   # buzzy long pluck, many harmonics (jawari)
         env = np.exp(-t * 0.7)
@@ -499,15 +488,6 @@ def mood_music(seconds, mood, seed):
                 if rng.random() < 0.55:
                     semis = penta[int(rng.integers(0, len(penta)))]
                     _note(out, b0 + i * beat + rng.uniform(0, 0.08), beat * rng.choice([1.5, 2.5]), hz(names[idx], 5) * 2 ** (semis / 12), rng, "flute", 0.045)
-        if "wind" in layers:   # filtered noise swell
-            L = int(bar * SR)
-            st = int(b0 * SR)
-            if st < len(out):
-                nz = rng.normal(0, 1, L + 400)
-                nz = np.convolve(nz, np.ones(400) / 400, mode="same")[:L]
-                sw = 0.5 + 0.5 * np.sin(np.linspace(0, np.pi, L))
-                seg = nz * sw * 0.9
-                out[st:st + L] += seg[:max(0, min(L, len(out) - st))]
         if "tanpura" in layers:   # Pa - Sa - Sa - Sa (low)
             sa = hz(names[idx], 2)
             for i, mult in enumerate((1.5, 2.0, 2.0, 1.0)):
@@ -687,15 +667,6 @@ def sfx_beep(seed=0):
     return _norm(_onepole(y.astype(np.float32), 0.5), 0.22)
 
 
-def sfx_crowd(seed=0, sec=2.5):
-    rng = np.random.default_rng(seed)
-    t = _t(sec)
-    n = _onepole(rng.normal(0, 1, len(t)).astype(np.float32), 0.12)
-    am = 1 + 0.5 * np.sin(2 * np.pi * 3.1 * t) * np.sin(2 * np.pi * 0.7 * t)
-    env = np.minimum(1, t / 0.25) * np.minimum(1, (sec - t) / 0.8)
-    return _norm(n * am * env, 0.35)
-
-
 def sfx_camera(seed=0):
     rng = np.random.default_rng(seed)
     t = _t(0.25)
@@ -704,11 +675,12 @@ def sfx_camera(seed=0):
 
 
 def sfx_riser(seed=0, sec=1.6):
-    rng = np.random.default_rng(seed)
     t = _t(sec)
-    f = 200 + 1400 * (t / sec) ** 2
-    y = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.4 + _hp(rng.normal(0, 1, len(t)), 0.5) * (t / sec)
-    return _norm(y * (t / sec) ** 1.5, 0.35)
+    # soft rising strings-like tone, no air/noise (owner 2026-12-28)
+    f = 110 * 2 ** (1.0 * t / sec)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    y = np.sin(ph) + 0.4 * np.sin(1.5 * ph) + 0.25 * np.sin(2 * ph)
+    return _norm(y * (t / sec) ** 1.5 * np.clip((sec - t) / 0.12, 0, 1), 0.22)
 
 
 def sfx_glitch(seed=0):
@@ -762,11 +734,106 @@ def sfx_bell(seed=0):
     return (y / np.abs(y).max() * 0.45).astype(np.float32)
 
 
-SFX = {"pop": sfx_pop, "ding": sfx_ding, "notify": sfx_ding, "cash": sfx_cash, "coins": sfx_coins,
+def _hits(seed, sec, times, fn, g):
+    """Several short hits in one sound."""
+    rng = np.random.default_rng(seed)
+    y = np.zeros(int(sec * SR))
+    for k in times:
+        h = fn(rng)
+        s0 = int(k * SR)
+        y[s0:s0 + len(h)] += h[:max(0, len(y) - s0)]
+    return _norm(y, g)
+
+
+def sfx_stone(seed=0):
+    """A stone or clay piece put down: two short dull knocks."""
+    def hit(rng):
+        t = _t(0.16)
+        f = rng.uniform(320, 420)
+        return (np.sin(2 * np.pi * f * t) + 0.6 * np.sin(2 * np.pi * f * 2.3 * t)) * np.exp(-t * 45) * rng.uniform(.5, 1)
+    return _hits(seed, 0.4, (0.0, 0.09), hit, 0.35)
+
+
+def sfx_chisel(seed=0):
+    """Small carving taps."""
+    def hit(rng):
+        t = _t(0.08)
+        f = rng.uniform(1500, 2100)
+        return (np.sin(2 * np.pi * f * t) + 0.4 * np.sin(2 * np.pi * f * 1.7 * t)) * np.exp(-t * 90)
+    return _hits(seed, 0.6, (0.0, 0.16, 0.32), hit, 0.22)
+
+
+def sfx_paper(seed=0):
+    """A page or card: a few tiny crackles, 0.2 s."""
+    def hit(rng):
+        n = int(0.012 * SR)
+        return rng.normal(0, 1, n) * np.exp(-np.arange(n) / n * 5) * rng.uniform(.3, 1)
+    times = np.sort(np.random.default_rng(seed).uniform(0, 0.2, 12))
+    return _hits(seed, 0.26, times, hit, 0.2)
+
+
+def sfx_steps(seed=0):
+    """Four soft footsteps."""
+    def hit(rng):
+        t = _t(0.12)
+        return np.sin(2 * np.pi * (95 * np.exp(-t * 10) + 60) * t) * np.exp(-t * 35) * rng.uniform(.7, 1)
+    return _hits(seed, 1.6, (0.0, 0.4, 0.8, 1.2), hit, 0.35)
+
+
+def sfx_water(seed=0):
+    """Water drops (round, tonal)."""
+    def hit(rng):
+        t = _t(0.14)
+        f0 = rng.uniform(500, 900)
+        return np.sin(2 * np.pi * np.cumsum(f0 * (1 + 5 * t)) / SR) * np.exp(-t * 28) * rng.uniform(.4, 1)
+    times = np.sort(np.random.default_rng(seed).uniform(0, 1.2, 9))
+    return _hits(seed, 1.5, times, hit, 0.25)
+
+
+def sfx_train(seed=0):
+    """Steam train wheels: clack-clack, clack-clack, then a short two-tone whistle."""
+    def hit(rng):
+        t = _t(0.1)
+        return (np.sin(2 * np.pi * 180 * t) + 0.5 * np.sin(2 * np.pi * 620 * t)) * np.exp(-t * 45)
+    y = _hits(seed, 2.0, (0.0, 0.12, 0.5, 0.62, 1.0, 1.12, 1.5, 1.62), hit, 0.35)
+    t = _t(0.7)
+    w = (np.sin(2 * np.pi * 587 * t) + np.sin(2 * np.pi * 740 * t)) * np.sin(np.pi * t / 0.7) * 0.05
+    y[int(0.2 * SR):int(0.2 * SR) + len(w)] += w.astype(np.float32)
+    return y
+
+
+def sfx_tick(seed=0):
+    """Clock: tick, tock."""
+    def hit(rng):
+        t = _t(0.05)
+        return np.sin(2 * np.pi * 1300 * t) * np.exp(-t * 110)
+    return _hits(seed, 0.6, (0.0, 0.5), hit, 0.25)
+
+
+def sfx_heart(seed=0):
+    """Heartbeat for tense lines."""
+    def hit(rng):
+        t = _t(0.2)
+        return np.sin(2 * np.pi * 55 * t) * np.exp(-t * 18)
+    return _hits(seed, 1.8, (0.0, 0.25, 0.9, 1.15), hit, 0.45)
+
+
+def sfx_knock(seed=0):
+    """Knock on a wooden door."""
+    def hit(rng):
+        t = _t(0.12)
+        return (np.sin(2 * np.pi * 210 * t) + 0.5 * np.sin(2 * np.pi * 480 * t)) * np.exp(-t * 40)
+    return _hits(seed, 0.8, (0.0, 0.2, 0.4), hit, 0.45)
+
+
+# Owner 2026-12-28: no air/hiss sounds (whoosh, wind, crowd noise) in any video, they do not exist here any more.
+SFX = {"stone": sfx_stone, "chisel": sfx_chisel, "paper": sfx_paper, "steps": sfx_steps,
+       "water": sfx_water, "train": sfx_train, "tick": sfx_tick, "heart": sfx_heart, "knock": sfx_knock,
+       "pop": sfx_pop, "ding": sfx_ding, "notify": sfx_ding, "cash": sfx_cash, "coins": sfx_coins,
        "glass": sfx_glass, "siren": sfx_siren, "engine": sfx_engine, "screech": sfx_screech,
-       "type": sfx_type, "keyboard": sfx_type, "beep": sfx_beep, "alarm": sfx_beep, "crowd": sfx_crowd,
-       "cheer": sfx_crowd, "camera": sfx_camera, "riser": sfx_riser, "glitch": sfx_glitch,
-       "thud": sfx_thud, "ring": sfx_ring, "phone": sfx_ring, "thunder": sfx_thunder, "bell": sfx_bell, "click": lambda seed=0: click(), "whoosh": whoosh, "boom": boom}
+       "type": sfx_type, "keyboard": sfx_type, "beep": sfx_beep, "alarm": sfx_beep, 
+       "camera": sfx_camera, "riser": sfx_riser, "glitch": sfx_glitch,
+       "thud": sfx_thud, "ring": sfx_ring, "phone": sfx_ring, "thunder": sfx_thunder, "bell": sfx_bell, "click": lambda seed=0: click(), "boom": boom}
 
 
 def make_sfx(name, seed=0):

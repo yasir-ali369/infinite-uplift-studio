@@ -11,6 +11,8 @@ import json
 import os
 import sys
 
+from .audio import SFX
+from .beats import BANNED_SFX, resolve, timed_events, word_pos
 from .language import hard_words
 
 
@@ -56,11 +58,40 @@ def families(v):
     return out
 
 
+def motion_rules(si, li, line, v0, problems):
+    """Owner 2026-12-28: the animation keeps moving with the words, like the MR Y videos."""
+    say, bts = line.get("say", ""), line.get("beats", [])
+    where = f"scene {si} line {li + 1}"
+
+    def find(word):
+        p = word_pos(say, word)
+        if p is None:
+            problems.append(f'{where}: "@{word}" is not a word of this line')
+        return p or 0.0
+    marks = [resolve(b["at"], find) for b in bts]
+    vis = [resolve(v, find) for v in [v0] + [b["visual"] for b in bts]]
+    ends = [0.0] + sorted(marks) + [1.0]
+    secs = len(say.split()) / 2.9        # ~175 words a minute
+    for k, v in enumerate(vis):
+        part = (ends[k + 1] - ends[k]) * secs
+        if v.get("type") == "stock":
+            if part > 6:
+                problems.append(f"{where}: one stock clip for ~{part:.0f}s, change the picture inside the line (beats, max 6s)")
+            continue
+        need = int(part // 2.5)          # something new must happen at least every ~2.5 s
+        have = len(timed_events(v))
+        if v.get("type", "stage") not in ("quote", "title") and have < need:
+            problems.append(f"{where}: ~{part:.0f}s animation with only {have} timed events (need {need}): "
+                            'add elements with "at": "@word" or beats')
+
+
 def main(path):
     if os.path.isdir(path):
         path = os.path.join(path, "story.json")
     story = json.load(open(path, encoding="utf-8"))
     problems, warns = [], []
+    num = str(story.get("slug", "")).split("-")[0]
+    new_rules = num.isdigit() and int(num) >= 15      # owner rules of 2026-12-28 apply from video 015
     seen = {}
     bgs = {}
     fam_lines = []
@@ -70,30 +101,43 @@ def main(path):
         base = {k: v for k, v in sc.items() if k not in ("lines", "chapter", "music", "tension", "tag", "sfx")}
         for li, line in enumerate(sc.get("lines", [])):
             line_no += 1
-            v = line.get("visual") or (base if li == 0 else None)
-            if v is None:
+            v0 = line.get("visual") or (base if li == 0 else None)
+            if v0 is None:
                 problems.append(f"scene {si} line {li + 1}: no new visual (same as previous line)")
                 continue
-            n += 1
-            if v.get("type") == "stock":
-                stock += 1
-            sig = signature(v)
-            if sig in seen:
-                problems.append(f"scene {si} line {li + 1}: visual repeats scene {seen[sig][0]} line {seen[sig][1]} -> {sig[:2]}")
-            else:
-                seen[sig] = (si, li + 1)
-            fam_lines.append((si, li + 1, families(v)))
-            b = bg_of(v)
-            if b:
-                bgs.setdefault(b, []).append(line_no)
+            if new_rules:
+                motion_rules(si, li, line, v0, problems)
+            for v in [v0] + [b["visual"] for b in line.get("beats", [])]:
+                n += 1
+                if v.get("type") == "stock":
+                    stock += 1
+                sig = signature(v)
+                if sig in seen:
+                    problems.append(f"scene {si} line {li + 1}: visual repeats scene {seen[sig][0]} line {seen[sig][1]} -> {sig[:2]}")
+                else:
+                    seen[sig] = (si, li + 1)
+                fam_lines.append((si, li + 1, families(v)))
+                b = bg_of(v)
+                if b:
+                    bgs.setdefault(b, []).append(line_no)
     # owner's language rule: easy English words instead of bookish Hindi/Urdu
     for si, sc in enumerate(story["scenes"]):
         for li, line in enumerate(sc.get("lines", [])):
             for w, rep in hard_words(line.get("say", "")):
                 problems.append(f"scene {si} line {li + 1}: hard word '{w}' -> use English '{rep}' (language rule)")
     # owner 2026-12-28: every new video (015+) is narrated by Aman (Parler)
-    num = str(story.get("slug", "")).split("-")[0]
-    if num.isdigit() and int(num) >= 15:
+    if new_rules:
+        if not story.get("style"):
+            problems.append('look: give the video its own "style" (colours that fit this story, new for every video)')
+        for si, sc in enumerate(story["scenes"]):
+            for x in [sc] + sc.get("lines", []):
+                sf = x.get("sfx") or []
+                for q in sf if isinstance(sf, list) else [sf]:
+                    nm = q["name"] if isinstance(q, dict) else q
+                    if nm in BANNED_SFX:
+                        problems.append(f"scene {si}: sound '{nm}' is banned (air/hiss sound, owner rule)")
+                    elif nm not in SFX and nm != "none":
+                        problems.append(f"scene {si}: unknown sound '{nm}'")
         if story.get("voice") != "parler" or not story.get("tts_caption", "Aman").startswith("Aman"):
             problems.append('voice: must be "voice": "parler" with the Aman caption (owner rule)')
         if any(l.get("voice", "parler") != "parler" for sc in story["scenes"] for l in sc.get("lines", [])):

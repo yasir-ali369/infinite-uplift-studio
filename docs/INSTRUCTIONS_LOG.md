@@ -123,3 +123,7 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
   Render workflows changed. Old releases 001-014: new text is ready in docs/release-text; Claude's session may not edit
   releases, so the owner runs Actions -> "Clean old releases (MR Y style)" once. Videos not re-rendered.
 - Topic ideas offered for 015: Tashkent 1966 (Shastri, for Fri 8 Jan), CIA device on Nanda Devi, Swat city under the stadium, Vault B. Waiting for owner's choice.
+- Owner (repeated): the "hawa" sound in 014 ("40,000 log" line) and older videos is very annoying and irrelevant. Cause: the engine
+  put a whoosh on every picture change, plus crowd noise. Removed whoosh/crowd/cheer/wind from the engine, riser is now a soft tone.
+- Owner: animation every second with the words like MR Y, own style + colours per video, each element with its own sound. Added
+  "@word" times, `beats`, element sounds, checks and MOTION QA. 014 measured: long lines stood still 5-12 s. 014 not re-rendered (not asked).

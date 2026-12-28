@@ -14,7 +14,7 @@ import numpy as np
 
 from . import styles
 
-from . import audio, stock
+from . import audio, beats, stock
 from .cards import (apply_punch, chunk_subs, overlay_pop_text, overlay_sub,
                     overlay_subscribe, overlay_tag, overlay_watermark, render_fact,
                     render_quote, render_title)
@@ -49,12 +49,14 @@ def build_timeline(story):
         sc["subs"] = []
         sc["windows"] = []
         lt = 0.12
+        spoken = []
         for li, line in enumerate(sc.get("lines", [])):
             print(f"  voice {si + 1}/{len(scenes)} line {li + 1}", flush=True)
             lr, lp = line_voice(line, rate, pitch)
             a = audio.speak(line["say"], line.get("voice", voice), lr, lp, caption=story.get("tts_caption"), speed=line_speed(story, line))
             d = len(a) / audio.SR
             voice_parts.append((t + lt, a))
+            spoken.append((line["say"], lt, d))
             for c0, c1, txt in chunk_subs(line.get("sub", ""), d):
                 sc["subs"].append((lt + c0, lt + c1, txt))
             sc["windows"].append([0.0 if li == 0 else lt, None, line])
@@ -62,6 +64,12 @@ def build_timeline(story):
         sc["dur"] = max(lt + SCENE_PAD - LINE_GAP, sc.get("min_dur", 2.0))
         for i, w in enumerate(sc["windows"]):
             w[1] = sc["windows"][i + 1][0] if i + 1 < len(sc["windows"]) else sc["dur"]
+        # "@word" times -> the moment the narrator says that word
+        for w, sp in zip(sc["windows"], spoken):
+            beats.resolve_line(w[2], sp, w[0], w[1])
+        find = beats.make_finder(spoken or [("", 0, 1)], 0.0, sc["dur"])
+        for k in [k for k in sc if k not in ("lines", "windows", "subs", "start", "dur", "chapter", "tag")]:
+            sc[k] = beats.resolve(sc[k], find)
         t += sc["dur"]
     total = t
     v = np.zeros(int(total * audio.SR) + audio.SR, np.float32)
@@ -109,10 +117,8 @@ def build_audio(story, scenes, total, voice):
         sfx[k:k + len(w)] += w[:max(0, n - k)]
 
     for i, sc in enumerate(scenes):
-        s = sc.get("sfx", "whoosh" if i > 0 else None)
-        if s == "whoosh":
-            add(sc["start"] - 0.25, audio.whoosh(i))
-        elif s == "boom":
+        s = sc.get("sfx")     # no automatic "air" sound between scenes or pictures (owner 2026-12-28)
+        if s == "boom":
             add(sc["start"] - 0.1, audio.boom(i))
         elif s:
             w = audio.make_sfx(s, i)
@@ -122,14 +128,18 @@ def build_audio(story, scenes, total, voice):
             fx = line.get("punch", [])
             if "boom" in fx:
                 add(sc["start"] + w0, audio.boom(i + 50) * 0.8)
-            elif wi > 0 and (fx or line.get("visual")):
-                add(sc["start"] + w0 - 0.2, audio.whoosh(i + 100) * 0.6)
             # owner rule: something new on screen = a sound. Pop text gets a pop unless the line names its own sfx.
             named = line.get("sfx", [])
             if isinstance(named, (str, dict)):
                 named = [named]
             if line.get("text") and not named:
                 add(sc["start"] + w0 + 0.02, audio.sfx_pop(i * 10 + wi) * 0.9)
+            # every element that appears brings its own soft sound, at the moment it appears
+            for a, b, vis in beats.parts(line, w0, w1):
+                if a == w0 and (named or line.get("text")):
+                    continue
+                for at, nm in beats.element_sounds(vis):
+                    add(sc["start"] + a + at * (b - a), audio.make_sfx(nm, i * 17 + wi) * 0.7)
             for k, nm in enumerate(named):
                 spec = nm if isinstance(nm, dict) else {"name": nm}
                 w = audio.make_sfx(spec["name"], i * 31 + wi * 7 + k)
@@ -210,14 +220,15 @@ def render_video(story, scenes, total, wav_path, out_path):
     total_frames = int(round(total * FPS))
     sub_t = subscribe_time(story, total) if not os.environ.get("STUDIO_LIMIT") else -99
     done = 0
+    motion = beats.Motion(FPS)
     for si, sc in enumerate(scenes):
         f0 = int(round(sc["start"] * FPS))
         f1 = int(round((sc["start"] + sc["dur"]) * FPS))
         base = make_renderer(sc, sc["dur"])
         subs = []  # per-line visuals
         for w0, w1, line in sc["windows"]:
-            r = make_renderer(line["visual"], w1 - w0) if line.get("visual") else None
-            subs.append((w0, w1, line, r))
+            ps = [(a, b, v, make_renderer(v, b - a) if v else None) for a, b, v in beats.parts(line, w0, w1)]
+            subs.append((w0, w1, line, ps))
         xf = int(0.3 * FPS) if prev_last is not None else 0
         last = None
         for fi in range(f0, f1):
@@ -227,19 +238,21 @@ def render_video(story, scenes, total, wav_path, out_path):
                 if w[0] <= t < w[1]:
                     win = w
                     break
-            if win and win[3]:
-                img = win[3](t - win[0])
-                vtype = win[2]["visual"].get("type", "stage")
-                vp = (t - win[0]) / max(1e-6, win[1] - win[0])
+            part = next((q for q in reversed(win[3]) if q[0] <= t), win[3][0]) if win else None
+            if part and part[3]:
+                img = part[3](t - part[0])
+                vtype = part[2].get("type", "stage")
+                vp = (t - part[0]) / max(1e-6, part[1] - part[0])
             else:
                 img = base(t)
                 vtype = sc.get("type", "stage")
                 vp = t / sc["dur"]
             if img.dtype != np.uint8:
                 img = np.clip(img, 0, 255).astype(np.uint8)
+            motion.add((si, win and win[0], part and part[0]), img, fi / FPS, win[2].get("sub", "") if win else "")
             if vtype in ("stage", "title", "fact", "quote"):
                 img = camera_drift(img, vp, si)
-            if sc.get("tag") and not (win and win[3] and win[2]["visual"].get("type") == "stock"):
+            if sc.get("tag") and not (part and part[3] and vtype == "stock"):
                 overlay_tag(img, sc["tag"], t)
             img = finish(img)
             if story.get("style"):
@@ -265,13 +278,14 @@ def render_video(story, scenes, total, wav_path, out_path):
             proc.stdin.write(img.tobytes())
             last = img
             done += 1
-        for f in [base] + [w[3] for w in subs if w[3]]:
+        for f in [base] + [q[3] for w in subs for q in w[3] if q[3]]:
             if hasattr(f, "clip"):
                 f.clip.close()
         prev_last = last
         el = time.time() - t0
         print(f"  scene {si + 1}/{len(scenes)} done | {done}/{total_frames} frames | "
               f"{el / 60:.1f} min elapsed", flush=True)
+    motion.report()
     proc.stdin.close()
     if proc.wait() != 0:
         raise RuntimeError("ffmpeg failed")

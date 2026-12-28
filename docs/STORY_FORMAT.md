@@ -30,9 +30,17 @@ At 1.25x, ~170-180 spoken words = 1 minute. Keep the video between 4 and 10 minu
   `"subscribe": true` shows the centre subscribe animation on that line (automatic when the line says "सब्सक्राइब"). Write numbers/years in words in `say` (उन्नीस सौ उनतालीस), digits in `sub`.
 - `tag`: yellow paper tag top-left (date/place)
 - `chapter`: YouTube chapter title in English (auto timestamps)
-- `sfx`: `whoosh` (default between scenes), `boom`, or `none`
+- `sfx`: a fitting sound or nothing (no automatic sound; `whoosh`, `wind`, `crowd`, `cheer` are banned)
 - `tension`: 0-1 (sets the music mood when `music` is not given)
 - `music`: `mystery|curious|tension|action|sad|hope|epic` (situational score, new per video)
+
+## Word-synced animation (owner rule 2026-12-28, needed from video 015)
+- Any time value (`at`, `until`, `stamp_at`...) can be `"@word"`: the moment the narrator says that word. Copy the word
+  exactly from the line's `say`. The time is estimated from the word's place in the text.
+- `beats` on a line changes the picture inside it; times inside a beat's visual count from the start of that beat:
+  `"beats": [{"at": "@सीधी", "visual": {...}}, {"at": 0.7, "visual": {"type": "stock", "query": "..."}}]`
+  (`"@word"` works inside a beat too; pick a word spoken during that beat).
+- Each element that appears plays its own soft sound; `sfx` on a line replaces it for the first picture.
 
 ## Scene types
 
@@ -70,7 +78,7 @@ Colors: `red, blue, yellow, green, teal, grey, white, black, ink, hungary, czech
 - `fx`: `smoke, flash, snow, embers, confetti, money, glitch`.
 - Line `energy` = `hype|high|normal|calm|sad|whisper` (narrator speed + pitch follow the situation).
 - Line `sfx` = name or list: `pop, ding/notify, cash, coins, glass, siren, engine, screech, type, beep/alarm,
-  crowd/cheer, camera, riser, glitch, thud, click, whoosh, boom`; dict form `{"name", "at" (0-1 of line or seconds), "gain"}`.
+  camera, riser, glitch, thud, click, boom, bell, thunder, ring, stone, chisel, paper, steps, water, train, tick, heart, knock`; dict form `{"name", "at" (0-1 of line or seconds), "gain"}`.
   A line with pop `text` and no sfx gets a pop sound automatically. Scene `sfx` can also be any of these names.
 - Music moods: `mystery, curious, tension, action, sad, hope, epic, synth, hype, cool`.
 

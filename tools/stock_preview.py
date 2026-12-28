@@ -18,7 +18,7 @@ if os.environ.get("QUERIES", "").strip():   # compare other search words: "query
                        for q in os.environ["QUERIES"].split(";") if q.strip()]
 for si, sc in enumerate(story["scenes"]):
     for li, line in enumerate(sc["lines"]):
-        v = line.get("visual") or (sc if li == 0 else {})
+      for v in [line.get("visual") or (sc if li == 0 else {})] + [b["visual"] for b in line.get("beats", [])]:
         if v.get("type") != "stock":
             continue
         i += 1

@@ -13,6 +13,8 @@ This repo makes long-form history/incident videos for the YouTube channel **Infi
 - **Approval first:** never start a new video or a re-render before the owner approves; tell him the time first.
   Exception: mistakes found in our own post-render QA are fixed and re-rendered right away.
 - **Voice of every new video = Aman** (`"voice": "parler"`, Aman caption; render with "Render (Parler voice)").
+- **No whoosh/wind/crowd noise ever; every element has its own fitting soft sound; animation moves every second with the
+  words** (`"@word"` times + `beats`, MOTION QA = 0 still seconds). See the two PERMANENT rules in `docs/CHANNEL_RULES.md`.
 - Every video's look (colours, style, animation, music) matches its era and mood; people in stock clips match
   the people in the story (South Asian stories -> South Asian visuals). See `docs/CHANNEL_RULES.md`.
 
@@ -51,6 +53,7 @@ his own topic, his rough story idea, or trending-topic research (offer 3-5 resea
 - `studio/maps.py`: paper maps, regions (REGIONS dict for historical borders), arrows, markers
 - `studio/stage.py`: backgrounds, puppet characters (CHAR_STYLES), effects
 - `studio/cards.py`: title/fact/quote cards, subtitles, pop text, punch fx, subscribe button popup
+- `studio/beats.py`: word-synced times, pictures changing inside a line, element sounds, motion QA
 - `studio/stock.py`: Pexels, Pixabay, Wikimedia Commons (free licences only)
 - `studio/audio.py`: edge-tts voice, original procedural music, sfx, mixing
 - New characters, regions or backgrounds for a story: add them to the code, keep the paper style.
