@@ -91,6 +91,13 @@ def main(path):
         for li, line in enumerate(sc.get("lines", [])):
             for w, rep in hard_words(line.get("say", "")):
                 problems.append(f"scene {si} line {li + 1}: hard word '{w}' -> use English '{rep}' (language rule)")
+    # owner 2026-12-28: every new video (015+) is narrated by Aman (Parler)
+    num = str(story.get("slug", "")).split("-")[0]
+    if num.isdigit() and int(num) >= 15:
+        if story.get("voice") != "parler" or not story.get("tts_caption", "Aman").startswith("Aman"):
+            problems.append('voice: must be "voice": "parler" with the Aman caption (owner rule)')
+        if any(l.get("voice", "parler") != "parler" for sc in story["scenes"] for l in sc.get("lines", [])):
+            problems.append("voice: a line uses another voice, all lines must be Aman")
     # hook must open with question(s)
     first = story["scenes"][0].get("lines", [])[:3]
     if not any("?" in l.get("say", "") for l in first):

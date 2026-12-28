@@ -34,12 +34,22 @@
   space. Use as many animations/effects as the story needs; visuals may change every few seconds if that keeps
   them relevant to what is being said.
 
-## 🎙️ VOICE = PARLER FOR ALL NEW VIDEOS (owner, 2026-12-07)
+## 🎙️ VOICE = AMAN FOR ALL NEW VIDEOS (owner, 2026-12-28) - overrides the older voice notes below
+- Every new video (015 onward) is narrated by **Aman** (Parler, `"voice": "parler"`). It is the default caption in
+  `studio/audio.py` and `studio.check` FAILS on any other voice. 011-013 keep Rohit in their own `tts_caption`.
+
+## 📦 RELEASE STYLE = SAME AS THE MR Y REPO (owner, 2026-12-28)
+- Release title and tag = video folder name only. Files: mp4, thumbnail.jpg, subtitles.srt, youtube.md.
+- Release text = youtube.md: Titles, Description, Tags, Settings, each in its own copy box, then the video length.
+- NEVER sources, source links or the stock clip list in the release. Stock record is only in the render log
+  (001-014: `docs/stock-record/`), sources only in story.json.
+
+## 🎙️ Older voice notes (Parler, 2026-12-07)
 - Every new video uses `"voice": "parler"` (deep, mature, confident + a slight bass boost `PARLER_EQ`).
   Only a little more bass than video 011, never heavy. Render with Actions -> "Render (Parler voice)".
 
 - **Second approved voice: Aman (owner, 2026-12-22, "Aman ki bhi bohat achi hai").** Same Parler model; set `tts_caption` in story.json
-  with "Aman speaks with..." (copy it from 014). Default stays Rohit unless the owner says otherwise. Owner rejected Kokoro and Piper
+  with "Aman speaks with..." (copy it from 014). Since 2026-12-28 Aman is the default. Owner rejected Kokoro and Piper
   (pronunciation not good). Possible upgrade to test later: bodhan-ai/indic-speak (gated, owner must accept the licence).
 
 ## 🎨 LOOK MATCHES THE STORY (owner, 2026-12-04)
@@ -192,7 +202,7 @@ question to the audience. Titles use curiosity ("Why...", "The day...", "Downfal
 
 ## Delivery
 - Videos are published as GitHub **Releases** ("Videos" on the repo page): mp4, thumbnail,
-  subtitles.srt, upload.txt. When space is needed the **oldest videos are deleted first**
+  subtitles.srt, youtube.md. When space is needed the **oldest videos are deleted first**
   (keep the newest 20).
 - After every render send in chat, in separate code blocks: titles (3 options),
   SEO description with chapters, tags, and YouTube upload settings.
@@ -216,7 +226,7 @@ question to the audience. Titles use curiosity ("Why...", "The day...", "Downfal
   English words.
 - **Description: NEVER add sources, source links or a "Sources" section** (owner said it twice, 2026-12-24, permanent). Sources stay in story.json only, for our own fact check.
 - **Description:** never mention stock footage, animation, music source or how the video was made.
-  (Stock credits are only written in upload.txt for the owner's record. Only no-attribution licences are used.)
+  (Stock credits are only written in the render log for the owner's record. Only no-attribution licences are used.)
 - **Copyright:** never draw or show other companies' characters, logos or game/film footage (e.g. GTA's
   Jason/Lucia, Rockstar logo). Use original characters and a matching theme instead.
 - **No logos, no lookalikes (owner, 2026-11-30, Marvel video):** no company logo (Marvel, Sony, Disney, Fox...),
@@ -239,7 +249,7 @@ question to the audience. Titles use curiosity ("Why...", "The day...", "Downfal
 - Before pushing, run `python -m studio.check stories/NNN-slug` and fix every FAIL (and the WARNs).
 - **Stock filter (2026-12-03):** `studio/stock.py` skips clips whose title/tags contain brand, logo, film-title or
   mismatched-festival words (BLOCKED_WORDS: e.g. a "Jurassic Park" VHS clip in video 010, a "Hanukkah" clip in 009).
-  After every render, read the STOCK USED list in upload.txt; if a clip clearly does not fit, add the word and re-render.
+  After every render, read the STOCK USED list in the render log; if a clip clearly does not fit, add the word and re-render.
   The render log prints which query picked which clip (`stock 'query' -> ...`).
 
 ## Audience + QA rules (owner, 2026-11-30)

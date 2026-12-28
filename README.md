@@ -22,7 +22,7 @@ Tareekhi kahaniyon ki 8-10 minute ki animated videos (Hindi/Urdu voice, paper-cu
    - `<naam>.mp4` - final video (1920x1080)
    - `thumbnail.jpg` - YouTube thumbnail (1280x720)
    - `subtitles.srt` - YouTube par upload karne ke liye subtitles
-   - `upload.txt` - titles, SEO description (chapters ke saath), tags aur settings
+   - `youtube.md` - titles, SEO description (chapters ke saath), tags aur settings
 4. Sirf naye 20 videos rakhe jate hain; is se zyada hon to sab se purani video pehle delete hoti hai.
 
 Kisi purani story ko dobara render karna ho: **Actions → Render video → Run workflow** aur story ka folder naam likh dein (jaise `ek-din-ka-mulk`).
@@ -42,10 +42,10 @@ Keys na hon to bhi video banegi, bas stock footage ki jagah paper animation aa j
 
 | Hissa | Source |
 |---|---|
-| Awaaz | Microsoft neural voices (`edge-tts`), default `hi-IN-MadhurNeural` |
+| Awaaz | Aman (AI4Bharat Indic Parler-TTS), har nayi video mein |
 | Animation, maps, characters | Isi repo ka code, khud banta hai |
 | Map data | Natural Earth (public domain) |
-| Stock video/photo | Pexels, Pixabay (credits `upload.txt` mein) |
+| Stock video/photo | Pexels, Pixabay (record sirf render log mein) |
 | Music | Code se bana original music. Apni pasand ka chahiye to YouTube Audio Library se mp3 download karke `assets/music/` mein daal dein, tool khud use karega |
 | Fonts | Anton, Poppins (Google Fonts, OFL license) |
 

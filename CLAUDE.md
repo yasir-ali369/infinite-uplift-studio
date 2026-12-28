@@ -12,6 +12,7 @@ This repo makes long-form history/incident videos for the YouTube channel **Infi
 - The owner does not code. Do all repo work yourself; tell him only what to click or check.
 - **Approval first:** never start a new video or a re-render before the owner approves; tell him the time first.
   Exception: mistakes found in our own post-render QA are fixed and re-rendered right away.
+- **Voice of every new video = Aman** (`"voice": "parler"`, Aman caption; render with "Render (Parler voice)").
 - Every video's look (colours, style, animation, music) matches its era and mood; people in stock clips match
   the people in the story (South Asian stories -> South Asian visuals). See `docs/CHANNEL_RULES.md`.
 
@@ -33,10 +34,10 @@ his own topic, his rough story idea, or trending-topic research (offer 3-5 resea
    `STUDIO_OFFLINE=1 STUDIO_SCALE=0.5 python -m studio.render stories/NNN-slug`
    and look at frames (ffmpeg -ss ... -frames:v 1).
 6. Commit and push to `main`. The "Render video" GitHub Action renders it (~20-30 min),
-   publishes it under **Releases** (mp4, thumbnail, subtitles.srt, upload.txt) and deletes the
+   publishes it under **Releases** (mp4, thumbnail, subtitles.srt, youtube.md) and deletes the
    oldest videos when there are more than 20.
 7. Watch the run with `gh run list` / `gh run view`. When done, read the job log: it prints
-   upload.txt between `===== UPLOAD NOTES` and `===== END NOTES =====`.
+   youtube.md between `===== UPLOAD NOTES` and `===== END NOTES =====`.
 8. Send the owner in chat, each in its own code block: **Titles**, **Description**
    (English, SEO, with real chapter timestamps), **Tags** (English), **Settings**. Plus the Releases link.
 8b. FULL QA before step 8 (owner rule 2026-12-07): read the `===== STOCK QA =====` table in the log; every clip must

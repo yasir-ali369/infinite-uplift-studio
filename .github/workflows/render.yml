@@ -110,11 +110,12 @@ jobs:
           for d in output/*/; do
             [ -f "$d$(basename "$d").mp4" ] || continue
             s=$(basename "$d")
-            tag="video-$s-$(date -u +%Y%m%d-%H%M)"
-            gh release create "$tag" "$d$s.mp4" "$d/thumbnail.jpg" "$d/subtitles.srt" "$d/upload.txt" \
-              --title "$s ($(date -u '+%d %b %Y'))" --notes-file "$d/upload.txt" --latest
+            # one clean release per video, named after it (same style as the MR Y repo)
+            gh release delete "$s" --yes --cleanup-tag || true
+            gh release create "$s" "$d$s.mp4" "$d/thumbnail.jpg" "$d/subtitles.srt" "$d/youtube.md" \
+              --title "$s" --notes-file "$d/youtube.md" --latest
             echo "===== UPLOAD NOTES $s ====="
-            cat "$d/upload.txt"
+            cat "$d/youtube.md"
             echo "===== END NOTES ====="
           done
 
@@ -123,10 +124,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release list --limit 200 --json tagName,createdAt \
-            --jq 'map(select(.tagName | startswith("video-"))) | sort_by(.createdAt) | reverse | .[].tagName' |
+          gh release list --limit 200 --json tagName,publishedAt \
+            --jq 'map(select(.tagName | test("^(video-)?[0-9]{3}-"))) | sort_by(.publishedAt) | reverse | .[].tagName' |
           while read -r tag; do
-            story=$(echo "$tag" | sed -E 's/^video-(.*)-[0-9]{8}-[0-9]{4}$/\1/')
+            story=$(echo "$tag" | sed -E 's/^video-//; s/-[0-9]{8}-[0-9]{4}$//')
             if echo " $seen " | grep -q " $story "; then
               echo "Deleting older copy $tag"
               gh release delete "$tag" --yes --cleanup-tag
@@ -140,8 +141,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release list --limit 200 --json tagName,createdAt \
-            --jq 'map(select(.tagName | startswith("video-"))) | sort_by(.createdAt) | reverse | .[(env.KEEP_VIDEOS|tonumber):] | .[].tagName' |
+          gh release list --limit 200 --json tagName,publishedAt \
+            --jq 'map(select(.tagName | test("^(video-)?[0-9]{3}-"))) | sort_by(.publishedAt) | reverse | .[(env.KEEP_VIDEOS|tonumber):] | .[].tagName' |
           while read -r tag; do
             echo "Deleting old video $tag"
             gh release delete "$tag" --yes --cleanup-tag

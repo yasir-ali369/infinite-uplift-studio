@@ -30,7 +30,8 @@ async def _tts(text, voice, rate, pitch, path):
 
 # ---- Open-source voice: AI4Bharat Indic Parler-TTS (Apache-2.0), owner's choice from 2026-12-07 ----
 # voice "parler" in story.json -> `tts_caption` describes the voice; `tts_speed` speeds it up (channel pace).
-PARLER_CAPTION = ("Rohit speaks with a deep, low-pitched, mature and confident voice, at a moderately fast pace, "
+# owner 2026-12-28: every new video = Aman (011-013 keep Rohit through their own tts_caption)
+PARLER_CAPTION = ("Aman speaks with a deep, low-pitched, mature and confident voice, at a moderately fast pace, "
                   "with a clear, engaging and expressive tone. The recording is very high quality, with the "
                   "speaker's voice sounding clear and very close up, and no background noise.")
 _PARLER = {}

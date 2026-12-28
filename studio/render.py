@@ -35,7 +35,7 @@ def load_story(folder):
 
 
 def build_timeline(story):
-    voice = story.get("voice", "hi-IN-MadhurNeural")
+    voice = story.get("voice", "parler")
     rate = story.get("rate", DEFAULT_RATE)
     pitch = story.get("pitch", "+0Hz")
     scenes = story["scenes"]
@@ -365,15 +365,19 @@ def write_upload_notes(story, scenes, total, path):
         if len(", ".join(keep + [tg])) > 480:
             break
         keep.append(tg)
-    lines = ["===== TITLES (koi ek chunein) ====="] + [f"{i + 1}. {t}" for i, t in enumerate(titles)]
-    lines += ["", "===== DESCRIPTION =====", "\n".join(desc).strip(), "",
-              "===== TAGS =====", ", ".join(keep), "",
-              "===== SETTINGS =====", SETTINGS, "",
-              "===== STOCK USED (sirf record ke liye, description mein NAHI daalna) =====",
-              "\n".join(sorted(set(stock.CREDITS))) or "-", "",
-              f"Length: {fmt_ts(total)}"]
     with open(path, "w", encoding="utf-8") as fh:
-        fh.write("\n".join(lines))
+        fh.write(youtube_md(story.get("title", ""), titles, "\n".join(desc).strip(), ", ".join(keep), SETTINGS, fmt_ts(total)))
+
+
+def youtube_md(title, titles, desc, tags, settings, length):
+    """Release text, same style as the MR Y repo (owner 2026-12-28): every part in its own copy box.
+    Never sources, stock credits or links here."""
+    md = ["# YouTube upload — " + title, "", "## Titles (koi ek chunein)"]
+    for t in titles:
+        md += ["```", t, "```"]
+    for head, body in (("Description", desc), ("Tags", tags), ("Settings", settings)):
+        md += ["", "## " + head, "```", body, "```"]
+    return "\n".join(md + ["", f"Video length: {length}"])
 
 
 def main(folder):
@@ -399,10 +403,12 @@ def main(folder):
     for q, url, hit, n in stock.QA_LOG:
         print(f"  {hit}/{n}  {q}  ->  {url}", flush=True)
     print("===== END STOCK QA =====", flush=True)
+    print("===== STOCK USED (log only, never in the release) =====", flush=True)
+    print("\n".join(sorted(set(stock.CREDITS))) or "-", flush=True)
     print("[4/4] Thumbnail, subtitles, upload notes", flush=True)
     render_thumbnail(story, scenes, os.path.join(out_dir, "thumbnail.jpg"))
     write_srt(scenes, os.path.join(out_dir, "subtitles.srt"))
-    write_upload_notes(story, scenes, total, os.path.join(out_dir, "upload.txt"))
+    write_upload_notes(story, scenes, total, os.path.join(out_dir, "youtube.md"))
     os.remove(wav)
     print(f"Done -> {out_dir}", flush=True)
 

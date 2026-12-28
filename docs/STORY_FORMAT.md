@@ -7,7 +7,7 @@ One folder per video: `stories/<slug>/story.json`. Pushing it to `main` renders 
 | Key | Meaning |
 |---|---|
 | `slug` | folder/output name |
-| `voice` | edge-tts voice, default `hi-IN-MadhurNeural` (also `hi-IN-SwaraNeural`, `ur-PK-AsadNeural`, `ur-PK-UzmaNeural`) |
+| `voice` | always `"parler"` for new videos (speaker Aman, the default `tts_caption`); older videos used edge-tts `hi-IN-MadhurNeural` |
 | `rate` | speaking speed, default `"+25%"` (1.25x house rule) |
 | `music_mood` | default mood for calm scenes: `mystery`, `curious`, `epic`, `sad`, `hope` |
 | `music_db` | music level under voice, default `-18` (owner 2026-12-03: a little louder than the old -21) |

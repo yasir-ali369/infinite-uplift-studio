@@ -116,3 +116,9 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - 2026-12-24: 014 first render failed QA (late markers/train/arrow/card, one wrong clip, "AI" pronunciation) -> fixed and re-rendered.
 - 2026-12-24: 014 corrected render done (release video-014-...-20261224-0722, 4:53, voice Aman); QA of all 52 lines ok; owner to listen to "AI" at 3:29-3:44.
 - 2026-12-24: owner (second time): NEVER add sources to the description. Removed from the upload-notes code, rule made permanent.
+
+## 2026-12-28
+- Owner: ALL next videos in Aman's voice (now the default + enforced by studio.check from 015).
+- Owner: releases must look like the MR Y repo (copy boxes, youtube.md, clean title), without sources and stock lists.
+  Workflows changed and the text of the existing releases 001-014 converted; videos not re-rendered.
+- Topic ideas offered for 015: Tashkent 1966 (Shastri, for Fri 8 Jan), CIA device on Nanda Devi, Swat city under the stadium, Vault B. Waiting for owner's choice.
