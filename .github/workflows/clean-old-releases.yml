@@ -1,0 +1,30 @@
+name: Clean old releases (MR Y style)
+# Owner clicks "Run workflow" once: 001-014 get the new text (docs/release-text), youtube.md instead of upload.txt.
+# Videos, thumbnails and subtitles are not touched.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update release text
+        run: |
+          set -euo pipefail
+          tags=$(gh release list --limit 200 --json tagName --jq '.[].tagName')
+          for f in docs/release-text/*.md; do
+            s=$(basename "$f" .md)
+            tag=$(echo "$tags" | grep -E "^video-$s-[0-9]{8}-[0-9]{4}$" | head -1 || true)
+            if [ -z "$tag" ]; then echo "skip $s (no old release)"; continue; fi
+            cp "$f" youtube.md
+            gh release upload "$tag" youtube.md --clobber
+            gh release edit "$tag" --title "$s" --notes-file youtube.md
+            if gh release view "$tag" --json assets --jq '.assets[].name' | grep -qx upload.txt; then
+              gh release delete-asset "$tag" upload.txt --yes
+            fi
+            echo "done $s"
+          done

@@ -120,5 +120,6 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 ## 2026-12-28
 - Owner: ALL next videos in Aman's voice (now the default + enforced by studio.check from 015).
 - Owner: releases must look like the MR Y repo (copy boxes, youtube.md, clean title), without sources and stock lists.
-  Workflows changed and the text of the existing releases 001-014 converted; videos not re-rendered.
+  Render workflows changed. Old releases 001-014: new text is ready in docs/release-text; Claude's session may not edit
+  releases, so the owner runs Actions -> "Clean old releases (MR Y style)" once. Videos not re-rendered.
 - Topic ideas offered for 015: Tashkent 1966 (Shastri, for Fri 8 Jan), CIA device on Nanda Devi, Swat city under the stadium, Vault B. Waiting for owner's choice.
