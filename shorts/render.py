@@ -7,7 +7,9 @@ F, S = importlib.import_module(sys.argv[1]), sys.argv[2]
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), S); FPS = 30
 TL = json.load(open(f"{D}/timeline.json"))      # {"lines":[[start,[ [frac,sec],.. ]],..],"total":s}
 def E(line, f):
-    s, pts = TL["lines"][line - 1]; return s + float(np.interp(f, [p[0] for p in pts], [p[1] for p in pts]))
+    s, pts = TL["lines"][line - 1]
+    if f > 1: return s + pts[-1][1] + f - 1          # 1.8 = 0.8 s after the line has ended
+    return s + float(np.interp(f, [p[0] for p in pts], [p[1] for p in pts]))
 ST = [0.0 if i == 0 else E(s[0], s[2] if len(s) > 2 else 0) - (.05 if len(s) > 2 and s[2] else .12) for i, s in enumerate(F.SCENES)] + [TL["total"]]   # (line, draw[, fraction of the line])
 rng = np.random.default_rng(1); GR = [cv2.resize(rng.normal(0, 5.5, (960, 540)).astype(np.float32), (1080, 1920))[..., None] for _ in range(4)]
 yy, xx = np.mgrid[-1:1:1920j, -1:1:1080j]; VG = (1 - .34 * np.clip(xx ** 2 * .8 + yy ** 2 * .9 - .25, 0, 1.4)).astype(np.float32)[..., None]

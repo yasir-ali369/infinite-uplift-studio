@@ -1,6 +1,6 @@
 import json, sys
 from engine import *
-TAKE = json.loads(sys.argv[1]); GAP = {1: .25, 2: .2, 3: .22, 4: .2, 5: .2, 6: .55, 7: .35, 8: .55, 9: 1.7, 10: .35, 11: .4, 12: .9}
+TAKE = json.loads(sys.argv[1]); GAP = {1: .25, 2: .2, 3: .22, 4: .2, 5: .2, 6: .55, 7: .35, 8: .55, 9: 2.45, 10: .35, 11: .4, 12: .9}
 D, E, tot, V = load("002-saal-badal-gaya", TAKE, GAP); M, S = Bus(tot), Bus(tot)
 def pluck(m, v=.7):                 # santoor-like string
     t = T(1.6); f = N(m); return (np.sin(2 * np.pi * f * t) + .5 * np.sin(2 * np.pi * 2.004 * f * t) + .25 * np.sin(2 * np.pi * 3.01 * f * t)) * np.exp(-t * 4.2) * np.clip(t / .002, 0, 1) * .4 * v
