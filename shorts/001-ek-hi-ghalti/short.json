@@ -1,6 +1,7 @@
 {
  "title": "Ek hi ghalti",
  "voice": "Aman",
+ "voice_rev": 2,
  "speed": 1.12,
  "lines": [
   {"id":"01","mood":"intense","say":"अगर कल तुम्हारी last chance हो... तो क्या आज हार मान लोगे?"},

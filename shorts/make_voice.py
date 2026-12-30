@@ -1,6 +1,7 @@
 """Shorts narration (runs on GitHub Actions). python shorts/make_voice.py shorts/NNN-slug CHUNK N SEED
 Writes out/<line>_s<seed>.flac + .json (whisper word times, to check the words and sync the animation)."""
 import json, os, subprocess, sys
+import numpy as np
 import soundfile as sf
 import torch
 sys.path.insert(0, ".")
@@ -33,7 +34,8 @@ for i, l in enumerate(st["lines"]):
     sf.write("tmp.wav", o.cpu().numpy().squeeze().astype("float32"), P["m"].config.sampling_rate)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", "tmp.wav", "-af", f"{audio.PARLER_EQ},atempo={st['speed']}",
                     "-ar", "44100", "-ac", "1", base + ".flac"], check=True)
-    segs, _ = wm.transcribe(base + ".flac", language="hi", word_timestamps=True)
+    x = subprocess.run(["ffmpeg", "-v", "error", "-i", base + ".flac", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    segs, _ = wm.transcribe(np.frombuffer(x, np.float32).copy(), language="hi", word_timestamps=True)
     words = [[w.word.strip(), round(w.start, 2), round(w.end, 2)] for s in segs for w in (s.words or [])]
     json.dump({"say": l["say"], "heard": words}, open(base + ".json", "w"), ensure_ascii=False)
     print(l["id"], seed, " ".join(w[0] for w in words), flush=True)
