@@ -14,3 +14,8 @@
   YouTube keys live only in GitHub Secrets (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN). This repo is public: never commit them.
 - Upload route (first choice): finished short in Releases (`short-NNN-slug`) -> vidIQ connector imports that link -> YouTube post scheduled for
   6:00 PM PKT after the owner approves the batch. `upload.py` with Google keys is only the backup. Make 7 shorts at a time so a week is always ready.
+- Daily start: 2026-12-30, 6 PM PKT (001 uploaded, YouTube id Csyns3Zggz8). Settings for every short: category Education, not made for kids, public.
+- Owner wants ONE approval for a batch, not one per video: show the batch (topics, titles, times) once, then make, upload and schedule it.
+- vidIQ free plan: 3 YouTube uploads a day, credits are few. The connected channel must be Infinite Uplift (Jungle Zone was removed from vidIQ).
+- Audit 2026-12-30: 5.9K views but 0 new subscribers in 30 days; half the viewers leave in the first 10%; audience mostly men 25-54, so lessons on
+  work, money, home and relations too, first second strong, a reason to subscribe inside the story, Roman Urdu titles.

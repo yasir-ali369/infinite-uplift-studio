@@ -135,3 +135,4 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
   competitors. Rules in docs/SHORTS_RULES.md. First sample: shorts/001-ek-hi-ghalti (46 s, Aman), waiting for the owner's approval.
 - Owner approved sample 001 ("good, theek hai"). Wants rapid, powerful animation with every sentence, lesson stories/motivation on Infinite Uplift,
   and daily upload that works with his PC on or off. Added cloud render + YouTube upload workflow (keys still to be added by the owner).
+- Owner: start today, take approval once for the batch, category Education, not made for kids. 001 uploaded and scheduled for 30 Dec 6 PM.
