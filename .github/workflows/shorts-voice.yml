@@ -52,6 +52,7 @@ jobs:
         with:
           name: v-${{ matrix.chunk }}-${{ matrix.seed }}
           path: out
+          if-no-files-found: ignore
   commit:
     needs: [pick, narrate]
     if: always() && needs.narrate.result != 'skipped'
@@ -63,8 +64,9 @@ jobs:
         with: {ref: shorts}
       - uses: actions/download-artifact@v4
         with: {pattern: v-*, path: "v", merge-multiple: true}
+        continue-on-error: true
       - run: |
-          mkdir -p "$FOLDER/voice" && cp v/* "$FOLDER/voice/"
+          mkdir -p "$FOLDER/voice" && (cp v/* "$FOLDER/voice/" || true)
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "$FOLDER/voice" && git commit -m "Voice: $FOLDER" && git push
+          git add "$FOLDER/voice" && (git diff --cached --quiet || (git commit -m "Voice: $FOLDER" && git pull --rebase origin shorts && git push))

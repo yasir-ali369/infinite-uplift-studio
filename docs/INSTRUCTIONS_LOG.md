@@ -143,3 +143,4 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
   video or script twice; topics are Claude's choice (trending or own); repo must explain itself to his other Claude account.
 - Owner: shorts stay lesson/motivation stories, long videos stay facts/mystery/history; channel description updated by him.
 - Owner: shorts go live at 4 PM PKT from now on (permanent); titles with #lifelesson, never #shorts; own channel hashtag #InfiniteUplift; no need to match the long video; after a limit just go on in the next run.
+- Owner: solid QA for shorts before every render, like the long videos. Added shorts/qa.py as a gate (machine check + look at every shot + check of the finished file).

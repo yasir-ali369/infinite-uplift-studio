@@ -24,6 +24,10 @@ wm = WhisperModel("medium", device="cpu", compute_type="int8")
 for i, l in enumerate(st["lines"]):
     if i % n != k or (st.get("only") and l["id"] not in st["only"]):
         continue
+    try: done = json.load(open(f"{folder}/voice/{l['id']}_s{seed}.json", encoding="utf-8"))
+    except FileNotFoundError: done = {}
+    if done.get("say") == l["say"] and done.get("rev") == st.get("voice_rev", 1) and done.get("heard"):
+        print("keep", l["id"], seed, flush=True); continue          # same words: never record a good line again
     d = P["dt"](CAP.format(MOOD[l["mood"]]), return_tensors="pt")
     q = P["pt"](l["say"], return_tensors="pt")
     torch.manual_seed(seed)
@@ -37,14 +41,6 @@ for i, l in enumerate(st["lines"]):
     x = subprocess.run(["ffmpeg", "-v", "error", "-i", base + ".flac", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout
     segs, _ = wm.transcribe(np.frombuffer(x, np.float32).copy(), language="hi", word_timestamps=True)
     words = [[w.word.strip(), round(w.start, 2), round(w.end, 2)] for s in segs for w in (s.words or [])]
-    json.dump({"say": l["say"], "heard": words}, open(base + ".json", "w"), ensure_ascii=False)
+    json.dump({"say": l["say"], "rev": st.get("voice_rev", 1), "heard": words}, open(base + ".json", "w"), ensure_ascii=False)
     print(l["id"], seed, " ".join(w[0] for w in words), flush=True)
 
-import glob                       # check every kept line again with the bigger listener
-for f in sorted(glob.glob(f"{folder}/voice/*_s{seed}.flac")):
-    b = os.path.basename(f)[:-5]
-    if int(b[:2]) % n != k or os.path.exists(f"out/{b}.json"): continue
-    x = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout
-    segs, _ = wm.transcribe(np.frombuffer(x, np.float32).copy(), language="hi", word_timestamps=True)
-    w = [[q.word.strip(), round(q.start, 2), round(q.end, 2)] for s in segs for q in (s.words or [])]
-    json.dump({"heard": w}, open(f"out/{b}.json", "w"), ensure_ascii=False); print("recheck", b, " ".join(q[0] for q in w), flush=True)

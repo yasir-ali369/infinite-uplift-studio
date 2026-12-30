@@ -33,6 +33,15 @@
     every skill and tool you have, spend vidIQ credits carefully (150 a month).
 14. **Limit reached in the middle?** Push what is done after every step. The next run first finishes the unfinished short, then goes on. No message needed.
 
+15. **Solid QA before every render (owner, 2026-12-30), like the long videos. No QA PASS = no video:**
+    a) `python shorts/qa.py pre filmNNN NNN-slug`: machine check of script (hard words, repeats), voice, shot lengths, something moving all the time, black or
+       empty pictures, captions cut / overlapping / under YouTube's buttons, colours too much like an earlier short, sound levels, title, hashtags, date.
+    b) `python shorts/qa.py sheet filmNNN NNN-slug /tmp/sh`: OPEN every picture and look at every shot at 3 moments like a strict viewer: does it show what the
+       sentence says? hands and arms right (not through the face, on the thing they hold)? same clothes in the same scene? anything cut off, odd colour,
+       wrong text, ugly? Fix it, then write `eyes.txt`: first line the id the sheet printed, then one honest line per shot. Any later change needs a new look.
+    c) The Action runs (a) again before rendering and `qa.py post` on the finished file. FAIL = it stops. Never lower a limit just to pass.
+    d) Baked limits: captions between y 110 and 1530, at least 18 shots, 0.75-3 s each (last one up to 7 s), 32-58 s in all.
+
 ### Looks used (add a row for every short)
 | # | Slug | Palette + style | Main pictures |
 |---|---|---|---|

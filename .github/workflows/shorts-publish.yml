@@ -30,8 +30,10 @@ jobs:
           for f in $(git diff --name-only HEAD~1 HEAD -- 'shorts/*/publish.json' | xargs -r -n1 dirname); do
             s=$(basename "$f"); n=${s%%-*}
             python "shorts/mix$n.py" "$(python -c "import json,sys;print(json.dumps(json.load(open('$f/short.json'))['takes']))")"
+            python shorts/qa.py pre "film$n" "$s"              # any FAIL stops here: nothing is rendered or uploaded
             python shorts/render.py "film$n" "$s" video "out/$s.mp4"
             ffmpeg -v error -i "out/$s.mp4" -f null -
+            python shorts/qa.py post "film$n" "$s" "out/$s.mp4"
             ls -la out; python shorts/upload.py "$f" "out/$s.mp4"
           done
       - name: Put the finished short in Releases (vidIQ takes it from here and schedules it on YouTube)

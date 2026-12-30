@@ -24,7 +24,7 @@ def finish(D, tot, V, M, S, music_db=-24.5):
     pres = np.clip(lp(np.convolve((env > .02).astype(float), np.ones(8820) / 8820, "same"), 6), 0, 1)[:, None]
     mus = verb(M.a, 2.4, .3); mus = mus / np.sqrt(np.mean(mus ** 2)); mus = mus * 10 ** (music_db / 20) * (1 - .42 * pres) * 1.35
     fx = verb(S.a, 1.0, .12) * .30 * (1 - .42 * pres); n = int(tot * SR); x = (v + mus + fx)[:n]; f = np.ones(n); f[-int(.5 * SR):] = np.linspace(1, 0, int(.5 * SR)); x = limiter(x) * f[:, None]
-    r = lambda a: 20 * np.log10(np.sqrt(np.mean(a[pres[:len(a), 0] > .9] ** 2))); print("voice", r(v[:n]), "music under", r(mus[:n]), "fx under", r(fx[:n]), "total", tot)
+    r = lambda a: 20 * np.log10(np.sqrt(np.mean(a[pres[:len(a), 0] > .9] ** 2))); print("voice", r(v[:n]), "music under", r(mus[:n]), "fx under", r(fx[:n]), "total", tot); json.dump({"voice": round(float(r(v[:n])), 1), "music": round(float(r(mus[:n])), 1), "fx": round(float(r(fx[:n])), 1)}, open(f"{D}/levels.json", "w"))
     import wave; raw = x.astype("<f8").tobytes(); src = ["-f", "f64le", "-ar", str(SR), "-ac", "2", "-i", "-"]
     o = subprocess.run(["ffmpeg", "-hide_banner", *src, "-af", "ebur128", "-f", "null", "-"], input=raw, capture_output=True).stderr.decode(); lu = float(o.split("Integrated loudness:")[1].split("I:")[1].split("LUFS")[0])
     subprocess.run(["ffmpeg", "-y", "-v", "error", *src, "-af", f"volume={-14 - lu}dB,aresample=192000,alimiter=limit=0.84:level=false:attack=2:release=60,aresample=48000", f"{D}/mix.wav"], input=raw, check=True)

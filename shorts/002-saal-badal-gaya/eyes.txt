@@ -1,0 +1,25 @@
+ea8262467b62
+a1 OK clock reaches 12 on 'badal', captions clear
+a2 OK face sharp, BADLOGE on the word
+b1 OK desk, lamp, window; hand writes
+b2 OK three lines written, pen on the letters
+c1 OK (fixed: arms no longer cross the face, hands on the bar)
+c2 OK coins fill the jar
+c3 OK (fixed: forehead and hair colour, phone moved up)
+d1 OK page turns, year changes
+d2 OK same man five times, lights up one by one
+e1 OK five pages land
+e2 OK pages join, red boxes on SAME LIST
+f1 OK calendar runs to 2027
+g1 OK older, sad, same room
+g2 OK (fixed: sleeve matches his clothes, arm not cut off); ink drop when he stops
+h1 OK empty third line glows, caption readable
+h2 OK eyes look down, sad brows
+i1 OK calling, then number not in service
+i2 OK empty chair, shawl, tea, glasses; long enough to feel
+i3 OK tears, sad mouth
+j1 OK clock strikes 12 with ring
+j2 OK light arc joins the two homes
+k1 OK three ticks
+k2 OK points at the viewer, AAJ / ABHI apart
+l1 OK contacts, comment, subscribe tap above YouTube's title area
