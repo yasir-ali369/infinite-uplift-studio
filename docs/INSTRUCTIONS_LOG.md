@@ -142,3 +142,4 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - Owner: full trust, never wait for approval; keep 4 days scheduled, make new ones when 3 are left; language Hindi on every short is a must; no story,
   video or script twice; topics are Claude's choice (trending or own); repo must explain itself to his other Claude account.
 - Owner: shorts stay lesson/motivation stories, long videos stay facts/mystery/history; channel description updated by him.
+- Owner: shorts go live at 4 PM PKT from now on (permanent); titles with #lifelesson, never #shorts; own channel hashtag #InfiniteUplift; no need to match the long video; after a limit just go on in the next run.

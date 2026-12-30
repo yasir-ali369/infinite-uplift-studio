@@ -1,7 +1,7 @@
 # Daily shorts (owner, 2026-12-30)
 
 ## MOST IMPORTANT, PERMANENT (owner, 2026-12-30)
-1. **Run by yourself.** Do not message or ask the owner for each video. Pick the topic, make it, check it, upload it and schedule it for 6:00 PM PKT,
+1. **Run by yourself.** Do not message or ask the owner for each video. Pick the topic, make it, check it, upload it and schedule it for 4:00 PM PKT,
    one a day, on and on. Tell him only about an emergency (upload fails, channel disconnected, copyright/strike, credits or limits stop the work).
 2. **Settings on every upload:** title + description language Hindi, video language Hindi, altered/AI content = No (true for our cartoon drawings;
    if a video ever shows realistic fake people, places or events, do not answer No: change the video), paid promotion = No, not made for kids,
@@ -23,9 +23,15 @@
    `short.json` first (that reserves number and topic), so two chats never make the same day's short.
 
 11. **Channel plan (owner's decision, 2026-12-30):** shorts = lesson and motivation stories; long videos = facts, mystery and history (Tue + Fri). Keep both.
-    On a day with a long video the short's lesson echoes that video's theme (invented everyday story, no history facts needed), so its viewers fit.
+    A short does NOT have to match the long video of that day (owner): choose topics by your own analysis of what works.
     Long videos already scheduled, 6 PM PKT: 1 Jan Chaplin's stolen coffin, 5 Jan Kaala Taj Mahal, 8 Jan Roopkund lake, 12 Jan Mohenjo-daro writing.
-    Move topics of the list below to other days where that fits better.
+
+12. **Title, description, hashtags (owner, 2026-12-30):** title = strong curious line in Roman Urdu + ` #lifelesson` (or one other hashtag that fits the
+    story better). Never `#shorts`, YouTube knows it already. Description: 1-2 lines that make people curious without giving away the twist, one
+    question for the comments, then 4 hashtags: always `#InfiniteUplift` (the channel's own) first, `#lifelesson`, and two that fit the story.
+13. **Be the channel's expert:** before choosing a topic look at how the last shorts did (views, how long people stay) and do more of what works. Use
+    every skill and tool you have, spend vidIQ credits carefully (150 a month).
+14. **Limit reached in the middle?** Push what is done after every step. The next run first finishes the unfinished short, then goes on. No message needed.
 
 ### Looks used (add a row for every short)
 | # | Slug | Palette + style | Main pictures |
@@ -41,7 +47,7 @@ Call Ki · 4 Jan Sab Se Tez Larka Kyun Haar Gaya? · 5 Jan Ghussa 10 Second Ka, 
 - Life lesson / motivation shorts for the channel: solid script, one story + one lesson, voice Aman, music and sounds that fit and carry josh.
 - Every short has its own animation or footage that acts out the script (new story, new look). All permanent rules in `CHANNEL_RULES.md` apply
   (no hawa sound, no burned subtitles, moves every second, question hook, sounds below the narrator, subscribe ask).
-- One short a day, live at **6:00 PM Pakistan time**. Make it early and schedule it on YouTube.
+- One short a day, live at **4:00 PM Pakistan time** (owner changed it from 6 PM on 2026-12-30, permanent, every day). Make it early and schedule it on YouTube.
 - Claude also looks after the channel: what gets views and why, weak points, competitors, what to do next.
 - Public GitHub repos may be read or used where they help. Free methods only.
 - **How a short is made (branch `shorts`):**
@@ -53,18 +59,18 @@ Call Ki · 4 Jan Sab Se Tez Larka Kyun Haar Gaya? · 5 Jan Ghussa 10 Second Ka, 
      (bust, person, hand). `film002.py` is the best example; copy its helpers, never its look.
   5. `mixNNN.py` with `engine.py` (load, finish) + `score.py`: new melody and instruments for the mood, own sound for every element.
   6. `python sheet.py filmNNN NNN-slug out.jpg 0.4,0.85` -> LOOK at every frame; fix overlaps, cut text, ugly shapes, text over text. No shot under 0.9 s.
-  7. `publish.json` (channel, title in Roman Urdu + "| Life Lesson #shorts", description in Roman Urdu, tags, category 27, publish_pkt) -> push ->
+  7. `publish.json` (channel, title in Roman Urdu + " #lifelesson", description in Roman Urdu, tags, category 27, publish_pkt) -> push ->
      Action "Shorts publish" renders it and puts it in Releases `short-NNN-slug`.
   8. If the Action already uploaded it (its slug is in `uploads.json` after the run: Google keys are set), only check the time and skip vidIQ.
      Otherwise vidIQ: import the release link (`vidiq_video_upload`), draft for the YouTube account "Infinite Uplift" (public, category 27, containsSyntheticMedia
-     false, publishAt 18:00 +05:00), publish, check the status and that YouTube shows the right scheduled time. Add it to `uploads.json`, push.
+     false, publishAt 16:00 +05:00), publish, check the status and that YouTube shows the right scheduled time. Add it to `uploads.json`, push.
 - **Faster, stronger animation (owner, 2026-12-30, after sample 001):** the picture follows every sentence rapidly. Aim for a new shot, camera move or
   big action about every 1-1.5 s, hits exactly on the strong words, no shot over 2.5 s. The more powerful the animation, the more engaging the short.
 - Channel = **Infinite Uplift**; topics = lesson stories and motivation.
 - Must work with the owner's PC off: `publish.json` -> Action "Shorts publish" renders and uploads (private, goes public at `publish_pkt`).
   YouTube keys live only in GitHub Secrets (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN). This repo is public: never commit them.
 - Upload route (first choice): finished short in Releases (`short-NNN-slug`) -> vidIQ connector imports that link -> YouTube post scheduled for
-  6:00 PM PKT after the owner approves the batch. `upload.py` with Google keys is only the backup. Make 7 shorts at a time so a week is always ready.
+  4:00 PM PKT (standing approval). `upload.py` with Google keys is only the backup. Make 7 shorts at a time so a week is always ready.
 - Daily start: 2026-12-30, 6 PM PKT (001 uploaded, YouTube id Csyns3Zggz8). Settings for every short: category Education, not made for kids, public.
 - Owner wants ONE approval for a batch, not one per video: show the batch (topics, titles, times) once, then make, upload and schedule it.
 - vidIQ free plan: 3 YouTube uploads a day, credits are few. The connected channel must be Infinite Uplift (Jungle Zone was removed from vidIQ).
