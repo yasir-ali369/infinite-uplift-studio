@@ -20,9 +20,9 @@ st = json.load(open(f"{folder}/short.json", encoding="utf-8"))
 os.makedirs("out", exist_ok=True)
 P = audio._parler_model()
 from faster_whisper import WhisperModel
-wm = WhisperModel("small", device="cpu", compute_type="int8")
+wm = WhisperModel("medium", device="cpu", compute_type="int8")
 for i, l in enumerate(st["lines"]):
-    if i % n != k:
+    if i % n != k or (st.get("only") and l["id"] not in st["only"]):
         continue
     d = P["dt"](CAP.format(MOOD[l["mood"]]), return_tensors="pt")
     q = P["pt"](l["say"], return_tensors="pt")
@@ -39,3 +39,12 @@ for i, l in enumerate(st["lines"]):
     words = [[w.word.strip(), round(w.start, 2), round(w.end, 2)] for s in segs for w in (s.words or [])]
     json.dump({"say": l["say"], "heard": words}, open(base + ".json", "w"), ensure_ascii=False)
     print(l["id"], seed, " ".join(w[0] for w in words), flush=True)
+
+import glob                       # check every kept line again with the bigger listener
+for f in sorted(glob.glob(f"{folder}/voice/*_s{seed}.flac")):
+    b = os.path.basename(f)[:-5]
+    if int(b[:2]) % n != k or os.path.exists(f"out/{b}.json"): continue
+    x = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    segs, _ = wm.transcribe(np.frombuffer(x, np.float32).copy(), language="hi", word_timestamps=True)
+    w = [[q.word.strip(), round(q.start, 2), round(q.end, 2)] for s in segs for q in (s.words or [])]
+    json.dump({"heard": w}, open(f"out/{b}.json", "w"), ensure_ascii=False); print("recheck", b, " ".join(q[0] for q in w), flush=True)
