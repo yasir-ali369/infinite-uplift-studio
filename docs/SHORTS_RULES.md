@@ -29,8 +29,19 @@ Call Ki · 4 Jan Sab Se Tez Larka Kyun Haar Gaya? · 5 Jan Ghussa 10 Second Ka, 
 - One short a day, live at **6:00 PM Pakistan time**. Make it early and schedule it on YouTube.
 - Claude also looks after the channel: what gets views and why, weak points, competitors, what to do next.
 - Public GitHub repos may be read or used where they help. Free methods only.
-- How it is made: `shorts/NNN-slug/short.json` (script) -> push on branch `shorts` -> Action "Shorts voice" records Aman and commits it back ->
-  `mixNNN.py` (music, sounds, timing) -> `render.py filmNNN NNN-slug video out.mp4`. New short = new `filmNNN.py`; `draw.py` and `score.py` are shared.
+- **How a short is made (branch `shorts`):**
+  1. `shorts/uploads.json` + vidIQ list = what is already scheduled. Next free date -> next topic. New folder `shorts/NNN-slug`, new row in "Looks used".
+  2. `short.json`: 11-12 lines, 40-50 s, Hindi/Urdu in Devanagari + English words (`studio/language.py` hard_words must be empty). True feelings, one
+     twist, one lesson. Invented people only; never present a made-up story as a real person's.
+  3. Push it -> Action "Shorts voice" records Aman (2 takes per line) and commits `voice/`. Read the `heard` words, choose the take per line -> `takes`.
+  4. `filmNNN.py`: shots `SCENES = [(line, fn[, fraction])]`, about 24 shots; fraction 1.8 = 0.8 s after the line ended. Characters from `people.py`
+     (bust, person, hand). `film002.py` is the best example; copy its helpers, never its look.
+  5. `mixNNN.py` with `engine.py` (load, finish) + `score.py`: new melody and instruments for the mood, own sound for every element.
+  6. `python sheet.py filmNNN NNN-slug out.jpg 0.4,0.85` -> LOOK at every frame; fix overlaps, cut text, ugly shapes, text over text. No shot under 0.9 s.
+  7. `publish.json` (channel, title in Roman Urdu + "| Life Lesson #shorts", description in Roman Urdu, tags, category 27, publish_pkt) -> push ->
+     Action "Shorts publish" renders it and puts it in Releases `short-NNN-slug`.
+  8. vidIQ: import the release link (`vidiq_video_upload`), draft for the YouTube account "Infinite Uplift" (public, category 27, containsSyntheticMedia
+     false, publishAt 18:00 +05:00), publish, check the status and that YouTube shows the right scheduled time. Add it to `uploads.json`, push.
 - **Faster, stronger animation (owner, 2026-12-30, after sample 001):** the picture follows every sentence rapidly. Aim for a new shot, camera move or
   big action about every 1-1.5 s, hits exactly on the strong words, no shot over 2.5 s. The more powerful the animation, the more engaging the short.
 - Channel = **Infinite Uplift**; topics = lesson stories and motivation.
