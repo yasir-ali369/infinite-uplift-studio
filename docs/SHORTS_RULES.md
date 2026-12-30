@@ -22,6 +22,11 @@
 10. **Only ONE Claude account runs the daily job.** Before making a short: `git pull`, look at `uploads.json` and the folders; push the new
    `short.json` first (that reserves number and topic), so two chats never make the same day's short.
 
+11. **Channel plan (owner's decision, 2026-12-30):** shorts = lesson and motivation stories; long videos = facts, mystery and history (Tue + Fri). Keep both.
+    On a day with a long video the short's lesson echoes that video's theme (invented everyday story, no history facts needed), so its viewers fit.
+    Long videos already scheduled, 6 PM PKT: 1 Jan Chaplin's stolen coffin, 5 Jan Kaala Taj Mahal, 8 Jan Roopkund lake, 12 Jan Mohenjo-daro writing.
+    Move topics of the list below to other days where that fits better.
+
 ### Looks used (add a row for every short)
 | # | Slug | Palette + style | Main pictures |
 |---|---|---|---|
