@@ -17,7 +17,8 @@
 7. **Nothing twice:** no story, script, title, twist, hook line, melody or look that was used before. Read every earlier `short.json` first.
 8. Music, sounds, animation and picture quality must match each sentence. Fix it before uploading if it does not.
 9. **Language Hindi is a must on every short** (video + title/description), with not made for kids, AI no, paid promotion no. The Action "Shorts
-   settings" sets them by itself once the Google keys are in GitHub Secrets. Until then tell the owner once a week, in one line, which shorts still need it.
+   settings" sets them by itself once the Google keys are in GitHub Secrets. The owner put the Google key setup off for now (2026-12-30):
+   do not ask him for it again; only list the shorts without the language in the weekly report.
 10. **Only ONE Claude account runs the daily job.** Before making a short: `git pull`, look at `uploads.json` and the folders; push the new
    `short.json` first (that reserves number and topic), so two chats never make the same day's short.
 
