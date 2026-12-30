@@ -7,7 +7,7 @@ folder, video = sys.argv[1], sys.argv[2]
 p = json.load(open(f"{folder}/publish.json", encoding="utf-8")); log = "shorts/uploads.json"
 done = json.load(open(log)) if os.path.exists(log) else {}
 slug = os.path.basename(folder.rstrip("/"))
-if slug in done: sys.exit(f"{slug} was already uploaded: {done[slug]}")
+if slug in done: print(f"NOT uploaded again: {slug} is already on YouTube {done[slug]}"); sys.exit(0)
 assert 0 < len(p["title"]) <= 100 and len(p["description"].encode()) < 5000 and not set("<>") & set(p["title"] + p["description"])
 status = {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False}   # cartoon drawings only; never for realistic fake footage
 if p.get("publish_pkt"):                       # "2027-01-02 18:00" Pakistan time
