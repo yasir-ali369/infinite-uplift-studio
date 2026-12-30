@@ -133,3 +133,5 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 ## 2026-12-30
 - Owner: start daily life-lesson shorts, one a day at 6 PM PKT, made ahead and scheduled on YouTube; Claude watches views, weak points and
   competitors. Rules in docs/SHORTS_RULES.md. First sample: shorts/001-ek-hi-ghalti (46 s, Aman), waiting for the owner's approval.
+- Owner approved sample 001 ("good, theek hai"). Wants rapid, powerful animation with every sentence, lesson stories/motivation on Infinite Uplift,
+  and daily upload that works with his PC on or off. Added cloud render + YouTube upload workflow (keys still to be added by the owner).

@@ -17,7 +17,7 @@ def frame(t, i=0):
     sm = cv2.resize(a, (270, 480), interpolation=cv2.INTER_AREA); bl = cv2.resize(cv2.GaussianBlur(np.clip(sm - 165, 0, 255), (0, 0), 11), (1080, 1920))
     return np.clip((a + bl * .55) * VG + GR[i % 4], 0, 255).astype(np.uint8)
 def part(q):
-    k, n, tot = q; o = f"/tmp/p{k}.mp4"; w = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x1920", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-threads", "1", "-pix_fmt", "yuv420p", o], stdin=subprocess.PIPE)
+    k, n, tot = q; o = f"/tmp/p{k}.mp4"; w = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x1920", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "18M", "-bufsize", "30M", "-threads", "1", "-pix_fmt", "yuv420p", o], stdin=subprocess.PIPE)
     prev, still = None, []
     for i in range(k * tot // n, (k + 1) * tot // n):
         f = frame(i / FPS, i); w.stdin.write(f.tobytes()); g = cv2.resize(f, (108, 192), interpolation=cv2.INTER_AREA).astype(float)
