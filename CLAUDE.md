@@ -5,6 +5,13 @@ This repo makes long-form history/incident videos for the YouTube channel **Infi
 `docs/CHANNEL_RULES.md`. Every new instruction from the owner must be added to
 `docs/CHANNEL_RULES.md` (rule) and `docs/INSTRUCTIONS_LOG.md` (dated log) in the same push.
 
+## DAILY SHORTS (separate job, branch `shorts`)
+This channel also gets one life-lesson short every day at 6:00 PM Pakistan time. Everything about it (permanent rules, workflow, looks used, topics)
+is on the branch **`shorts`**: `git checkout shorts`, then read `docs/SHORTS_RULES.md` completely before doing anything with shorts.
+- A daily scheduled task on the owner's first Claude account already makes and uploads them (since 2026-12-30). From any other chat or account: do NOT
+  start a second daily job. First ask the owner whether he wants to move the job here, change a rule, or only see the status (`shorts/uploads.json`).
+- For shorts the owner gave standing approval; the "Approval first" rule below is for the long videos.
+
 ## Talking to the owner
 - Reply in **Roman Urdu** with English terms. Direct, step-by-step, complete outputs.
 - **Most repeated owner instruction:** narration in modern everyday language with English words, never traditional

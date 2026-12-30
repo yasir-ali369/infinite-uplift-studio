@@ -129,3 +129,7 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
   "@word" times, `beats`, element sounds, checks and MOTION QA. 014 measured: long lines stood still 5-12 s. 014 not re-rendered (not asked).
 - Owner: no subtitles in the video from now on; element sounds slightly quieter so they never cover the narrator; keep the question hook;
   narrator may ask to subscribe mid-video at a good moment and again at the end (button follows the line).
+
+## 2026-12-30
+- Owner started daily shorts for this channel. They live on the branch `shorts` (rules: docs/SHORTS_RULES.md there). CLAUDE.md now points to it, so any
+  Claude account that gets the repo link knows what to do.
