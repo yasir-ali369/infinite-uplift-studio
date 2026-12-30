@@ -129,3 +129,7 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
   "@word" times, `beats`, element sounds, checks and MOTION QA. 014 measured: long lines stood still 5-12 s. 014 not re-rendered (not asked).
 - Owner: no subtitles in the video from now on; element sounds slightly quieter so they never cover the narrator; keep the question hook;
   narrator may ask to subscribe mid-video at a good moment and again at the end (button follows the line).
+
+## 2026-12-30
+- Owner: start daily life-lesson shorts, one a day at 6 PM PKT, made ahead and scheduled on YouTube; Claude watches views, weak points and
+  competitors. Rules in docs/SHORTS_RULES.md. First sample: shorts/001-ek-hi-ghalti (46 s, Aman), waiting for the owner's approval.

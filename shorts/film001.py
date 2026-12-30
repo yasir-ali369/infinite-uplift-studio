@@ -61,7 +61,7 @@ def s_exam(c, t, E):                       # 2: writes the exam -> FAIL
     seated(c, 360, 1110, 1.62, t, "strong" if t < f else "wow", up=ease((t - f) / .2), write=1 if t < f - .3 else 0); desk(c, 520, 1050)
     c.drawPath(path([(590, 1034), (760, 1034), (800, 1024), (625, 1022)]), P("#f5eeda")); c.restore()
     g = t - (f - .75)
-    if g > 0: k = back(g / .4); c.drawRect(skia.Rect.MakeWH(W, H), P("#060a18", .55 * cl(g / .3))); paper(c, 540, lerp(2300, 900, k), 720, 1, rot=lerp(20, -4, k) + math.sin(t) * .8, stamp=cl((t - f) / .22)); flash(c, t, f, "#ff3a2a", .35)
+    if g > 0: k = back(g / .4); c.drawRect(skia.Rect.MakeWH(W, H), P("#060a18", .55 * cl(g / .3))); paper(c, 540 + 14 * math.sin(t * 1.9), lerp(2300, 900, k), 720, 1, rot=lerp(20, -4, k) + 2.2 * math.sin(t * 2.3), sc=1 + .07 * max(0, g - .4), stamp=cl((t - f) / .22)); flash(c, t, f, "#ff3a2a", .35)
     dust(c, t, "#ffe2ae")
 
 def s_eleven(c, t, E):                     # 3: ten more, one after another
