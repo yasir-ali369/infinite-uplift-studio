@@ -1,0 +1,70 @@
+name: Shorts voice
+# Narrates a short (Aman) when shorts/*/short.json changes on the "shorts" branch and commits the audio back there.
+on:
+  push:
+    branches: [shorts]
+    paths: ["shorts/*/short.json"]
+permissions:
+  contents: write
+concurrency:
+  group: shorts-voice
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    outputs:
+      folder: ${{ steps.p.outputs.folder }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2, ref: shorts}
+      - id: p
+        run: |
+          f=$(git diff --name-only HEAD~1 HEAD -- 'shorts/*/short.json' | tail -1 | xargs -r dirname)
+          echo "folder=$f" >> "$GITHUB_OUTPUT"
+  narrate:
+    needs: pick
+    if: needs.pick.outputs.folder != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3]
+        seed: [7, 21]
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HUGGING_FACE_HUB_TOKEN: ${{ secrets.HF_TOKEN }}
+      FOLDER: ${{ needs.pick.outputs.folder }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: shorts}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Install
+        run: |
+          pip install -q -r requirements.txt faster-whisper
+          pip install -q "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
+          pip install -q git+https://github.com/huggingface/parler-tts.git soundfile
+          pip install -q -U "protobuf>=5.28"
+          pip install -q --force-reinstall --no-deps "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
+      - run: python shorts/make_voice.py "$FOLDER" ${{ matrix.chunk }} 4 ${{ matrix.seed }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v-${{ matrix.chunk }}-${{ matrix.seed }}
+          path: out
+  commit:
+    needs: [pick, narrate]
+    if: always() && needs.narrate.result != 'skipped'
+    runs-on: ubuntu-latest
+    env:
+      FOLDER: ${{ needs.pick.outputs.folder }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: shorts}
+      - uses: actions/download-artifact@v4
+        with: {pattern: v-*, path: "v", merge-multiple: true}
+      - run: |
+          mkdir -p "$FOLDER/voice" && cp v/* "$FOLDER/voice/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$FOLDER/voice" && git commit -m "Voice: $FOLDER" && git push
