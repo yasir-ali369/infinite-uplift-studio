@@ -42,6 +42,10 @@
     c) The Action runs (a) again before rendering and `qa.py post` on the finished file. FAIL = it stops. Never lower a limit just to pass.
     d) Baked limits: captions between y 110 and 1530, at least 18 shots, 0.75-3 s each (last one up to 7 s), 32-58 s in all.
 
+16. vidIQ upload count (3 a day) starts again at 1:00 PM Pakistan time; `vidiq_user_videos` and `vidiq_update_video` cost 5 credits each, so call them once.
+    To replace a scheduled short: `vidiq_social_post_draft_update` with replaceScheduled (try twice if YouTube kept the time), publish, then check that the
+    old copy has NO publish time any more.
+
 ### Looks used (add a row for every short)
 | # | Slug | Palette + style | Main pictures |
 |---|---|---|---|
