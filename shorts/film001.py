@@ -18,9 +18,9 @@ DIP = dict(torso=16, head=22, la=(-10, 4), ra=(6, 16))
 def s_match(c, t, E):                      # 1: eleven burnt matches, one left
     a, b, e = E(1, 0), E(1, .5), E(1, 1)
     last = E(1, .22); weak = E(1, .55)
-    sky(c, ["#05060d", "#0a0d1c", "#04050a"]); k = eo((t - last) / .35) if t > last else 0
+    sky(c, ["#0a0f24", "#1a2244", "#0a0c18"]); k = eo((t - last) / .35) if t > last else 0
     if t > weak: k *= 1 - .62 * ease((t - weak) / 1.1) + .1 * math.sin(t * 23) * cl((t - weak))
-    z = 1.34 + .16 * ease((t - last) / 1.2) - .2 * ease((t - weak) / 2); px = lerp(330, -95, ease((t + .15) / (last + .25)))
+    z = 1.34 + .16 * ease((t - last) / 1.2) - .2 * ease((t - weak) / 2); px = lerp(150, -95, ease((t + .1) / (last + .2)))
     c.save(); cam(c, z, px, -40, 0, t, hit(t, last, .3, 12)); xs = 760
     if k > 0: glow(c, xs, 760, 1000, "#ff8a2a", .3 * k)
     c.drawRect(skia.Rect.MakeLTRB(-900, 1270, 2200, 2400), P("#fff", shader=lin((0, 1270), (0, 1700), [col("#241a18"), col("#07070c")])))
@@ -31,11 +31,13 @@ def s_match(c, t, E):                      # 1: eleven burnt matches, one left
         for j in range(5):                 # smoke from burnt heads
             q = (st * .35 + j / 5) % 1; c.drawCircle(x + 14 + 22 * math.sin(q * 7 + i), 900 - q * 210, 8 + 22 * q, P("#93a0c4", .10 * (1 - q), blur=9))
         if k > 0: c.drawLine(x + 11, 1275, x + 11, 1000, P("#ffa14a", .5 * k * (1 - i / 11), sw=3, blur=1.5))
-    match(c, xs, 1285, 400, False, w=24)
+        c.drawLine(x - 11, 1275, x - 11, 960, P("#8fb0ff", .55 * (1 - .7 * k), sw=4, blur=2))
+    glow(c, xs, 850, 330, "#ff9a5a", .5 * (1 - k)); match(c, xs, 1285, 400, False, w=24)
     if k > 0:
         flame(c, xs, 862, 1.55, t, k)
         for j in range(9): q = (t * .9 + j / 9) % 1; c.drawCircle(xs + 60 * math.sin(j * 5 + q * 4), 830 - q * 420, 3.4 * (1 - q) + 1, P("#ffc266", k * (1 - q)))
     c.restore(); dust(c, t, a=.25 + .35 * k); flash(c, t, last, "#ffb45a", .5)
+    pop(c, "SIRF 1", 540, 420, 200, t + .3, "#ffffff", -3, out=last - .15); pop(c, "BAAKI HAI", 540, 600, 170, t + .3, "#ff6a52", -3, out=last - .15)
     pop(c, "LAST", 540, 420, 210, t - last, "#ffffff", -3, out=weak - .1); pop(c, "CHANCE?", 540, 610, 210, t - last - .22, "#ffb02e", -3, out=weak - .1)
     pop(c, "HAAR", 540, 420, 210, t - E(1, .72), "#ffffff", 2); pop(c, "MAAN LOGE?", 540, 610, 180, t - E(1, .84), "#ff4a35", 2)
 
@@ -69,13 +71,13 @@ def s_eleven(c, t, E):                     # 3: ten more, one after another
     ts = [E(3, .22), E(3, .36)] + list(np.linspace(E(3, .5), E(3, .88), 8)); n = 1 + sum(t >= q for q in ts)
     sh = max([hit(t, q, .22, 16) for q in ts]); c.save(); cam(c, 1, 0, 0, 0, t, sh); r = np.random.default_rng(5)
     for i, q in enumerate([-9] + ts):
-        x, y, ro = 540 + r.uniform(-120, 120), 1060 + r.uniform(-90, 90), r.uniform(-20, 20)
+        x, y, ro = 540 + r.uniform(-120, 120), 1210 + r.uniform(-60, 60), r.uniform(-20, 20)
         if t < q - .12: continue
         k = eo((t - q + .12) / .16) if q > 0 else 1
-        paper(c, x, lerp(y - 900, y, k), 640, i + 1, rot=ro + (1 - k) * 25, sc=lerp(1.4, 1, k), stamp=cl((t - q) / .12) if q > 0 else 1, wash=.0)
+        paper(c, x, lerp(y - 700, y, k), 600, i + 1, rot=ro + (1 - k) * 25, sc=lerp(1.4, 1, k), stamp=cl((t - q) / .12) if q > 0 else 1, wash=.0)
     c.restore(); last = max([a] + [q for q in ts if q <= t]); s = 1 + .35 * (1 - eo((t - last) / .18))
-    text(c, str(n), 540, 470, 330, "#ffffff" if n < 11 else "#ffb02e", 1, stroke=26, sc=s, rot=-4)
-    pop(c, "BAAR FAIL", 540, 610, 110, t - ts[0], "#ff6a52", -4)
+    c.drawRect(skia.Rect.MakeLTRB(0, 0, W, 900), P("#fff", shader=lin((0, 480), (0, 860), [col("#1a0810", .92), col("#1a0810", 0)]))); text(c, str(n), 540, 510, 340, "#ffffff" if n < 11 else "#ffb02e", 1, stroke=26, sc=s, rot=-4)
+    pop(c, "BAAR FAIL", 540, 660, 125, t - ts[0], "#ff6a52", -4)
 
 def city(c, t, h, y0, n, seed, sp):
     r = np.random.default_rng(seed); x = -300 - (t * sp) % 60
@@ -95,7 +97,7 @@ def s_left(c, t, E):                       # 4: friends move on up the road, peo
     road = skia.Path(); road.moveTo(-300, 1420); road.cubicTo(300, 1400, 700, 1330, 1500, 1010); road.lineTo(1500, 2600); road.lineTo(-300, 2600); road.close(); c.drawPath(road, P("#fff", shader=lin((0, 1100), (0, 1900), [col("#2a1c33"), col("#100b1a")])))
     g = lambda x: 1413 - 330 * max(0, (x - 40) / 1300) ** 1.7
     for i in range(3):
-        x = 430 + i * 125 + u * 125; p, dy = walk(t + i * .37, .95); s = 1.08 - .2 * cl((x - 400) / 800); man(c, x, g(x) - 128 * s + dy * .4, s, p, t=t, sil="#1b1230"); c.drawLine(x + 20, g(x) - 300 * s, x + 26, g(x) - 200 * s, P("#ffb870", .7, sw=4, blur=2))
+        x = 430 + i * 125 + u * 125; p, dy = walk(t + i * .37, .95); s = 1.08 - .2 * cl((x - 400) / 800); man(c, x, g(x) - 128 * s + dy * .4, s, p, t=t, sil="#1b1230")
     k = ease((t - b1) / 1.2); man(c, 235, 1408 - 128 * 1.5, 1.5, mix(dict(head=-6), dict(torso=10, head=30, la=(-4, 0), ra=(2, 4)), k), face="sad" if t < b2 + .8 else "shut", t=t, light=("#ffb870", .4, 1)); c.restore()
     bubble(c, "Chhod de yaar!", 420, 640, t - b1, 62, -1); bubble(c, "Tere bas ki baat nahi", 600, 470, t - b2, 62, -1, "#ff5a45", "#ffffff"); dust(c, t, "#ffd9a0", 30)
 
@@ -133,10 +135,10 @@ def s_same(c, t, E):                       # 7: the same red circle on every one
     a, h, w, e = E(7, 0), E(7, .42), E(7, .68), E(7, 1); sky(c, ["#1d1228", "#3a1d35", "#0c0812"]); k = ease((t - w + .25) / .4); c.save(); cam(c, 1 + .05 * (t - a), 0, 0, 0, t, hit(t, w + .15, .5, 24)); glow(c, 540, 900, 950, "#ff5a3a", .12 + .3 * k)
     ts = np.linspace(h - .3, w - .3, 11)
     for j in range(11):
-        x, y = SLOT[j]; y += 190; paper(c, lerp(x, 540, k), lerp(y, 900, k), lerp(200, 760, k), j + 1, rot=(j * 37 % 9 - 4) * (1 - k), stamp=0, ring=eo((t - ts[j]) / .25), wash=.42 * (1 - k) * (1 if t < ts[j] else .35), shadow=j < 2 or k < .5)
+        x, y = SLOT[j]; y += 190; paper(c, lerp(x, 540, k), lerp(y, 1010, k), lerp(200, 760, k), j + 1, rot=(j * 37 % 9 - 4) * (1 - k), stamp=0, ring=eo((t - ts[j]) / .25), wash=.42 * (1 - k) * (1 if t < ts[j] else .35), shadow=j < 2 or k < .5)
+    if k >= 1: z = 1 + .035 * math.sin(t * 9); c.save(); c.translate(540, 1181); c.scale(z, z); c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-385, -90, 385, 90), 80, 80), P("#ff2d22", .85, sw=16, blur=7)); c.restore()
     c.restore(); flash(c, t, w + .15, "#ff3020", .5)
-    if k >= 1: z = 1 + .035 * math.sin(t * 9); c.save(); c.translate(540, 1108); c.scale(z, z); c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-385, -90, 385, 90), 80, 80), P("#ff2d22", .85, sw=16, blur=7)); c.restore()
-    pop(c, "WOHI EK", 540, 270, 150, t - w - .1, "#ffffff", -3); pop(c, "GHALTI!", 540, 440, 190, t - w - .3, "#ff4a35", -3); dust(c, t, "#ff9a7a", 30)
+    pop(c, "WOHI EK", 540, 260, 150, t - w - .1, "#ffffff", -3); pop(c, "GHALTI!", 540, 440, 190, t - w - .3, "#ff4a35", -3); dust(c, t, "#ff9a7a", 30)
 
 GX0, GX1 = 640, 900                        # the gap in the road
 def cliff(c, t, h1="#24345f", h2="#0e1530"):
@@ -164,7 +166,7 @@ def s_fix(c, t, E):                        # 9: lays the plank, runs across, PAS
     if t > r0: x = 430 + (t - r0) * 760
     cam(c, 1.05, -max(0, min(520, (x - 560) * .75)), 60, 0, t, hit(t, f, .3, 18)); k = ease((t - f) / 1); dawn(c, t, .4 + .6 * k)
     for j in range(6): c.drawPath(path([(-300 + j * 420, 1300), (0 + j * 420, 780 + 70 * (j % 2)), (330 + j * 420, 1300)]), P("#7a3f6c"))
-    cliff(c, t, "#4b2b52", "#1a1026"); d = back((t - f + .35) / .35); ang = lerp(-80, 0, cl(d) if t < f else 1) + (hit(t, f, .25, 3))
+    cliff(c, t, "#4b2b52", "#1a1026"); c.drawRect(skia.Rect.MakeLTRB(GX0, 1262, GX1, 3000), P("#fff", shader=lin((0, 1240), (0, 1600), [col("#5a2a4c", .9), col("#0d0716")]))); d = back((t - f + .35) / .35); ang = lerp(-80, 0, cl(d) if t < f else 1) + (hit(t, f, .25, 3))
     c.save(); c.translate(GX0 - 40, 1240); c.rotate(ang); c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(0, -22, 345, 10), 6, 6), P("#fff", shader=lin((0, -22), (0, 10), [col("#e3a75c"), col("#9a622c")]))); text(c, "EK GHALTI THEEK", 172, 1, 25, "#3a1f0c", shadow=False); c.restore()
     if t < r0: q = ease((t - a) / (f - a)); man(c, 540 - 60 * (1 - q), 1240 - 128 * 1.5 + 22 * (1 - q), 1.5, dict(torso=lerp(34, 8, q), head=6, la=(lerp(20, 78, q), lerp(30, 88, q)), ra=(lerp(30, 86, q), lerp(40, 92, q)), ll=(-26, -18), rl=(30, 4)), t=t, face="strong", light=("#ffd08a", .45, 1))
     else:

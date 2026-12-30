@@ -16,6 +16,7 @@ def P(h, a=1.0, sw=None, blur=0, blend=None, shader=None):
     if blend: p.setBlendMode(blend)
     if shader: p.setShader(shader)
     return p
+NOW = [0.0]
 ADD = skia.BlendMode.kPlus; ATOP = skia.BlendMode.kSrcATop; SCREEN = skia.BlendMode.kScreen
 def cl(x, a=0., b=1.): return max(a, min(b, x))
 def ease(x): x = cl(x); return x * x * (3 - 2 * x)
@@ -41,7 +42,7 @@ def text(c, s, x, y, size, h="#ffffff", a=1.0, f="t", align=.5, stroke=0, sh="#0
 def pop(c, s, x, y, size, t, h="#ffffff", rot=0, f="t", out=None, stroke=18, sh="#0b0f1e"):
     if t < 0: return
     a = cl(t / .08)
-    if out is not None: a *= 1 - ease((t - out) / .2)
+    if out is not None: a *= 1 - ease((NOW[0] - out) / .2)
     if a <= 0: return
     k = 1 + .55 * (1 - eo(t / .2)) + .02 * math.sin(t * 5)
     text(c, s, x, y, size, h, a, f, stroke=stroke, sh=sh, rot=rot, sc=k)
@@ -109,7 +110,7 @@ def man(c, x, y, s=1, pose=None, top="#e2a02f", legs="#27324f", mirror=False, fa
     c.restore()
     e = limb(c, sx + 6, sy + 18, *p["ra"], 52, 48, 28, top if sil else shade(top, .9)); hand(e)
     if light and not sil:
-        h, a, d = light; c.drawRect(skia.Rect.MakeLTRB(-260, -330, 260, 220), P("#fff", blend=ATOP, shader=lin((-70 * d, 0), (70 * d, 0), [col("#050818", .62), col("#050818", .15), col(h, a)], [0, .55, 1])))
+        h, a, d = light; c.drawRect(skia.Rect.MakeLTRB(-260, -330, 260, 220), P("#fff", blend=ATOP, shader=lin((-120 * d, 0), (190 * d, 0), [col("#050818", .62), col("#050818", .15), col(h, a)], [0, .55, 1])))
     if dark: c.drawRect(skia.Rect.MakeLTRB(-260, -330, 260, 220), P("#060a1c", dark, blend=ATOP))
     c.restore(); c.restore()
 def walk(t, sp=1.0, amp=1.0):
@@ -146,7 +147,7 @@ def paper(c, cx, cy, w, n=1, rot=0, sc=1, stamp=0, ring=0, wash=0, good=False, a
     if ring > 0:
         r = skia.Rect.MakeLTRB(-w / 2 + 4 * u, ry - 9 * u, w / 2 - 4 * u, ry + 10 * u)
         for bl, al in ((5 * u, .8), (0, 1)):
-            p = P("#ff2d22", al, sw=2.6 * u, blur=bl); q = skia.Path(); q.addArc(r, -160, 372 * cl(ring)); c.drawPath(q, p)
+            p = P("#ff2d22", al, sw=2.6 * u, blur=bl); q = skia.Path(); q.addArc(r, -160, 359 * cl(ring)); c.drawPath(q, p)
     if stamp > 0:
         k = 1 + 1.6 * (1 - eo(stamp)); c.save(); c.translate(0, -2 * u); c.rotate(-16); c.scale(k, k); al = cl(stamp * 3) * .93; g = "#159a50" if good else "#d2261f"; s = "PASS" if good else "FAIL"
         c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-34 * u, -16 * u, 34 * u, 16 * u), 4 * u, 4 * u), P(g, al, sw=2.8 * u)); text(c, s, 0, 10.5 * u, 27 * u, g, al, shadow=False); c.restore()

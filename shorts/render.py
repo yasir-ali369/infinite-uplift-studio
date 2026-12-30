@@ -12,7 +12,7 @@ ST = [0.0 if i == 0 else E(n, 0) - .12 for i, (n, _) in enumerate(F.SCENES)] + [
 rng = np.random.default_rng(1); GR = [cv2.resize(rng.normal(0, 5.5, (960, 540)).astype(np.float32), (1080, 1920))[..., None] for _ in range(4)]
 yy, xx = np.mgrid[-1:1:1920j, -1:1:1080j]; VG = (1 - .34 * np.clip(xx ** 2 * .8 + yy ** 2 * .9 - .25, 0, 1.4)).astype(np.float32)[..., None]
 def frame(t, i=0):
-    k = max(j for j in range(len(F.SCENES)) if t >= ST[j] - 1e-6); s = skia.Surface(1080, 1920); c = s.getCanvas(); c.save(); F.SCENES[k][1](c, t, E); c.restore()
+    k = max(j for j in range(len(F.SCENES)) if t >= ST[j] - 1e-6); s = skia.Surface(1080, 1920); c = s.getCanvas(); c.save(); F.NOW[0] = t; F.SCENES[k][1](c, t, E); c.restore()
     a = s.toarray(colorType=skia.kRGB_888x_ColorType)[..., :3].astype(np.float32)
     sm = cv2.resize(a, (270, 480), interpolation=cv2.INTER_AREA); bl = cv2.resize(cv2.GaussianBlur(np.clip(sm - 165, 0, 255), (0, 0), 11), (1080, 1920))
     return np.clip((a + bl * .55) * VG + GR[i % 4], 0, 255).astype(np.uint8)
