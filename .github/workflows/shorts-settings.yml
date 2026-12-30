@@ -1,0 +1,25 @@
+name: Shorts settings
+# When uploads.json changes (or shorts/keys-ready.txt is touched): language Hindi, not made for kids, AI no, paid promotion no.
+on:
+  push:
+    branches: [shorts]
+    paths: ["shorts/uploads.json", "shorts/keys-ready.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: shorts-publish
+jobs:
+  settings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: shorts}
+      - run: pip install -q requests && python shorts/settings.py
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add shorts/uploads.json; git commit -m "Shorts: settings applied" || exit 0; git pull --rebase origin shorts; git push

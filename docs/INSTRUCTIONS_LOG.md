@@ -139,3 +139,5 @@ Newest at the bottom. Each entry is turned into a rule in `CHANNEL_RULES.md`.
 - Owner (most important, permanent): language Hindi for video + title/description, AI use = No, paid promotion = No; every short a unique colour/animation
   style that fits its script, nothing repetitive; detailed characters; do not ask him per video, schedule on your own judgment and keep going; message
   him only in an emergency.
+- Owner: full trust, never wait for approval; keep 4 days scheduled, make new ones when 3 are left; language Hindi on every short is a must; no story,
+  video or script twice; topics are Claude's choice (trending or own); repo must explain itself to his other Claude account.

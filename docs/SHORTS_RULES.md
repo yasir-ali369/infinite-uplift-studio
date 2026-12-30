@@ -12,6 +12,15 @@
    hands, feelings that change with the words. South Asian people and homes. Use and extend `shorts/people.py`; no plain stick or blob people.
 5. Rapid, powerful animation: a new shot about every 1-1.5 s, on the strong words.
 
+6. **Always 4 days ready (owner, 2026-12-30):** keep 4 shorts scheduled ahead. As soon as 3 or fewer are waiting, make new ones (at most 2 in one run)
+   until 4 are waiting. Topics: your own choice, lesson stories or what is trending now, never a repeat.
+7. **Nothing twice:** no story, script, title, twist, hook line, melody or look that was used before. Read every earlier `short.json` first.
+8. Music, sounds, animation and picture quality must match each sentence. Fix it before uploading if it does not.
+9. **Language Hindi is a must on every short** (video + title/description), with not made for kids, AI no, paid promotion no. The Action "Shorts
+   settings" sets them by itself once the Google keys are in GitHub Secrets. Until then tell the owner once a week, in one line, which shorts still need it.
+10. **Only ONE Claude account runs the daily job.** Before making a short: `git pull`, look at `uploads.json` and the folders; push the new
+   `short.json` first (that reserves number and topic), so two chats never make the same day's short.
+
 ### Looks used (add a row for every short)
 | # | Slug | Palette + style | Main pictures |
 |---|---|---|---|
@@ -40,7 +49,8 @@ Call Ki · 4 Jan Sab Se Tez Larka Kyun Haar Gaya? · 5 Jan Ghussa 10 Second Ka, 
   6. `python sheet.py filmNNN NNN-slug out.jpg 0.4,0.85` -> LOOK at every frame; fix overlaps, cut text, ugly shapes, text over text. No shot under 0.9 s.
   7. `publish.json` (channel, title in Roman Urdu + "| Life Lesson #shorts", description in Roman Urdu, tags, category 27, publish_pkt) -> push ->
      Action "Shorts publish" renders it and puts it in Releases `short-NNN-slug`.
-  8. vidIQ: import the release link (`vidiq_video_upload`), draft for the YouTube account "Infinite Uplift" (public, category 27, containsSyntheticMedia
+  8. If the Action already uploaded it (its slug is in `uploads.json` after the run: Google keys are set), only check the time and skip vidIQ.
+     Otherwise vidIQ: import the release link (`vidiq_video_upload`), draft for the YouTube account "Infinite Uplift" (public, category 27, containsSyntheticMedia
      false, publishAt 18:00 +05:00), publish, check the status and that YouTube shows the right scheduled time. Add it to `uploads.json`, push.
 - **Faster, stronger animation (owner, 2026-12-30, after sample 001):** the picture follows every sentence rapidly. Aim for a new shot, camera move or
   big action about every 1-1.5 s, hits exactly on the strong words, no shot over 2.5 s. The more powerful the animation, the more engaging the short.
