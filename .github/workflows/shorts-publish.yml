@@ -34,6 +34,15 @@ jobs:
             ffmpeg -v error -i "out/$s.mp4" -f null -
             ls -la out; python shorts/upload.py "$f" "out/$s.mp4"
           done
+      - name: Put the finished short in Releases (vidIQ takes it from here and schedules it on YouTube)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for v in out/*.mp4; do
+            s=$(basename "$v" .mp4)
+            gh release delete "short-$s" --yes --cleanup-tag || true
+            gh release create "short-$s" "$v" --target shorts --prerelease --title "short-$s" --notes "Daily short, ready for YouTube."
+          done
       - name: Remember what was uploaded
         run: |
           [ -f shorts/uploads.json ] || exit 0

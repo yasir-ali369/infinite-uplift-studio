@@ -12,3 +12,5 @@
 - Channel = **Infinite Uplift**; topics = lesson stories and motivation.
 - Must work with the owner's PC off: `publish.json` -> Action "Shorts publish" renders and uploads (private, goes public at `publish_pkt`).
   YouTube keys live only in GitHub Secrets (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN). This repo is public: never commit them.
+- Upload route (first choice): finished short in Releases (`short-NNN-slug`) -> vidIQ connector imports that link -> YouTube post scheduled for
+  6:00 PM PKT after the owner approves the batch. `upload.py` with Google keys is only the backup. Make 7 shorts at a time so a week is always ready.
