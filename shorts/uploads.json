@@ -4,8 +4,16 @@
   "publish_pkt": "2026-12-30 18:00"
  },
  "002-saal-badal-gaya": {
-  "id": "2d0lbDYV1fU",
+  "id": "jeclb7GO_9I",
   "publish_pkt": "2026-12-31 16:00",
-  "note": "jeclb7GO_9I is an old private copy without a date: never publish it"
+  "note": "This is the OLDER copy, before the QA fixes. Seen on YouTube 31 Dec: scheduled for 16:00. The QA copy 2d0lbDYV1fU is not on the channel any more (not removed by the 31 Dec run). Owner was told; never upload 002 again unless he asks."
+ },
+ "003-papa-ka-jhoot": {
+  "id": "H7pzN-OugOM",
+  "publish_pkt": "2027-01-01 16:00"
+ },
+ "004-500-ka-note": {
+  "id": "3yNew9d2aUs",
+  "publish_pkt": "2027-01-02 16:00"
  }
 }
