@@ -1,0 +1,31 @@
+b9646cf5bac7
+a1 OK hand holds the 500 note (fixed: hand was beside it), captions clear
+a2 OK two friends smile, note between them, BARA HAI on the word
+b1 OK Ali gives the note to Sameer under the tree
+b2 OK calendar days crossed out one by one
+b3 OK Ali looks at an empty wallet, Rs 0 (fixed: odd moth shape removed)
+c1 OK Ali asks again and again, Sameer looks down
+c2 OK Sameer tired and worried, bubble on his words
+d1 OK Ali red and angry
+d2 OK Ali points at Sameer, whole class looks (fixed: hand no longer on Sameer's face)
+d3 OK CHOR in the red burst exactly on the word, Sameer shocked
+e1 OK Sameer silent, tears
+e2 OK Sameer's hand puts Ali's book down
+e3 OK Sameer walks away from the school, leaves fall
+f1 OK paper tears between the two friends
+f2 OK three seasons, 1, 2, 3 saal
+g1 OK same red book falls from the shelf, Ali older with beard
+g2 OK book opens, note comes out
+h0 OK Ali finds the letter and reads it, EK CHITTHI (new shot: h1 was too long)
+h1 OK letter written word by word (fixed: it is complete now)
+h2 OK Abbu in the hospital bed, Sameer beside him in school shirt
+i1 OK note in the book, USI DIN AYE
+i2 OK Ali cries, CHOR below the first caption (fixed: overlap)
+j1 OK Ali runs past the trees
+j2 OK door opens, Sameer older
+j3 OK Sameer smiles with tears, Chai piye ga
+k1 OK notes fall
+k2 OK friends with two tea cups at sunset
+k3 OK Ali tells the lesson, finger up
+l0 OK four photos with names, last one is a question mark
+l1 OK friends on the bench, comment, subscribe above the title area

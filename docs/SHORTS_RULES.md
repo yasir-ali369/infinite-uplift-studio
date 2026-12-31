@@ -46,6 +46,11 @@
     To replace a scheduled short: `vidiq_social_post_draft_update` with replaceScheduled (try twice if YouTube kept the time), publish, then check that the
     old copy has NO publish time any more.
 
+17. vidIQ's 3 uploads count from midnight Pacific = 1:00 PM PKT. A run before 1 PM makes the film, saves the vidIQ draft and publishes the draft after 1 PM.
+    Heavy skia ImageFilters (dilate) make a frame 10x slower: `film004.py` has the fast paper cut-out (`Paper`, `cut`), use that way.
+    31 Dec 2026: the QA copy of 002 (2d0lbDYV1fU) is not on the channel any more and the older copy jeclb7GO_9I is scheduled for 31 Dec 16:00; owner was told.
+    003 waits as vidIQ draft postId 492d00f2-46e5-49ec-80b2-97bfa1a79755 until its id is in `uploads.json` (publish that draft, never make a second one).
+
 ### Looks used (add a row for every short)
 | # | Slug | Palette + style | Main pictures |
 |---|---|---|---|
