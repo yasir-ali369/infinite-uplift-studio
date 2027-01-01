@@ -57,6 +57,8 @@
 | 002 | saal-badal-gaya | deep teal + copper + cream, ink-and-lamp, detailed faces | midnight clock, diary, phone "Ammi", empty chair |
 | 003 | papa-ka-jhoot | plum + magenta night, street-lamp yellow, wet neon, comic halftone dots | rain, delivery bike, helmet eyes, door, fees envelope, hug |
 | 004 | 500-ka-note | bright day: leaf green + mustard + sky blue, paper-cut collage with white edges | green 500 note, classroom, falling book, letter, two tea cups |
+| 005 | boss-ki-call | black, white and graphite grey + ONE signal red, pencil sketch with hatching on drawing paper | red office chair, cardboard box, park bench, lunch box with gold bangles, phone "Boss" |
+| 006 | sab-se-tez-larka | brick-red track + lavender dawn + lime yellow, retro sports poster, speed lines, long shadows | starting blocks, medals, time written on a palm, stopwatch, look back |
 
 ### Topic list (approved 2026-12-30; after it, choose new lesson stories yourself)
 31 Dec Saal Badal Raha Hai, Tum Kab Badloge? · 1 Jan Baap Ne Jhoot Bola, Beta Ro Para · 2 Jan 500 Ka Note Aur Ek Dost · 3 Jan Boss Ne Nikala, Phir Usi Ne
