@@ -45,6 +45,8 @@ def pictures():
         name = F.SCENES[k][1].__name__; a, b = ST[k], ST[k + 1]; d = b - a; last = k == n - 1
         ok(d > .75, f"shot {k + 1} {name}: only {d:.2f}s"); ok(d < (7 if last else 3.0) or SLUG < "002", f"shot {k + 1} {name}: {d:.2f}s is too long")
         if d <= 0: continue
+        try: frame(float(b - .003), 0)          # the very last moment of a shot (an index that runs over crashes only there)
+        except Exception as e: ok(False, f"shot {k + 1} {name} crashes at its last frame: {e!r}"); continue
         ts = np.arange(a + .02, b - .02, .2); prev = None; still = 0; seen = set()
         for t in ts:
             boxes.clear()

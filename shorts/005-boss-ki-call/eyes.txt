@@ -1,4 +1,4 @@
-7bd0bca67d9f
+7cc26ce19e3e
 a1 OK red chair turns in the spotlight, JOB GAYI from the first frame
 a2 OK Kamran shocked, JOB SE NIKALA on the word
 b1 OK boss points from behind his desk, Kamran stands
@@ -27,7 +27,7 @@ j1 OK half red, BADLA
 j2 OK he remembers the boss of that day
 j3 OK Kamran on the phone, SIR
 j4 OK boss cries with relief, KAL SE AA JANA
-k1 OK three people on the same chair, one after the other
+k1 OK three people on the same chair, one after the other (fixed: last frame crashed the render)
 k2 OK Kamran offers the chair
 k3 OK both men hold hands, BADLA NAHI RESPECT DO in black (fixed: red on red)
 l0 OK two doors, HAAN open, NAHI crossed

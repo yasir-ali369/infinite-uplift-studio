@@ -50,6 +50,10 @@
     Heavy skia ImageFilters (dilate) make a frame 10x slower: `film004.py` has the fast paper cut-out (`Paper`, `cut`), use that way.
     If vidIQ says "YouTube is temporarily limiting requests", wait and check the status again: it retries by itself. Never publish twice.
 
+18. Learned 2027-01-01: 833+ letters in `short.json` = about 60 s, too long. Keep the 12 lines under about 780 letters in all. One "Shorts voice" run records only ONE
+    folder: push the next `short.json` after the "Voice: ..." commit of the one before. Test the last frame of every shot (`qa.py pre` does it now).
+    Full-frame looks (`film005.py` pencil, `film006.py` print) work on the finished picture with cv2; captions are drawn after it so they stay sharp.
+
 ### Looks used (add a row for every short)
 | # | Slug | Palette + style | Main pictures |
 |---|---|---|---|
