@@ -54,6 +54,8 @@
     folder: push the next `short.json` after the "Voice: ..." commit of the one before. Test the last frame of every shot (`qa.py pre` does it now).
     Full-frame looks (`film005.py` pencil, `film006.py` print) work on the finished picture with cv2; captions are drawn after it so they stay sharp.
 
+19. `shorts/pending.json` = finished shorts whose vidIQ draft still waits for the upload count. Look there first in every run.
+
 ### Looks used (add a row for every short)
 | # | Slug | Palette + style | Main pictures |
 |---|---|---|---|
