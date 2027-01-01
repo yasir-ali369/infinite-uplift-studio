@@ -1,0 +1,34 @@
+7bd0bca67d9f
+a1 OK red chair turns in the spotlight, JOB GAYI from the first frame
+a2 OK Kamran shocked, JOB SE NIKALA on the word
+b1 OK boss points from behind his desk, Kamran stands
+b2 OK twelve marks drawn with a pencil (fixed: pencil was not in the hand)
+b3 OK boss with finger, red bubble KAL SE MAT ANA
+c1 OK mug falls into the box, hands hold the box
+c1b OK daughter's photo in both hands, tear falls (new shot: c1 was too long)
+c2 OK he walks away with the box, colleagues look down (fixed: desks reach the floor)
+d1 OK waves to wife and daughter at the door
+d2 OK hands at the red tie (fixed: stripes stay inside the tie)
+d3 OK alone on the park bench, leaves, birds
+e1 OK lid lifts from the lunch box
+e2 OK question mark, then gold bangles shine
+f1 OK MUJHE SAB PATA HAI written letter by letter, hand holds the note
+f2 OK wife smiles with tears, APNA KAAM SHURU KARO
+g1 OK shutter goes up, small shop with laptop
+g2 OK night work, clock runs, same mug
+g3 OK building grows floor by floor, DO SAAL BAAD
+g4 OK Kamran with his team
+h1 OK phone rings at night (fixed: phone was hidden behind him)
+h2 OK BOSS on the screen, PURANA BOSS on the word
+i1 OK boss cries, holds the phone (fixed: phone was floating)
+i2 OK shutter CLOSED, same red chair on the street
+i3 OK split picture, KOI JOB MILEGI
+j1 OK half red, BADLA
+j2 OK he remembers the boss of that day
+j3 OK Kamran on the phone, SIR
+j4 OK boss cries with relief, KAL SE AA JANA
+k1 OK three people on the same chair, one after the other
+k2 OK Kamran offers the chair
+k3 OK both men hold hands, BADLA NAHI RESPECT DO in black (fixed: red on red)
+l0 OK two doors, HAAN open, NAHI crossed
+l1 OK comment and subscribe, hand does not cover the face
