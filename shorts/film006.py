@@ -83,10 +83,10 @@ def crowdf(c, t, F, y=1250, s=.95, n=5, L0=None):
         for i in range(n): L = dict([O1, O2, REH, HAM][(i + j) % 4], num="", top=[CR, "#ff8a5c", LA, "#8d76d6", PE][(i * 2 + j) % 5], hstyle=["short", "messy", "side"][(i + j) % 3], glasses=(i + 2 * j) % 5 == 2); bust(c, 60 + i * 240 + j * 110, y - 260 + j * 330 - 10 * abs(math.sin(t * 6 + i * 2)) * F.get("hop", 1), s * (1 + .18 * j), t + i, L, F, turn=.2 * math.sin(i * 3))
 # ---------------- shots ----------------
 def a1(c, t, E):
-    q = u(t); cam(c, 1.0 + .05 * q, 0, 0, -3, t, 4); side(c, t, 2200); bands(c, t, LI, 8, .8); [per(c, 500 - 130 * i, 1700, 2.15, t, REH, {}, gait((t - .035 * i) * 15, 24)[0], n=False, sil=LI, shd=False) if False else None for i in (2, 1)]; runner(c, 520 + 30 * q, 1740, 1.85, t, REH, dict(brow=.6, open=.95, mouth=.3, smile=.2), 15, 24, turn=.6); bands(c, t + .4, CR, 5, .8)
+    q = u(t); cam(c, 1.0 + .05 * q, 0, 0, -3, t, 4); side(c, t, 2200); bands(c, t, LI, 8, .8); [per(c, 500 - 130 * i, 1700, 2.15, t, REH, {}, gait((t - .035 * i) * 15, 24)[0], n=False, sil=LI, shd=False) if False else None for i in (2, 1)]; runner(c, 520 + 30 * q, 1740, 1.85, t, REH, dict(brow=.6, open=.95, mouth=.3, smile=.2, blink=False), 15, 24, turn=.6); bands(c, t + .4, CR, 5, .8)
     return lambda c: (cap(c, "SAB SE TEZ", 540, 350, 200, t + .15), cap(c, "LARKA", 540, 590, 200, t - E(1, .22), IN, rot=-5, bar=LI))
 def a2(c, t, E):
-    q = u(t); s = E(1, .72); cam(c, 1.0 + .09 * q, 0, 0, 0, t, hit(t, s, .3, 24)); sky(c, [BR2, BR, "#d85a40"]); rays(c, 540, 1050, BR2, .45, 16, t * 10); bst(c, 540, 1150, 2.15, t, REH, dict(brow=-.9, open=1.1 - .3 * cl(q), look=(0, .6), smile=-.6, mouth=.15), tilt=5 * ease(q / .7))
+    q = u(t); s = E(1, .62); cam(c, 1.0 + .09 * q, 0, 0, 0, t, hit(t, s, .3, 24)); sky(c, [BR2, BR, "#d85a40"]); rays(c, 540, 1050, BR2, .45, 16, t * 10); bst(c, 540, 1150, 2.15, t, REH, dict(brow=-.9, open=1.1 - .3 * cl(q), look=(0, .6), smile=-.6, mouth=.15), tilt=5 * ease(q / .7))
     return lambda c: cap(c, "HAAR GAYA?!", 540, 430, 250, t - s, LI)
 def b1(c, t, E):
     q = u(t); cam(c, 1.0 + .05 * q, 0, 0, 0, t); dawn(c, t, 1050); track(c, t, 1050, 540, .0); conf(c, t, 34); [c.drawPath(curve([(540 + z * 90, 1290), (540 + z * 260, 1240 + 40 * math.sin(t * 9)), (540 + z * 430, 1330 + 50 * math.sin(t * 7 + 1)), (540 + z * 640, 1270)], False), P(LI, sw=34)) for z in (-1, 1)]; per(c, 540, 1760 - 30 * abs(math.sin(t * 6)), 2.1, t, REH, dict(smile=.95, open=.8, mouth=.5), dict(la=(-140, -168), ra=(140, 168), ll=(-10, -6), rl=(12, 6)), turn=0)
@@ -105,10 +105,10 @@ def c3(c, t, E):
     return lambda c: cap(c, "PHIR BHI, ROZ!", 540, 430, 200, t - E(3, .70), LI)
 def d1(c, t, E):
     q = u(t); cam(c, 1.02 + .07 * q, 0, 0, 0, t); dawn(c, t, 900, 250, 560, 170); track(c, t, 900, 1100); w = 7 * math.sin(t * 18); bst(c, 480, 1000, 1.7, t, HAM, dict(look=(.5, .9), open=.8, brow=.2), turn=.3, tilt=8); openpalm(c, 480, 1810, 1.45, 24, HAM); c.drawLine(800 + w, 1560 + w, 600 + w, 1690 + w * .5, P(IN, sw=30)); c.drawLine(600 + w, 1690 + w * .5, 572 + w, 1708 + w * .5, P(LI, sw=14)); hand(c, 960 + w, 1630 + w, 1.2, -58, HAM, "hold"); k = cl(q / dur()); [c.drawLine(500 + i * 24, 1690 + 14 * (i % 2), 514 + i * 24, 1712 - 14 * (i % 2), P(IN, sw=9)) for i in range(int(k * 4))]
-    return lambda c: cap(c, "HAATH PAR PEN SE", 540, 400, 165, t - E(4, .22))
+    return lambda c: cap(c, "HAR RACE KE BAAD...", 540, 400, 165, t - E(4, .03))
 def d2(c, t, E):
     q = u(t); cam(c, 1.0 + .12 * q, 0, 0, 0, t); sky(c, ["#4b3a80", LA2, "#4b3a80"]); rays(c, 540, 1000, IN, .25, 14, -t * 12); glow(c, 540, 1000, 620, LI, .35); hand(c, 540, 1290, 2.6, 0, HAM, "fist"); [text(c, "?", 540 + X, Y + 18 * math.sin(t * 3 + X), 210, LI, .9, rot=X * .04, shadow=False) for X, Y in ((-380, 1000), (380, 940), (330, 1380))]
-    return lambda c: cap(c, "KYA LIKHTA THA?", 540, 430, 190, t - E(4, .6), IN, bar=LI)
+    return lambda c: cap(c, "KYA LIKHTA THA?", 540, 430, 190, t - E(4, .64), IN, bar=LI)
 def crouch(c, x, y, s, t, L, F, up=0, **k): per(c, x, y + 90 * s * (1 - up), s, t, L, F, dict(torso=lerp(74, 40, up), head=lerp(-34, -14, up), la=(lerp(8, -40, up), lerp(4, 20, up)), ra=(lerp(14, 50, up), lerp(6, 90, up)), ll=(lerp(70, 60, up), lerp(-50, -30, up)), rl=(lerp(-8, -44, up), lerp(-64, -60, up))), turn=.6, **k)
 def e1(c, t, E):
     q = u(t); cam(c, 1.0 + .06 * q, 0, 0, 0, t); side(c, t, 0); [crouch(c, 800 - 250 * i, 1480 + i * 100, 1.15 + .22 * i, t + i, L, dict(brow=.6, open=.9, look=(.6, 0)), shd=False) for i, L in enumerate((O2, HAM, REH))]
@@ -124,13 +124,13 @@ def f1(c, t, E):
     hand(c, 190 - 60 * math.sin(t * 13), 1900 + 90 * math.sin(t * 13), 1.0, 26, REH, "fist", mirror=True); hand(c, 890 - 60 * math.sin(t * 13), 1900 - 90 * math.sin(t * 13), 1.0, -26, REH, "fist")
     return lambda c: cap(c, "BAS 10 KADAM", 540, 390, 200, t - E(6, .18))
 def f2(c, t, E):
-    q = u(t); d = dur(); k = ease((q - .1) / .35); cam(c, 1.04 + .05 * q, 0, 0, -2, t, 4); side(c, t, lerp(1800, 500, k)); runner(c, -20, 1560, 1.15, t, HAM, dict(brow=.5, open=.9), 15, 20, ph=1, turn=.6); bst(c, 640, 1060, 2.0, t, REH, dict(smile=.75, brow=.2, open=.85, look=(lerp(.4, -.95, k), 0), blink=False), turn=lerp(.7, -.9, k), tilt=lerp(0, -5, k)); bands(c, t, CR, 5, .7)
-    return lambda c: cap(c, "PEECHE DEKHA!", 540, 420, 200, t - E(6, .6), IN, bar=PE)
+    q = u(t); d = dur(); k = ease((q - .1) / .35); cam(c, 1.04 + .05 * q, 0, 0, -2, t, 4); side(c, t, lerp(1800, 500, k)); runner(c, -20, 1560, 1.15, t, HAM, dict(brow=.5, open=.9), 15, 20, ph=1, turn=.6); bands(c, t, CR, 5, .7); bst(c, 640, 1060, 2.0, t, REH, dict(smile=.75, brow=.2, open=.85, look=(lerp(.4, -.95, k), 0), blink=False), turn=lerp(.7, -.9, k), tilt=lerp(0, -5, k))
+    return lambda c: cap(c, "PEECHE DEKHA!", 540, 420, 200, t - E(6, .68), IN, bar=PE)
 def g1(c, t, E):
     q = u(t); d = dur(); cam(c, 1.0 + .10 * q, 0, 0, 0, t, hit(t, NOW[1], .25, 14)); sky(c, [LA2, LA, LA2]); rays(c, 540, 1120, "#5d4a96", .5, 16, t * 20); watch(c, 540, 1130, 370, .02 + .96 * cl(q / (d * .92)), t)
     return lambda c: cap(c, "1 SECOND", 540, 440, 270, t - E(7, .06), LI)
 def g2(c, t, E):
-    q = u(t); d = dur(); cam(c, 1.03, 0, 0, -3, t, 6); side(c, t, 1500); k = ease(q / (d * .8)); runner(c, lerp(560, 330, k), 1620, 1.6, t, REH, dict(smile=lerp(.5, -.6, k), open=1.1, lift=.6, brow=-.5, look=(.8 * k, 0)), 8, 10, .8, turn=lerp(-.7, .7, k)); runner(c, lerp(60, 740, k), 1760, 1.95, t, HAM, dict(brow=.8, open=1, mouth=.3, look=(.7, 0)), 17, 26, turn=.6); bands(c, t, LI, 10, .85, sp=4600)
+    q = u(t); d = dur(); cam(c, 1.03, 0, 0, -3, t, 6); side(c, t, 1500); k = ease(q / (d * .8)); bands(c, t, LI, 10, .85, sp=4600); runner(c, lerp(560, 330, k), 1620, 1.6, t, REH, dict(smile=lerp(.5, -.6, k), open=1.1, lift=.6, brow=-.5, look=(.8 * k, 0)), 8, 10, .8, turn=lerp(-.7, .7, k)); runner(c, lerp(60, 740, k), 1760, 1.95, t, HAM, dict(brow=.8, open=1, mouth=.3, look=(.7, 0)), 17, 26, turn=.6)
     return lambda c: cap(c, "HAMZA!", 540, 450, 290, t - E(7, .52), CR)
 def g3(c, t, E):
     q = u(t); s = NOW[1] + .28; cam(c, 1.0 + .07 * q, 0, 0, 0, t, hit(t, s, .3, 22)); sky(c, [LI, "#eefa9a", CR]); rays(c, 540, 1050, LI, .8, 16, t * 12); conf(c, t, 40); c.drawRect(skia.Rect.MakeLTRB(-50, 1640, 1130, 2100), P(BR)); [c.drawLine(540 + i * 130, 1640, 540 + i * 300, 2100, P(CR, sw=10)) for i in range(-3, 4)]; p = gait(.9 + q * 2, 8, .8)[0]; p.update(la=(-128, -160), ra=(128, 160)); per(c, 540, 1730, 2.05, t, HAM, dict(open=1.1, mouth=.7, smile=.6, brow=-.2, lift=.4), p, turn=.1)
@@ -152,18 +152,21 @@ def openpalm(c, x, y, s, rot, L):
 def palm(c, x, y, s, t, k, txt="", L=HAM, z=1):
     """Hand that opens: k 0 fist .. 1 open, then the written time on the palm."""
     (hand(c, x, y, s, 0, L, "fist") if k < .5 else openpalm(c, x, y, s, 0, L)); k >= .5 and txt and (c.save(), c.translate(x, y - 46 * s), c.rotate(-6), text(c, txt, 0, 18 * s, (54 if len(txt) > 1 else 92) * s, IN, z, f="b", shadow=False), c.drawLine(-46 * s, 28 * s, 46 * s * z, 25 * s, P(IN, z, sw=3.4 * s)), c.restore())
+def i0(c, t, E):
+    q = u(t); cam(c, 1.0 + .07 * q, 0, 0, 0, t); dawn(c, t, 1150, 800, 700, 180); track(c, t, 1150); bst(c, 540, 1020, 2.1, t, HAM, dict(smile=.25, open=.85, brow=-.2, look=(.1, .8 * cl(q * 2)))); hand(c, 800, lerp(2100, 1690, eo(q / .5)), 1.5, -8 + 2 * math.sin(t * 5), HAM, "fist")
+    return lambda c: cap(c, "HAMZA NE HAATH KHOLA", 540, 400, 160, t - E(9, .04))
 def i1(c, t, E):
-    q = u(t); o = E(9, .16); cam(c, 1.0 + .06 * q, 0, 0, 0, t, hit(t, o, .2, 10)); sky(c, ["#4b3a80", LA2, LA]); t > o and rays(c, 540, 1100, CR, .22, 18, t * 14); palm(c, 540, 1330, 2.5, t, float(t > o)); t > o + .1 and [c.drawLine(540 + 430 * math.cos(a) * 1, 900 + 430 * math.sin(a), 540 + (430 + 90 * cl((t - o) / .3)) * math.cos(a), 900 + (430 + 90 * cl((t - o) / .3)) * math.sin(a), P(LI, sw=14)) for a in np.arange(3.4, 6.1, .3)]
-    return lambda c: cap(c, "REHAN KA NAAM NAHI", 540, 380, 165, t - E(9, .3))
+    q = u(t); o = NOW[1] + .12; cam(c, 1.0 + .06 * q, 0, 0, 0, t, hit(t, o, .2, 10)); sky(c, ["#4b3a80", LA2, LA]); t > o and rays(c, 540, 1100, CR, .22, 18, t * 14); palm(c, 540, 1330, 2.5, t, float(t > o)); t > o and (c.save(), c.translate(540, 1215), c.rotate(-6), c.drawTextBlob(skia.TextBlob.MakeFromString("14.2s", skia.Font(tf("b"), 125)), -165, 45, P(IN, .75, blur=13)), c.restore()); t > o + .1 and [c.drawLine(540 + 430 * math.cos(a) * 1, 900 + 430 * math.sin(a), 540 + (430 + 90 * cl((t - o) / .3)) * math.cos(a), 900 + (430 + 90 * cl((t - o) / .3)) * math.sin(a), P(LI, sw=14)) for a in np.arange(3.4, 6.1, .3)]
+    return lambda c: cap(c, "REHAN KA NAAM NAHI", 540, 380, 165, t - E(9, .36))
 def i2(c, t, E):
-    q = u(t); s = E(9, .8); cam(c, 1.05 + .10 * q, 0, 0, 0, t, hit(t, s, .25, 12)); sky(c, [BR2, BR, "#ff8a5c"]); rays(c, 540, 1150, LI, .25, 16, t * 14); palm(c, 540, 1500, 4.0, t, 1, "14.2s", z=cl((q - .05) / .2))
-    return lambda c: (cap(c, "KAL KA", 540, 340, 180, t - E(9, .74)), cap(c, "APNA TIME!", 540, 570, 210, t - s - .1, IN, bar=LI))
+    q = u(t); s = E(9, .84); cam(c, 1.05 + .10 * q, 0, 0, 0, t, hit(t, s, .25, 12)); sky(c, [BR2, BR, "#ff8a5c"]); rays(c, 540, 1150, LI, .25, 16, t * 14); palm(c, 540, 1500, 4.0, t, 1, "14.2s", z=cl((q - .05) / .2))
+    return lambda c: (cap(c, "KAL KA", 540, 340, 180, t - E(9, .76)), cap(c, "APNA TIME!", 540, 570, 210, t - s - .1, IN, bar=LI))
 def j1(c, t, E):
     q = u(t); cam(c, 1.0 + .08 * q, 0, 0, 0, t); dawn(c, t, 1150, 780, 700, 200); track(c, t, 1150); bst(c, 540, 1100, 2.15, t, HAM, dict(smile=.3, brow=.1, open=.95, mouth=.45 * abs(math.sin(t * 9))), turn=.1)
-    return lambda c: (cap(c, "REHAN SE RACE?", 540, 380, 185, t - E(10, .2)), cap(c, "KARTA HI NAHI", 540, 610, 185, t - E(10, .38), IN, bar=LI))
+    return lambda c: (cap(c, "REHAN SE RACE?", 540, 380, 185, t - E(10, .22)), cap(c, "KARTA HI NAHI", 540, 610, 185, t - E(10, .42), IN, bar=LI))
 def j2(c, t, E):
-    q = u(t); d = dur(); cam(c, 1.0 + .03 * q, 0, 0, -3, t, 4); side(c, t, 2000, crowd=False, cols=("#4b3a80", LA2, PE)); c.drawRect(skia.Rect.MakeLTRB(-600, 1180, 1700, 1380), P("#5d4a96")); k = ease(q / (d * .7)); c.saveLayerAlpha(None, 150); runner(c, lerp(620, 230, k), 1640, 1.75, t, dict(HAM, top="#d9ccff", skin="#cbb8e6", hair="#9a86cf", legs="#b7a2e6", shoe="#cbb8e6", num=""), dict(brow=-.5, open=.8, mouth=.3), 14, 18, ph=.8, turn=.6); c.restore(); runner(c, lerp(360, 740, k), 1760, 2.0, t, HAM, dict(brow=.7, smile=.4, open=1), 16, 24, turn=.6); bands(c, t, LI, 9, .8)
-    return lambda c: (cap(c, "KAL WALE HAMZA", 540, 380, 185, t - E(10, .66)), cap(c, "KO HARATA HOON!", 540, 610, 180, t - E(10, .84), IN, bar=LI))
+    q = u(t); d = dur(); cam(c, 1.0 + .03 * q, 0, 0, -3, t, 4); side(c, t, 2000, crowd=False, cols=("#4b3a80", LA2, PE)); c.drawRect(skia.Rect.MakeLTRB(-600, 1180, 1700, 1380), P("#5d4a96")); k = ease(q / (d * .7)); bands(c, t, LI, 9, .8); c.saveLayerAlpha(None, 150); runner(c, lerp(620, 230, k), 1640, 1.75, t, dict(HAM, top="#d9ccff", skin="#cbb8e6", hair="#9a86cf", legs="#b7a2e6", shoe="#cbb8e6", num=""), dict(brow=-.5, open=.8, mouth=.3), 14, 18, ph=.8, turn=.6); c.restore(); runner(c, lerp(360, 740, k), 1760, 2.0, t, HAM, dict(brow=.7, smile=.4, open=1), 16, 24, turn=.6)
+    return lambda c: (cap(c, "KAL WALE HAMZA", 540, 380, 185, t - E(10, .6)), cap(c, "KO HARATA HOON!", 540, 610, 180, t - E(10, .82), IN, bar=LI))
 def k1(c, t, E):
     q = u(t); k = ease(q / .5); cam(c, 1.0 + .06 * q, 0, 0, 0, t); side(c, t * (1 - 0), 500 if q < .01 else 300); [bst(c, x, 950, .95, t + i, L, dict(smile=.6), turn=-.3 * (-1) ** i) for i, (x, L) in enumerate(((120, O1), (960, O2)))]; bst(c, 540, 1180, 1.95, t, REH, dict(brow=-.5, open=1, look=(.95 * math.sin(t * 5), 0), smile=-.3, blink=False), turn=.8 * math.sin(t * 5))
     for z in (0, 1): a = t > E(11, .3); a and z and (c.drawRect(skia.Rect.MakeLTRB(-60, 1400, 1140, 1560), P(CR)), [c.drawPath(path([(i * 170 - 100, 1400), (i * 170 - 15, 1400), (i * 170 - 85, 1560), (i * 170 - 170, 1560)]), P(BR)) for i in range(9)])
@@ -180,12 +183,12 @@ def l0(c, t, E):
     q = u(t); cam(c, 1.0 + .07 * q, 0, 0, 0, t); sky(c, [LI, "#eefa9a", CR]); rays(c, 540, 1050, CR, .5, 16, t * 12); palm(c, 540, 1330, 2.5, t, 1, "?", REH if False else HAM)
     return lambda c: (cap(c, "KAL SE BETTER", 540, 360, 190, t - E(12, .02), CR), cap(c, "KIS CHEEZ MEIN?", 540, 590, 180, t - E(12, .22), LI, bar=IN))
 def l1(c, t, E):
-    q = u(t); cm, sb = E(12, .42), E(12, .84); cam(c, 1 + .012 * q, 0, 0, 0, t); dawn(c, t, 1180, 780, 900, 170); track(c, t, 1180); k = .35 * abs(math.sin(t * 7)); per(c, 330, 1740, 1.45, t, HAM, dict(smile=.85, open=.85, mouth=k), dict(ra=(36, 120 + 8 * math.sin(t * 4)), la=(-10, 4)), turn=.4); per(c, 740, 1740, 1.45, t + 1, REH, dict(smile=.8, open=.85, mouth=.35 * abs(math.sin(t * 6 + 2))), dict(ra=(20, 40), la=(-60, -110 - 8 * math.sin(t * 5))), turn=.4, mirror=True)
+    q = u(t); cm, sb = E(12, .35), E(12, .84); cam(c, 1 + .012 * q, 0, 0, 0, t); dawn(c, t, 1180, 780, 900, 170); track(c, t, 1180); k = .35 * abs(math.sin(t * 7)); per(c, 230, 1740, 1.45, t, HAM, dict(smile=.85, open=.85, mouth=k), dict(ra=(36, 120 + 8 * math.sin(t * 4)), la=(-10, 4)), turn=.4); per(c, 620, 1740, 1.45, t + 1, REH, dict(smile=.8, open=.85, mouth=.35 * abs(math.sin(t * 6 + 2))), dict(ra=(20, 40), la=(-60, -110 - 8 * math.sin(t * 5))), turn=.4, mirror=True)
     def cp(c):
         z = t - cm
         if z > 0: s = "Roz 10 min reading"[:int(cl((z - .4) / 1.2) * 18)]; c.save(); c.translate(540, 390); g = back(z / .25); c.scale(g, g); B = lambda h: c.drawPath(path([(-420, -120), (450, -120), (420, 120), (-450, 120)]), P(h)); c.translate(12, 14); B(IN); c.translate(-12, -14); B(CR); c.drawCircle(-350, 0, 56, P(LA2)); c.drawCircle(-350, -16, 21, P(CR)); c.drawOval(skia.Rect.MakeXYWH(-385, 12, 70, 34), P(CR)); text(c, "Tumhara comment", -264, -26, 42, "#7d68bd", f="s", align=0, shadow=False); text(c, s, -264, 48, 62, IN, f="b", align=0, shadow=False); c.restore()
         z = t - sb + .6
         if z > 0: tp = z - .7; dn = tp > 0; cap(c, "SUBSCRIBED" if dn else "SUBSCRIBE", 540, 740, 150 - 8 * math.exp(-(tp / .09) ** 2), z, CR, rot=-3, bar="#5d4a96" if dn else "#e62117"); hand(c, lerp(1060, 830, ease(z / .6)), lerp(1420, 985, ease(z / .6)) - (16 if dn and tp < .15 else 0), .85, -18, HAM, "point")
     return cp
-SCENES = [(1, a1), (1, a2, .5), (2, b1), (2, b2, .58), (3, c1), (3, c2, .44), (3, c3, .68), (4, d1), (4, d2, .56), (5, e1), (5, e2, .34), (5, e3, .6), (6, f1), (6, f2, .46), (7, g1), (7, g2, .4), (7, g3, .72), (8, h1), (8, h2, .3), (9, i1), (9, i2, .56), (10, j1), (10, j2, .52), (11, k1), (11, k2, .42), (11, k3, .7), (12, l0), (12, l1, .4)]
+SCENES = [(1, a1), (1, a2, .5), (2, b1), (2, b2, .58), (3, c1), (3, c2, .44), (3, c3, .66), (4, d1), (4, d2, .58), (5, e1), (5, e2, .34), (5, e3, .6), (6, f1), (6, f2, .52), (7, g1), (7, g2, .4), (7, g3, .72), (8, h1), (8, h2, .3), (9, i0), (9, i1, .28), (9, i2, .64), (10, j1), (10, j2, .53), (11, k1), (11, k2, .45), (11, k3, .71), (12, l0), (12, l1, .33)]
 SCENES = [(s[0], pr(s[1]), *s[2:]) for s in SCENES]

@@ -1,0 +1,30 @@
+122259c93278
+a1 OK Rehan runs in front of the stands, words clear, face free (fixed: caption was over his face, eyes were shut on the first frame)
+a2 OK sad Rehan, HAAR GAYA on the word
+b1 OK Rehan breaks the tape, arms up
+b2 OK three gold medals fall in one by one
+c1 OK Hamza tired behind the other runners, HAMESHA LAST
+c2 OK crowd laughs, HA HA three times
+c3 OK Hamza runs alone as a dark shape before the sun
+d1 OK Hamza writes on his palm with a pen (fixed: now the inside of the hand, no nails)
+d2 OK closed fist with question marks
+e1 OK three runners in start position (fixed: they were on top of each other)
+e2 OK coach blows the whistle, hand beside it
+e3 OK Rehan leads, 7 and 4 behind
+f1 OK finish gate comes nearer (fixed: gate was under the caption)
+f2 OK Rehan turns and smiles back at Hamza (fixed: speed line over his eyes)
+g1 OK stopwatch fills in one second
+g2 OK Hamza passes, Rehan shocked
+g3 OK Hamza breaks the tape
+h1 OK whole crowd silent, mouths open
+h2 OK coach asks, bubble points to him
+i0 OK Hamza with closed fist beside his number
+i1 OK hand opens, writing still out of focus, REHAN KA NAAM NAHI
+i2 OK palm sharp, 14.2s, KAL KA APNA TIME
+j1 OK Hamza talks to the camera
+j2 OK Hamza runs past his pale self of yesterday
+k1 OK Rehan looks left and right, barrier comes, TO RUK JAOGE
+k2 OK Hamza against his own mirror
+k3 OK one step every day, Din 1 to 4
+l0 OK palm with a question mark
+l1 OK both friends, comment, subscribe (fixed: pointing hand was over Rehan's face)
