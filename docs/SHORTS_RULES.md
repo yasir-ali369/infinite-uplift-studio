@@ -55,6 +55,7 @@
     Full-frame looks (`film005.py` pencil, `film006.py` print) work on the finished picture with cv2; captions are drawn after it so they stay sharp.
 
 19. `shorts/pending.json` = finished shorts whose vidIQ draft still waits for the upload count. Look there first in every run.
+    A saved draft can show `scheduledFor: null` later: set `publishAt` again with `vidiq_social_post_draft_update`, see the time in the answer, then publish.
 
 ### Looks used (add a row for every short)
 | # | Slug | Palette + style | Main pictures |
