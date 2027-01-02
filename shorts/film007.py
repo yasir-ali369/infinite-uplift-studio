@@ -213,10 +213,10 @@ def f3(c, t, E):                                   # and it always comes back
     return lambda c: cap(c, "HAR BAAR WAPAS!", 540, 350, 165, t - E(6, .72), DE, GO, -2, TQ)
 def g1(c, t, E):
     q = u(t); s = E(7, .33); kashi(c, t, TQ, IV, CO, GO, .65); shadeb(c, DE, .45, 700); cam(c, 1.0 + .09 * q, 0, 0, 0, t, hit(t, s, .3, 14)); rays(c, 540, 960, IV, .2, 16, t * 25); t > s and [c.drawLine(540 + 330 * math.cos(a), 990 + 330 * math.sin(a), 540 + 410 * math.cos(a), 990 + 410 * math.sin(a), P(GO, sw=20)) for a in (k * .5236 + t for k in range(12))]; han(c, 560, 1480, 1.75, -4, NAS2, "open"); ball(c, 540, 990 + 10 * math.sin(t * 4), 265, 20 * math.sin(t * 1.5))
-    return lambda c: cap(c, "BILKUL NAYI!", 540, 380, 190, t - s, IV, RE, -3, GO)
+    return lambda c: cap(c, "BILKUL NEW!", 540, 380, 190, t - s, IV, RE, -3, GO)
 def g2(c, t, E):
     q = u(t); cam(c, 1.0 + .07 * q, 0, 0, 0, t); kashi(c, t, "#ffe3a8", OR, GO, CO, .6); shadeb(c, OR, .5, 700); bst(c, 430, 1180, 2.25, t, BOY, dict(smile=.6, open=1.1, lift=.5, mouth=.25 + .55 * abs(math.sin(t * 11)), look=(.3, -.3)), turn=.2, tilt=5 * math.sin(t * 4)); [ball(c, 880, 880 + i * 210, 82, t * 40 + i * 50, True) for i in range(4) if q > .12 * i]
-    return lambda c: say(c, ["PAPA, YE HAMESHA", "NAYI AATI HAI!"], 540, 440, 900, 330, 124, t - E(7, .52), (-60, 260), IV, CO)
+    return lambda c: say(c, ["PAPA, YE HAMESHA", "NEW AATI HAI!"], 540, 440, 900, 330, 124, t - E(7, .52), (-60, 260), IV, CO)
 def g3(c, t, E):                                   # he turns to the wall
     q = u(t); cam(c, 1.02 + .08 * q, 0, 0, 0, t); c.drawRect(skia.Rect.MakeLTRB(-400, -400, 1500, 2300), P(DE)); bricks(c, -60, -60, 1140, 2000, 216, 96, 1, None, 8, dk=.25); glow(c, 760, 700, 700, GO, .35); k = ease(q / .5); bst(c, 430, 1060, 2.7, t, NAS2, dict(brow=-.35, open=.75 + .45 * k, lift=.9 * k, look=(-.3 + 1.2 * k, -.1), blink=False, mouth=.15 * k), turn=-.3 + .85 * k, tilt=3, w=12); [text(c, "?", 860 + 60 * math.sin(i * 2), 620 + i * 190, 190, GO, cl((q - .2 * i) / .15), stroke=22, sh=DE, rot=12 * math.sin(t * 4 + i), shadow=False) for i in range(3)]
     return lambda c: None
@@ -233,7 +233,7 @@ def bx(c, x, y, s, t, near=False):
     f = path([(-330, 30), (330, 30), (310, 360), (-310, 360)]); c.drawPath(f, P(DE, sw=20)); c.drawPath(f, P("#fff", shader=lin((-330, 0), (330, 0), [col("#b87a3c"), col("#e0a860"), col("#c98a4a")]))); c.drawRRect(rr(-235, 100, 235, 300, 10), P(DE)); c.drawRRect(rr(-226, 109, 226, 291, 6), P(IV)); [c.drawPath(curve([(-180 + j * 30, 160 + i * 42 + 9 * (-1) ** j) for j in range(12 - 3 * i)], False), P(CO, .8, sw=7)) for i in range(3)]; c.restore()
 def i1(c, t, E):
     q = u(t); cam(c, 1.0 + .08 * q, 0, 0, 0, t); house(c, t, 1260, roof=420); glow(c, 540, 1180, 700, GO, .5); bx(c, 540, 1270, 1.25 * back((q + .12) / .35), t)
-    return lambda c: cap(c, "NAYI BALLS KA BOX!", 540, 360, 160, t - E(9, .14), IV, RE, -2, GO)
+    return lambda c: cap(c, "NEW BALLS KA BOX!", 540, 360, 160, t - E(9, .14), IV, RE, -2, GO)
 def i2(c, t, E):                                   # the label, written word by word
     q = u(t); kashi(c, t, "#d99a55", "#b87a3c", "#e8b778", IV, .5, (6, 6)); cam(c, 1.0 + .05 * q, 0, 0, -3, t); [ball(c, 90 + i * 225 + 5 * math.sin(t * 3 + i), 640 + 12 * (i % 2), 116, 60 * i + t * 16) for i in range(5)]; c.drawRRect(rr(90, 800, 1010, 1420, 24), P(DE)); c.drawRRect(rr(108, 818, 992, 1402, 16), P(IV)); c.drawRRect(rr(134, 844, 966, 1376, 10), P(OR, sw=7)); a, b, e = E(9, .62), E(9, .74), E(9, .9)
     for s, y, z, g in (("MERE", 1000, a, CO), ("BHATEEJE", 1170, b, RE), ("KE LIYE", 1330, e, CO)): w = cl((t - z) / .3); w > 0 and (c.save(), c.clipRect(skia.Rect.MakeLTRB(140, y - 180, 140 + 800 * w, y + 40)), text(c, s, 540, y, 165, g, shadow=False), c.restore())
