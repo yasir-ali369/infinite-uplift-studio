@@ -57,6 +57,10 @@
 19. `shorts/pending.json` = finished shorts whose vidIQ draft still waits for the upload count. Look there first in every run.
     A saved draft can show `scheduledFor: null` later: set `publishAt` again with `vidiq_social_post_draft_update`, see the time in the answer, then publish.
 
+20. Learned 2027-01-02: Aman's "नई" (new) sounds like "नहीं" (no) - write `new`. Draw the whole film against a guessed `timeline.json` while the voice Action runs (about 20 min),
+    then only move the fractions. Cracks / hammers / pieces go BEHIND faces. `film007.py` has the fast brush outline (`Pen`, `ink`). The finished mp4 in Releases can be downloaded
+    with `gh api -H "Accept: application/octet-stream"`: look at real frames before uploading. First views: 001 1352, 002 1012, 003 989 in its first 17 hours (family stories work).
+
 ### Looks used (add a row for every short)
 | # | Slug | Palette + style | Main pictures |
 |---|---|---|---|
